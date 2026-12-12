@@ -1,0 +1,79 @@
+# Getting Started
+
+- [Getting Started](https://manual.mikrotik.com/docs/getting-started.md): Getting Started: connect to a new MikroTik router, set up internet access, the local network and Wi-Fi, secure the router, install and upgrade RouterOS, manage the configuration and licences, and learn the networking...
+- [First Time Configuration](https://manual.mikrotik.com/docs/getting-started/first-time-configuration.md): Set up a new MikroTik router for a home or office: connect and log in, set a password, keep or replace the default configuration, connect to the internet with DHCP, a static address or PPPoE, check the connection,...
+- [Manual Network Setup (No Default Configuration)](https://manual.mikrotik.com/docs/getting-started/manual-network-setup.md): Set up the local network of a MikroTik router that has no default configuration: start from a clean configuration, create a bridge, add the LAN IP address and run the DHCP server setup, in the CLI or in WinBox and...
+- [Securing your router](https://manual.mikrotik.com/docs/getting-started/securing-your-router.md): This page provides security recommendations for MikroTik RouterOS, including upgrading RouterOS versions, changing default usernames and passwords, securing access with firewall rules and VPNs, disabling unnecessary...
+
+## Networking Fundamentals
+
+- [Networking Fundamentals](https://manual.mikrotik.com/docs/getting-started/networking-fundamentals.md): Networking basics for RouterOS users: the OSI and TCP/IP models, Ethernet and MAC addresses, IPv4 addresses and netmasks, point-to-point addressing, ARP and its interface modes, proxy ARP, and how TCP opens, paces...
+- [IPv6 Addresses](https://manual.mikrotik.com/docs/getting-started/networking-fundamentals/ipv6-addresses.md): IPv6 addressing in RouterOS: why IPv6, address notation and zero compression, prefixes, unicast, link-local, unique local, special-purpose, multicast and anycast addresses, interface identifiers and EUI-64, and how...
+- [IPv6 Neighbor Discovery](https://manual.mikrotik.com/docs/getting-started/networking-fundamentals/ipv6-neighbor-discovery.md): IPv6 Neighbor Discovery and stateless address autoconfiguration in RouterOS (RFC 4861, RFC 4862): router advertisements, address states and lifetimes, prefixes from a delegated pool, and advertising DNS servers.
+
+## Installation and Upgrade
+
+- [Installation and Upgrade](https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade.md): Install RouterOS on MikroTik devices, x86 computers and virtual machines (CHR), add and remove packages, upgrade or downgrade RouterOS, and manage the RouterBOOT boot loader.
+
+## Installation and Upgrade / Install / CHR: Installation
+
+- [CHR: Installation](https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation.md): Run RouterOS as a virtual machine or a cloud instance with Cloud Hosted Router (CHR): system requirements, the disk image formats, creating the virtual machine, virtual network adapters and disk controllers, the...
+- [CHR: AWS Installation](https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/aws.md): Deploy MikroTik CHR on Amazon Web Services (AWS): launch it from the AWS Marketplace with a key pair and log in by SSH, or import the raw disk image as an AMI and launch an EC2 instance from it.
+- [CHR: VMware ESXi Installation](https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/esxi.md): Run MikroTik CHR on VMware ESXi: the supported network adapters (vmxnet3, E1000) and disk controllers, promiscuous mode for VLANs, and jumbo frames with a higher MTU.
+- [CHR: Hetzner Cloud Installation](https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/hetzner.md): Install MikroTik CHR on a Hetzner Cloud server: start the rescue system, write the CHR raw disk image over the system disk, reboot, and secure the router.
+- [CHR: Hyper-V Installation](https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/hyperv.md): Run MikroTik CHR on Microsoft Hyper-V: use a Generation 1 virtual machine with the VHDX image on an IDE controller, the supported network adapters (synthetic and legacy) and disk controllers, and VLAN configuration.
+- [CHR: Proxmox VE Installation](https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/proxmox.md): Install MikroTik CHR on Proxmox VE: create the virtual machine, download and convert the raw disk image to qcow2, attach it as the system disk, or do all of it with a script; supported network adapters and disk...
+- [CHR: Troubleshooting](https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/troubleshooting.md): Troubleshoot MikroTik CHR virtual machines: IPv6 through a Linux bridge with IGMP snooping, traffic from VLAN, EoIP or bridge interfaces blocked by the hypervisor security settings, VLAN tagging on the hypervisor...
+- [CHR: VirtualBox Installation](https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/virtualbox.md): Install MikroTik CHR in Oracle VirtualBox step by step: create the virtual machine with the CHR VDI image, set the boot order and the network adapter, start it and log in; supported network adapters and disk controllers.
+- [CHR: Vultr Installation](https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/vultr.md): Install MikroTik CHR on a Vultr cloud server: deploy the server with the SystemRescue ISO, write the CHR raw disk image to its disk with wget, unzip and dd, remove the ISO, set the admin password and connect by SSH.
+
+## Installation and Upgrade / Install
+
+- [x86 Installation](https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/x86-installation.md): Install RouterOS on an x86 computer from the CD image (ISO) on a USB drive or CD, or over the network with Netinstall: UEFI, BIOS and NVMe requirements, the installer steps, the first login with the 24-hour trial,...
+
+## Installation and Upgrade
+
+- [Upgrade](https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/upgrade.md): Upgrade RouterOS from the router with check-for-updates and the release channels (long-term, stable, testing, development), upgrade from uploaded package files, automate upgrades with the scheduler, troubleshoot the...
+
+## Installation and Upgrade / Netinstall
+
+- [Netinstall](https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/netinstall.md): Netinstall installs or reinstalls RouterOS over the network on MikroTik devices and x86 computers: what it erases and keeps, how to choose between the Windows, Linux and RouterOS package versions, and the common...
+- [Netinstall for Windows](https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/netinstall/netinstall-windows.md): Install or reinstall RouterOS with Netinstall on Windows: prepare the computer with a static IP address, start Netinstall, connect the device in Etherboot mode, choose the packages and options such as keep old...
+- [Netinstall for Linux](https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/netinstall/netinstall-linux.md): netinstall-cli is the Linux command-line version of Netinstall: prepare the network interface, run it with the RouterOS packages, and use its options for the configuration, scripts, license keys, branding, several...
+- [Netinstall package](https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/netinstall/netinstall-package.md): The netinstall package makes a RouterOS router the Netinstall server for other devices: install it, add a Netinstall interface with the packages, version and configuration options, watch the devices and the package...
+
+## Installation and Upgrade
+
+- [Packages](https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/packages.md): RouterOS features come in packages (.npk files): the routeros package and optional extra packages such as container, wifi-qcom or user-manager. Install, disable, uninstall and downgrade packages from the router or...
+- [RouterBOOT](https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/routerboot.md): RouterBOOT is the boot loader of MikroTik hardware: the main and backup loaders, the reset button functions, the RouterBOOT setup menu on the serial console and its options, and how to check and upgrade the...
+
+## Configuration Management
+
+- [Configuration Management](https://manual.mikrotik.com/docs/getting-started/configuration-management.md): Manage the RouterOS configuration: undo and redo changes, use safe mode to avoid locking yourself out, export the configuration as a script and import it on another router, run scripts automatically after upload, and...
+- [Backup](https://manual.mikrotik.com/docs/getting-started/configuration-management/backup.md): Save the RouterOS configuration to a binary file, encrypt it, and restore it later on the same device.
+- [Default configuration passwords](https://manual.mikrotik.com/docs/getting-started/configuration-management/default-configuration-passwords.md): Find the default login credentials for MikroTik RouterOS devices fresh from the factory or after a full reset.
+- [Default configurations](https://manual.mikrotik.com/docs/getting-started/configuration-management/default-configurations.md): Default configuration types of MikroTik devices (CPE router, AP router, bridge, switch, IP only, CAP), what each sets up, and how to read the default configuration script on your device.
+- [List of menus with sensitive parameters](https://manual.mikrotik.com/docs/getting-started/configuration-management/list-of-menus-with-sensitive-parameters.md): RouterOS menus with sensitive parameters (passwords, keys and secrets), how print and export hide them, and how to show them with show-sensitive.
+- [RouterOS configuration reset](https://manual.mikrotik.com/docs/getting-started/configuration-management/routeros-configuration-reset.md): Reset a MikroTik device to its default configuration with the reset button or from RouterOS, and use the button to load the backup RouterBOOT loader, start CAPs mode or Netinstall.
+
+## RouterOS Licensing
+
+- [RouterOS License Keys](https://manual.mikrotik.com/docs/getting-started/routeros-licensing.md): How RouterOS licensing works on MikroTik hardware, x86 and Cloud Hosted Router (CHR): the Software ID and the System ID, how to see the license of a router, and the guide for each platform.
+
+## RouterOS Licensing / Cloud Hosted Router, CHR
+
+- [Cloud Hosted Router, CHR](https://manual.mikrotik.com/docs/getting-started/routeros-licensing/chr.md): Cloud Hosted Router (CHR) is RouterOS for virtual machines and cloud instances on x8664 and ARM64 hosts. This section links the CHR licensing and installation guides.
+- [CHR: Licensing](https://manual.mikrotik.com/docs/getting-started/routeros-licensing/chr/chr-licensing.md): CHR license levels (free, P1, P10, P-Unlimited) and the 60-day trial: what each level limits, how to start a trial, how the license is renewed, what an expired license blocks, and how to upgrade, pay for and transfer...
+
+## RouterOS Licensing
+
+- [MikroTik Hardware Licensing](https://manual.mikrotik.com/docs/getting-started/routeros-licensing/mikrotik-hardware.md): MikroTik hardware comes with a preinstalled RouterOS license. This page lists what each license level limits (wireless AP mode, tunnels, HotSpot users, User Manager sessions), how to buy a higher level or convert a...
+- [x86 Licensing](https://manual.mikrotik.com/docs/getting-started/routeros-licensing/x86.md): RouterOS licensing on x86 (PC) systems: the Software ID and why it has to stay stable, system requirements, the 24-hour trial, what each license level limits, buying or converting a key, replacement keys, and answers...
+
+## Software Specifications
+
+- [Software Specifications](https://manual.mikrotik.com/docs/getting-started/software-specifications.md): RouterOS software specifications: supported hardware and requirements, installation and configuration methods, backup, and the main features for firewall, routing, MPLS, VPN, wireless, DHCP, HotSpot, QoS, proxy and...
+- [Feature support based on architecture](https://manual.mikrotik.com/docs/getting-started/software-specifications/feature-support-based-on-architecture.md): Which RouterOS features are not supported, or supported only, on each CPU architecture (ARM, ARM64, MIPSBE, MMIPS, SMIPS, TILE, PPC, x86 and CHR), how to find the architecture of a router, and where to read about...
+- [Upgrading to v7](https://manual.mikrotik.com/docs/getting-started/upgrading-to-v7.md): Upgrade a router from RouterOS v6 to v7: what to prepare, how to run the upgrade, what the one-time configuration conversion does with BGP, OSPF, MPLS, routing filters, PIM-SM and User Manager, and what to check...
+- [Supout.rif](https://manual.mikrotik.com/docs/getting-started/supout-rif.md): A supout.rif file is a diagnostic snapshot of the router for MikroTik support. Create it from the CLI, WinBox or WebFig, download it and open it with the Supout.rif viewer.
+

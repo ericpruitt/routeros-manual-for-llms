@@ -13,12 +13,10 @@ clean:
 llms.txt: ALWAYS_RUN
 	$(WGET) --timestamping https://manual.mikrotik.com/llms.txt
 
-# Generate AGENTS.md from llms.txt. The link to llms-full.txt is removed since
-# we don't download it.
-AGENTS.md: llms.txt
-	sed -e "s@https://manual.mikrotik.com/@@g" \
-	    -e "/llms-full.txt/d" \
-	  llms.txt > $@
+# Generate AGENTS.md from llms.txt.
+AGENTS.md: llms.txt build-indexes
+	rm -f AGENTS.md index-??-*.md
+	./build-indexes llms.txt
 
 # Downloaded the latest files from Mikrotik.
 download: llms.txt
@@ -54,7 +52,11 @@ trim:
 	grep -h -o -r -E ']\(https://manual.mikrotik.com/[^)]+\.md' * \
 	| cut -d/ -f4- \
 	| sort -u  > references.tmp
-	find \! -iname AGENTS.md -iname "*.md" \
+	find \
+		\! -iname AGENTS.md \
+		\! -name "index-??-*.md" \
+		\! -name "README.md" \
+		-iname "*.md" \
 	| grep -F -v -f references.tmp \
 	| xargs -t rm -f
 	rm -f references.tmp
@@ -64,6 +66,8 @@ trim:
 timestamps.sh: ALWAYS_RUN
 	TZ=UTC find \
 		\! -iname AGENTS.md \
+		\! -name "index-??-*.md" \
+		\! -name "README.md" \
 		-iname "*.md" \
 		-printf "touch -d %TY-%Tm-%TdT%TH:%TM:%TSZ '%p'\\n" \
 	| sed "s/[.][0-9]*Z '/Z '/" \
@@ -82,6 +86,6 @@ commit:
 	else \
 		$(MAKE) timestamps.sh; \
 		git add .; \
-		git reset Makefile llms.txt *.tmp; \
+		git reset Makefile build-indexes; \
 		git commit -m "Refresh documentation"; \
 	fi
