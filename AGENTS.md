@@ -5,2028 +5,2028 @@ This repository contains documentation for MikroTik RouterOS. The indexes are sp
 Any URLs that begin with "https://manual.mikrotik.com/" have a local copy in this repository. If the URL is a directory or does not have an extension, then the local Markdown file can be found at the basename with ".md" appended; the local path for <https://manual.mikrotik.com/some/dir/> would be "some/dir.md" and for <https://manual.mikrotik.com/another/path> would be "another/path.md".
 
 - [Overview](index-01-overview.md)
- - Introduction
+  - Introduction
 - [Getting Started](index-02-getting-started.md)
- - First Time Configuration
- - Manual Network Setup (No Default Configuration)
- - Securing your router
- - Networking Fundamentals
+  - First Time Configuration
+  - Manual Network Setup (No Default Configuration)
+  - Securing your router
   - Networking Fundamentals
-  - IPv6 Addresses
-  - IPv6 Neighbor Discovery
- - Installation and Upgrade
+    - Networking Fundamentals
+    - IPv6 Addresses
+    - IPv6 Neighbor Discovery
   - Installation and Upgrade
- - Installation and Upgrade / Install / CHR: Installation
-  - CHR: Installation
-  - CHR: AWS Installation
-  - CHR: VMware ESXi Installation
-  - CHR: Hetzner Cloud Installation
-  - CHR: Hyper-V Installation
-  - CHR: Proxmox VE Installation
-  - CHR: Troubleshooting
-  - CHR: VirtualBox Installation
-  - CHR: Vultr Installation
- - Installation and Upgrade / Install
-  - x86 Installation
- - Installation and Upgrade
-  - Upgrade
- - Installation and Upgrade / Netinstall
-  - Netinstall
-  - Netinstall for Windows
-  - Netinstall for Linux
-  - Netinstall package
- - Installation and Upgrade
-  - Packages
-  - RouterBOOT
- - Configuration Management
+    - Installation and Upgrade
+  - Installation and Upgrade / Install / CHR: Installation
+    - CHR: Installation
+    - CHR: AWS Installation
+    - CHR: VMware ESXi Installation
+    - CHR: Hetzner Cloud Installation
+    - CHR: Hyper-V Installation
+    - CHR: Proxmox VE Installation
+    - CHR: Troubleshooting
+    - CHR: VirtualBox Installation
+    - CHR: Vultr Installation
+  - Installation and Upgrade / Install
+    - x86 Installation
+  - Installation and Upgrade
+    - Upgrade
+  - Installation and Upgrade / Netinstall
+    - Netinstall
+    - Netinstall for Windows
+    - Netinstall for Linux
+    - Netinstall package
+  - Installation and Upgrade
+    - Packages
+    - RouterBOOT
   - Configuration Management
-  - Backup
-  - Default configuration passwords
-  - Default configurations
-  - List of menus with sensitive parameters
-  - RouterOS configuration reset
- - RouterOS Licensing
-  - RouterOS License Keys
- - RouterOS Licensing / Cloud Hosted Router, CHR
-  - Cloud Hosted Router, CHR
-  - CHR: Licensing
- - RouterOS Licensing
-  - MikroTik Hardware Licensing
-  - x86 Licensing
- - Software Specifications
+    - Configuration Management
+    - Backup
+    - Default configuration passwords
+    - Default configurations
+    - List of menus with sensitive parameters
+    - RouterOS configuration reset
+  - RouterOS Licensing
+    - RouterOS License Keys
+  - RouterOS Licensing / Cloud Hosted Router, CHR
+    - Cloud Hosted Router, CHR
+    - CHR: Licensing
+  - RouterOS Licensing
+    - MikroTik Hardware Licensing
+    - x86 Licensing
   - Software Specifications
-  - Feature support based on architecture
-  - Upgrading to v7
-  - Supout.rif
+    - Software Specifications
+    - Feature support based on architecture
+    - Upgrading to v7
+    - Supout.rif
 - [Management Tools](index-03-management-tools.md)
- - WebFig
- - WinBox
- - WinBox v3 (Legacy)
- - MikroTik mobile app
- - Console
- - Serial Console
- - SSH
- - Quick Set
- - FlashFig
- - RoMON
- - MAC server
- - TR-069
- - Dude
- - CMR
+  - WebFig
+  - WinBox
+  - WinBox v3 (Legacy)
+  - MikroTik mobile app
+  - Console
+  - Serial Console
+  - SSH
+  - Quick Set
+  - FlashFig
+  - RoMON
+  - MAC server
+  - TR-069
+  - Dude
   - CMR
-  - CMR-Client
-  - Branding
+    - CMR
+    - CMR-Client
+    - Branding
 - [System Information and Utilities](index-04-system-information-and-utilities.md)
- - Clock
- - Device mode
- - Email
- - Fetch
- - Files
- - Identity
- - IP Packing
- - Neighbor Discovery
- - Note
- - NTP
- - Partitions
- - Precision Time Protocol
- - Scheduler
- - Services
- - TFTP
- - UPS
- - Wake on LAN
+  - Clock
+  - Device mode
+  - Email
+  - Fetch
+  - Files
+  - Identity
+  - IP Packing
+  - Neighbor Discovery
+  - Note
+  - NTP
+  - Partitions
+  - Precision Time Protocol
+  - Scheduler
+  - Services
+  - TFTP
+  - UPS
+  - Wake on LAN
 - [Diagnostics and Monitoring](index-05-diagnostics-and-monitoring.md)
- - Ping
- - Traceroute
- - Torch
- - Packet Sniffer
- - Bandwidth test
- - Speed Test
- - Flood Ping
- - Interface stats and monitor-traffic
- - Traffic Generator
- - Netwatch
- - Graphing
- - SNMP
- - Health
- - Resource
- - Profiler
- - IP Scan
- - Detect Internet
- - DNS update
- - Watchdog
- - Downgrading RouterOS
- - Logs
-  - Log
-  - CEF with Elasticsearch
-  - Syslog with Elasticsearch
- - Traffic Flow
+  - Ping
+  - Traceroute
+  - Torch
+  - Packet Sniffer
+  - Bandwidth test
+  - Speed Test
+  - Flood Ping
+  - Interface stats and monitor-traffic
+  - Traffic Generator
+  - Netwatch
+  - Graphing
+  - SNMP
+  - Health
+  - Resource
+  - Profiler
+  - IP Scan
+  - Detect Internet
+  - DNS update
+  - Watchdog
+  - Downgrading RouterOS
+  - Logs
+    - Log
+    - CEF with Elasticsearch
+    - Syslog with Elasticsearch
   - Traffic Flow
-  - NetFlow analysis with Elasticsearch
+    - Traffic Flow
+    - NetFlow analysis with Elasticsearch
 - [Hardware](index-06-hardware.md)
- - Disks
   - Disks
-  - S.M.A.R.T. info
-  - Grounding
-  - LCD Touchscreen
-  - LEDs
-  - MTU in RouterOS
-  - Peripherals
-  - PoE
-  - Ports
-  - Product Naming
-  - RouterBOARD
-  - S+RJ10 general guidance
-  - Try Before RMA
-  - USB Features
+    - Disks
+    - S.M.A.R.T. info
+    - Grounding
+    - LCD Touchscreen
+    - LEDs
+    - MTU in RouterOS
+    - Peripherals
+    - PoE
+    - Ports
+    - Product Naming
+    - RouterBOARD
+    - S+RJ10 general guidance
+    - Try Before RMA
+    - USB Features
 - [Wired Connections](index-07-wired-connections.md)
- - Ethernet
- - MikroTik wired interface compatibility
- - PWR Line
+  - Ethernet
+  - MikroTik wired interface compatibility
+  - PWR Line
 - [Wireless](index-08-wireless.md)
- - Wi-Fi 6 / 7 (802.11ax/be)
-  - Wi-Fi
- - Wi-Fi 6 / 7 (802.11ax/be) / WiFi CAPsMAN
-  - WiFi CAPsMAN
-  - Wi-Fi for an office with CAPsMAN
- - Wi-Fi 6 / 7 (802.11ax/be)
-  - Configuring EasyMesh
-  - Enterprise Wi-Fi and MAC authentication with User Manager
-  - Configuring MeshPoint
-  - Configuring outdoor CPE to AP links
-  - Per-device passphrases and VLANs on one SSID
-  - Configuring a wireless repeater
-  - Configuring standalone access point
-  - Steering clients between access points
-  - First steps with the hAP be³ Media
-  - Interworking for WiFi6
-  - Multi-Link Operation (MLO)
-  - Wi-Fi 5 (802.11ac)
- - 802.11 a/b/g/n
+  - Wi-Fi 6 / 7 (802.11ax/be)
+    - Wi-Fi
+  - Wi-Fi 6 / 7 (802.11ax/be) / WiFi CAPsMAN
+    - WiFi CAPsMAN
+    - Wi-Fi for an office with CAPsMAN
+  - Wi-Fi 6 / 7 (802.11ax/be)
+    - Configuring EasyMesh
+    - Enterprise Wi-Fi and MAC authentication with User Manager
+    - Configuring MeshPoint
+    - Configuring outdoor CPE to AP links
+    - Per-device passphrases and VLANs on one SSID
+    - Configuring a wireless repeater
+    - Configuring standalone access point
+    - Steering clients between access points
+    - First steps with the hAP be³ Media
+    - Interworking for WiFi6
+    - Multi-Link Operation (MLO)
+    - Wi-Fi 5 (802.11ac)
   - 802.11 a/b/g/n
- - 802.11 a/b/g/n / CAPsMAN
-  - CAPsMAN for the wireless package
-  - How CAPsMAN works (wireless package)
-  - Wi-Fi for an office with CAPsMAN (wireless package)
- - 802.11 a/b/g/n
-  - HWMP+ mesh
-  - Interworking profiles
-  - Nv2
-  - Spectral scan
-  - VLANs on wireless
-  - wireless-interface
-  - Wireless troubleshooting
- - 60 GHz (W60G)
-  - W60G
-  - Distance guide
-  - Fail-over PtMP CLI example
-  - Fail-over PtP CLI example
-  - Fail-over PtP GUI example
-  - PtP CLI example
-  - PtP GUI example
- - User Guides
-  - Case studies
-  - Enterprise wireless security with User Manager
-  - Wireless Station Modes
-- [Mobile Networking](index-09-mobile-networking.md)
- - LTE/5G
- - GPS
-  - GPS
-  - GPS-tracking using HTTP POST
-  - GPS-tracking using MQTT and ThingsBoard
-  - MikroTik Connectivity
-  - SMS
-  - PPP
- - User Guides / BG77 modem AT commands
-  - BG77 modem AT commands
-  - WWAN and GNSS priority automatization
- - User Guides
-  - Dual SIM Application
-- [Bridging and Switching](index-10-bridging-and-switching.md)
- - Marvell Prestera switch chip features
- - L3 Hardware Offloading
- - Quality of Service
- - MACsec
- - MACVLAN
- - VXLAN
- - Switch Chip Features
- - VLAN
- - Introduction to SwitchOS (SwOS)
-  - Introduction to SwitchOS (SwOS)
-  - CRS3xx and CSS3xx Series Manual
-  - CSS106 (RB260) series Manual
-  - CSS610 series Manual
-  - GPEN21 series Manual
-  - Cannot upgrade SwOS
- - User Guides
-  - Bridging and Switching Case Studies
-  - Basic VLAN switching
-  - Bridge IGMP/MLD snooping
-  - Bridge VLAN Table
-  - CRS1xx/2xx series switch examples
-  - Layer2 misconfiguration
-  - Loop Protect
- - User Guides / NVIDIA DGX Spark clusters
-  - NVIDIA DGX Spark clusters
-  - DeepSeek V4.1 Flash for a small team
-  - Faster DeepSeek V4.1 Flash with spark-ds41f
- - User Guides
-  - Spanning Tree Protocol
-  - Wireless VLAN Trunk
-  - WMM and VLAN priority
-- [Network Services](index-11-network-services.md)
- - Cloud
-  - Cloud
-  - Back To Home
-  - Cloud backup
-  - Communication with MikroTik Cloud Services
-  - File Share
- - DHCP
-  - DHCP
-  - DHCP Client
-  - DHCP Server
-  - DHCP Relay
-  - DHCPv6 Client
-  - DHCPv6 Server
-  - DNS
-  - OpenFlow
- - Proxy
-  - Proxy
-  - Web Proxy
-  - Reverse Proxy
- - SOCKS
-  - SOCKS
-  - Socksify
-- [Routing and Networking Protocols](index-12-routing-and-networking-protocols.md)
- - Routing Decision
- - Moving from ROSv6 to ROSv7
- - Routing Protocol Multi-core Support
- - Policy Routing
- - VRF
- - Unicast
-  - Unicast routing protocols
-  - BFD
- - Unicast / BGP
-  - BGP
-  - Understanding BGP
-  - Peering sessions
-  - Nexthop selection
-  - Route leak prevention
-  - FAQ
- - Unicast
-  - EVPN
-  - IS-IS
- - Unicast / OSPF
-  - OSPF
-  - Understanding OSPF
-  - Neighbor Relationship
-  - Routing Table Calculation
-  - Areas and Virtual Links
-  - Troubleshooting
- - Unicast
-  - RIP
-  - RPKI
- - MPLS
-  - MPLS
-  - EXP bit and MPLS queuing
-  - LDP
-  - Traffic engineering
- - MPLS / VPLS
-  - VPLS
-  - Control word
- - Multicast
-  - Multicast Routing Protocols
-  - Group Management Protocol
-  - IGMP Proxy
-  - PIM-SM
-  - Route Distinguisher and Route Target
-  - Route Selection and Filtering
-- [Firewall and Quality of Service](index-13-firewall-and-quality-of-service.md)
- - Firewall
-  - Firewall
-  - Address lists
-  - Common Firewall Matchers and Actions
-  - Filter
-  - Layer7
-  - Mangle
-  - NAT
-  - RAW
-  - Packet Flow in RouterOS
-  - Connection tracking
- - Queues
-  - Queues
-  - Simple queue
-  - Queue tree
-  - HTB (Hierarchical Token Bucket)
-  - PCQ example
-  - Queue Burst
-  - Queue size
- - Queues / Queue types
-  - Queue types
-  - CAKE
-  - CoDel and FQ-CoDel
-  - PCQ
-  - FIFO queue types
-  - RED
-  - SFQ
-  - Kid Control
-  - NAT-PMP
-  - UPnP
- - User Guides
-  - Firewall and QoS Case Studies
-  - SSH brute-force protection
-  - Building Advanced Firewall
-  - Connection rate
-  - DDoS protection
-  - Port knocking
-- [Virtual Private Networks](index-14-virtual-private-networks.md)
- - 6to4
- - EoIP
- - GRE
- - IPIP
- - IPsec
-  - IPsec
-  - Site-to-site tunnel
-  - Road warrior with certificates
-  - Road warrior with EAP and User Manager
-  - Route-based IPsec with XFRM
-  - Firewall and routing for IPsec
-  - Troubleshooting
-  - IKEv2 EAP between NordVPN and RouterOS
-  - QKD Integration in RouterOS IPsec (PPK)
- - L2TP
-  - L2TP
-  - LAC and LNS setup with Cisco as LAC
-  - OpenVPN
- - PPPoE
-  - PPPoE
-  - IPv6 PD over PPP
-  - MLPPP over single and multiple links
-  - PPTP
-  - SSTP
-  - WireGuard
-  - Self-hosted ZeroTier controller on a hAP ax³
-  - ZeroTier
-- [AAA and User Management](index-15-aaa-and-user-management.md)
- - Certificates
- - Dot1X
- - HotSpot - Captive portal
-  - HotSpot - Captive portal
-  - Hotspot customisation
-  - PPP AAA
-  - RADIUS
-  - User Manager
-  - User
-- [High Availability Solutions](index-16-high-availability-solutions.md)
- - Bonding
- - Load Balancing
-  - Load Balancing
-  - Failover (WAN Backup)
-  - Per connection classifier
-  - Multi-chassis Link Aggregation Group
- - User Guides
-  - Bonding Examples
-  - VRRP Configuration Examples
-  - VRRP
-- [Internet of Things](index-17-internet-of-things.md)
- - Bluetooth
-  - Bluetooth
- - Bluetooth / MikroTik Beacon Manager
-  - MikroTik Beacon Manager
-  - MikroTik Beacon Manager for Android devices
-  - MikroTik Beacon Manager for iOS devices
-  - MikroTik Bluetooth TG-BT5-XX tag changelog
-  - MikroTik Tag advertisement formats
- - Bluetooth / User Guides
-  - Bluetooth tag-tracking using MQTT and ThingsBoard
-  - Email notification on the MikroTik BLE tag's accelerometer triggers
-  - HTTPS post and Azure configuration
-  - IFTTT app notifications on BLE tag appearance in KNOT's range
-  - MQTT and Azure configuration
-  - MQTT/HTTPS and AWS configuration
-  - Sending temperature readings from the TG-BT5-OUT tag to ThingsBoard
- - GPIO
-  - GPIO
-  - Using the GPIO as pulse input from a meter device
- - Lora
-  - Lora
-  - General Properties
- - Lora / User Guides
+    - 802.11 a/b/g/n
+  - 802.11 a/b/g/n / CAPsMAN
+    - CAPsMAN for the wireless package
+    - How CAPsMAN works (wireless package)
+    - Wi-Fi for an office with CAPsMAN (wireless package)
+  - 802.11 a/b/g/n
+    - HWMP+ mesh
+    - Interworking profiles
+    - Nv2
+    - Spectral scan
+    - VLANs on wireless
+    - wireless-interface
+    - Wireless troubleshooting
+  - 60 GHz (W60G)
+    - W60G
+    - Distance guide
+    - Fail-over PtMP CLI example
+    - Fail-over PtP CLI example
+    - Fail-over PtP GUI example
+    - PtP CLI example
+    - PtP GUI example
   - User Guides
-  - AWS LoRaWAN configuration
-  - ChirpStack
-  - Step by step installation
-  - The Things Stack
-  - Modbus
- - MQTT
+    - Case studies
+    - Enterprise wireless security with User Manager
+    - Wireless Station Modes
+- [Mobile Networking](index-09-mobile-networking.md)
+  - LTE/5G
+  - GPS
+    - GPS
+    - GPS-tracking using HTTP POST
+    - GPS-tracking using MQTT and ThingsBoard
+    - MikroTik Connectivity
+    - SMS
+    - PPP
+  - User Guides / BG77 modem AT commands
+    - BG77 modem AT commands
+    - WWAN and GNSS priority automatization
+  - User Guides
+    - Dual SIM Application
+- [Bridging and Switching](index-10-bridging-and-switching.md)
+  - Marvell Prestera switch chip features
+  - L3 Hardware Offloading
+  - Quality of Service
+  - MACsec
+  - MACVLAN
+  - VXLAN
+  - Switch Chip Features
+  - VLAN
+  - Introduction to SwitchOS (SwOS)
+    - Introduction to SwitchOS (SwOS)
+    - CRS3xx and CSS3xx Series Manual
+    - CSS106 (RB260) series Manual
+    - CSS610 series Manual
+    - GPEN21 series Manual
+    - Cannot upgrade SwOS
+  - User Guides
+    - Bridging and Switching Case Studies
+    - Basic VLAN switching
+    - Bridge IGMP/MLD snooping
+    - Bridge VLAN Table
+    - CRS1xx/2xx series switch examples
+    - Layer2 misconfiguration
+    - Loop Protect
+  - User Guides / NVIDIA DGX Spark clusters
+    - NVIDIA DGX Spark clusters
+    - DeepSeek V4.1 Flash for a small team
+    - Faster DeepSeek V4.1 Flash with spark-ds41f
+  - User Guides
+    - Spanning Tree Protocol
+    - Wireless VLAN Trunk
+    - WMM and VLAN priority
+- [Network Services](index-11-network-services.md)
+  - Cloud
+    - Cloud
+    - Back To Home
+    - Cloud backup
+    - Communication with MikroTik Cloud Services
+    - File Share
+  - DHCP
+    - DHCP
+    - DHCP Client
+    - DHCP Server
+    - DHCP Relay
+    - DHCPv6 Client
+    - DHCPv6 Server
+    - DNS
+    - OpenFlow
+  - Proxy
+    - Proxy
+    - Web Proxy
+    - Reverse Proxy
+  - SOCKS
+    - SOCKS
+    - Socksify
+- [Routing and Networking Protocols](index-12-routing-and-networking-protocols.md)
+  - Routing Decision
+  - Moving from ROSv6 to ROSv7
+  - Routing Protocol Multi-core Support
+  - Policy Routing
+  - VRF
+  - Unicast
+    - Unicast routing protocols
+    - BFD
+  - Unicast / BGP
+    - BGP
+    - Understanding BGP
+    - Peering sessions
+    - Nexthop selection
+    - Route leak prevention
+    - FAQ
+  - Unicast
+    - EVPN
+    - IS-IS
+  - Unicast / OSPF
+    - OSPF
+    - Understanding OSPF
+    - Neighbor Relationship
+    - Routing Table Calculation
+    - Areas and Virtual Links
+    - Troubleshooting
+  - Unicast
+    - RIP
+    - RPKI
+  - MPLS
+    - MPLS
+    - EXP bit and MPLS queuing
+    - LDP
+    - Traffic engineering
+  - MPLS / VPLS
+    - VPLS
+    - Control word
+  - Multicast
+    - Multicast Routing Protocols
+    - Group Management Protocol
+    - IGMP Proxy
+    - PIM-SM
+    - Route Distinguisher and Route Target
+    - Route Selection and Filtering
+- [Firewall and Quality of Service](index-13-firewall-and-quality-of-service.md)
+  - Firewall
+    - Firewall
+    - Address lists
+    - Common Firewall Matchers and Actions
+    - Filter
+    - Layer7
+    - Mangle
+    - NAT
+    - RAW
+    - Packet Flow in RouterOS
+    - Connection tracking
+  - Queues
+    - Queues
+    - Simple queue
+    - Queue tree
+    - HTB (Hierarchical Token Bucket)
+    - PCQ example
+    - Queue Burst
+    - Queue size
+  - Queues / Queue types
+    - Queue types
+    - CAKE
+    - CoDel and FQ-CoDel
+    - PCQ
+    - FIFO queue types
+    - RED
+    - SFQ
+    - Kid Control
+    - NAT-PMP
+    - UPnP
+  - User Guides
+    - Firewall and QoS Case Studies
+    - SSH brute-force protection
+    - Building Advanced Firewall
+    - Connection rate
+    - DDoS protection
+    - Port knocking
+- [Virtual Private Networks](index-14-virtual-private-networks.md)
+  - 6to4
+  - EoIP
+  - GRE
+  - IPIP
+  - IPsec
+    - IPsec
+    - Site-to-site tunnel
+    - Road warrior with certificates
+    - Road warrior with EAP and User Manager
+    - Route-based IPsec with XFRM
+    - Firewall and routing for IPsec
+    - Troubleshooting
+    - IKEv2 EAP between NordVPN and RouterOS
+    - QKD Integration in RouterOS IPsec (PPK)
+  - L2TP
+    - L2TP
+    - LAC and LNS setup with Cisco as LAC
+    - OpenVPN
+  - PPPoE
+    - PPPoE
+    - IPv6 PD over PPP
+    - MLPPP over single and multiple links
+    - PPTP
+    - SSTP
+    - WireGuard
+    - Self-hosted ZeroTier controller on a hAP ax³
+    - ZeroTier
+- [AAA and User Management](index-15-aaa-and-user-management.md)
+  - Certificates
+  - Dot1X
+  - HotSpot - Captive portal
+    - HotSpot - Captive portal
+    - Hotspot customisation
+    - PPP AAA
+    - RADIUS
+    - User Manager
+    - User
+- [High Availability Solutions](index-16-high-availability-solutions.md)
+  - Bonding
+  - Load Balancing
+    - Load Balancing
+    - Failover (WAN Backup)
+    - Per connection classifier
+    - Multi-chassis Link Aggregation Group
+  - User Guides
+    - Bonding Examples
+    - VRRP Configuration Examples
+    - VRRP
+- [Internet of Things](index-17-internet-of-things.md)
+  - Bluetooth
+    - Bluetooth
+  - Bluetooth / MikroTik Beacon Manager
+    - MikroTik Beacon Manager
+    - MikroTik Beacon Manager for Android devices
+    - MikroTik Beacon Manager for iOS devices
+    - MikroTik Bluetooth TG-BT5-XX tag changelog
+    - MikroTik Tag advertisement formats
+  - Bluetooth / User Guides
+    - Bluetooth tag-tracking using MQTT and ThingsBoard
+    - Email notification on the MikroTik BLE tag's accelerometer triggers
+    - HTTPS post and Azure configuration
+    - IFTTT app notifications on BLE tag appearance in KNOT's range
+    - MQTT and Azure configuration
+    - MQTT/HTTPS and AWS configuration
+    - Sending temperature readings from the TG-BT5-OUT tag to ThingsBoard
+  - GPIO
+    - GPIO
+    - Using the GPIO as pulse input from a meter device
+  - Lora
+    - Lora
+    - General Properties
+  - Lora / User Guides
+    - User Guides
+    - AWS LoRaWAN configuration
+    - ChirpStack
+    - Step by step installation
+    - The Things Stack
+    - Modbus
   - MQTT
-  - Kaa IoT setup
-  - MQTT and ThingsBoard configuration
-  - Wiliot
+    - MQTT
+    - Kaa IoT setup
+    - MQTT and ThingsBoard configuration
+    - Wiliot
 - [Storage](index-18-storage.md)
- - Btrfs
   - Btrfs
-  - Btrfs maintenance
-  - Btrfs RAID
-  - Btrfs subvolumes and snapshots
-  - DLNA Media Server
-  - Encrypted storage (dm-crypt)
-  - iSCSI
-  - NFS
-  - NVMe over TCP
- - RAID
+    - Btrfs
+    - Btrfs maintenance
+    - Btrfs RAID
+    - Btrfs subvolumes and snapshots
+    - DLNA Media Server
+    - Encrypted storage (dm-crypt)
+    - iSCSI
+    - NFS
+    - NVMe over TCP
   - RAID
-  - Set a hot spare disk
-  - Moving your RAID array to a different device
-  - Ramdisk
-  - Rsync
-  - Self-encrypting drives (SED)
-  - SMB
-  - SSHFS
-  - Tmpfs
+    - RAID
+    - Set a hot spare disk
+    - Moving your RAID array to a different device
+    - Ramdisk
+    - Rsync
+    - Self-encrypting drives (SED)
+    - SMB
+    - SSHFS
+    - Tmpfs
 - [Containers](index-19-containers.md)
- - Container
- - Apps
+  - Container
   - Apps
-  - List of available Apps
-  - VETH
- - User Guides
-  - Pair Claire with Home Assistant on hAP be³ Media
-  - Container - FreeRADIUS server
-  - Container - HAProxy
-  - Container - HomeAssistant
-  - Container - Matrix (Synapse)
-  - Container - mosquitto MQTT server
-  - Container - Postgres
-  - Container - Kubernetes (RKE2) single-node cluster
-  - Container - ThingsBoard MQTT/HTTP server
+    - Apps
+    - List of available Apps
+    - VETH
+  - User Guides
+    - Pair Claire with Home Assistant on hAP be³ Media
+    - Container - FreeRADIUS server
+    - Container - HAProxy
+    - Container - HomeAssistant
+    - Container - Matrix (Synapse)
+    - Container - mosquitto MQTT server
+    - Container - Postgres
+    - Container - Kubernetes (RKE2) single-node cluster
+    - Container - ThingsBoard MQTT/HTTP server
 - [Developer Guides](index-20-developer-guides.md)
- - API
   - API
-  - Python3 Example
-  - REST API
- - Scripting
+    - API
+    - Python3 Example
+    - REST API
   - Scripting
-  - Console inspect
-  - Scripting examples
-  - Scripting Tips and Tricks
+    - Scripting
+    - Console inspect
+    - Scripting examples
+    - Scripting Tips and Tricks
 - [CLI Reference](index-21-cli-reference.md)
- - /address-flags
- - /compare-versions
- - app
-  - /app
-  - /app/check-update
-  - /app/cleanup
-  - /app/network
-  - /app/remove
-  - /app/restart
-  - /app/settings
-  - /app/settings/remove-certificate
-  - /app/setup
-  - /app/update
-  - /beep
-  - /blink
- - caps-man
-  - /caps-man/aaa
-  - /caps-man/access-list
-  - /caps-man/actual-interface-configuration
-  - /caps-man/channel
-  - /caps-man/configuration
-  - /caps-man/datapath
-  - /caps-man/interface
-  - /caps-man/interface/hw-info
-  - /caps-man/interface/possible-channels
-  - /caps-man/interface/reselect-channel
-  - /caps-man/interface/scan
-  - /caps-man/manager
-  - /caps-man/manager/interface
-  - /caps-man/provisioning
-  - /caps-man/radio
-  - /caps-man/radio/hw-info
-  - /caps-man/radio/provision
-  - /caps-man/rates
-  - /caps-man/registration-table
-  - /caps-man/remote-cap
-  - /caps-man/remote-cap/provision
-  - /caps-man/remote-cap/set-identity
-  - /caps-man/remote-cap/upgrade
-  - /caps-man/security
- - certificate
-  - /certificate
-  - /certificate/acme-renew
-  - /certificate/add-acme
-  - /certificate/add-scep
-  - /certificate/builtin
-  - /certificate/card-reinstall
-  - /certificate/card-verify
-  - /certificate/create-certificate-request
-  - /certificate/crl
-  - /certificate/crl/download
-  - /certificate/crl/flush
-  - /certificate/enable-ssl-certificate
-  - /certificate/export-certificate
-  - /certificate/import
-  - /certificate/issued-revoke
-  - /certificate/scep-renew
-  - /certificate/scep-server
-  - /certificate/scep-server/otp
-  - /certificate/scep-server/otp/generate
-  - /certificate/scep-server/ra
-  - /certificate/scep-server/ra/renew
-  - /certificate/scep-server/requests
-  - /certificate/scep-server/requests/grant
-  - /certificate/settings
-  - /certificate/sign-certificate-request
-  - /certificate/sign
- - cmr
-  - /cmr
-  - /cmr/alert
-  - /cmr/alert/show-devices
-  - /cmr/alert/test
-  - /cmr/client
-  - /cmr/client/forget
-  - /cmr/client/pair
-  - /cmr/client/push-button
-  - /cmr/device
-  - /cmr/device/apptraffic
-  - /cmr/device/dashboard
-  - /cmr/device/pair
-  - /cmr/device/reboot
-  - /cmr/device/run-script
-  - /cmr/device/upgrade
-  - /cmr/device/wifi-logs
-  - /cmr/layout
-  - /cmr/layout/add-devices
-  - /cmr/layout/link
-  - /cmr/layout/node
-  - /cmr/layout/rebuild-links
-  - /cmr/push-button
-  - /cmr/upgrade
-  - /cmr/upgrade/job
-  - /cmr/upgrade/job/run-next
-  - /cmr/upgrade/job/show-devices
-  - /cmr/upgrade/show-devices
-  - /cmr/upgrade/trigger
-  - /cmr/upgrade/version-check
-  - /cmr/vlan
-  - /cmr/wifi
-  - /cmr/wifi/radio
- - console
-  - /console/inspect
-  - /console/settings
- - container
-  - /container
-  - /container/check-update
-  - /container/config
-  - /container/envs
-  - /container/kill
-  - /container/layers
-  - /container/log
-  - /container/mounts
-  - /container/repull
-  - /container/restart
-  - /container/save
-  - /container/start
-  - /container/stop
-  - /container/update
- - disk
-  - /disk
-  - /disk/blink
-  - /disk/btrfs
-  - /disk/btrfs/filesystem
-  - /disk/btrfs/filesystem/add-device
-  - /disk/btrfs/filesystem/balance-cancel
-  - /disk/btrfs/filesystem/balance-start
-  - /disk/btrfs/filesystem/remove-device
-  - /disk/btrfs/filesystem/replace-cancel
-  - /disk/btrfs/filesystem/replace-device
-  - /disk/btrfs/filesystem/reset-counters
-  - /disk/btrfs/filesystem/scrub-cancel
-  - /disk/btrfs/filesystem/scrub-start
-  - /disk/btrfs/subvolume
-  - /disk/btrfs/transfer
-  - /disk/check
-  - /disk/copy
-  - /disk/eject
-  - /disk/format
-  - /disk/monitor-traffic
-  - /disk/nvme-discover
-  - /disk/raid-scrub-cancel
-  - /disk/raid-scrub
-  - /disk/repair
-  - /disk/reset-counters
-  - /disk/scan
-  - /disk/settings
-  - /disk/smart-info
-  - /disk/test
-  - /disk/trim
- - dude
-  - /dude
-  - /dude/agent
-  - /dude/device-type
-  - /dude/device
-  - /dude/export-db
-  - /dude/import-db
-  - /dude/notification
-  - /dude/probe
-  - /dude/ros
-  - /dude/ros/address
-  - /dude/ros/arp
-  - /dude/ros/health
-  - /dude/ros/interface
-  - /dude/ros/lease
-  - /dude/ros/neighbor
-  - /dude/ros/queue
-  - /dude/ros/registration-table
-  - /dude/ros/resource
-  - /dude/ros/route
-  - /dude/ros/routerboard
-  - /dude/service
-  - /dude/settings
-  - /dude/vacuum-db
-  - /environment
- - file
-  - /file
-  - /file/copy
-  - /file/head
-  - /file/read
-  - /file/rsync-daemon
-  - /file/sync
-  - /file/sync/monitor
-  - /file/tail
-  - /import
- - interface
-  - /interface
-  - /interface/6to4
-  - /interface/blink
-  - /interface/bonding
-  - /interface/bonding/monitor-slaves
-  - /interface/bonding/monitor
-  - /interface/bridge
-  - /interface/bridge/calea
-  - /interface/bridge/calea/reset-counters-all
-  - /interface/bridge/calea/reset-counters
-  - /interface/bridge/filter
-  - /interface/bridge/filter/reset-counters-all
-  - /interface/bridge/filter/reset-counters
-  - /interface/bridge/host
-  - /interface/bridge/mdb
-  - /interface/bridge/monitor
-  - /interface/bridge/msti
-  - /interface/bridge/msti/monitor
-  - /interface/bridge/nat
-  - /interface/bridge/nat/reset-counters-all
-  - /interface/bridge/nat/reset-counters
-  - /interface/bridge/port
-  - /interface/bridge/port/monitor
-  - /interface/bridge/port/mst-override
-  - /interface/bridge/port/mst-override/monitor
-  - /interface/bridge/settings
-  - /interface/bridge/vlan
-  - /interface/bridge/vlan/mvrp
-  - /interface/detect-internet
-  - /interface/detect-internet/state
-  - /interface/dot1x
-  - /interface/dot1x/client
-  - /interface/dot1x/server
-  - /interface/dot1x/server/active
-  - /interface/dot1x/server/state
-  - /interface/eoip
-  - /interface/eoipv6
-  - /interface/ethernet
-  - /interface/ethernet/blink
-  - /interface/ethernet/cable-test
-  - /interface/ethernet/monitor
-  - /interface/ethernet/poe
-  - /interface/ethernet/poe/monitor
-  - /interface/ethernet/poe/power-cycle
-  - /interface/ethernet/poe/settings
-  - /interface/ethernet/pon
-  - /interface/ethernet/pon/monitor
-  - /interface/ethernet/reset-counters
-  - /interface/ethernet/reset-mac-address
-  - /interface/ethernet/switch
-  - /interface/ethernet/switch/acl
-  - /interface/ethernet/switch/acl/policer
-  - /interface/ethernet/switch/dscp-qos-map
-  - /interface/ethernet/switch/dscp-to-dscp
-  - /interface/ethernet/switch/egress-vlan-tag
-  - /interface/ethernet/switch/egress-vlan-translation
-  - /interface/ethernet/switch/host
-  - /interface/ethernet/switch/ingress-port-policer
-  - /interface/ethernet/switch/ingress-vlan-translation
-  - /interface/ethernet/switch/l3hw-settings
-  - /interface/ethernet/switch/l3hw-settings/advanced
-  - /interface/ethernet/switch/l3hw-settings/advanced/monitor
-  - /interface/ethernet/switch/l3hw-settings/monitor
-  - /interface/ethernet/switch/mac-based-vlan
-  - /interface/ethernet/switch/multicast-fdb
-  - /interface/ethernet/switch/one2one-vlan-switching
-  - /interface/ethernet/switch/policer-qos-map
-  - /interface/ethernet/switch/port
-  - /interface/ethernet/switch/port/reset-counters
-  - /interface/ethernet/switch/port-isolation
-  - /interface/ethernet/switch/port-leakage
-  - /interface/ethernet/switch/protocol-based-vlan
-  - /interface/ethernet/switch/qos
-  - /interface/ethernet/switch/qos/map
-  - /interface/ethernet/switch/qos/map/ip
-  - /interface/ethernet/switch/qos/map/vlan
-  - /interface/ethernet/switch/qos/monitor
-  - /interface/ethernet/switch/qos/port
-  - /interface/ethernet/switch/qos/port/reset-counters
-  - /interface/ethernet/switch/qos/priority-flow-control
-  - /interface/ethernet/switch/qos/profile
-  - /interface/ethernet/switch/qos/reset-counters
-  - /interface/ethernet/switch/qos/settings
-  - /interface/ethernet/switch/qos/tx-manager
-  - /interface/ethernet/switch/qos/tx-manager/queue
-  - /interface/ethernet/switch/qos-group
-  - /interface/ethernet/switch/reserved-fdb
-  - /interface/ethernet/switch/reset-counters
-  - /interface/ethernet/switch/rule
-  - /interface/ethernet/switch/rule/reset-counters-all
-  - /interface/ethernet/switch/rule/reset-counters
-  - /interface/ethernet/switch/shaper
-  - /interface/ethernet/switch/stats
-  - /interface/ethernet/switch/trunk
-  - /interface/ethernet/switch/unicast-fdb
-  - /interface/ethernet/switch/unicast-fdb/flush
-  - /interface/ethernet/switch/vlan
-  - /interface/gre
-  - /interface/gre6
-  - /interface/ipip
-  - /interface/ipipv6
-  - /interface/l2tp-client
-  - /interface/l2tp-client/monitor
-  - /interface/l2tp-ether
-  - /interface/l2tp-ether/monitor
-  - /interface/l2tp-server
-  - /interface/l2tp-server/monitor
-  - /interface/l2tp-server/server
-  - /interface/list
-  - /interface/list/member
-  - /interface/lte
-  - /interface/lte/apn
-  - /interface/lte/at-chat
-  - /interface/lte/cell-monitor
-  - /interface/lte/esim
-  - /interface/lte/esim/activate
-  - /interface/lte/esim/deactivate
-  - /interface/lte/esim/delete
-  - /interface/lte/esim/esim-id
-  - /interface/lte/esim/provision
-  - /interface/lte/esim/refresh-profile-list
-  - /interface/lte/esim/send-notifications
-  - /interface/lte/esim/set-nickname
-  - /interface/lte/firmware-upgrade
-  - /interface/lte/monitor
-  - /interface/lte/run-modem-update
-  - /interface/lte/scan
-  - /interface/lte/settings
-  - /interface/lte/show-capabilities
-  - /interface/macsec
-  - /interface/macsec/monitor
-  - /interface/macsec/profile
-  - /interface/macsec/reset-counters
-  - /interface/macvlan
-  - /interface/mesh
-  - /interface/mesh/fdb
-  - /interface/mesh/port
-  - /interface/mesh/traceroute
-  - /interface/monitor-traffic
-  - /interface/ovpn-client
-  - /interface/ovpn-client/import-ovpn-configuration
-  - /interface/ovpn-client/monitor
-  - /interface/ovpn-server
-  - /interface/ovpn-server/monitor
-  - /interface/ovpn-server/server
-  - /interface/ovpn-server/server/export-client-configuration
-  - /interface/ppp-client
-  - /interface/ppp-client/at-chat
-  - /interface/ppp-client/firmware-upgrade
-  - /interface/ppp-client/info
-  - /interface/ppp-client/monitor
-  - /interface/ppp-client/scan
-  - /interface/ppp-server
-  - /interface/ppp-server/monitor
-  - /interface/pppoe-client
-  - /interface/pppoe-client/monitor
-  - /interface/pppoe-client/scan
-  - /interface/pppoe-server
-  - /interface/pppoe-server/monitor
-  - /interface/pppoe-server/server
-  - /interface/pptp-client
-  - /interface/pptp-client/monitor
-  - /interface/pptp-server
-  - /interface/pptp-server/monitor
-  - /interface/pptp-server/server
-  - /interface/pwr-line
-  - /interface/pwr-line/blink
-  - /interface/pwr-line/configure
-  - /interface/pwr-line/join
-  - /interface/pwr-line/leave
-  - /interface/pwr-line/monitor
-  - /interface/pwr-line/reset-counters
-  - /interface/pwr-line/reset-mac-address
-  - /interface/pwr-line/upgrade-firmware
-  - /interface/reset-counters
-  - /interface/sstp-client
-  - /interface/sstp-client/monitor
-  - /interface/sstp-server
-  - /interface/sstp-server/monitor
-  - /interface/sstp-server/server
-  - /interface/veth
-  - /interface/vlan
-  - /interface/vpls
-  - /interface/vpls/monitor
-  - /interface/vrrp
-  - /interface/vxlan
-  - /interface/vxlan/fdb
-  - /interface/vxlan/vteps
-  - /interface/w60g
-  - /interface/w60g/align
-  - /interface/w60g/monitor
-  - /interface/w60g/reset-configuration
-  - /interface/w60g/scan
-  - /interface/w60g/station
-  - /interface/w60g/station/monitor
-  - /interface/wifi
-  - /interface/wifi/aaa
-  - /interface/wifi/access-list
-  - /interface/wifi/cap
-  - /interface/wifi/capsman
-  - /interface/wifi/capsman/remote-cap
-  - /interface/wifi/capsman/remote-cap/provision
-  - /interface/wifi/capsman/remote-cap/set-identity
-  - /interface/wifi/capsman/remote-cap/upgrade
-  - /interface/wifi/channel
-  - /interface/wifi/configuration
-  - /interface/wifi/dashboard/settings
-  - /interface/wifi/dashboard/show-clients
-  - /interface/wifi/dashboard/show-logs
-  - /interface/wifi/dashboard/show
-  - /interface/wifi/datapath
-  - /interface/wifi/devel
-  - /interface/wifi/easymesh
-  - /interface/wifi/easymesh/bss
-  - /interface/wifi/easymesh/dpp-trigger
-  - /interface/wifi/easymesh/sta
-  - /interface/wifi/easymesh/topology
-  - /interface/wifi/easymesh/wps-push-button
-  - /interface/wifi/flat-snoop
-  - /interface/wifi/frequency-scan
-  - /interface/wifi/interworking
-  - /interface/wifi/liberate
-  - /interface/wifi/meshpoint-paths
-  - /interface/wifi/monitor
-  - /interface/wifi/network
-  - /interface/wifi/network/radio
-  - /interface/wifi/provisioning
-  - /interface/wifi/radio
-  - /interface/wifi/radio/provision
-  - /interface/wifi/radio/reg-info
-  - /interface/wifi/radio/settings
-  - /interface/wifi/registration-table
-  - /interface/wifi/reset-mac-address
-  - /interface/wifi/roam
-  - /interface/wifi/scan
-  - /interface/wifi/security
-  - /interface/wifi/security/multi-passphrase
-  - /interface/wifi/sniffer
-  - /interface/wifi/spectral-scan
-  - /interface/wifi/steering
-  - /interface/wifi/steering/neighbor-group
-  - /interface/wifi/trigger-radar
-  - /interface/wifi/wps-client
-  - /interface/wifi/wps-push-button
-  - /interface/wireguard
-  - /interface/wireguard/peers
-  - /interface/wireguard/peers/show-client-config
-  - /interface/wireguard/wg-export
-  - /interface/wireguard/wg-import
-  - /interface/wireless
-  - /interface/wireless/access-list
-  - /interface/wireless/align
-  - /interface/wireless/align/monitor
-  - /interface/wireless/align/test-audio
-  - /interface/wireless/cap
-  - /interface/wireless/channels
-  - /interface/wireless/connect-list
-  - /interface/wireless/frequency-monitor
-  - /interface/wireless/info
-  - /interface/wireless/info/allowed-channels
-  - /interface/wireless/info/country-info
-  - /interface/wireless/info/country-list
-  - /interface/wireless/info/default-scan-list
-  - /interface/wireless/info/hw-info
-  - /interface/wireless/info/scan-list
-  - /interface/wireless/interworking-profiles
-  - /interface/wireless/manual-tx-power-table
-  - /interface/wireless/monitor
-  - /interface/wireless/nstreme-dual
-  - /interface/wireless/nstreme-dual/monitor
-  - /interface/wireless/nstreme-dual/reset-counters
-  - /interface/wireless/nstreme
-  - /interface/wireless/registration-table
-  - /interface/wireless/registration-table/reset-counters
-  - /interface/wireless/reset-configuration
-  - /interface/wireless/reset-mac-address
-  - /interface/wireless/scan
-  - /interface/wireless/security-profiles
-  - /interface/wireless/setup-repeater
-  - /interface/wireless/sniffer
-  - /interface/wireless/sniffer/packet
-  - /interface/wireless/sniffer/save
-  - /interface/wireless/sniffer/sniff
-  - /interface/wireless/snooper
-  - /interface/wireless/snooper/flat-snoop
-  - /interface/wireless/snooper/snoop
-  - /interface/wireless/spectral-scan
-  - /interface/wireless/wds
-  - /interface/wireless/wds/monitor
-  - /interface/wireless/wps-client
-  - /interface/wireless/wps-push-button
-  - /interface/xfrm
- - iot
-  - /iot/bluetooth
-  - /iot/bluetooth/advertisers
-  - /iot/bluetooth/advertisers/ad-structures
-  - /iot/bluetooth/connections
-  - /iot/bluetooth/connections/async-data
-  - /iot/bluetooth/connections/async-data/clear
-  - /iot/bluetooth/connections/characteristics
-  - /iot/bluetooth/connections/connect
-  - /iot/bluetooth/connections/disconnect
-  - /iot/bluetooth/connections/read
-  - /iot/bluetooth/connections/subscribe
-  - /iot/bluetooth/connections/unsubscribe
-  - /iot/bluetooth/connections/write-no-resp
-  - /iot/bluetooth/connections/write
-  - /iot/bluetooth/decode-ad
-  - /iot/bluetooth/peripheral-devices
-  - /iot/bluetooth/reset-counters
-  - /iot/bluetooth/scanners
-  - /iot/bluetooth/scanners/advertisements
-  - /iot/bluetooth/scanners/advertisements/clear
-  - /iot/bluetooth/whitelist
-  - /iot/gpio
-  - /iot/gpio/analog
-  - /iot/gpio/digital
-  - /iot/lora
-  - /iot/lora/channels
-  - /iot/lora/joineui
-  - /iot/lora/netid
-  - /iot/lora/radios
-  - /iot/lora/reset-devices
-  - /iot/lora/servers
-  - /iot/lora/servers/reset-servers
-  - /iot/lora/traffic
-  - /iot/lora/traffic/clear
-  - /iot/lora/traffic/options
-  - /iot/modbus
-  - /iot/modbus/read-holding-registers
-  - /iot/modbus/security-rules
-  - /iot/modbus/transceive
-  - /iot/mqtt
-  - /iot/mqtt/brokers
-  - /iot/mqtt/connect
-  - /iot/mqtt/disconnect
-  - /iot/mqtt/publish
-  - /iot/mqtt/subscribe
-  - /iot/mqtt/subscriptions
-  - /iot/mqtt/subscriptions/monitor-data
-  - /iot/mqtt/subscriptions/recv
-  - /iot/mqtt/subscriptions/recv/clear
-  - /iot/mqtt/unsubscribe
-  - /iot/wiliot
-  - /iot/wiliot/bluetooth-traffic
-  - /iot/wiliot/bluetooth-traffic/clear
-  - /iot/wiliot/clear
-  - /iot/wiliot/disable
-  - /iot/wiliot/enable
-  - /iot/wiliot/mqtt-traffic
-  - /iot/wiliot/mqtt-traffic/clear
-  - /iot/wiliot/options
-  - /iot/wiliot/servers
-  - /iot/wiliot/servers/defaults
- - ip
-  - /ip/address
-  - /ip/arp
-  - /ip/cloud
-  - /ip/cloud/advanced
-  - /ip/cloud/back-to-home-file
-  - /ip/cloud/back-to-home-file/settings
-  - /ip/cloud/back-to-home-file/settings/remove-certificate
-  - /ip/cloud/back-to-home-user
-  - /ip/cloud/back-to-home-user/show-client-config
-  - /ip/cloud/force-update
-  - /ip/dhcp-client
-  - /ip/dhcp-client/option
-  - /ip/dhcp-client/release
-  - /ip/dhcp-client/renew
-  - /ip/dhcp-relay
-  - /ip/dhcp-relay/monitor
-  - /ip/dhcp-relay/reset-counters
-  - /ip/dhcp-server
-  - /ip/dhcp-server/alert
-  - /ip/dhcp-server/alert/reset-alert
-  - /ip/dhcp-server/config
-  - /ip/dhcp-server/lease
-  - /ip/dhcp-server/lease/check-status
-  - /ip/dhcp-server/lease/make-static
-  - /ip/dhcp-server/lease/send-reconfigure
-  - /ip/dhcp-server/matcher
-  - /ip/dhcp-server/network
-  - /ip/dhcp-server/option
-  - /ip/dhcp-server/option/sets
-  - /ip/dhcp-server/setup
-  - /ip/dns
-  - /ip/dns/adlist
-  - /ip/dns/adlist/pause
-  - /ip/dns/adlist/reload
-  - /ip/dns/cache
-  - /ip/dns/cache/all
-  - /ip/dns/cache/flush
-  - /ip/dns/forwarders
-  - /ip/dns/static
-  - /ip/firewall/address-list
-  - /ip/firewall/calea
-  - /ip/firewall/calea/reset-counters-all
-  - /ip/firewall/calea/reset-counters
-  - /ip/firewall/connection
-  - /ip/firewall/connection/tracking
-  - /ip/firewall/filter
-  - /ip/firewall/filter/reset-counters-all
-  - /ip/firewall/filter/reset-counters
-  - /ip/firewall/layer7-protocol
-  - /ip/firewall/mangle
-  - /ip/firewall/mangle/reset-counters-all
-  - /ip/firewall/mangle/reset-counters
-  - /ip/firewall/nat
-  - /ip/firewall/nat/reset-counters-all
-  - /ip/firewall/nat/reset-counters
-  - /ip/firewall/raw
-  - /ip/firewall/raw/reset-counters-all
-  - /ip/firewall/raw/reset-counters
-  - /ip/firewall/service-port
-  - /ip/hotspot
-  - /ip/hotspot/active
-  - /ip/hotspot/active/login
-  - /ip/hotspot/cookie
-  - /ip/hotspot/host
-  - /ip/hotspot/host/make-binding
-  - /ip/hotspot/ip-binding
-  - /ip/hotspot/profile
-  - /ip/hotspot/reset-html
-  - /ip/hotspot/service-port
-  - /ip/hotspot/setup
-  - /ip/hotspot/user
-  - /ip/hotspot/user/profile
-  - /ip/hotspot/user/reset-counters
-  - /ip/hotspot/walled-garden
-  - /ip/hotspot/walled-garden/ip
-  - /ip/hotspot/walled-garden/reset-counters-all
-  - /ip/hotspot/walled-garden/reset-counters
-  - /ip/ipsec/active-peers
-  - /ip/ipsec/active-peers/kill-connections
-  - /ip/ipsec/identity
-  - /ip/ipsec/installed-sa
-  - /ip/ipsec/installed-sa/flush
-  - /ip/ipsec/key
-  - /ip/ipsec/key/psk
-  - /ip/ipsec/key/psk/generate
-  - /ip/ipsec/key/rsa
-  - /ip/ipsec/key/rsa/export-pub-key
-  - /ip/ipsec/key/rsa/generate-key
-  - /ip/ipsec/key/rsa/import
-  - /ip/ipsec/mode-config
-  - /ip/ipsec/peer
-  - /ip/ipsec/policy
-  - /ip/ipsec/policy/group
-  - /ip/ipsec/profile
-  - /ip/ipsec/proposal
-  - /ip/ipsec/settings
-  - /ip/ipsec/statistics
-  - /ip/kid-control
-  - /ip/kid-control/device
-  - /ip/kid-control/device/reset-counters
-  - /ip/kid-control/pause
-  - /ip/kid-control/resume
-  - /ip/media
-  - /ip/media/settings
-  - /ip/nat-pmp
-  - /ip/nat-pmp/interfaces
-  - /ip/neighbor
-  - /ip/neighbor/discovery-settings
-  - /ip/neighbor/lldp
-  - /ip/packing
-  - /ip/pool
-  - /ip/pool/used
-  - /ip/proxy
-  - /ip/proxy/access
-  - /ip/proxy/access/reset-counters-all
-  - /ip/proxy/access/reset-counters
-  - /ip/proxy/cache
-  - /ip/proxy/cache/reset-counters-all
-  - /ip/proxy/cache/reset-counters
-  - /ip/proxy/cache-contents
-  - /ip/proxy/clear-cache
-  - /ip/proxy/connections
-  - /ip/proxy/direct
-  - /ip/proxy/direct/reset-counters-all
-  - /ip/proxy/direct/reset-counters
-  - /ip/proxy/inserts
-  - /ip/proxy/lookups
-  - /ip/proxy/monitor
-  - /ip/proxy/refreshes
-  - /ip/proxy/reset-html
-  - /ip/reverse-proxy
-  - /ip/route
-  - /ip/route/check
-  - /ip/service
-  - /ip/service/webserver
-  - /ip/settings
-  - /ip/smb
-  - /ip/smb/shares
-  - /ip/smb/users
-  - /ip/socks
-  - /ip/socks/access
-  - /ip/socks/connections
-  - /ip/socks/users
-  - /ip/socksify
-  - /ip/ssh
-  - /ip/ssh/export-host-key
-  - /ip/ssh/import-host-key
-  - /ip/ssh/known-hosts
-  - /ip/ssh/regenerate-host-key
-  - /ip/tftp
-  - /ip/tftp/settings
-  - /ip/traffic-flow
-  - /ip/traffic-flow/ipfix
-  - /ip/traffic-flow/monitor
-  - /ip/traffic-flow/target
-  - /ip/upnp
-  - /ip/upnp/interfaces
-  - /ip/vrf
- - ipv6
-  - /ipv6/address
-  - /ipv6/dhcp-client
-  - /ipv6/dhcp-client/option
-  - /ipv6/dhcp-client/release
-  - /ipv6/dhcp-client/renew
-  - /ipv6/dhcp-relay
-  - /ipv6/dhcp-relay/monitor
-  - /ipv6/dhcp-relay/option
-  - /ipv6/dhcp-relay/reset-counters
-  - /ipv6/dhcp-relay/routes
-  - /ipv6/dhcp-server
-  - /ipv6/dhcp-server/binding
-  - /ipv6/dhcp-server/binding/make-static
-  - /ipv6/dhcp-server/binding/send-reconfigure
-  - /ipv6/dhcp-server/option
-  - /ipv6/dhcp-server/option/sets
-  - /ipv6/firewall/address-list
-  - /ipv6/firewall/connection
-  - /ipv6/firewall/filter
-  - /ipv6/firewall/filter/reset-counters-all
-  - /ipv6/firewall/filter/reset-counters
-  - /ipv6/firewall/mangle
-  - /ipv6/firewall/mangle/reset-counters-all
-  - /ipv6/firewall/mangle/reset-counters
-  - /ipv6/firewall/nat
-  - /ipv6/firewall/nat/reset-counters-all
-  - /ipv6/firewall/nat/reset-counters
-  - /ipv6/firewall/raw
-  - /ipv6/firewall/raw/reset-counters-all
-  - /ipv6/firewall/raw/reset-counters
-  - /ipv6/nd
-  - /ipv6/nd/prefix
-  - /ipv6/nd/prefix/default
-  - /ipv6/nd/proxy
-  - /ipv6/nd/settings
-  - /ipv6/neighbor
-  - /ipv6/pool
-  - /ipv6/pool/used
-  - /ipv6/route
-  - /ipv6/settings
- - lcd
-  - /lcd
-  - /lcd/backlight
-  - /lcd/interface
-  - /lcd/interface/default-wireless
-  - /lcd/interface/display
-  - /lcd/interface/pages
-  - /lcd/pin
-  - /lcd/recalibrate
-  - /lcd/screen
-  - /lcd/show
-  - /lcd/take-screenshot
-  - /log
- - mpls
-  - /mpls/forwarding-table
-  - /mpls/interface
-  - /mpls/ldp
-  - /mpls/ldp/accept-filter
-  - /mpls/ldp/advertise-filter
-  - /mpls/ldp/interface
-  - /mpls/ldp/local-mapping
-  - /mpls/ldp/neighbor
-  - /mpls/ldp/remote-mapping
-  - /mpls/mangle
-  - /mpls/mangle/reset-counters-all
-  - /mpls/mangle/reset-counters
-  - /mpls/settings
-  - /mpls/traffic-eng
-  - /mpls/traffic-eng/flow
-  - /mpls/traffic-eng/interface
-  - /mpls/traffic-eng/path
-  - /mpls/traffic-eng/tunnel
-  - /mpls/traffic-eng/tunnel/reoptimize
- - openflow
-  - /openflow
-  - /openflow/flow
-  - /openflow/group
-  - /openflow/meter
-  - /openflow/port
- - partitions
-  - /partitions
-  - /partitions/activate
-  - /partitions/copy-to
-  - /partitions/repartition
-  - /partitions/restore-config-from
-  - /partitions/save-config-to
-  - /password
- - port
-  - /port
-  - /port/remote-access
- - ppp
-  - /ppp/aaa
-  - /ppp/active
-  - /ppp/l2tp-secret
-  - /ppp/profile
-  - /ppp/secret
- - queue
-  - /queue/interface
-  - /queue/monitor
-  - /queue/simple
-  - /queue/simple/reset-counters-all
-  - /queue/simple/reset-counters
-  - /queue/tree
-  - /queue/tree/reset-counters-all
-  - /queue/tree/reset-counters
-  - /queue/type
-  - /quit
- - radius
-  - /radius
-  - /radius/incoming
-  - /radius/incoming/monitor
-  - /radius/incoming/reset-counters
-  - /radius/monitor
-  - /radius/reset-counters
-  - /redo
- - root
-  - /root/terminal
- - routing
-  - /routing/bfd/authentication
-  - /routing/bfd/configuration
-  - /routing/bfd/session
-  - /routing/bgp
-  - /routing/bgp/advertisements
-  - /routing/bgp/connection
-  - /routing/bgp/evpn
-  - /routing/bgp/evpn/esi
-  - /routing/bgp/instance
-  - /routing/bgp/session
-  - /routing/bgp/session/clear
-  - /routing/bgp/session/dump-saved-advertisements
-  - /routing/bgp/session/refresh
-  - /routing/bgp/session/resend
-  - /routing/bgp/session/stop
-  - /routing/bgp/template
-  - /routing/bgp/vpls
-  - /routing/bgp/vpn
-  - /routing/discourse
-  - /routing/fantasy
-  - /routing/filter/chain
-  - /routing/filter/community-ext-list
-  - /routing/filter/community-large-list
-  - /routing/filter/community-list
-  - /routing/filter/filter-wizard
-  - /routing/filter/num-list
-  - /routing/filter/rule
-  - /routing/filter/select-rule
-  - /routing/filter/sync
-  - /routing/filter/test-as-path-regexp
-  - /routing/gmp
-  - /routing/id
-  - /routing/igmp-proxy
-  - /routing/igmp-proxy/interface
-  - /routing/igmp-proxy/mfc
-  - /routing/isis/instance
-  - /routing/isis/interface-template
-  - /routing/isis/interface
-  - /routing/isis/lsp
-  - /routing/isis/neighbor
-  - /routing/nexthop
-  - /routing/nexthop/dump-dot
-  - /routing/ospf/area
-  - /routing/ospf/area/range
-  - /routing/ospf/instance
-  - /routing/ospf/interface-template
-  - /routing/ospf/interface
-  - /routing/ospf/lsa
-  - /routing/ospf/neighbor
-  - /routing/ospf/static-neighbor
-  - /routing/pimsm
-  - /routing/pimsm/bsr
-  - /routing/pimsm/bsr/candidate
-  - /routing/pimsm/bsr/rp-candidate
-  - /routing/pimsm/bsr/rp-set
-  - /routing/pimsm/igmp-interface-template
-  - /routing/pimsm/instance
-  - /routing/pimsm/interface-template
-  - /routing/pimsm/interface
-  - /routing/pimsm/neighbor
-  - /routing/pimsm/static-rp
-  - /routing/pimsm/uib-g
-  - /routing/pimsm/uib-sg
-  - /routing/rip/instance
-  - /routing/rip/interface-template
-  - /routing/rip/interface
-  - /routing/rip/keys
-  - /routing/rip/neighbor
-  - /routing/rip/static-neighbor
-  - /routing/route
-  - /routing/rpki
-  - /routing/rpki/rpki-check
-  - /routing/rpki/rpki-query
-  - /routing/rpki/session
-  - /routing/rule
-  - /routing/settings
-  - /routing/stats/memory
-  - /routing/stats/origin
-  - /routing/stats/pcap
-  - /routing/stats/process
-  - /routing/stats/process/kill
-  - /routing/stats/step
-  - /routing/table
-  - /safe-mode
- - snmp
-  - /snmp
-  - /snmp/community
-  - /snmp/send-trap
-  - /special-login
- - system
-  - /system/backup/cloud
-  - /system/backup/cloud/download-file
-  - /system/backup/cloud/remove-file
-  - /system/backup/cloud/upload-file
-  - /system/backup/load
-  - /system/backup/save
-  - /system/check-disk
-  - /system/check-installation
-  - /system/clock
-  - /system/clock/manual
-  - /system/console
-  - /system/console/screen
-  - /system/dashboard/settings
-  - /system/dashboard/show
-  - /system/default-configuration
-  - /system/default-configuration/caps-mode-script
-  - /system/default-configuration/custom-script
-  - /system/default-configuration/script
-  - /system/default-configuration/wps-sync-mode-script
-  - /system/device-mode
-  - /system/device-mode/update
-  - /system/gps
-  - /system/gps/monitor
-  - /system/health
-  - /system/health/settings
-  - /system/health/settings/detect-fans
-  - /system/history
-  - /system/identity
-  - /system/keymat-provider
-  - /system/keymat-provider/qkd-get-key-with-ids
-  - /system/keymat-provider/qkd-get-key
-  - /system/keymat-provider/qkd-get-status
-  - /system/leds
-  - /system/leds/settings
-  - /system/license
-  - /system/license/generate-new-id
-  - /system/license/output
-  - /system/license/renew
-  - /system/logging
-  - /system/logging/action
-  - /system/logging/action/clear
-  - /system/note
-  - /system/ntp/client
-  - /system/ntp/client/reset-freq-drift
-  - /system/ntp/client/servers
-  - /system/ntp/key
-  - /system/ntp/monitor-peers
-  - /system/ntp/server
-  - /system/package
-  - /system/package/apply-changes
-  - /system/package/disable
-  - /system/package/downgrade
-  - /system/package/enable
-  - /system/package/local-update
-  - /system/package/local-update/download-all
-  - /system/package/local-update/download
-  - /system/package/local-update/mirror
-  - /system/package/local-update/mirror/force-check
-  - /system/package/local-update/refresh
-  - /system/package/local-update/update-package-source
-  - /system/package/uninstall
-  - /system/package/unschedule
-  - /system/package/update
-  - /system/package/update/cancel
-  - /system/package/update/check-for-updates
-  - /system/package/update/download
-  - /system/package/update/install
-  - /system/ptp
-  - /system/ptp/monitor
-  - /system/ptp/port
-  - /system/ptp/status
-  - /system/reboot
-  - /system/regulatory
-  - /system/reset-configuration
-  - /system/resource
-  - /system/resource/cpu
-  - /system/resource/hardware
-  - /system/resource/hardware/authorize
-  - /system/resource/hardware/power-cycle
-  - /system/resource/hardware/power-reset
-  - /system/resource/hardware/reset-overcurrent
-  - /system/resource/hardware/usb-power-reset
-  - /system/resource/hardware/usb-settings
-  - /system/resource/irq
-  - /system/resource/irq/rps
-  - /system/resource/monitor
-  - /system/routerboard
-  - /system/routerboard/mode-button
-  - /system/routerboard/reset-button
-  - /system/routerboard/settings
-  - /system/routerboard/upgrade
-  - /system/routerboard/usb
-  - /system/routerboard/usb/power-reset
-  - /system/routerboard/wps-button
-  - /system/rtrace
-  - /system/rtrace/start
-  - /system/rtrace/stop
-  - /system/scheduler
-  - /system/script
-  - /system/script/environment
-  - /system/script/job
-  - /system/serial-terminal
-  - /system/shutdown
-  - /system/ssh-exec
-  - /system/ssh
-  - /system/sup-output
-  - /system/swos
-  - /system/swos/load-config
-  - /system/swos/password
-  - /system/swos/reset-config
-  - /system/swos/save-config
-  - /system/swos/upgrade
-  - /system/telnet
-  - /system/ups
-  - /system/ups/beep
-  - /system/ups/monitor
-  - /system/ups/rtc
-  - /system/ups/self-test
-  - /system/watchdog
- - task
-  - /task
-  - /task/add
-  - /task/next
-  - /task/terminate
- - tool
-  - /tool/apptraffic
-  - /tool/apptraffic/stats
-  - /tool/apptraffic/stats/categories
-  - /tool/apptraffic/stats/clear
-  - /tool/bandwidth-server
-  - /tool/bandwidth-server/session
-  - /tool/bandwidth-test
-  - /tool/calea
-  - /tool/dns-update
-  - /tool/e-mail
-  - /tool/e-mail/send
-  - /tool/fetch
-  - /tool/flood-ping
-  - /tool/graphing
-  - /tool/graphing/interface
-  - /tool/graphing/queue
-  - /tool/graphing/resource
-  - /tool/ip-scan
-  - /tool/mac-scan
-  - /tool/mac-server
-  - /tool/mac-server/mac-winbox
-  - /tool/mac-server/ping
-  - /tool/mac-server/sessions
-  - /tool/mac-telnet
-  - /tool/netwatch
-  - /tool/ping-speed
-  - /tool/ping
-  - /tool/profile
-  - /tool/romon
-  - /tool/romon/discover
-  - /tool/romon/ping
-  - /tool/romon/port
-  - /tool/romon/ssh
-  - /tool/sms
-  - /tool/sms/inbox
-  - /tool/sms/send
-  - /tool/sniffer
-  - /tool/sniffer/connection
-  - /tool/sniffer/host
-  - /tool/sniffer/packet
-  - /tool/sniffer/protocol
-  - /tool/sniffer/quick
-  - /tool/sniffer/save
-  - /tool/sniffer/start
-  - /tool/sniffer/stop
-  - /tool/snmp-get
-  - /tool/snmp-walk
-  - /tool/speed-test
-  - /tool/torch
-  - /tool/traceroute
-  - /tool/traffic-generator
-  - /tool/traffic-generator/inject-pcap
-  - /tool/traffic-generator/inject
-  - /tool/traffic-generator/packet-template
-  - /tool/traffic-generator/port
-  - /tool/traffic-generator/quick
-  - /tool/traffic-generator/raw-packet-template
-  - /tool/traffic-generator/start
-  - /tool/traffic-generator/stats/latency-distribution
-  - /tool/traffic-generator/stats/port
-  - /tool/traffic-generator/stats/raw
-  - /tool/traffic-generator/stats/stream
-  - /tool/traffic-generator/stop
-  - /tool/traffic-generator/stream
-  - /tool/traffic-monitor
-  - /tool/wol
-  - /tr069-client
-  - /undo
- - user
-  - /user
-  - /user/aaa
-  - /user/active
-  - /user/expire-password
-  - /user/group
-  - /user/settings
-  - /user/ssh-keys
-  - /user/ssh-keys/import
-  - /user/ssh-keys/private
-  - /user/ssh-keys/private/import
- - user-manager
-  - /user-manager
-  - /user-manager/advanced
-  - /user-manager/attribute
-  - /user-manager/database
-  - /user-manager/database/load
-  - /user-manager/database/migrate-legacy-db
-  - /user-manager/database/optimize-db
-  - /user-manager/database/save
-  - /user-manager/generate-report
-  - /user-manager/limitation
-  - /user-manager/monitor
-  - /user-manager/payment
-  - /user-manager/profile-limitation
-  - /user-manager/profile
-  - /user-manager/router
-  - /user-manager/router/monitor
-  - /user-manager/router/reset-counters
-  - /user-manager/session
-  - /user-manager/session/close-session
-  - /user-manager/user
-  - /user-manager/user/add-batch-users
-  - /user-manager/user/generate-voucher
-  - /user-manager/user/group
-  - /user-manager/user/monitor
-  - /user-manager/user-profile
-  - /user-manager/user-profile/activate-user-profile
- - zerotier
-  - /zerotier
-  - /zerotier/controller
-  - /zerotier/controller/member
-  - /zerotier/interface
-  - /zerotier/peer
-  - /zerotier/peer/hint
+  - /address-flags
+  - /compare-versions
+  - app
+    - /app
+    - /app/check-update
+    - /app/cleanup
+    - /app/network
+    - /app/remove
+    - /app/restart
+    - /app/settings
+    - /app/settings/remove-certificate
+    - /app/setup
+    - /app/update
+    - /beep
+    - /blink
+  - caps-man
+    - /caps-man/aaa
+    - /caps-man/access-list
+    - /caps-man/actual-interface-configuration
+    - /caps-man/channel
+    - /caps-man/configuration
+    - /caps-man/datapath
+    - /caps-man/interface
+    - /caps-man/interface/hw-info
+    - /caps-man/interface/possible-channels
+    - /caps-man/interface/reselect-channel
+    - /caps-man/interface/scan
+    - /caps-man/manager
+    - /caps-man/manager/interface
+    - /caps-man/provisioning
+    - /caps-man/radio
+    - /caps-man/radio/hw-info
+    - /caps-man/radio/provision
+    - /caps-man/rates
+    - /caps-man/registration-table
+    - /caps-man/remote-cap
+    - /caps-man/remote-cap/provision
+    - /caps-man/remote-cap/set-identity
+    - /caps-man/remote-cap/upgrade
+    - /caps-man/security
+  - certificate
+    - /certificate
+    - /certificate/acme-renew
+    - /certificate/add-acme
+    - /certificate/add-scep
+    - /certificate/builtin
+    - /certificate/card-reinstall
+    - /certificate/card-verify
+    - /certificate/create-certificate-request
+    - /certificate/crl
+    - /certificate/crl/download
+    - /certificate/crl/flush
+    - /certificate/enable-ssl-certificate
+    - /certificate/export-certificate
+    - /certificate/import
+    - /certificate/issued-revoke
+    - /certificate/scep-renew
+    - /certificate/scep-server
+    - /certificate/scep-server/otp
+    - /certificate/scep-server/otp/generate
+    - /certificate/scep-server/ra
+    - /certificate/scep-server/ra/renew
+    - /certificate/scep-server/requests
+    - /certificate/scep-server/requests/grant
+    - /certificate/settings
+    - /certificate/sign-certificate-request
+    - /certificate/sign
+  - cmr
+    - /cmr
+    - /cmr/alert
+    - /cmr/alert/show-devices
+    - /cmr/alert/test
+    - /cmr/client
+    - /cmr/client/forget
+    - /cmr/client/pair
+    - /cmr/client/push-button
+    - /cmr/device
+    - /cmr/device/apptraffic
+    - /cmr/device/dashboard
+    - /cmr/device/pair
+    - /cmr/device/reboot
+    - /cmr/device/run-script
+    - /cmr/device/upgrade
+    - /cmr/device/wifi-logs
+    - /cmr/layout
+    - /cmr/layout/add-devices
+    - /cmr/layout/link
+    - /cmr/layout/node
+    - /cmr/layout/rebuild-links
+    - /cmr/push-button
+    - /cmr/upgrade
+    - /cmr/upgrade/job
+    - /cmr/upgrade/job/run-next
+    - /cmr/upgrade/job/show-devices
+    - /cmr/upgrade/show-devices
+    - /cmr/upgrade/trigger
+    - /cmr/upgrade/version-check
+    - /cmr/vlan
+    - /cmr/wifi
+    - /cmr/wifi/radio
+  - console
+    - /console/inspect
+    - /console/settings
+  - container
+    - /container
+    - /container/check-update
+    - /container/config
+    - /container/envs
+    - /container/kill
+    - /container/layers
+    - /container/log
+    - /container/mounts
+    - /container/repull
+    - /container/restart
+    - /container/save
+    - /container/start
+    - /container/stop
+    - /container/update
+  - disk
+    - /disk
+    - /disk/blink
+    - /disk/btrfs
+    - /disk/btrfs/filesystem
+    - /disk/btrfs/filesystem/add-device
+    - /disk/btrfs/filesystem/balance-cancel
+    - /disk/btrfs/filesystem/balance-start
+    - /disk/btrfs/filesystem/remove-device
+    - /disk/btrfs/filesystem/replace-cancel
+    - /disk/btrfs/filesystem/replace-device
+    - /disk/btrfs/filesystem/reset-counters
+    - /disk/btrfs/filesystem/scrub-cancel
+    - /disk/btrfs/filesystem/scrub-start
+    - /disk/btrfs/subvolume
+    - /disk/btrfs/transfer
+    - /disk/check
+    - /disk/copy
+    - /disk/eject
+    - /disk/format
+    - /disk/monitor-traffic
+    - /disk/nvme-discover
+    - /disk/raid-scrub-cancel
+    - /disk/raid-scrub
+    - /disk/repair
+    - /disk/reset-counters
+    - /disk/scan
+    - /disk/settings
+    - /disk/smart-info
+    - /disk/test
+    - /disk/trim
+  - dude
+    - /dude
+    - /dude/agent
+    - /dude/device-type
+    - /dude/device
+    - /dude/export-db
+    - /dude/import-db
+    - /dude/notification
+    - /dude/probe
+    - /dude/ros
+    - /dude/ros/address
+    - /dude/ros/arp
+    - /dude/ros/health
+    - /dude/ros/interface
+    - /dude/ros/lease
+    - /dude/ros/neighbor
+    - /dude/ros/queue
+    - /dude/ros/registration-table
+    - /dude/ros/resource
+    - /dude/ros/route
+    - /dude/ros/routerboard
+    - /dude/service
+    - /dude/settings
+    - /dude/vacuum-db
+    - /environment
+  - file
+    - /file
+    - /file/copy
+    - /file/head
+    - /file/read
+    - /file/rsync-daemon
+    - /file/sync
+    - /file/sync/monitor
+    - /file/tail
+    - /import
+  - interface
+    - /interface
+    - /interface/6to4
+    - /interface/blink
+    - /interface/bonding
+    - /interface/bonding/monitor-slaves
+    - /interface/bonding/monitor
+    - /interface/bridge
+    - /interface/bridge/calea
+    - /interface/bridge/calea/reset-counters-all
+    - /interface/bridge/calea/reset-counters
+    - /interface/bridge/filter
+    - /interface/bridge/filter/reset-counters-all
+    - /interface/bridge/filter/reset-counters
+    - /interface/bridge/host
+    - /interface/bridge/mdb
+    - /interface/bridge/monitor
+    - /interface/bridge/msti
+    - /interface/bridge/msti/monitor
+    - /interface/bridge/nat
+    - /interface/bridge/nat/reset-counters-all
+    - /interface/bridge/nat/reset-counters
+    - /interface/bridge/port
+    - /interface/bridge/port/monitor
+    - /interface/bridge/port/mst-override
+    - /interface/bridge/port/mst-override/monitor
+    - /interface/bridge/settings
+    - /interface/bridge/vlan
+    - /interface/bridge/vlan/mvrp
+    - /interface/detect-internet
+    - /interface/detect-internet/state
+    - /interface/dot1x
+    - /interface/dot1x/client
+    - /interface/dot1x/server
+    - /interface/dot1x/server/active
+    - /interface/dot1x/server/state
+    - /interface/eoip
+    - /interface/eoipv6
+    - /interface/ethernet
+    - /interface/ethernet/blink
+    - /interface/ethernet/cable-test
+    - /interface/ethernet/monitor
+    - /interface/ethernet/poe
+    - /interface/ethernet/poe/monitor
+    - /interface/ethernet/poe/power-cycle
+    - /interface/ethernet/poe/settings
+    - /interface/ethernet/pon
+    - /interface/ethernet/pon/monitor
+    - /interface/ethernet/reset-counters
+    - /interface/ethernet/reset-mac-address
+    - /interface/ethernet/switch
+    - /interface/ethernet/switch/acl
+    - /interface/ethernet/switch/acl/policer
+    - /interface/ethernet/switch/dscp-qos-map
+    - /interface/ethernet/switch/dscp-to-dscp
+    - /interface/ethernet/switch/egress-vlan-tag
+    - /interface/ethernet/switch/egress-vlan-translation
+    - /interface/ethernet/switch/host
+    - /interface/ethernet/switch/ingress-port-policer
+    - /interface/ethernet/switch/ingress-vlan-translation
+    - /interface/ethernet/switch/l3hw-settings
+    - /interface/ethernet/switch/l3hw-settings/advanced
+    - /interface/ethernet/switch/l3hw-settings/advanced/monitor
+    - /interface/ethernet/switch/l3hw-settings/monitor
+    - /interface/ethernet/switch/mac-based-vlan
+    - /interface/ethernet/switch/multicast-fdb
+    - /interface/ethernet/switch/one2one-vlan-switching
+    - /interface/ethernet/switch/policer-qos-map
+    - /interface/ethernet/switch/port
+    - /interface/ethernet/switch/port/reset-counters
+    - /interface/ethernet/switch/port-isolation
+    - /interface/ethernet/switch/port-leakage
+    - /interface/ethernet/switch/protocol-based-vlan
+    - /interface/ethernet/switch/qos
+    - /interface/ethernet/switch/qos/map
+    - /interface/ethernet/switch/qos/map/ip
+    - /interface/ethernet/switch/qos/map/vlan
+    - /interface/ethernet/switch/qos/monitor
+    - /interface/ethernet/switch/qos/port
+    - /interface/ethernet/switch/qos/port/reset-counters
+    - /interface/ethernet/switch/qos/priority-flow-control
+    - /interface/ethernet/switch/qos/profile
+    - /interface/ethernet/switch/qos/reset-counters
+    - /interface/ethernet/switch/qos/settings
+    - /interface/ethernet/switch/qos/tx-manager
+    - /interface/ethernet/switch/qos/tx-manager/queue
+    - /interface/ethernet/switch/qos-group
+    - /interface/ethernet/switch/reserved-fdb
+    - /interface/ethernet/switch/reset-counters
+    - /interface/ethernet/switch/rule
+    - /interface/ethernet/switch/rule/reset-counters-all
+    - /interface/ethernet/switch/rule/reset-counters
+    - /interface/ethernet/switch/shaper
+    - /interface/ethernet/switch/stats
+    - /interface/ethernet/switch/trunk
+    - /interface/ethernet/switch/unicast-fdb
+    - /interface/ethernet/switch/unicast-fdb/flush
+    - /interface/ethernet/switch/vlan
+    - /interface/gre
+    - /interface/gre6
+    - /interface/ipip
+    - /interface/ipipv6
+    - /interface/l2tp-client
+    - /interface/l2tp-client/monitor
+    - /interface/l2tp-ether
+    - /interface/l2tp-ether/monitor
+    - /interface/l2tp-server
+    - /interface/l2tp-server/monitor
+    - /interface/l2tp-server/server
+    - /interface/list
+    - /interface/list/member
+    - /interface/lte
+    - /interface/lte/apn
+    - /interface/lte/at-chat
+    - /interface/lte/cell-monitor
+    - /interface/lte/esim
+    - /interface/lte/esim/activate
+    - /interface/lte/esim/deactivate
+    - /interface/lte/esim/delete
+    - /interface/lte/esim/esim-id
+    - /interface/lte/esim/provision
+    - /interface/lte/esim/refresh-profile-list
+    - /interface/lte/esim/send-notifications
+    - /interface/lte/esim/set-nickname
+    - /interface/lte/firmware-upgrade
+    - /interface/lte/monitor
+    - /interface/lte/run-modem-update
+    - /interface/lte/scan
+    - /interface/lte/settings
+    - /interface/lte/show-capabilities
+    - /interface/macsec
+    - /interface/macsec/monitor
+    - /interface/macsec/profile
+    - /interface/macsec/reset-counters
+    - /interface/macvlan
+    - /interface/mesh
+    - /interface/mesh/fdb
+    - /interface/mesh/port
+    - /interface/mesh/traceroute
+    - /interface/monitor-traffic
+    - /interface/ovpn-client
+    - /interface/ovpn-client/import-ovpn-configuration
+    - /interface/ovpn-client/monitor
+    - /interface/ovpn-server
+    - /interface/ovpn-server/monitor
+    - /interface/ovpn-server/server
+    - /interface/ovpn-server/server/export-client-configuration
+    - /interface/ppp-client
+    - /interface/ppp-client/at-chat
+    - /interface/ppp-client/firmware-upgrade
+    - /interface/ppp-client/info
+    - /interface/ppp-client/monitor
+    - /interface/ppp-client/scan
+    - /interface/ppp-server
+    - /interface/ppp-server/monitor
+    - /interface/pppoe-client
+    - /interface/pppoe-client/monitor
+    - /interface/pppoe-client/scan
+    - /interface/pppoe-server
+    - /interface/pppoe-server/monitor
+    - /interface/pppoe-server/server
+    - /interface/pptp-client
+    - /interface/pptp-client/monitor
+    - /interface/pptp-server
+    - /interface/pptp-server/monitor
+    - /interface/pptp-server/server
+    - /interface/pwr-line
+    - /interface/pwr-line/blink
+    - /interface/pwr-line/configure
+    - /interface/pwr-line/join
+    - /interface/pwr-line/leave
+    - /interface/pwr-line/monitor
+    - /interface/pwr-line/reset-counters
+    - /interface/pwr-line/reset-mac-address
+    - /interface/pwr-line/upgrade-firmware
+    - /interface/reset-counters
+    - /interface/sstp-client
+    - /interface/sstp-client/monitor
+    - /interface/sstp-server
+    - /interface/sstp-server/monitor
+    - /interface/sstp-server/server
+    - /interface/veth
+    - /interface/vlan
+    - /interface/vpls
+    - /interface/vpls/monitor
+    - /interface/vrrp
+    - /interface/vxlan
+    - /interface/vxlan/fdb
+    - /interface/vxlan/vteps
+    - /interface/w60g
+    - /interface/w60g/align
+    - /interface/w60g/monitor
+    - /interface/w60g/reset-configuration
+    - /interface/w60g/scan
+    - /interface/w60g/station
+    - /interface/w60g/station/monitor
+    - /interface/wifi
+    - /interface/wifi/aaa
+    - /interface/wifi/access-list
+    - /interface/wifi/cap
+    - /interface/wifi/capsman
+    - /interface/wifi/capsman/remote-cap
+    - /interface/wifi/capsman/remote-cap/provision
+    - /interface/wifi/capsman/remote-cap/set-identity
+    - /interface/wifi/capsman/remote-cap/upgrade
+    - /interface/wifi/channel
+    - /interface/wifi/configuration
+    - /interface/wifi/dashboard/settings
+    - /interface/wifi/dashboard/show-clients
+    - /interface/wifi/dashboard/show-logs
+    - /interface/wifi/dashboard/show
+    - /interface/wifi/datapath
+    - /interface/wifi/devel
+    - /interface/wifi/easymesh
+    - /interface/wifi/easymesh/bss
+    - /interface/wifi/easymesh/dpp-trigger
+    - /interface/wifi/easymesh/sta
+    - /interface/wifi/easymesh/topology
+    - /interface/wifi/easymesh/wps-push-button
+    - /interface/wifi/flat-snoop
+    - /interface/wifi/frequency-scan
+    - /interface/wifi/interworking
+    - /interface/wifi/liberate
+    - /interface/wifi/meshpoint-paths
+    - /interface/wifi/monitor
+    - /interface/wifi/network
+    - /interface/wifi/network/radio
+    - /interface/wifi/provisioning
+    - /interface/wifi/radio
+    - /interface/wifi/radio/provision
+    - /interface/wifi/radio/reg-info
+    - /interface/wifi/radio/settings
+    - /interface/wifi/registration-table
+    - /interface/wifi/reset-mac-address
+    - /interface/wifi/roam
+    - /interface/wifi/scan
+    - /interface/wifi/security
+    - /interface/wifi/security/multi-passphrase
+    - /interface/wifi/sniffer
+    - /interface/wifi/spectral-scan
+    - /interface/wifi/steering
+    - /interface/wifi/steering/neighbor-group
+    - /interface/wifi/trigger-radar
+    - /interface/wifi/wps-client
+    - /interface/wifi/wps-push-button
+    - /interface/wireguard
+    - /interface/wireguard/peers
+    - /interface/wireguard/peers/show-client-config
+    - /interface/wireguard/wg-export
+    - /interface/wireguard/wg-import
+    - /interface/wireless
+    - /interface/wireless/access-list
+    - /interface/wireless/align
+    - /interface/wireless/align/monitor
+    - /interface/wireless/align/test-audio
+    - /interface/wireless/cap
+    - /interface/wireless/channels
+    - /interface/wireless/connect-list
+    - /interface/wireless/frequency-monitor
+    - /interface/wireless/info
+    - /interface/wireless/info/allowed-channels
+    - /interface/wireless/info/country-info
+    - /interface/wireless/info/country-list
+    - /interface/wireless/info/default-scan-list
+    - /interface/wireless/info/hw-info
+    - /interface/wireless/info/scan-list
+    - /interface/wireless/interworking-profiles
+    - /interface/wireless/manual-tx-power-table
+    - /interface/wireless/monitor
+    - /interface/wireless/nstreme-dual
+    - /interface/wireless/nstreme-dual/monitor
+    - /interface/wireless/nstreme-dual/reset-counters
+    - /interface/wireless/nstreme
+    - /interface/wireless/registration-table
+    - /interface/wireless/registration-table/reset-counters
+    - /interface/wireless/reset-configuration
+    - /interface/wireless/reset-mac-address
+    - /interface/wireless/scan
+    - /interface/wireless/security-profiles
+    - /interface/wireless/setup-repeater
+    - /interface/wireless/sniffer
+    - /interface/wireless/sniffer/packet
+    - /interface/wireless/sniffer/save
+    - /interface/wireless/sniffer/sniff
+    - /interface/wireless/snooper
+    - /interface/wireless/snooper/flat-snoop
+    - /interface/wireless/snooper/snoop
+    - /interface/wireless/spectral-scan
+    - /interface/wireless/wds
+    - /interface/wireless/wds/monitor
+    - /interface/wireless/wps-client
+    - /interface/wireless/wps-push-button
+    - /interface/xfrm
+  - iot
+    - /iot/bluetooth
+    - /iot/bluetooth/advertisers
+    - /iot/bluetooth/advertisers/ad-structures
+    - /iot/bluetooth/connections
+    - /iot/bluetooth/connections/async-data
+    - /iot/bluetooth/connections/async-data/clear
+    - /iot/bluetooth/connections/characteristics
+    - /iot/bluetooth/connections/connect
+    - /iot/bluetooth/connections/disconnect
+    - /iot/bluetooth/connections/read
+    - /iot/bluetooth/connections/subscribe
+    - /iot/bluetooth/connections/unsubscribe
+    - /iot/bluetooth/connections/write-no-resp
+    - /iot/bluetooth/connections/write
+    - /iot/bluetooth/decode-ad
+    - /iot/bluetooth/peripheral-devices
+    - /iot/bluetooth/reset-counters
+    - /iot/bluetooth/scanners
+    - /iot/bluetooth/scanners/advertisements
+    - /iot/bluetooth/scanners/advertisements/clear
+    - /iot/bluetooth/whitelist
+    - /iot/gpio
+    - /iot/gpio/analog
+    - /iot/gpio/digital
+    - /iot/lora
+    - /iot/lora/channels
+    - /iot/lora/joineui
+    - /iot/lora/netid
+    - /iot/lora/radios
+    - /iot/lora/reset-devices
+    - /iot/lora/servers
+    - /iot/lora/servers/reset-servers
+    - /iot/lora/traffic
+    - /iot/lora/traffic/clear
+    - /iot/lora/traffic/options
+    - /iot/modbus
+    - /iot/modbus/read-holding-registers
+    - /iot/modbus/security-rules
+    - /iot/modbus/transceive
+    - /iot/mqtt
+    - /iot/mqtt/brokers
+    - /iot/mqtt/connect
+    - /iot/mqtt/disconnect
+    - /iot/mqtt/publish
+    - /iot/mqtt/subscribe
+    - /iot/mqtt/subscriptions
+    - /iot/mqtt/subscriptions/monitor-data
+    - /iot/mqtt/subscriptions/recv
+    - /iot/mqtt/subscriptions/recv/clear
+    - /iot/mqtt/unsubscribe
+    - /iot/wiliot
+    - /iot/wiliot/bluetooth-traffic
+    - /iot/wiliot/bluetooth-traffic/clear
+    - /iot/wiliot/clear
+    - /iot/wiliot/disable
+    - /iot/wiliot/enable
+    - /iot/wiliot/mqtt-traffic
+    - /iot/wiliot/mqtt-traffic/clear
+    - /iot/wiliot/options
+    - /iot/wiliot/servers
+    - /iot/wiliot/servers/defaults
+  - ip
+    - /ip/address
+    - /ip/arp
+    - /ip/cloud
+    - /ip/cloud/advanced
+    - /ip/cloud/back-to-home-file
+    - /ip/cloud/back-to-home-file/settings
+    - /ip/cloud/back-to-home-file/settings/remove-certificate
+    - /ip/cloud/back-to-home-user
+    - /ip/cloud/back-to-home-user/show-client-config
+    - /ip/cloud/force-update
+    - /ip/dhcp-client
+    - /ip/dhcp-client/option
+    - /ip/dhcp-client/release
+    - /ip/dhcp-client/renew
+    - /ip/dhcp-relay
+    - /ip/dhcp-relay/monitor
+    - /ip/dhcp-relay/reset-counters
+    - /ip/dhcp-server
+    - /ip/dhcp-server/alert
+    - /ip/dhcp-server/alert/reset-alert
+    - /ip/dhcp-server/config
+    - /ip/dhcp-server/lease
+    - /ip/dhcp-server/lease/check-status
+    - /ip/dhcp-server/lease/make-static
+    - /ip/dhcp-server/lease/send-reconfigure
+    - /ip/dhcp-server/matcher
+    - /ip/dhcp-server/network
+    - /ip/dhcp-server/option
+    - /ip/dhcp-server/option/sets
+    - /ip/dhcp-server/setup
+    - /ip/dns
+    - /ip/dns/adlist
+    - /ip/dns/adlist/pause
+    - /ip/dns/adlist/reload
+    - /ip/dns/cache
+    - /ip/dns/cache/all
+    - /ip/dns/cache/flush
+    - /ip/dns/forwarders
+    - /ip/dns/static
+    - /ip/firewall/address-list
+    - /ip/firewall/calea
+    - /ip/firewall/calea/reset-counters-all
+    - /ip/firewall/calea/reset-counters
+    - /ip/firewall/connection
+    - /ip/firewall/connection/tracking
+    - /ip/firewall/filter
+    - /ip/firewall/filter/reset-counters-all
+    - /ip/firewall/filter/reset-counters
+    - /ip/firewall/layer7-protocol
+    - /ip/firewall/mangle
+    - /ip/firewall/mangle/reset-counters-all
+    - /ip/firewall/mangle/reset-counters
+    - /ip/firewall/nat
+    - /ip/firewall/nat/reset-counters-all
+    - /ip/firewall/nat/reset-counters
+    - /ip/firewall/raw
+    - /ip/firewall/raw/reset-counters-all
+    - /ip/firewall/raw/reset-counters
+    - /ip/firewall/service-port
+    - /ip/hotspot
+    - /ip/hotspot/active
+    - /ip/hotspot/active/login
+    - /ip/hotspot/cookie
+    - /ip/hotspot/host
+    - /ip/hotspot/host/make-binding
+    - /ip/hotspot/ip-binding
+    - /ip/hotspot/profile
+    - /ip/hotspot/reset-html
+    - /ip/hotspot/service-port
+    - /ip/hotspot/setup
+    - /ip/hotspot/user
+    - /ip/hotspot/user/profile
+    - /ip/hotspot/user/reset-counters
+    - /ip/hotspot/walled-garden
+    - /ip/hotspot/walled-garden/ip
+    - /ip/hotspot/walled-garden/reset-counters-all
+    - /ip/hotspot/walled-garden/reset-counters
+    - /ip/ipsec/active-peers
+    - /ip/ipsec/active-peers/kill-connections
+    - /ip/ipsec/identity
+    - /ip/ipsec/installed-sa
+    - /ip/ipsec/installed-sa/flush
+    - /ip/ipsec/key
+    - /ip/ipsec/key/psk
+    - /ip/ipsec/key/psk/generate
+    - /ip/ipsec/key/rsa
+    - /ip/ipsec/key/rsa/export-pub-key
+    - /ip/ipsec/key/rsa/generate-key
+    - /ip/ipsec/key/rsa/import
+    - /ip/ipsec/mode-config
+    - /ip/ipsec/peer
+    - /ip/ipsec/policy
+    - /ip/ipsec/policy/group
+    - /ip/ipsec/profile
+    - /ip/ipsec/proposal
+    - /ip/ipsec/settings
+    - /ip/ipsec/statistics
+    - /ip/kid-control
+    - /ip/kid-control/device
+    - /ip/kid-control/device/reset-counters
+    - /ip/kid-control/pause
+    - /ip/kid-control/resume
+    - /ip/media
+    - /ip/media/settings
+    - /ip/nat-pmp
+    - /ip/nat-pmp/interfaces
+    - /ip/neighbor
+    - /ip/neighbor/discovery-settings
+    - /ip/neighbor/lldp
+    - /ip/packing
+    - /ip/pool
+    - /ip/pool/used
+    - /ip/proxy
+    - /ip/proxy/access
+    - /ip/proxy/access/reset-counters-all
+    - /ip/proxy/access/reset-counters
+    - /ip/proxy/cache
+    - /ip/proxy/cache/reset-counters-all
+    - /ip/proxy/cache/reset-counters
+    - /ip/proxy/cache-contents
+    - /ip/proxy/clear-cache
+    - /ip/proxy/connections
+    - /ip/proxy/direct
+    - /ip/proxy/direct/reset-counters-all
+    - /ip/proxy/direct/reset-counters
+    - /ip/proxy/inserts
+    - /ip/proxy/lookups
+    - /ip/proxy/monitor
+    - /ip/proxy/refreshes
+    - /ip/proxy/reset-html
+    - /ip/reverse-proxy
+    - /ip/route
+    - /ip/route/check
+    - /ip/service
+    - /ip/service/webserver
+    - /ip/settings
+    - /ip/smb
+    - /ip/smb/shares
+    - /ip/smb/users
+    - /ip/socks
+    - /ip/socks/access
+    - /ip/socks/connections
+    - /ip/socks/users
+    - /ip/socksify
+    - /ip/ssh
+    - /ip/ssh/export-host-key
+    - /ip/ssh/import-host-key
+    - /ip/ssh/known-hosts
+    - /ip/ssh/regenerate-host-key
+    - /ip/tftp
+    - /ip/tftp/settings
+    - /ip/traffic-flow
+    - /ip/traffic-flow/ipfix
+    - /ip/traffic-flow/monitor
+    - /ip/traffic-flow/target
+    - /ip/upnp
+    - /ip/upnp/interfaces
+    - /ip/vrf
+  - ipv6
+    - /ipv6/address
+    - /ipv6/dhcp-client
+    - /ipv6/dhcp-client/option
+    - /ipv6/dhcp-client/release
+    - /ipv6/dhcp-client/renew
+    - /ipv6/dhcp-relay
+    - /ipv6/dhcp-relay/monitor
+    - /ipv6/dhcp-relay/option
+    - /ipv6/dhcp-relay/reset-counters
+    - /ipv6/dhcp-relay/routes
+    - /ipv6/dhcp-server
+    - /ipv6/dhcp-server/binding
+    - /ipv6/dhcp-server/binding/make-static
+    - /ipv6/dhcp-server/binding/send-reconfigure
+    - /ipv6/dhcp-server/option
+    - /ipv6/dhcp-server/option/sets
+    - /ipv6/firewall/address-list
+    - /ipv6/firewall/connection
+    - /ipv6/firewall/filter
+    - /ipv6/firewall/filter/reset-counters-all
+    - /ipv6/firewall/filter/reset-counters
+    - /ipv6/firewall/mangle
+    - /ipv6/firewall/mangle/reset-counters-all
+    - /ipv6/firewall/mangle/reset-counters
+    - /ipv6/firewall/nat
+    - /ipv6/firewall/nat/reset-counters-all
+    - /ipv6/firewall/nat/reset-counters
+    - /ipv6/firewall/raw
+    - /ipv6/firewall/raw/reset-counters-all
+    - /ipv6/firewall/raw/reset-counters
+    - /ipv6/nd
+    - /ipv6/nd/prefix
+    - /ipv6/nd/prefix/default
+    - /ipv6/nd/proxy
+    - /ipv6/nd/settings
+    - /ipv6/neighbor
+    - /ipv6/pool
+    - /ipv6/pool/used
+    - /ipv6/route
+    - /ipv6/settings
+  - lcd
+    - /lcd
+    - /lcd/backlight
+    - /lcd/interface
+    - /lcd/interface/default-wireless
+    - /lcd/interface/display
+    - /lcd/interface/pages
+    - /lcd/pin
+    - /lcd/recalibrate
+    - /lcd/screen
+    - /lcd/show
+    - /lcd/take-screenshot
+    - /log
+  - mpls
+    - /mpls/forwarding-table
+    - /mpls/interface
+    - /mpls/ldp
+    - /mpls/ldp/accept-filter
+    - /mpls/ldp/advertise-filter
+    - /mpls/ldp/interface
+    - /mpls/ldp/local-mapping
+    - /mpls/ldp/neighbor
+    - /mpls/ldp/remote-mapping
+    - /mpls/mangle
+    - /mpls/mangle/reset-counters-all
+    - /mpls/mangle/reset-counters
+    - /mpls/settings
+    - /mpls/traffic-eng
+    - /mpls/traffic-eng/flow
+    - /mpls/traffic-eng/interface
+    - /mpls/traffic-eng/path
+    - /mpls/traffic-eng/tunnel
+    - /mpls/traffic-eng/tunnel/reoptimize
+  - openflow
+    - /openflow
+    - /openflow/flow
+    - /openflow/group
+    - /openflow/meter
+    - /openflow/port
+  - partitions
+    - /partitions
+    - /partitions/activate
+    - /partitions/copy-to
+    - /partitions/repartition
+    - /partitions/restore-config-from
+    - /partitions/save-config-to
+    - /password
+  - port
+    - /port
+    - /port/remote-access
+  - ppp
+    - /ppp/aaa
+    - /ppp/active
+    - /ppp/l2tp-secret
+    - /ppp/profile
+    - /ppp/secret
+  - queue
+    - /queue/interface
+    - /queue/monitor
+    - /queue/simple
+    - /queue/simple/reset-counters-all
+    - /queue/simple/reset-counters
+    - /queue/tree
+    - /queue/tree/reset-counters-all
+    - /queue/tree/reset-counters
+    - /queue/type
+    - /quit
+  - radius
+    - /radius
+    - /radius/incoming
+    - /radius/incoming/monitor
+    - /radius/incoming/reset-counters
+    - /radius/monitor
+    - /radius/reset-counters
+    - /redo
+  - root
+    - /root/terminal
+  - routing
+    - /routing/bfd/authentication
+    - /routing/bfd/configuration
+    - /routing/bfd/session
+    - /routing/bgp
+    - /routing/bgp/advertisements
+    - /routing/bgp/connection
+    - /routing/bgp/evpn
+    - /routing/bgp/evpn/esi
+    - /routing/bgp/instance
+    - /routing/bgp/session
+    - /routing/bgp/session/clear
+    - /routing/bgp/session/dump-saved-advertisements
+    - /routing/bgp/session/refresh
+    - /routing/bgp/session/resend
+    - /routing/bgp/session/stop
+    - /routing/bgp/template
+    - /routing/bgp/vpls
+    - /routing/bgp/vpn
+    - /routing/discourse
+    - /routing/fantasy
+    - /routing/filter/chain
+    - /routing/filter/community-ext-list
+    - /routing/filter/community-large-list
+    - /routing/filter/community-list
+    - /routing/filter/filter-wizard
+    - /routing/filter/num-list
+    - /routing/filter/rule
+    - /routing/filter/select-rule
+    - /routing/filter/sync
+    - /routing/filter/test-as-path-regexp
+    - /routing/gmp
+    - /routing/id
+    - /routing/igmp-proxy
+    - /routing/igmp-proxy/interface
+    - /routing/igmp-proxy/mfc
+    - /routing/isis/instance
+    - /routing/isis/interface-template
+    - /routing/isis/interface
+    - /routing/isis/lsp
+    - /routing/isis/neighbor
+    - /routing/nexthop
+    - /routing/nexthop/dump-dot
+    - /routing/ospf/area
+    - /routing/ospf/area/range
+    - /routing/ospf/instance
+    - /routing/ospf/interface-template
+    - /routing/ospf/interface
+    - /routing/ospf/lsa
+    - /routing/ospf/neighbor
+    - /routing/ospf/static-neighbor
+    - /routing/pimsm
+    - /routing/pimsm/bsr
+    - /routing/pimsm/bsr/candidate
+    - /routing/pimsm/bsr/rp-candidate
+    - /routing/pimsm/bsr/rp-set
+    - /routing/pimsm/igmp-interface-template
+    - /routing/pimsm/instance
+    - /routing/pimsm/interface-template
+    - /routing/pimsm/interface
+    - /routing/pimsm/neighbor
+    - /routing/pimsm/static-rp
+    - /routing/pimsm/uib-g
+    - /routing/pimsm/uib-sg
+    - /routing/rip/instance
+    - /routing/rip/interface-template
+    - /routing/rip/interface
+    - /routing/rip/keys
+    - /routing/rip/neighbor
+    - /routing/rip/static-neighbor
+    - /routing/route
+    - /routing/rpki
+    - /routing/rpki/rpki-check
+    - /routing/rpki/rpki-query
+    - /routing/rpki/session
+    - /routing/rule
+    - /routing/settings
+    - /routing/stats/memory
+    - /routing/stats/origin
+    - /routing/stats/pcap
+    - /routing/stats/process
+    - /routing/stats/process/kill
+    - /routing/stats/step
+    - /routing/table
+    - /safe-mode
+  - snmp
+    - /snmp
+    - /snmp/community
+    - /snmp/send-trap
+    - /special-login
+  - system
+    - /system/backup/cloud
+    - /system/backup/cloud/download-file
+    - /system/backup/cloud/remove-file
+    - /system/backup/cloud/upload-file
+    - /system/backup/load
+    - /system/backup/save
+    - /system/check-disk
+    - /system/check-installation
+    - /system/clock
+    - /system/clock/manual
+    - /system/console
+    - /system/console/screen
+    - /system/dashboard/settings
+    - /system/dashboard/show
+    - /system/default-configuration
+    - /system/default-configuration/caps-mode-script
+    - /system/default-configuration/custom-script
+    - /system/default-configuration/script
+    - /system/default-configuration/wps-sync-mode-script
+    - /system/device-mode
+    - /system/device-mode/update
+    - /system/gps
+    - /system/gps/monitor
+    - /system/health
+    - /system/health/settings
+    - /system/health/settings/detect-fans
+    - /system/history
+    - /system/identity
+    - /system/keymat-provider
+    - /system/keymat-provider/qkd-get-key-with-ids
+    - /system/keymat-provider/qkd-get-key
+    - /system/keymat-provider/qkd-get-status
+    - /system/leds
+    - /system/leds/settings
+    - /system/license
+    - /system/license/generate-new-id
+    - /system/license/output
+    - /system/license/renew
+    - /system/logging
+    - /system/logging/action
+    - /system/logging/action/clear
+    - /system/note
+    - /system/ntp/client
+    - /system/ntp/client/reset-freq-drift
+    - /system/ntp/client/servers
+    - /system/ntp/key
+    - /system/ntp/monitor-peers
+    - /system/ntp/server
+    - /system/package
+    - /system/package/apply-changes
+    - /system/package/disable
+    - /system/package/downgrade
+    - /system/package/enable
+    - /system/package/local-update
+    - /system/package/local-update/download-all
+    - /system/package/local-update/download
+    - /system/package/local-update/mirror
+    - /system/package/local-update/mirror/force-check
+    - /system/package/local-update/refresh
+    - /system/package/local-update/update-package-source
+    - /system/package/uninstall
+    - /system/package/unschedule
+    - /system/package/update
+    - /system/package/update/cancel
+    - /system/package/update/check-for-updates
+    - /system/package/update/download
+    - /system/package/update/install
+    - /system/ptp
+    - /system/ptp/monitor
+    - /system/ptp/port
+    - /system/ptp/status
+    - /system/reboot
+    - /system/regulatory
+    - /system/reset-configuration
+    - /system/resource
+    - /system/resource/cpu
+    - /system/resource/hardware
+    - /system/resource/hardware/authorize
+    - /system/resource/hardware/power-cycle
+    - /system/resource/hardware/power-reset
+    - /system/resource/hardware/reset-overcurrent
+    - /system/resource/hardware/usb-power-reset
+    - /system/resource/hardware/usb-settings
+    - /system/resource/irq
+    - /system/resource/irq/rps
+    - /system/resource/monitor
+    - /system/routerboard
+    - /system/routerboard/mode-button
+    - /system/routerboard/reset-button
+    - /system/routerboard/settings
+    - /system/routerboard/upgrade
+    - /system/routerboard/usb
+    - /system/routerboard/usb/power-reset
+    - /system/routerboard/wps-button
+    - /system/rtrace
+    - /system/rtrace/start
+    - /system/rtrace/stop
+    - /system/scheduler
+    - /system/script
+    - /system/script/environment
+    - /system/script/job
+    - /system/serial-terminal
+    - /system/shutdown
+    - /system/ssh-exec
+    - /system/ssh
+    - /system/sup-output
+    - /system/swos
+    - /system/swos/load-config
+    - /system/swos/password
+    - /system/swos/reset-config
+    - /system/swos/save-config
+    - /system/swos/upgrade
+    - /system/telnet
+    - /system/ups
+    - /system/ups/beep
+    - /system/ups/monitor
+    - /system/ups/rtc
+    - /system/ups/self-test
+    - /system/watchdog
+  - task
+    - /task
+    - /task/add
+    - /task/next
+    - /task/terminate
+  - tool
+    - /tool/apptraffic
+    - /tool/apptraffic/stats
+    - /tool/apptraffic/stats/categories
+    - /tool/apptraffic/stats/clear
+    - /tool/bandwidth-server
+    - /tool/bandwidth-server/session
+    - /tool/bandwidth-test
+    - /tool/calea
+    - /tool/dns-update
+    - /tool/e-mail
+    - /tool/e-mail/send
+    - /tool/fetch
+    - /tool/flood-ping
+    - /tool/graphing
+    - /tool/graphing/interface
+    - /tool/graphing/queue
+    - /tool/graphing/resource
+    - /tool/ip-scan
+    - /tool/mac-scan
+    - /tool/mac-server
+    - /tool/mac-server/mac-winbox
+    - /tool/mac-server/ping
+    - /tool/mac-server/sessions
+    - /tool/mac-telnet
+    - /tool/netwatch
+    - /tool/ping-speed
+    - /tool/ping
+    - /tool/profile
+    - /tool/romon
+    - /tool/romon/discover
+    - /tool/romon/ping
+    - /tool/romon/port
+    - /tool/romon/ssh
+    - /tool/sms
+    - /tool/sms/inbox
+    - /tool/sms/send
+    - /tool/sniffer
+    - /tool/sniffer/connection
+    - /tool/sniffer/host
+    - /tool/sniffer/packet
+    - /tool/sniffer/protocol
+    - /tool/sniffer/quick
+    - /tool/sniffer/save
+    - /tool/sniffer/start
+    - /tool/sniffer/stop
+    - /tool/snmp-get
+    - /tool/snmp-walk
+    - /tool/speed-test
+    - /tool/torch
+    - /tool/traceroute
+    - /tool/traffic-generator
+    - /tool/traffic-generator/inject-pcap
+    - /tool/traffic-generator/inject
+    - /tool/traffic-generator/packet-template
+    - /tool/traffic-generator/port
+    - /tool/traffic-generator/quick
+    - /tool/traffic-generator/raw-packet-template
+    - /tool/traffic-generator/start
+    - /tool/traffic-generator/stats/latency-distribution
+    - /tool/traffic-generator/stats/port
+    - /tool/traffic-generator/stats/raw
+    - /tool/traffic-generator/stats/stream
+    - /tool/traffic-generator/stop
+    - /tool/traffic-generator/stream
+    - /tool/traffic-monitor
+    - /tool/wol
+    - /tr069-client
+    - /undo
+  - user
+    - /user
+    - /user/aaa
+    - /user/active
+    - /user/expire-password
+    - /user/group
+    - /user/settings
+    - /user/ssh-keys
+    - /user/ssh-keys/import
+    - /user/ssh-keys/private
+    - /user/ssh-keys/private/import
+  - user-manager
+    - /user-manager
+    - /user-manager/advanced
+    - /user-manager/attribute
+    - /user-manager/database
+    - /user-manager/database/load
+    - /user-manager/database/migrate-legacy-db
+    - /user-manager/database/optimize-db
+    - /user-manager/database/save
+    - /user-manager/generate-report
+    - /user-manager/limitation
+    - /user-manager/monitor
+    - /user-manager/payment
+    - /user-manager/profile-limitation
+    - /user-manager/profile
+    - /user-manager/router
+    - /user-manager/router/monitor
+    - /user-manager/router/reset-counters
+    - /user-manager/session
+    - /user-manager/session/close-session
+    - /user-manager/user
+    - /user-manager/user/add-batch-users
+    - /user-manager/user/generate-voucher
+    - /user-manager/user/group
+    - /user-manager/user/monitor
+    - /user-manager/user-profile
+    - /user-manager/user-profile/activate-user-profile
+  - zerotier
+    - /zerotier
+    - /zerotier/controller
+    - /zerotier/controller/member
+    - /zerotier/interface
+    - /zerotier/peer
+    - /zerotier/peer/hint
 - [Hardware Guides](index-22-hardware-guides.md)
- - Quick Guides
   - Quick Guides
-  - Quick Guide - 5GHz RouterBOARD ax series
-  - Quick Guide - ATL LTE18 kit
-  - Quick Guide - Audience series
-  - Quick Guide - cAP ax
-  - Quick Guide - cAP XL ac
-  - Quick Guide - CCR2004-16G-2S+PC
-  - Quick Guide - CCR2004-16G-2S+
-  - Quick Guide - CCR2004-1G-12S+2XS
-  - Quick Guide - CCR2004-1G-2XS-PCIe
-  - Quick Guide - CCR2116-12G-4S+
-  - Quick Guide - CCR2216-1G-12XS-2XQ
-  - Quick Guide - Chateau 5G ax
-  - Quick Guide - Chateau 5G R16
-  - Quick Guide - Chateau 5G
-  - Quick Guide - Chateau LTE18 ax
-  - Quick Guide - Chateau LTE6 ax
-  - Quick Guide - Chateau LTE6-US (US version)
-  - Quick Guide - CRS106-1C-5S
-  - Quick Guide - CRS112-8P-4S-IN
-  - Quick Guide - CRS305-1G-4S+OUT
-  - Quick Guide - CRS310-1G-5S-4S+IN
-  - Quick Guide - CRS310-8G+2S+IN
-  - Quick Guide - CRS312-4C+8XG-RM
-  - Quick Guide - CRS318-16P-2S+OUT, CRS318-1Fi-15Fr-2S-OUT
-  - Quick Guide - CRS320-8P-8B-4S+RM
-  - Quick Guide - CRS326-24S+2Q+RM
-  - Quick Guide - CRS354-48G-4S+2Q+RM
-  - Quick Guide - CRS504-4XQ-IN
-  - Quick Guide - CRS504-4XQ-OUT
-  - Quick Guide - CRS510-8XS-2XQ-IN
-  - Quick Guide - CRS518-16XS-2XQ-RM
-  - Quick Guide - CSS610-1Gi-7R-2S+OUT
-  - Quick Guide - CSS610-8G-2S+IN
-  - Quick Guide - CSS610-8P-2S+IN
-  - Quick Guide - CSS610-8P-2S+OUT
-  - Quick Guide - Cube 60G series
-  - Quick Guide - Cube 60Pro Series
-  - Quick Guide - FTC11XG
-  - Quick Guide - FTC21-ups
-  - Quick Guide - FTC21
-  - Quick Guide G1-b
-  - Quick Guide G1-c
-  - Quick Guide G1 CRS series
-  - Quick Guide - G1 CSS106 series
-  - Quick Guide G1-d
-  - Quick Guide - G1 M series
-  - Quick Guide G10a
-  - Quick Guide G10b
-  - Quick Guide G11
-  - Quick Guide G12-a
-  - Quick Guide G12-b
-  - Quick Guide G14-a-hap-ac-lte6
-  - Quick Guide G14-b - Chateau LTE12
-  - Quick Guide G15
-  - Quick Guide G16-a - LHGR kit series
-  - Quick Guide G16-b - SXTR kit series
-  - Quick Guide G17-a - wAP LR8 kit
-  - Quick Guide G17-b - wAP LR9 kit
-  - Quick Guide G19-b - LR mini PCIe card series
-  - Quick Guide G19-c - 5GHz mini PCIe card series
-  - Quick Guide G19-d - 2.4 GHz mini PCIe card series
-  - Quick Guide G19-a - LTE mini PCIe card series
-  - Quick Guide G2
-  - Quick Guide G20 - 5GHz RouterBOARD series
-  - Quick Guide G3
-  - Quick Guide G4
-  - Quick Guide G5
-  - Quick Guide G6
-  - Quick Guide G7 - BaseBox 2
-  - Quick Guide G8-a - Cube Lite60
-  - Quick Guide G8-b - wAP 60G series
-  - Quick Guide G8-c - LHG 60G series
-  - Quick Guide G9-a
-  - Quick Guide G9-b
-  - Quick Guide - GPEN21
-  - Quick Guide GrooveA 52
-  - Quick Guide - hAP ac³
-  - Quick Guide - hAP ac
-  - Quick Guide - hAP ax³
-  - Quick Guide - hAP ax lite LTE6
-  - Quick Guide - hAP ax lite
-  - Quick Guide - hAP ax²
-  - Quick Guide - hEX
-  - Quick Guide - KNOT LR8 kit
-  - Quick Guide - KNOT LR9 kit
-  - Quick Guide - KNOT (r5)
-  - Quick Guide - L009UiGS-2HaxD-IN
-  - Quick Guide - L009UiGS-RM
-  - Quick Guide - L23UGSR-5HaxD2HaxD
-  - Quick Guide - LDF LTE6 kit
-  - Quick Guide - LHGG LTE6 kit
-  - Quick Guide - LHGGM&EG18-EA
-  - Quick Guide - LtAP LR8 LTE kit
-  - Quick Guide - LtAP LR8 LTE6 kit
-  - Quick Guide - LtAP LR9 LTE kit
-  - Quick Guide - LtAP series
-  - Quick Guide - mANTBox 2 12s
-  - Quick Guide - mANTBox 5 Series
-  - Quick Guide - mANTBox 52 15s
-  - Quick Guide - NetBox 5
-  - Quick Guide - netFiber 9
-  - Quick Guide - NetMetal 5 series
-  - Quick Guide - NetMetal ac²
-  - Quick Guide - nRAY series
-  - Quick Guide - PWR-LINE AP series
-  - Quick Guide - R11e-LR2
-  - Quick Guide - R11eL-EC200A-EU
-  - Quick Guide - R11eL-FG621-EA
-  - Quick Guide - RB4011iGS+5HacQ2HnD-IN
-  - Quick Guide - RB5009UG+S+IN
-  - Quick Guide - RB5009UPr+S+IN
-  - Quick Guide - RB5009UPr+S+OUT
-  - Quick Guide - RB912UAG-2HPnD
-  - Quick Guide - RB960PGS-PB (PowerBox Pro)
-  - Quick Guide - RBFTC11
-  - Quick Guide RBmAPL-2nD
-  - Quick Guide - SXT LTE6 kit-US
-  - Quick Guide - TG-BT5-IN
-  - Quick Guide - TG-BT5-OUT
-  - Quick Guide - wAP ac series
-  - Quick Guide - wAP LR2 kit
-  - Quick Guide - wAP R ac series
-  - Safety and regulatory information - wAP ax
-  - Safety and regulatory information - Chateau LTE6
-  - Safety and regulatory information - Chateau Pro ax
-  - Safety and regulatory information - CRS326-4C+20G+2Q+RM
-  - Safety and Regulatory information - CSS318-16G-2S+IN
-  - Safety and Regulatory information - CSS326-24G-2S+RM
-  - Safety and regulatory information - LHGG LTE6 kit
-  - Safety and regulatory information - LtAP LTE6 kit
-  - Safety and Regulatory information - mANTBox ax 15s Lite
-  - Safety and Regulatory information - NetBox 5 ax Lite
-  - Safety and regulatory information - NetMetal ax
-  - Safety and Regulatory information - SXTR&FG621-EA
-  - Safety and regulatory information - wAP LTE kit
- - 60 GHz products
+    - Quick Guides
+    - Quick Guide - 5GHz RouterBOARD ax series
+    - Quick Guide - ATL LTE18 kit
+    - Quick Guide - Audience series
+    - Quick Guide - cAP ax
+    - Quick Guide - cAP XL ac
+    - Quick Guide - CCR2004-16G-2S+PC
+    - Quick Guide - CCR2004-16G-2S+
+    - Quick Guide - CCR2004-1G-12S+2XS
+    - Quick Guide - CCR2004-1G-2XS-PCIe
+    - Quick Guide - CCR2116-12G-4S+
+    - Quick Guide - CCR2216-1G-12XS-2XQ
+    - Quick Guide - Chateau 5G ax
+    - Quick Guide - Chateau 5G R16
+    - Quick Guide - Chateau 5G
+    - Quick Guide - Chateau LTE18 ax
+    - Quick Guide - Chateau LTE6 ax
+    - Quick Guide - Chateau LTE6-US (US version)
+    - Quick Guide - CRS106-1C-5S
+    - Quick Guide - CRS112-8P-4S-IN
+    - Quick Guide - CRS305-1G-4S+OUT
+    - Quick Guide - CRS310-1G-5S-4S+IN
+    - Quick Guide - CRS310-8G+2S+IN
+    - Quick Guide - CRS312-4C+8XG-RM
+    - Quick Guide - CRS318-16P-2S+OUT, CRS318-1Fi-15Fr-2S-OUT
+    - Quick Guide - CRS320-8P-8B-4S+RM
+    - Quick Guide - CRS326-24S+2Q+RM
+    - Quick Guide - CRS354-48G-4S+2Q+RM
+    - Quick Guide - CRS504-4XQ-IN
+    - Quick Guide - CRS504-4XQ-OUT
+    - Quick Guide - CRS510-8XS-2XQ-IN
+    - Quick Guide - CRS518-16XS-2XQ-RM
+    - Quick Guide - CSS610-1Gi-7R-2S+OUT
+    - Quick Guide - CSS610-8G-2S+IN
+    - Quick Guide - CSS610-8P-2S+IN
+    - Quick Guide - CSS610-8P-2S+OUT
+    - Quick Guide - Cube 60G series
+    - Quick Guide - Cube 60Pro Series
+    - Quick Guide - FTC11XG
+    - Quick Guide - FTC21-ups
+    - Quick Guide - FTC21
+    - Quick Guide G1-b
+    - Quick Guide G1-c
+    - Quick Guide G1 CRS series
+    - Quick Guide - G1 CSS106 series
+    - Quick Guide G1-d
+    - Quick Guide - G1 M series
+    - Quick Guide G10a
+    - Quick Guide G10b
+    - Quick Guide G11
+    - Quick Guide G12-a
+    - Quick Guide G12-b
+    - Quick Guide G14-a-hap-ac-lte6
+    - Quick Guide G14-b - Chateau LTE12
+    - Quick Guide G15
+    - Quick Guide G16-a - LHGR kit series
+    - Quick Guide G16-b - SXTR kit series
+    - Quick Guide G17-a - wAP LR8 kit
+    - Quick Guide G17-b - wAP LR9 kit
+    - Quick Guide G19-b - LR mini PCIe card series
+    - Quick Guide G19-c - 5GHz mini PCIe card series
+    - Quick Guide G19-d - 2.4 GHz mini PCIe card series
+    - Quick Guide G19-a - LTE mini PCIe card series
+    - Quick Guide G2
+    - Quick Guide G20 - 5GHz RouterBOARD series
+    - Quick Guide G3
+    - Quick Guide G4
+    - Quick Guide G5
+    - Quick Guide G6
+    - Quick Guide G7 - BaseBox 2
+    - Quick Guide G8-a - Cube Lite60
+    - Quick Guide G8-b - wAP 60G series
+    - Quick Guide G8-c - LHG 60G series
+    - Quick Guide G9-a
+    - Quick Guide G9-b
+    - Quick Guide - GPEN21
+    - Quick Guide GrooveA 52
+    - Quick Guide - hAP ac³
+    - Quick Guide - hAP ac
+    - Quick Guide - hAP ax³
+    - Quick Guide - hAP ax lite LTE6
+    - Quick Guide - hAP ax lite
+    - Quick Guide - hAP ax²
+    - Quick Guide - hEX
+    - Quick Guide - KNOT LR8 kit
+    - Quick Guide - KNOT LR9 kit
+    - Quick Guide - KNOT (r5)
+    - Quick Guide - L009UiGS-2HaxD-IN
+    - Quick Guide - L009UiGS-RM
+    - Quick Guide - L23UGSR-5HaxD2HaxD
+    - Quick Guide - LDF LTE6 kit
+    - Quick Guide - LHGG LTE6 kit
+    - Quick Guide - LHGGM&EG18-EA
+    - Quick Guide - LtAP LR8 LTE kit
+    - Quick Guide - LtAP LR8 LTE6 kit
+    - Quick Guide - LtAP LR9 LTE kit
+    - Quick Guide - LtAP series
+    - Quick Guide - mANTBox 2 12s
+    - Quick Guide - mANTBox 5 Series
+    - Quick Guide - mANTBox 52 15s
+    - Quick Guide - NetBox 5
+    - Quick Guide - netFiber 9
+    - Quick Guide - NetMetal 5 series
+    - Quick Guide - NetMetal ac²
+    - Quick Guide - nRAY series
+    - Quick Guide - PWR-LINE AP series
+    - Quick Guide - R11e-LR2
+    - Quick Guide - R11eL-EC200A-EU
+    - Quick Guide - R11eL-FG621-EA
+    - Quick Guide - RB4011iGS+5HacQ2HnD-IN
+    - Quick Guide - RB5009UG+S+IN
+    - Quick Guide - RB5009UPr+S+IN
+    - Quick Guide - RB5009UPr+S+OUT
+    - Quick Guide - RB912UAG-2HPnD
+    - Quick Guide - RB960PGS-PB (PowerBox Pro)
+    - Quick Guide - RBFTC11
+    - Quick Guide RBmAPL-2nD
+    - Quick Guide - SXT LTE6 kit-US
+    - Quick Guide - TG-BT5-IN
+    - Quick Guide - TG-BT5-OUT
+    - Quick Guide - wAP ac series
+    - Quick Guide - wAP LR2 kit
+    - Quick Guide - wAP R ac series
+    - Safety and regulatory information - wAP ax
+    - Safety and regulatory information - Chateau LTE6
+    - Safety and regulatory information - Chateau Pro ax
+    - Safety and regulatory information - CRS326-4C+20G+2Q+RM
+    - Safety and Regulatory information - CSS318-16G-2S+IN
+    - Safety and Regulatory information - CSS326-24G-2S+RM
+    - Safety and regulatory information - LHGG LTE6 kit
+    - Safety and regulatory information - LtAP LTE6 kit
+    - Safety and Regulatory information - mANTBox ax 15s Lite
+    - Safety and Regulatory information - NetBox 5 ax Lite
+    - Safety and regulatory information - NetMetal ax
+    - Safety and Regulatory information - SXTR&FG621-EA
+    - Safety and regulatory information - wAP LTE kit
   - 60 GHz products
-  - Cube 60G ac
-  - Cube Lite60
-  - LHG 60G
-  - LHG Lite60
-  - nRAY series
-  - wAP 60G series
-  - Wireless Wire Cube Pro, Cube 60Pro ac
-  - Wireless Wire Cube
-  - Wireless Wire Dish
- - Accessories
+    - 60 GHz products
+    - Cube 60G ac
+    - Cube Lite60
+    - LHG 60G
+    - LHG Lite60
+    - nRAY series
+    - wAP 60G series
+    - Wireless Wire Cube Pro, Cube 60Pro ac
+    - Wireless Wire Cube
+    - Wireless Wire Dish
   - Accessories
-  - APA-1
-  - FTC11XG
-  - FTC21-ups
-  - FTC21
-  - G1040A-60WN
-  - GESP+POE-IN
-  - GPEN11
-  - GPEN21
-  - GPeR
-  - GPeRx4
-  - MQS
-  - MTP250 series
-  - RBFTC11
-  - UP1302C-12
-  - Woobm-USB
- - Antennas
+    - Accessories
+    - APA-1
+    - FTC11XG
+    - FTC21-ups
+    - FTC21
+    - G1040A-60WN
+    - GESP+POE-IN
+    - GPEN11
+    - GPEN21
+    - GPeR
+    - GPeRx4
+    - MQS
+    - MTP250 series
+    - RBFTC11
+    - UP1302C-12
+    - Woobm-USB
   - Antennas
-  - mANT series
- - Data over Powerlines
+    - Antennas
+    - mANT series
   - Data over Powerlines
-  - PWR-LINE AP
-  - PWR-LINE PRO
-  - PWR-LINE
- - Ethernet routers
+    - Data over Powerlines
+    - PWR-LINE AP
+    - PWR-LINE PRO
+    - PWR-LINE
   - Ethernet routers
-  - CCR1009-7G-1C-1S+PC
-  - CCR1009-7G-1C-1S+
-  - CCR1009-7G-1C-PC
-  - CCR1016-12G
-  - CCR1016-12S-1S+
-  - CCR1036-12G-4S-series
-  - CCR1036-8G-2S+-series
-  - CCR1072-1G-8S+
-  - CCR2004-16G-2S+PC
-  - CCR2004-16G-2S+
-  - CCR2004-1G-12S+2XS
-  - CCR2004-1G-2XS-PCIe
-  - CCR2116-12G-4S+
-  - CCR2216-1G-12XS-2XQ
-  - hEX lite
-  - hEX PoE lite
-  - hEX PoE
-  - hEX refresh
-  - hEX S (2025)
-  - hEX S
-  - hEX
-  - L009UiGS-RM
-  - PowerBox Pro
-  - PowerBox
-  - RB1100-series
-  - RB2011iL-IN
-  - RB2011iL-RM
-  - RB2011iLS-IN
-  - RB2011UiAS-IN
-  - RB2011UiAS-RM
-  - RB3011UiAS-RM
-  - RB4011iGS+RM
-  - RB5009UG+S+IN
-  - RB5009UPr+S+IN
-  - RB5009UPr+S+OUT
-  - ROSE Data Server
- - Indoor wireless
+    - Ethernet routers
+    - CCR1009-7G-1C-1S+PC
+    - CCR1009-7G-1C-1S+
+    - CCR1009-7G-1C-PC
+    - CCR1016-12G
+    - CCR1016-12S-1S+
+    - CCR1036-12G-4S-series
+    - CCR1036-8G-2S+-series
+    - CCR1072-1G-8S+
+    - CCR2004-16G-2S+PC
+    - CCR2004-16G-2S+
+    - CCR2004-1G-12S+2XS
+    - CCR2004-1G-2XS-PCIe
+    - CCR2116-12G-4S+
+    - CCR2216-1G-12XS-2XQ
+    - hEX lite
+    - hEX PoE lite
+    - hEX PoE
+    - hEX refresh
+    - hEX S (2025)
+    - hEX S
+    - hEX
+    - L009UiGS-RM
+    - PowerBox Pro
+    - PowerBox
+    - RB1100-series
+    - RB2011iL-IN
+    - RB2011iL-RM
+    - RB2011iLS-IN
+    - RB2011UiAS-IN
+    - RB2011UiAS-RM
+    - RB3011UiAS-RM
+    - RB4011iGS+RM
+    - RB5009UG+S+IN
+    - RB5009UPr+S+IN
+    - RB5009UPr+S+OUT
+    - ROSE Data Server
   - Indoor wireless
-  - Audience
-  - cAP ac
-  - cAP ax
-  - cAP lite
-  - cAP XL ac
-  - cAP
-  - Chateau PRO ax
-  - hAP ac²
-  - hAP ac lite TC
-  - hAP ac lite
-  - hAP ac
-  - hAP ac3
-  - hAP ax²
-  - hAP ax³
-  - hAP ax lite LTE6
-  - hAP ax lite
-  - hAP ax S
-  - hAP be lite
-  - hAP be³ Media
-  - hAP lite TC
-  - hAP lite
-  - hAP mini
-  - hAP
-  - L009UiGS-2HaxD-IN
-  - mAP lite
-  - mAP
-  - RB2011UiAS-2HnD-IN
-  - RB4011iGS+5HacQ2HnD-IN
-  - RB951-series
-  - wAP ac
-  - wAP ax
-  - wAP-series
-  - wsAP ac lite
- - Interfaces
+    - Indoor wireless
+    - Audience
+    - cAP ac
+    - cAP ax
+    - cAP lite
+    - cAP XL ac
+    - cAP
+    - Chateau PRO ax
+    - hAP ac²
+    - hAP ac lite TC
+    - hAP ac lite
+    - hAP ac
+    - hAP ac3
+    - hAP ax²
+    - hAP ax³
+    - hAP ax lite LTE6
+    - hAP ax lite
+    - hAP ax S
+    - hAP be lite
+    - hAP be³ Media
+    - hAP lite TC
+    - hAP lite
+    - hAP mini
+    - hAP
+    - L009UiGS-2HaxD-IN
+    - mAP lite
+    - mAP
+    - RB2011UiAS-2HnD-IN
+    - RB4011iGS+5HacQ2HnD-IN
+    - RB951-series
+    - wAP ac
+    - wAP ax
+    - wAP-series
+    - wsAP ac lite
   - Interfaces
-  - S-3553LC20D
- - IoT products
+    - Interfaces
+    - S-3553LC20D
   - IoT products
-  - CME22-2n-BG77
-  - IAQM-THC2PV-W and IAQM-THC2PV-G
-  - KNOT Embedded LTE4 EC25-EU&KNe
-  - KNOT Embedded LTE4 Global EG25-G&KNe
-  - KNOT LR8 kit
-  - KNOT LR8G kit
-  - KNOT LR9 kit
-  - KNOT LR9G kit
-  - KNOT
-  - L14G-2ax-BT5-HL9&EG800Q (KNOT Gateway HL9)
-  - L14G-2ax-BT5-LR8&EG800K (KNOT Gateway LR8)
-  - LtAP LR8 LTE kit
-  - LtAP LR8 LTE6 kit
-  - LtAP LR8G LTE6 kit
-  - R11e-LR2
-  - R11e-LR8
-  - R11e-LR8G
-  - R11e-LR9
-  - R11e-LR9G
-  - TG-BT5-IN
-  - TG-BT5-OUT
-  - TG-LR82 / TG-LR92 User Manual
-  - TG-LR82
-  - TG-LR92
-  - wAP LR2 kit
-  - wAP LR8G kit
-  - wAP LR9 kit
-  - wAP LR9G kit
- - LTE products
+    - IoT products
+    - CME22-2n-BG77
+    - IAQM-THC2PV-W and IAQM-THC2PV-G
+    - KNOT Embedded LTE4 EC25-EU&KNe
+    - KNOT Embedded LTE4 Global EG25-G&KNe
+    - KNOT LR8 kit
+    - KNOT LR8G kit
+    - KNOT LR9 kit
+    - KNOT LR9G kit
+    - KNOT
+    - L14G-2ax-BT5-HL9&EG800Q (KNOT Gateway HL9)
+    - L14G-2ax-BT5-LR8&EG800K (KNOT Gateway LR8)
+    - LtAP LR8 LTE kit
+    - LtAP LR8 LTE6 kit
+    - LtAP LR8G LTE6 kit
+    - R11e-LR2
+    - R11e-LR8
+    - R11e-LR8G
+    - R11e-LR9
+    - R11e-LR9G
+    - TG-BT5-IN
+    - TG-BT5-OUT
+    - TG-LR82 / TG-LR92 User Manual
+    - TG-LR82
+    - TG-LR92
+    - wAP LR2 kit
+    - wAP LR8G kit
+    - wAP LR9 kit
+    - wAP LR9G kit
   - LTE products
-  - ATLGM&EG18-EA
-  - ATLGM&RG520F-EU
-  - Audience LTE6 kit
-  - cAP LTE12 ax
-  - Chateau 5G ax
-  - Chateau 5G R16
-  - Chateau 5G R17 ax
-  - Chateau 5G
-  - Chateau LTE12
-  - Chateau LTE18 ax
-  - Chateau LTE6 ax
-  - Chateau LTE6-US
-  - Chateau LTE6
-  - Chateau LTE7 ax
-  - Chateau LTE7
-  - hAP ac3 LTE6 kit
-  - Intercell
-  - LAMP 5G R16
-  - LDF LTE6 kit
-  - LHG kit-series
-  - LHG LTE18 kit
-  - LHG R
-  - LHGG LTE6 kit
-  - LHGG LTE7 kit
-  - LtAP kit-series
-  - LtAP LTE12 ax
-  - LtAP mini kit-series
-  - LtAP mini
-  - LtAP
-  - R11e series
-  - SXT kit-series
-  - SXT R
-  - SXTsq Embedded LTE4 Global
-  - SXTsq Embedded LTE4
-  - wAP ac kit-series
-  - wAP ax LTE7 kit
-  - wAP kit-series
-  - wAP LTE kit (2024)
-  - wAP R ac
-  - wAP R
- - RouterBOARD
+    - LTE products
+    - ATLGM&EG18-EA
+    - ATLGM&RG520F-EU
+    - Audience LTE6 kit
+    - cAP LTE12 ax
+    - Chateau 5G ax
+    - Chateau 5G R16
+    - Chateau 5G R17 ax
+    - Chateau 5G
+    - Chateau LTE12
+    - Chateau LTE18 ax
+    - Chateau LTE6 ax
+    - Chateau LTE6-US
+    - Chateau LTE6
+    - Chateau LTE7 ax
+    - Chateau LTE7
+    - hAP ac3 LTE6 kit
+    - Intercell
+    - LAMP 5G R16
+    - LDF LTE6 kit
+    - LHG kit-series
+    - LHG LTE18 kit
+    - LHG R
+    - LHGG LTE6 kit
+    - LHGG LTE7 kit
+    - LtAP kit-series
+    - LtAP LTE12 ax
+    - LtAP mini kit-series
+    - LtAP mini
+    - LtAP
+    - R11e series
+    - SXT kit-series
+    - SXT R
+    - SXTsq Embedded LTE4 Global
+    - SXTsq Embedded LTE4
+    - wAP ac kit-series
+    - wAP ax LTE7 kit
+    - wAP kit-series
+    - wAP LTE kit (2024)
+    - wAP R ac
+    - wAP R
   - RouterBOARD
-  - L11UG-5HaxD
-  - L23UGSR-5HaxD2HaxD
-  - RB450Gx4
-  - RB911-series
-  - RB912UAG-series
-  - RB922UAGS-5HPacD
-  - RBM11G
-  - RBM33G
- - Switches
+    - RouterBOARD
+    - L11UG-5HaxD
+    - L23UGSR-5HaxD2HaxD
+    - RB450Gx4
+    - RB911-series
+    - RB912UAG-series
+    - RB922UAGS-5HPacD
+    - RBM11G
+    - RBM33G
   - Switches
-  - CRS-series
-  - CRS106-1C-5S
-  - CRS112-8G-4S-IN
-  - CRS112-8P-4S-IN
-  - CRS125-24G-1S-series
-  - CRS304-4XG-IN
-  - CRS305-1G-4S+IN
-  - CRS309-1G-8S+IN
-  - CRS310-1G-5S-4S+IN
-  - CRS310-8G+2S+IN
-  - CRS312-4C+8XG-RM
-  - CRS317-1G-16S+RM
-  - CRS320-8P-8B-4S+RM
-  - CRS326-24G-2S+IN
-  - CRS326-24G-2S+RM
-  - CRS326-24S+2Q+RM
-  - CRS326-4C+20G+2Q+RM
-  - CRS328-24P-4S+RM
-  - CRS328-4C-20S-4S+RM
-  - CRS354-48G-4S+2Q+RM
-  - CRS354-48P-4S+2Q+RM
-  - CRS418-8P-8G-2S+5axQ2axQ-RM
-  - CRS418-8P-8G-2S+RM
-  - CRS504-4XQ-IN
-  - CRS504-4XQ-OUT
-  - CRS510-8XS-2XQ-IN
-  - CRS518-16XS-2XQ-RM
-  - CRS520-4XS-16XQ-RM
-  - CRS804-4DDQ-hRM
-  - CRS812-8DS-2DQ-2DDQ-RM
-  - CSS318-16G-2S+IN
-  - CSS326-24G-2S+RM
-  - CSS610-8G-2S+IN
-  - CSS610-8P-2S+IN
-  - FiberBox Plus
-  - FiberBox
-  - GPERx6
-  - netFiber 9
-  - netPower 15FR
-  - netPower 16P
-  - netPower Lite 7R
-  - netPower Lite 8P
-  - RB260-series
- - Wireless systems
+    - Switches
+    - CRS-series
+    - CRS106-1C-5S
+    - CRS112-8G-4S-IN
+    - CRS112-8P-4S-IN
+    - CRS125-24G-1S-series
+    - CRS304-4XG-IN
+    - CRS305-1G-4S+IN
+    - CRS309-1G-8S+IN
+    - CRS310-1G-5S-4S+IN
+    - CRS310-8G+2S+IN
+    - CRS312-4C+8XG-RM
+    - CRS317-1G-16S+RM
+    - CRS320-8P-8B-4S+RM
+    - CRS326-24G-2S+IN
+    - CRS326-24G-2S+RM
+    - CRS326-24S+2Q+RM
+    - CRS326-4C+20G+2Q+RM
+    - CRS328-24P-4S+RM
+    - CRS328-4C-20S-4S+RM
+    - CRS354-48G-4S+2Q+RM
+    - CRS354-48P-4S+2Q+RM
+    - CRS418-8P-8G-2S+5axQ2axQ-RM
+    - CRS418-8P-8G-2S+RM
+    - CRS504-4XQ-IN
+    - CRS504-4XQ-OUT
+    - CRS510-8XS-2XQ-IN
+    - CRS518-16XS-2XQ-RM
+    - CRS520-4XS-16XQ-RM
+    - CRS804-4DDQ-hRM
+    - CRS812-8DS-2DQ-2DDQ-RM
+    - CSS318-16G-2S+IN
+    - CSS326-24G-2S+RM
+    - CSS610-8G-2S+IN
+    - CSS610-8P-2S+IN
+    - FiberBox Plus
+    - FiberBox
+    - GPERx6
+    - netFiber 9
+    - netPower 15FR
+    - netPower 16P
+    - netPower Lite 7R
+    - netPower Lite 8P
+    - RB260-series
   - Wireless systems
-  - BaseBox-series
-  - Disc Lite5 ac
-  - Disc Lite5
-  - DynaDish 5
-  - DynaDish 6
-  - Groove-series
-  - LDF 2
-  - LDF 5-series
-  - LHG-5axD
-  - LHG-series
-  - LHG XL 2
-  - LHG XL 5 ac
-  - LHG XL 5 ax
-  - LHG XL 52 ac
-  - LHG XL HP5
-  - MANTBox 52 15s
-  - mANTBox ax 15s
-  - mANTBox-series
-  - Metal 52 ac
-  - NetBox 5 ax
-  - NetBox 5
-  - NetMetal ac²
-  - NetMetal ax
-  - NetMetal-series
-  - OmniTIK series
-  - QRT 2
-  - QRT 5 ac
-  - QRT 5
-  - SEXTANT G
-  - SXT 2
-  - SXT 6
-  - SXTSA-series
-  - SXTsq-5axD
-  - SXTsq-series
+    - Wireless systems
+    - BaseBox-series
+    - Disc Lite5 ac
+    - Disc Lite5
+    - DynaDish 5
+    - DynaDish 6
+    - Groove-series
+    - LDF 2
+    - LDF 5-series
+    - LHG-5axD
+    - LHG-series
+    - LHG XL 2
+    - LHG XL 5 ac
+    - LHG XL 5 ax
+    - LHG XL 52 ac
+    - LHG XL HP5
+    - MANTBox 52 15s
+    - mANTBox ax 15s
+    - mANTBox-series
+    - Metal 52 ac
+    - NetBox 5 ax
+    - NetBox 5
+    - NetMetal ac²
+    - NetMetal ax
+    - NetMetal-series
+    - OmniTIK series
+    - QRT 2
+    - QRT 5 ac
+    - QRT 5
+    - SEXTANT G
+    - SXT 2
+    - SXT 6
+    - SXTSA-series
+    - SXTsq-5axD
+    - SXTsq-series
 - [Additional documentation](index-23-additional-documentation.md)
- - User Guides
+  - User Guides

@@ -65,17 +65,17 @@ def main(argv):
                 text = match.group(2).strip("# ")
 
                 if depth == 0:
-                    agents_index.append(" " * depth + f"- [{text}]({index})\n")
+                    agents_index.append("  " * depth + f"- [{text}]({index})\n")
                     section_title = text
                 elif depth > 0:
-                    agents_index.append(" " * depth + f"- {text}\n")
+                    agents_index.append("  " * depth + f"- {text}\n")
             elif line.startswith("- ["):
                 # Extract text anchor text.
                 match = re.match(r"^\s*- \[([^]]+)\]", line)
                 text = match.group(1)
 
                 if text != section_title:
-                    agents_index.append(" " * (depth + 1) + f"- {text}\n")
+                    agents_index.append("  " * (depth + 1) + f"- {text}\n")
 
     print(argv[1], "->", "AGENTS.md")
 
