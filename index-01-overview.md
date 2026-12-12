@@ -6,5 +6,5 @@ Index of the RouterOS 7.26 manual, in documentation menu order. Links open Markd
 
 # Overview
 
-- [Introduction](https://manual.mikrotik.com/docs/introduction.md): MikroTik RouterOS is a powerful network operating system for MikroTik devices, offering routing, firewalling, VPN, wireless management, QoS, automation, and monitoring tools in one platform for network building and...
+- [Introduction](docs/introduction.md): MikroTik RouterOS is a powerful network operating system for MikroTik devices, offering routing, firewalling, VPN, wireless management, QoS, automation, and monitoring tools in one platform for network building and...
 

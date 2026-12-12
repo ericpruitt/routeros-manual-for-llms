@@ -30,9 +30,12 @@ def main(argv):
 
     with open(argv[1]) as fd:
         for line in itertools.chain(fd, (None, )):
-            # Skip this reference since we never download this file.
-            if line is not None and "/llms-full.txt" in line:
-                continue
+            if line is not None:
+                # Skip this reference since we never download this file.
+                if "/llms-full.txt" in line:
+                    continue
+
+                line = line.replace("https://manual.mikrotik.com/", "")
 
             if line is None or re.match(r"^\s*##[^#]", line):
                 if index:
