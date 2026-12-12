@@ -1,0 +1,85 @@
+.POSIX:
+
+# Disallow redirects with wget for security.
+WGET = wget --max-redirect=0
+
+all: AGENTS.md download
+
+ALWAYS_RUN:  # Dummy target
+
+clean:
+	rm -f *.tmp
+
+llms.txt: ALWAYS_RUN
+	$(WGET) --timestamping https://manual.mikrotik.com/llms.txt
+
+# Generate AGENTS.md from llms.txt. The link to llms-full.txt is removed since
+# we don't download it.
+AGENTS.md: llms.txt
+	sed -e "s@https://manual.mikrotik.com/@@g" \
+	    -e "/llms-full.txt/d" \
+	  llms.txt > $@
+
+# Downloaded the latest files from Mikrotik.
+download: llms.txt
+	@set -f -u; \
+	urls="$$(grep -Eo ']\(https://[^)]+\.md' llms.txt | cut -b3-)"; \
+	url_count="$$(printf '%s\n' $$urls | wc -l)"; \
+	i=0; \
+	for url in $$urls; do \
+		i=$$((i + 1)); \
+		printf '%d/%d: %s: ' "$$i" "$$url_count" "$$url"; \
+		path="$${url#https://manual.mikrotik.com/}"; \
+		pardir="$$(dirname "$$path")"; \
+		case "$$pardir" in \
+		  (/*|../*|*/..|*/../*|*"'"*|*'"'*) \
+			echo "failed: unsafe directory name: $$pardir"; \
+			continue; \
+		  ;; \
+		esac; \
+		mkdir -p "$$pardir"; \
+		rc=0; \
+		$(WGET) -q --timestamping -P "$$pardir" "$$url" || rc="$$?"; \
+		if [ "$$rc" -eq 0 ]; then \
+			echo "OK"; \
+		else \
+			echo "failed: \$$?=$$rc"; \
+		fi; \
+	done
+
+# Delete unreferenced Markdown files.
+trim:
+	grep -h -o -r -E ']\(https://manual.mikrotik.com/[^)]+\.md' * \
+	| cut -d/ -f4- \
+	| sort -u  > references.tmp
+	find \! -iname AGENTS.md -iname "*.md" \
+	| grep -F -v -f references.tmp \
+	| xargs -t rm -f
+	rm -f references.tmp
+
+# Fractional seconds get stripped because HTTP's Last-Modified header only has
+# whole-second granularity.
+timestamps.sh: ALWAYS_RUN
+	TZ=UTC find \
+		\! -iname AGENTS.md \
+		-iname "*.md" \
+		-printf "touch -d %TY-%Tm-%TdT%TH:%TM:%TSZ '%p'\\n" \
+	| sed "s/[.][0-9]*Z '/Z '/" \
+	| sort -k4 > $@.tmp
+	if cmp -s $@ $@.tmp; then \
+		rm $@.tmp; \
+	else \
+		chmod +x $@.tmp; \
+		mv $@.tmp $@; \
+	fi
+
+commit:
+	$(MAKE) trim
+	if git diff --quiet; then \
+		echo "Nothing to commit."; \
+	else \
+		$(MAKE) timestamps.sh; \
+		git add .; \
+		git reset Makefile llms.txt *.tmp; \
+		git commit -m "Refresh documentation"; \
+	fi
