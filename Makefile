@@ -34,6 +34,7 @@ download: llms.txt
 		case "$$pardir" in \
 		  (/*|../*|*/..|*/../*|*"'"*|*'"'*) \
 			echo "failed: unsafe directory name: $$pardir"; \
+			trap "exit 1" EXIT; \
 			continue; \
 		  ;; \
 		esac; \
@@ -43,6 +44,7 @@ download: llms.txt
 		if [ "$$rc" -eq 0 ]; then \
 			echo "OK"; \
 		else \
+			trap "exit 1" EXIT; \
 			echo "failed: \$$?=$$rc"; \
 		fi; \
 	done
