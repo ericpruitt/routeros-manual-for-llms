@@ -58,6 +58,7 @@ trim:
 		\! -name "README.md" \
 		-iname "*.md" \
 	| grep -F -v -f references.tmp \
+	| grep -E -v '(/|^)\.\.(/|$$)|\s' \
 	| xargs -t rm -f
 	rm -f references.tmp
 
