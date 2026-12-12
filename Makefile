@@ -64,6 +64,10 @@ trim:
 # Fractional seconds get stripped because HTTP's Last-Modified header only has
 # whole-second granularity.
 timestamps.sh: ALWAYS_RUN
+	printf '%s\n' > $@.tmp \
+		"#!/bin/sh" \
+		"set -e -u -f" \
+	;
 	TZ=UTC find \
 		\! -iname AGENTS.md \
 		\! -name "index-??-*.md" \
@@ -71,7 +75,7 @@ timestamps.sh: ALWAYS_RUN
 		-iname "*.md" \
 		-printf "touch -d %TY-%Tm-%TdT%TH:%TM:%TSZ '%p'\\n" \
 	| sed "s/[.][0-9]*Z '/Z '/" \
-	| sort -k4 > $@.tmp
+	| sort -k4 >> $@.tmp
 	if cmp -s $@ $@.tmp; then \
 		rm $@.tmp; \
 	else \

@@ -1,3 +1,5 @@
+#!/bin/sh
+set -e -u -f
 touch -d 2026-12-11T08:39:14Z './docs/authentication-authorization-accounting.md'
 touch -d 2026-12-11T08:39:14Z './docs/authentication-authorization-accounting/certificates.md'
 touch -d 2026-12-11T08:39:14Z './docs/authentication-authorization-accounting/dot1x.md'
