@@ -103,7 +103,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 - Hot-swap cooling fans: Four.
 - Operating temperature: -10°C to +50°C.
 - IP: 20.
-See the [MikroTik wired interface compatibility](/docs/wired-connections/mikrotik-wired-interface-compatibility) table for supported SFP modules.
+See the [MikroTik wired interface compatibility](../docs/wired-connections/mikrotik-wired-interface-compatibility.md) table for supported SFP modules.
 
 ## LED indicators
 

@@ -8,13 +8,13 @@
 
 With containers, RouterOS can run servers that would otherwise need a separate device or machine on your network.
 
-[RADIUS](../../authentication-authorization-accounting/radius.md) (Remote Authentication Dial-In User Service) lets RouterOS check user names and passwords against a central server, for example for [PPP](../../mobile-networking/ppp.md), [PPPoE](../../virtual-private-networks/pppoe/index.md), [L2TP](../../virtual-private-networks/l2tp/index.md), HotSpot and router logins. This guide runs the [FreeRADIUS](https://www.freeradius.org/) server in a container on the router, adds one user, and logs in to the router with it.
+[RADIUS](../../authentication-authorization-accounting/radius.md) (Remote Authentication Dial-In User Service) lets RouterOS check user names and passwords against a central server, for example for [PPP](../../mobile-networking/ppp.md), [PPPoE](../../virtual-private-networks/pppoe.md), [L2TP](../../virtual-private-networks/l2tp.md), HotSpot and router logins. This guide runs the [FreeRADIUS](https://www.freeradius.org/) server in a container on the router, adds one user, and logs in to the router with it.
 
 The image is [freeradius/freeradius-server on Docker Hub](https://hub.docker.com/r/freeradius/freeradius-server). Check its [tags](https://hub.docker.com/r/freeradius/freeradius-server/tags) for the architectures it is available for; the `alpine` tags are smaller and use other configuration paths than this guide.
 
 ## Summary
 
-Read the [container](../../) guide first, especially the [disclaimer](../../#disclaimer) and the [requirements](../../#requirements): the `container` package must be installed and containers enabled in device-mode.
+Read the [container](../../containers.md) guide first, especially the [disclaimer](../../containers.md#disclaimer) and the [requirements](../../containers.md#requirements): the `container` package must be installed and containers enabled in device-mode.
 
 The image takes about 90 MB to download and more after extraction, so this example extracts it to an external disk, `disk1`.
 
@@ -52,7 +52,7 @@ If the container needs internet access, add NAT for its outgoing traffic:
 
 ### Image
 
-This example downloads the image from Docker Hub (see [Registry](../../#registry)); you can also import it from a [.tar](../../#option-b-import-image-from-pc) file. Set the directory where the downloaded image is extracted:
+This example downloads the image from Docker Hub (see [Registry](../../containers.md#registry)); you can also import it from a [.tar](../../containers.md#option-b-import-image-from-pc) file. Set the directory where the downloaded image is extracted:
 
 ```routeros
 /container/config/set tmpdir=disk1/pull
@@ -76,7 +76,7 @@ RouterOS downloads and extracts the image. Check the progress with `/container/p
 /container/start [find where name=freeradius]
 ```
 
-With container logging enabled, the [log](../../diagnostics-monitoring-and-troubleshooting/log/index.md) shows the server start (`/log/print where topics~"container"`, some lines left out):
+With container logging enabled, the [log](../../diagnostics-monitoring-and-troubleshooting/log.md) shows the server start (`/log/print where topics~"container"`, some lines left out):
 
 ```text
 2026-11-24 07:11:43 container,info,debug freeradius: FreeRADIUS Version 3.2.10 
@@ -225,4 +225,4 @@ The password is wrong; the server rejects the login:
 
 For more checks on the router side, see [Check and troubleshoot](../../authentication-authorization-accounting/radius.md#check-and-troubleshoot) on the RADIUS page.
 
-For the commands used in this guide, see [`/container`](../../cli-reference/container/container.md), [`/container/config`](../../../cli-reference/container/config/), [`/radius`](../../cli-reference/radius/radius.md) and [`/user/aaa`](../../../cli-reference/user/aaa/).
+For the commands used in this guide, see [`/container`](../../cli-reference/container.md), [`/container/config`](../../cli-reference/container/config.md), [`/radius`](../../cli-reference/radius.md) and [`/user/aaa`](../../cli-reference/user/aaa.md).

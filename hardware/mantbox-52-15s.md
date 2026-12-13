@@ -102,7 +102,7 @@ The package includes the following accessories that come with the device:
 - Fastening set K-41;
 - Gigabit POE injector cable with shielded connector;
 - Mounting bracket.
-Please see the [MikroTik SFP module compatibility table](/docs/wired-connections/mikrotik-wired-interface-compatibility).
+Please see the [MikroTik SFP module compatibility table](../docs/wired-connections/mikrotik-wired-interface-compatibility.md).
 
 ## Operating system support
 

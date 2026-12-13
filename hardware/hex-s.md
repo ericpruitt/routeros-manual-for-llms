@@ -87,7 +87,7 @@ Package includes the following accessories that come with the device:
 
 ![Accessories: 24V 1.2A power adapter](../img/image2020-2-26_11-40-33.webp)
 
-Please see the [MikroTik SFP module compatibility table](/docs/wired-connections/mikrotik-wired-interface-compatibility).
+Please see the [MikroTik SFP module compatibility table](../docs/wired-connections/mikrotik-wired-interface-compatibility.md).
 
 ## Specifications
 

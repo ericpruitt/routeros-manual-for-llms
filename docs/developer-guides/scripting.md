@@ -8,7 +8,7 @@ RouterOS includes a powerful scripting language for automating maintenance tasks
 
 You can store scripts in the Script repository or write them directly in the CLI. Common triggers include the System Scheduler, Traffic Monitoring Tool, and Netwatch Tool events.
 
-If you are already familiar with scripting in RouterOS, you might want to see our [Tips & Tricks](./scripting-tips-and-tricks.md).
+If you are already familiar with scripting in RouterOS, you might want to see our [Tips & Tricks](scripting/scripting-tips-and-tricks.md).
 
 ## Line structure
 
@@ -539,7 +539,7 @@ Every global command should start with the **`:`** token; otherwise it is treate
 | **grep**        | `:grep script=[str] pattern=[expression] after=[num] before=[num] filename=[str]` | Execute provided `script` in the terminal and print the lines matched by a given `pattern`. Parameters `after` and `before` sets how many lines to print additionaly before and after the matched line. Results can be directly saved into a file with `filename` parameter. | `:grep script="/interface print" pattern="ether" after=1 before=1 filename=results.txt` |
 | **jobname**     | :jobname   | Return current script name. | **Limit script execution to single instance**  ` :if ([/system script job print count-only as-value where script=[:jobname] ] > 1) do={  :error "script instance already running"  }`|
 | **len**         | `:len <expression>` | Return the string length or the array element count. | `:put [:len "length=8"];` |
-| **log**         | `:log <topic> <message>` | Write a message to the [system log](../../diagnostics-monitoring-and-troubleshooting/log/index.md). Available topics are `debug`, `error`, `info` and `warning`. | `:log info "Hello from script";` |
+| **log**         | `:log <topic> <message>` | Write a message to the [system log](../diagnostics-monitoring-and-troubleshooting/log.md). Available topics are `debug`, `error`, `info` and `warning`. | `:log info "Hello from script";` |
 | **onerror**     | `:onerror <var_name> in={<command>} do={<expression>}` | Catch errors and get error details. The **`do={...}`** block is executed, when **`in={...}`** block has an error,  and error details are written in `<var_name>` variable.   Parameter order is important. The `error` parameter must be set before `do` block, otherwise `do` block will not see the local variable.  `:onerror` will return `false` (if there is no error) and `true` (if there is an error) unless otherwise specified (with commands such as `:return` or `:error`), so it can be used in **`:if`** condition statement scripts. | `:onerror errorName in={ :error "failure" } do={ :put "Critical $errorName" }` |
 | **parse**       | `:parse <expression>` | Parse the string and return parsed console commands. Can be used as a function. | `:global myFunc [:parse ":put hello!"]; $myFunc;` |
 | **pick**        | `:pick <var> <start> [<end>]`                                                     | Return a range of elements or a substring. With three arguments, the element at `end` is not included, and without `end` the result is the single element or character at `start`. `var` - value to pick elements from.`start` - element to start picking from (the first element index is 0).`end` - terminating index (element at this index is not included). | `[admin@MikroTik] > :put [:pick "abcde" 1 3]``bc``:put [:pick "abcde" 2]``c` |
@@ -758,7 +758,7 @@ Output:
 9
 ```
 
-The called function must be defined before the calling function runs: earlier in the same script, or in another script of the same user that has already run. See [Scripting Tips and Tricks](./scripting-tips-and-tricks.md).
+The called function must be defined before the calling function runs: earlier in the same script, or in another script of the same user that has already run. See [Scripting Tips and Tricks](scripting/scripting-tips-and-tricks.md).
 
 ## Catch run-time errors
 
@@ -884,5 +884,5 @@ A caller cannot run a script whose policy includes permissions the caller does n
 
 ## See also
 
-- [Scripting Examples](./scripting-examples.md)
-- [Scripting Tips and Tricks](./scripting-tips-and-tricks.md)
+- [Scripting Examples](scripting/scripting-examples.md)
+- [Scripting Tips and Tricks](scripting/scripting-tips-and-tricks.md)

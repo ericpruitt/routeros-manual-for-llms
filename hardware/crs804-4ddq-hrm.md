@@ -50,7 +50,7 @@ This is a Class A product. In a domestic environment, this product might cause r
 - Operating system RouterOS: v7, License level 6.
 - Operating temperature: -10°C to +60°C.
 - IP: 20
-See the [MikroTik wired interface compatibility](/docs/wired-connections/mikrotik-wired-interface-compatibility) table for supported SFP modules.
+See the [MikroTik wired interface compatibility](../docs/wired-connections/mikrotik-wired-interface-compatibility.md) table for supported SFP modules.
 
 ## LED indicators
 

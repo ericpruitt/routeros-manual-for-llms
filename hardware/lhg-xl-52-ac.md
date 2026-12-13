@@ -98,7 +98,7 @@ Please secure all loose Ethernet cables and antenna cables to the pole or mast a
 
 ## Front status LED behavior
 
-RouterOS allows configuring each LED's activity the way that the user wishes. It is possible to configure the LEDs to display wireless strength, blink the LEDs on interface traffic activity and many other options. For further information please visit the [LEDs](/docs/hardware/leds) manual page.
+RouterOS allows configuring each LED's activity the way that the user wishes. It is possible to configure the LEDs to display wireless strength, blink the LEDs on interface traffic activity and many other options. For further information please visit the [LEDs](../docs/hardware/leds.md) manual page.
 Default factory configuration for this device:
 
 ![LHG XL 52 ac front status LED panel with signal bars, SFP, ETH, user and power LEDs](./img/worddavc09eede38783257951c6108699e12d44.badge.webp)
@@ -151,7 +151,7 @@ Package includes the following accessories that come with the device:
 - Montage assembly
 - LHG 2 fastening set.
 - LHG 60 fastening set.
-Please see the [MikroTik SFP module compatibility table](/docs/wired-connections/mikrotik-wired-interface-compatibility).
+Please see the [MikroTik SFP module compatibility table](../docs/wired-connections/mikrotik-wired-interface-compatibility.md).
 
 ## Specifications
 

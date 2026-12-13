@@ -65,7 +65,7 @@ In case the IP connection is not available, the **WinBox** utility can also be u
 
 For recovery purposes, it is possible to boot the device from the network, see the [Reset button](#reset-button).
 
-The device is equipped with an RJ45 serial port, set by default to 115200 bit/s, 8 data bits, 1 stop bit, no parity. A standard RJ45 to COM cable can be used; the pinout can be found in the [RouterOS documentation](https://mt.lv/help). The Marvell Prestera switch chip features are described in the [Marvell Prestera switch chip features](/docs/bridging-and-switching/marvell-prestera-switch-chip-features) manual.
+The device is equipped with an RJ45 serial port, set by default to 115200 bit/s, 8 data bits, 1 stop bit, no parity. A standard RJ45 to COM cable can be used; the pinout can be found in the [RouterOS documentation](https://mt.lv/help). The Marvell Prestera switch chip features are described in the [Marvell Prestera switch chip features](../docs/bridging-and-switching/marvell-prestera-switch-chip-features.md) manual.
 
 ## Power output
 
@@ -178,7 +178,7 @@ Package includes the following accessories that come with the device:
 
 ![CRS320-8P-8B-4S+RM accessories: IEC cord and rackmount ears](../img/image2020-2-24_14-29-25.webp)
 
-See the [MikroTik wired interface compatibility](/docs/wired-connections/mikrotik-wired-interface-compatibility) table for supported SFP modules.
+See the [MikroTik wired interface compatibility](../docs/wired-connections/mikrotik-wired-interface-compatibility.md) table for supported SFP modules.
 
 ## Operating system support
 

@@ -125,7 +125,7 @@ https://mikrotik.com/product/acsmaufl
 To connect a GPS antenna, see "miniPCIe slot usage" step 10.
 **Supports - GPS, GLONASS, BeiDou, Galileo).**
 
-Configuration information: [GPS basic examples](/docs/mobile-networking/gps#basic-examples).
+Configuration information: [GPS basic examples](../docs/mobile-networking/gps.md#basic-examples).
 
 The GPS uses an active antenna, connect only when power is turned off.
 

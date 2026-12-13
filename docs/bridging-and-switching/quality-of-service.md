@@ -95,7 +95,7 @@ New generation devices require QoS HW Offloading to be enabled at all times (**q
 
 This example demonstrates how to configure a single QoS level for VoIP (IP Telephony) on top of the standard Best Effort class. The configuration uses a CRS326-24G-2S+ device with the following setup:
 
-- All ports are bridged and use **[vlan-filtering](index.md#bridge-vlan-filtering)**;
+- All ports are bridged and use **[vlan-filtering](../bridging-and-switching.md#bridge-vlan-filtering)**;
 - sfp-sfpplus1 serves as a VLAN trunk connected to another switch;
 - ether1 through ether9 are dedicated ports for IP phones;
 - ether10 through ether24 are standard ports for host connection.
@@ -245,7 +245,7 @@ There are two main versions of RoCE. RoCEv1 operates as an Ethernet link layer p
 
 The following example configures lossless RoCEv2 with PFC and ECN on four 100 Gbit/s ports. It assumes that the switch has its default configuration, with a bridge that has all Ethernet interfaces as bridge ports.
 
-The hosts take part in the configuration. Each host marks its RoCEv2 packets with DSCP 26 and as ECN-capable, trusts the DSCP value of received packets, and runs PFC on priority 3. Without the marking, the packets stay in the default traffic class, and PFC does not protect them. For a host configuration with NVIDIA ConnectX adapters, see [NVIDIA DGX Spark clusters](../user-guides/nvidia-dgx-spark/).
+The hosts take part in the configuration. Each host marks its RoCEv2 packets with DSCP 26 and as ECN-capable, trusts the DSCP value of received packets, and runs PFC on priority 3. Without the marking, the packets stay in the default traffic class, and PFC does not protect them. For a host configuration with NVIDIA ConnectX adapters, see [NVIDIA DGX Spark clusters](user-guides/nvidia-dgx-spark.md).
 
 First, create the profiles. Non-RoCE traffic stays in the existing `default` profile with traffic class 1, RoCEv2 goes to traffic class 3, and CNP to traffic class 6. The switch maps the DSCP values to these profiles by itself.
 
@@ -331,7 +331,7 @@ PFC and ECN act only under congestion, for example when two hosts send to a thir
 
 On a working configuration, `tx-pause` grows on the ports of the sending hosts, and `tx-drop-queue3-packet` and `rx-fcs-error` stay at 0 on all ports. With ECN, the senders slow down first, so the switch sends far fewer pause frames than with PFC alone. The receiving host counts the ECN-marked packets and the CNPs it sends.
 
-For complete switch and host configurations for a cluster of NVIDIA DGX Spark units, with and without PFC, see [NVIDIA DGX Spark clusters](../user-guides/nvidia-dgx-spark/).
+For complete switch and host configurations for a cluster of NVIDIA DGX Spark units, with and without PFC, see [NVIDIA DGX Spark clusters](user-guides/nvidia-dgx-spark.md).
 
 ## QoS Marking
 
@@ -406,9 +406,9 @@ add new-qos-profile=voip port=ether1,ether2 src-mac-address=04:05:06:00:00:00/FF
 
 Each switch port has eight hardware transmission (Tx) queues (queue0 through queue7). Each queue corresponds to a traffic class (tc0 through tc7) defined by a [QoS profile](../cli-reference/interface/ethernet/switch/qos/profile.md). When a packet enters the switch, it receives a QoS profile assignment, which determines the traffic class and consequently selects the appropriate egress queue for transmission.
 
-Hardware queues have variable sizes configured by the [Transmission Manager](../cli-reference/interface/ethernet/switch/qos/tx-manager/tx-manager.md). Additionally, multiple ports and queues can share resources with each other through a mechanism called *Shared Buffers*. For example, a device with 25 ports has buffer memory sufficient to queue 1200 packets total. If resources are split equally, each port receives 48 exclusive buffers with a maximum of 6 packets per queue (48 divided by 8), which is typically insufficient to absorb even a short traffic burst. However, allocating 50% of buffers for sharing leaves each port with 24 exclusive buffers (3 per queue), while simultaneously allowing a single queue to grow up to 603 buffers (3 exclusive plus 600 shared).
+Hardware queues have variable sizes configured by the [Transmission Manager](../cli-reference/interface/ethernet/switch/qos/tx-manager.md). Additionally, multiple ports and queues can share resources with each other through a mechanism called *Shared Buffers*. For example, a device with 25 ports has buffer memory sufficient to queue 1200 packets total. If resources are split equally, each port receives 48 exclusive buffers with a maximum of 6 packets per queue (48 divided by 8), which is typically insufficient to absorb even a short traffic burst. However, allocating 50% of buffers for sharing leaves each port with 24 exclusive buffers (3 per queue), while simultaneously allowing a single queue to grow up to 603 buffers (3 exclusive plus 600 shared).
 
-RouterOS enables enabling or disabling the shared pool for each queue individually. This capability helps prevent low-priority traffic from consuming all available hardware memory. Additionally, port buffer limits can restrict a single low-speed port from occupying the entire shared pool. For more details, see [QoS Settings](../cli-reference/interface/ethernet/switch/qos/settings.md) and [Transmission Manager](../cli-reference/interface/ethernet/switch/qos/tx-manager/tx-manager.md).
+RouterOS enables enabling or disabling the shared pool for each queue individually. This capability helps prevent low-priority traffic from consuming all available hardware memory. Additionally, port buffer limits can restrict a single low-speed port from occupying the entire shared pool. For more details, see [QoS Settings](../cli-reference/interface/ethernet/switch/qos/settings.md) and [Transmission Manager](../cli-reference/interface/ethernet/switch/qos/tx-manager.md).
 
 Switch chips with a lossless pool divide the shared buffers into a lossy and a lossless pool. A traffic class uses the lossless pool when PFC is enabled for it or `lossless-traffic-class` lists it, and the lossy pool otherwise. With `lossless-buffers=auto`, the shared buffers are split evenly between the two pools, so the lossless pool holds half of the memory set by `shared-buffers`. Set `lossless-buffers` explicitly to change the share, for example `lossless-buffers=100%` to give the whole shared pool to lossless traffic. The QoS Monitor shows only the pools that an active traffic class is assigned to.
 
@@ -439,24 +439,24 @@ The switch assigns the high-priority CPU queue to control traffic trapped by the
 - Traffic matched by a switch rule with `cpu-high-priority=yes`.
 
 :::note
-Reserved multicast frames are sent to the CPU and prioritized only when the bridge setting `forward-reserved-addresses` is `no`, which is the default. With `forward-reserved-addresses=yes` the bridge forwards these frames instead, so they do not use the high-priority CPU queue. For the full list of reserved addresses and the protocols that use them, see [bridge settings](../#bridge-settings).
+Reserved multicast frames are sent to the CPU and prioritized only when the bridge setting `forward-reserved-addresses` is `no`, which is the default. With `forward-reserved-addresses=yes` the bridge forwards these frames instead, so they do not use the high-priority CPU queue. For the full list of reserved addresses and the protocols that use them, see [bridge settings](../bridging-and-switching.md#bridge-settings).
 :::
 
 RouterOS also creates dynamic ACL rules with `cpu-high-priority=yes` for features that inspect packets in the control plane:
 
-- [IGMP and MLD snooping](../user-guides/bridge-igmp-mld-snooping/).
-- [DHCP and DHCPv6 snooping](../#dhcp-snooping-and-dhcp-option-82).
-- [ARP inspection](../#arp-inspection-and-ip-source-guard).
-- [RA guard](../#ra-guard).
-- [Loop protect](../user-guides/loop-protect/).
-- [RoMON](../../management-tools/romon/).
-- [PTP](../../system-information-and-utilities/precision-time-protocol/).
+- [IGMP and MLD snooping](user-guides/bridge-igmp-mld-snooping.md).
+- [DHCP and DHCPv6 snooping](../bridging-and-switching.md#dhcp-snooping-and-dhcp-option-82).
+- [ARP inspection](../bridging-and-switching.md#arp-inspection-and-ip-source-guard).
+- [RA guard](../bridging-and-switching.md#ra-guard).
+- [Loop protect](user-guides/loop-protect.md).
+- [RoMON](../management-tools/romon.md).
+- [PTP](../system-information-and-utilities/precision-time-protocol.md).
 
 All other packets sent to the CPU use `queue0`.
 
 #### Viewing TO_CPU Counters
 
-The `switch-cpu` port reports per-queue counters in the [QoS port statistics](../cli-reference/interface/ethernet/switch/qos/port/port.md):
+The `switch-cpu` port reports per-queue counters in the [QoS port statistics](../cli-reference/interface/ethernet/switch/qos/port.md):
 
 ```ros
 /interface/ethernet/switch/qos/port/print stats where name=switch1-cpu
@@ -576,7 +576,7 @@ WRED uses a randomized packet drop algorithm to anticipate congestion events and
 
 WRED can be enabled or disabled per queue in each Tx Manager. Disable WRED for lossless traffic classes. There is also no reason to enable WRED on high-speed ports where congestion should not occur in the first place.
 
-The behavior is controlled via the WRED threshold (`wred-threshold` in [`/interface/ethernet/switch/qos/settings`](../../cli-reference/interface/ethernet/switch/qos/settings/)): a margin below the queue's full shared buffer limit (cap). How the switch applies it depends on the switch chip.
+The behavior is controlled via the WRED threshold (`wred-threshold` in [`/interface/ethernet/switch/qos/settings`](../cli-reference/interface/ethernet/switch/qos/settings.md)): a margin below the queue's full shared buffer limit (cap). How the switch applies it depends on the switch chip.
 
 On switch chips without Dynamic Buffers, enabling WRED on a queue lowers its shared cap by the margin, so that enough buffers remain for the other queues. The `queueX-shared-packet-cap` and `queueX-shared-byte-cap` values in `/interface/ethernet/switch/qos/port/print usage` show the lowered cap. Random packet drops begin when queue usage exceeds it:
 
@@ -625,7 +625,7 @@ set [find where traffic-class=2] weight=2 schedule=low-priority-group use-shared
 
 Certain switch chip models support hardware-level ECN marking for IP packets, compliant with RFC 3168. The switch chip marks packets with its WRED mechanism: instead of dropping packets during congestion, it marks them with the CE (Congestion Experienced, binary 11) flag in the ECN field. Only ECN-capable IP packets can receive this mark—those with the ECN field value set to ECT(1) or ECT(0) (binary 01 or 10). Non-ECN-capable transport packets (ECN=00) are never marked. If a packet already carries the CE mark (ECN=11), it retains this designation regardless of whether the device experiences congestion.
 
-Enable ECN marking by setting **ecn=yes** on the desired [Tx Manager Queue](../cli-reference/interface/ethernet/switch/qos/tx-manager/tx-manager.md).
+Enable ECN marking by setting **ecn=yes** on the desired [Tx Manager Queue](../cli-reference/interface/ethernet/switch/qos/tx-manager.md).
 
 :::danger
 The ECN marking mechanism requires the respective Tx queue to use shared buffers (**use-shared-buffers=yes**).
@@ -668,7 +668,7 @@ Each pause threshold applies to one ingress port. The switch also limits the fil
 - On switch chips with **Dynamic Buffers**, the per-port limits shrink as more ports congest, and the global XOFF triggers only at a much higher pool fill level.
 - The buffer use of ports that congest at the same time adds up. For example, two ports with a 50% pause threshold that hold 40% of the pool each stay below their own threshold, but together they fill 80% of the pool and trigger the global XOFF. Lower the thresholds when several such ports can congest at the same time.
 
-The default thresholds, `auto`, are chosen to work in most configurations. Thresholds and ECN tuned for one kind of traffic work better for that traffic: for RDMA between NVIDIA DGX Spark units, see [NVIDIA DGX Spark clusters](../user-guides/nvidia-dgx-spark/).
+The default thresholds, `auto`, are chosen to work in most configurations. Thresholds and ECN tuned for one kind of traffic work better for that traffic: for RDMA between NVIDIA DGX Spark units, see [NVIDIA DGX Spark clusters](user-guides/nvidia-dgx-spark.md).
 
 PFC receive needs the egress rate of all associated queues to calculate the pause time. For a PFC-enabled traffic class without a set rate, the switch uses the link speed. The derived rate is in `egress-rate-queueX-actual` (replace X with the queue number) in `/interface/ethernet/switch/qos/port/print detail`, and the field appears once a PFC profile enables the traffic class. That rate is not stored in the configuration, so it does not appear in `export`. A rate set with `egress-rate-queueX` overrides the link speed and is the rate PFC receive uses. For example, PFC on traffic class 3 on two 10 Gbit/s ports works with no rate set:
 

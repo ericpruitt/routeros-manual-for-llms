@@ -7,7 +7,7 @@
 ## routing/isis/interface-template 
 **Type:** Directory
 
-Interface templates add interfaces to an IS-IS instance and set the link type, levels and per-level timers and metrics. Each matching interface appears in [`/routing/isis/interface`](../interface/). See [IS-IS](../../../../user-guides/routing-and-networking-protocols/unicast/is-is/).
+Interface templates add interfaces to an IS-IS instance and set the link type, levels and per-level timers and metrics. Each matching interface appears in [`/routing/isis/interface`](interface.md). See [IS-IS](../../../user-guides/routing-and-networking-protocols/unicast/is-is.md).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">disabled</ArgTableRow>

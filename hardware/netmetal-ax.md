@@ -41,7 +41,7 @@ Please follow these quick steps to set up your device:
 - Click on the MAC address. The username is "**admin**" and there is no password (or, for some models, check user and wireless passwords on the sticker);
 - For a manual update of the device, visit mikrotik.com, select your model, and locate the required packages in the "Downloads" section;
 - Upload downloaded packages to the **WinBox** "**Files**" menu and reboot the device. By upgrading your RouterOS software to the latest version, you can ensure optimal performance, stability, and security updates;
-- In the wifi-interface menu set up the following: Choose your country, to apply country regulation settings; SSID; mode; See the manual page: [WiFi](/docs/wireless/wifi)
+- In the wifi-interface menu set up the following: Choose your country, to apply country regulation settings; SSID; mode; See the manual page: [WiFi](../docs/wireless/wifi.md)
 - Set up your wireless network security profile;
 - If you need to use a SIM card, open the case and install your desired modem into miniPCIe slot;
 - Insert a Nano SIM card into the slot.
@@ -114,7 +114,7 @@ Please secure all loose Ethernet cables and antenna cables to the pole or mast a
 
 ## Front status LED behavior
 
-RouterOS allows configuring each LED's activity the way that the user wishes. It is possible to configure the LEDs to display wireless strength, blink the LEDs on interface traffic activity and many other options. See the [LEDs](/docs/hardware/leds) page for further information.
+RouterOS allows configuring each LED's activity the way that the user wishes. It is possible to configure the LEDs to display wireless strength, blink the LEDs on interface traffic activity and many other options. See the [LEDs](../docs/hardware/leds.md) page for further information.
 Default factory configuration for this device:
 
 ![Status LED panel: numbered LEDs 1 to 8 labeled PWR, USR, SFP, ETH and four signal strength bars](./img/worddavb6ef4379c1aa857f7a702dee1e69aa7f.webp)
@@ -160,7 +160,7 @@ Package includes the following accessories that come with the device:
 - Gigabit PoE injector.
 - K-27 DIN rail bracket mounting set.
 - Hose clamp 40/60 w2 A2 9 mm.
-See the [MikroTik wired interface compatibility](/docs/wired-connections/mikrotik-wired-interface-compatibility) table for supported SFP modules.
+See the [MikroTik wired interface compatibility](../docs/wired-connections/mikrotik-wired-interface-compatibility.md) table for supported SFP modules.
 
 ## MiniPCIe slot usage
 
@@ -201,7 +201,7 @@ LIST OF APPROVED 5GHz ANTENNAS:
 - 30 dBi Parabolic dish MTAD-5G-30D3
 - 19 dBi Sector MTAS-5G-19D120
 Antennas of the same type and lower gain than those listed above may be used in compliance with certification.
-More information on the WiFi interface: [WiFi](/docs/wireless/wifi)
+More information on the WiFi interface: [WiFi](../docs/wireless/wifi.md)
 
 ## Specifications
 

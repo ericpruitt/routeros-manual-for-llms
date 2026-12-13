@@ -236,7 +236,7 @@ As a result, you should see more detailed entries in the logs (`/log/print` comm
 
 ### Certificates
 
-Wiliot functionality initiates HTTP posts using [/tool/fetch](../system-information-and-utilities/fetch.md) and establishes an MQTT connection using [/mqtt](./mqtt/index.md). Both HTTP and MQTT require SSL certificates. RouterOS has a "builtin trust store" which contains all the required certificates from the get-go.
+Wiliot functionality initiates HTTP posts using [/tool/fetch](../system-information-and-utilities/fetch.md) and establishes an MQTT connection using [/mqtt](mqtt.md). Both HTTP and MQTT require SSL certificates. RouterOS has a "builtin trust store" which contains all the required certificates from the get-go.
 
 **[By default](../authentication-authorization-accounting/certificates.md#settings),** "**all**" **services should be allowed to use the built-in certificate store**, so you do not have to do anything. However, if you decide to restrict that (if you decide not to allow "all" services to have access to the "store"), for "wiliot" to work, you need to enable "wiliot", "mqtt" and "fetch" services (or disable builtin-trust-store and upload certificates manually):
 

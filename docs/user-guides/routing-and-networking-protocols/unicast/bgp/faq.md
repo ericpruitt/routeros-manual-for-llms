@@ -6,7 +6,7 @@
 
 ## Why does eBGP not connect to a loopback address?
 
-An eBGP session without [`multihop`](../../../../../cli-reference/routing/bgp/connection/#multihop) connects only
+An eBGP session without [`multihop`](../../../../cli-reference/routing/bgp/connection.md#multihop) connects only
 to a peer on a connected network. A loopback address of the peer is not on a connected network, so the session does
 not start. When `local.address` is not set either, the connection shows the comment
 `cannot listen to incoming connections, missing 'local-address'`. Set `multihop=yes` on both routers, and set
@@ -14,44 +14,44 @@ not start. When `local.address` is not set either, the connection shows the comm
 
 ## What does BGP network synchronization mean?
 
-BGP advertises a prefix of the [`output.network`](../../../../../cli-reference/routing/bgp/connection/#output.network)
+BGP advertises a prefix of the [`output.network`](../../../../cli-reference/routing/bgp/connection.md#output.network)
 address list only when the routing table has an active route with exactly the same prefix, for example a connected
 or static route. A route for a shorter prefix that covers it is not enough. To advertise a prefix in any case, add a
 blackhole route for it, or set
-[`output.network-blackhole`](../../../../../cli-reference/routing/bgp/connection/#output.network-blackhole) to
-`yes` in [`/routing/bgp/connection`](../../../../../cli-reference/routing/bgp/connection/): the router then adds
+[`output.network-blackhole`](../../../../cli-reference/routing/bgp/connection.md#output.network-blackhole) to
+`yes` in [`/routing/bgp/connection`](../../../../cli-reference/routing/bgp/connection.md): the router then adds
 a blackhole route for each prefix of the list.
 
 ## How to hide my own AS?
 
-Set [`output.default-prepend`](../../../../../cli-reference/routing/bgp/connection/#output.default-prepend) to 0
+Set [`output.default-prepend`](../../../../cli-reference/routing/bgp/connection.md#output.default-prepend) to 0
 on the connection, or set `bgp-path-prepend 0` in the output
-[routing filter](../../../route-selection-and-filtering/). The router then sends the routes without its own AS
+[routing filter](../../route-selection-and-filtering.md). The router then sends the routes without its own AS
 number in AS_PATH.
 
 ## Remote peer prepends its AS several times. How to override the prepend?
 
-Set `bgp-path-peer-prepend 1` in the BGP input [routing filter](../../../route-selection-and-filtering/). The
+Set `bgp-path-peer-prepend 1` in the BGP input [routing filter](../../route-selection-and-filtering.md). The
 peer's AS number is then in the path only once, and best-path selection compares the shorter path.
 
 ## BGP does not pick the route with the shortest AS path, or other attributes are ignored
 
-Best-path selection compares only the routes of one [BGP instance](../../../../../cli-reference/routing/bgp/instance/).
+Best-path selection compares only the routes of one [BGP instance](../../../../cli-reference/routing/bgp/instance.md).
 Routes for the same prefix from two instances are compared by distance, and with equal distances both are
 installed as ECMP routes. See
-[Multiple instances](../understanding-bgp/#multiple-instances).
+[Multiple instances](understanding-bgp.md#multiple-instances).
 
 ## BGP routes received from one peer are not advertised to another peer
 
 The usual causes:
 
-- An output [routing filter](../../../route-selection-and-filtering/) rejects the routes.
-- The two peers belong to different [BGP instances](../../../../../cli-reference/routing/bgp/instance/). Set
+- An output [routing filter](../../route-selection-and-filtering.md) rejects the routes.
+- The two peers belong to different [BGP instances](../../../../cli-reference/routing/bgp/instance.md). Set
   `output.redistribute=bgp` on the connection to send the routes of the other instance.
 - Both peers are iBGP peers. A router does not advertise routes from one iBGP peer to another. Use a route
-  reflector (`local.role=ibgp-rr`), see [Peering sessions](../peering-sessions/).
+  reflector (`local.role=ibgp-rr`), see [Peering sessions](peering-sessions.md).
 - The routes carry the Only to Customer (OTC) attribute and the peer is a provider or a lateral peer, see
-  [Route leak prevention](../route-leak-prevention/).
+  [Route leak prevention](route-leak-prevention.md).
 
 ## Why does SNMP monitoring degrade performance with a full BGP feed?
 
@@ -68,5 +68,5 @@ When a tool does not need routing-table data, deny the OID for the community tha
 
 A walk of the routing table then returns nothing for the denied subtree, and the rest of the MIB answers as before,
 so the rest of the monitoring continues to work. The setting is per
-[community](../../../../../cli-reference/snmp/community/#denied-oids). Set it on every community that can be used to
+[community](../../../../cli-reference/snmp/community.md#denied-oids). Set it on every community that can be used to
 poll the routing table.

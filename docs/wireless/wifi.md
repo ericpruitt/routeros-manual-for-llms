@@ -16,27 +16,27 @@ This menu (and this manual) is used by every device running one of these driver 
 | `wifi-qcom` | Wi-Fi 6 / 6E (Qualcomm) | wAP ax, cAP ax, hAP ax³ |
 | `wifi-qcom-be` | Wi-Fi 7 (Qualcomm) | hAP be3 media |
 | `wifi-mediatek` | Wi-Fi 6 / 7 (MediaTek) | hAP ax S, hAP be lite |
-| `wifi-qcom-ac` | Wi-Fi 5 / 802.11ac (Qualcomm) | see [Wi-Fi 5 (802.11ac)](../wifi-ac/) |
+| `wifi-qcom-ac` | Wi-Fi 5 / 802.11ac (Qualcomm) | see [Wi-Fi 5 (802.11ac)](wifi-ac.md) |
 
-The standard is usually encoded in the model name: **ax** for Wi-Fi 6, **be** for Wi-Fi 7. For `wifi-qcom-ac` devices, see [Wi-Fi 5 (802.11ac)](../wifi-ac/) to confirm whether yours should use this menu or the legacy `/interface/wireless` one.
+The standard is usually encoded in the model name: **ax** for Wi-Fi 6, **be** for Wi-Fi 7. For `wifi-qcom-ac` devices, see [Wi-Fi 5 (802.11ac)](wifi-ac.md) to confirm whether yours should use this menu or the legacy `/interface/wireless` one.
 
-If your device uses the legacy `/interface/wireless` menu instead, see [802.11 a/b/g/n](../abgn/).
+If your device uses the legacy `/interface/wireless` menu instead, see [802.11 a/b/g/n](abgn.md).
 :::
 
 ## In this section
 
 Task guides:
 
-- [First steps with the hAP be³ Media](first-steps-hap-be3-media/): the default configuration of a Wi-Fi 7 home router and your own network name.
-- [Configuring a standalone access point](configuring-standalone-access-point/): turn a home router into an access point behind your main router.
-- [Configuring a repeater](configuring-repeater/): extend the main router's Wi-Fi without a cable.
-- [Configuring outdoor CPE-to-AP links](configuring-outdoor-cpe-to-ap-links/): long links between an access point and client devices.
-- [Centralized management with WiFi CAPsMAN](capsman/): configure many access points from one router.
-- [Steering clients between access points](configuring-steering/), [Per-device passphrases (PPSK)](configuring-ppsk/) and [Enterprise Wi-Fi and MAC authentication](configuring-enterprise-and-mac-authentication/).
-- [Multi-Link Operation (MLO)](multi-link-operation/), [Configuring EasyMesh](configuring-easymesh/) and [Configuring MeshPoint](configuring-meshpoint/).
-- [Interworking (802.11u / Hotspot 2.0)](interworking-for-wifi6/).
+- [First steps with the hAP be³ Media](wifi/first-steps-hap-be3-media.md): the default configuration of a Wi-Fi 7 home router and your own network name.
+- [Configuring a standalone access point](wifi/configuring-standalone-access-point.md): turn a home router into an access point behind your main router.
+- [Configuring a repeater](wifi/configuring-repeater.md): extend the main router's Wi-Fi without a cable.
+- [Configuring outdoor CPE-to-AP links](wifi/configuring-outdoor-cpe-to-ap-links.md): long links between an access point and client devices.
+- [Centralized management with WiFi CAPsMAN](wifi/capsman.md): configure many access points from one router.
+- [Steering clients between access points](wifi/configuring-steering.md), [Per-device passphrases (PPSK)](wifi/configuring-ppsk.md) and [Enterprise Wi-Fi and MAC authentication](wifi/configuring-enterprise-and-mac-authentication.md).
+- [Multi-Link Operation (MLO)](wifi/multi-link-operation.md), [Configuring EasyMesh](wifi/configuring-easymesh.md) and [Configuring MeshPoint](wifi/configuring-meshpoint.md).
+- [Interworking (802.11u / Hotspot 2.0)](wifi/interworking-for-wifi6.md).
 
-Every parameter is described in the CLI reference of [/interface/wifi](../../cli-reference/interface/wifi/) and its sub-menus.
+Every parameter is described in the CLI reference of [/interface/wifi](../cli-reference/interface/wifi.md) and its sub-menus.
 
 ## Set up an access point
 
@@ -92,13 +92,13 @@ The settings of an interface can be set on the interface itself, as above, or gr
 
 | Profile | Menu | Settings |
 | :-- | :-- | :-- |
-| configuration | [/interface/wifi/configuration](../../cli-reference/interface/wifi/configuration/) | mode, SSID, country, transmit power, chains, and the other profiles |
-| security | [/interface/wifi/security](../../cli-reference/interface/wifi/security/) | authentication types, passphrase, EAP, management frame protection, fast roaming (802.11r) |
-| channel | [/interface/wifi/channel](../../cli-reference/interface/wifi/channel/) | band, frequencies, channel width, DFS |
-| datapath | [/interface/wifi/datapath](../../cli-reference/interface/wifi/datapath/) | bridge, VLAN ID, client isolation |
-| aaa | [/interface/wifi/aaa](../../cli-reference/interface/wifi/aaa/) | RADIUS attributes for MAC authentication and accounting |
-| steering | [/interface/wifi/steering](../../cli-reference/interface/wifi/steering/) | 802.11k neighbor reports and 802.11v BSS transition requests |
-| interworking | [/interface/wifi/interworking](../../cli-reference/interface/wifi/interworking/) | 802.11u and Hotspot 2.0 information |
+| configuration | [/interface/wifi/configuration](../cli-reference/interface/wifi/configuration.md) | mode, SSID, country, transmit power, chains, and the other profiles |
+| security | [/interface/wifi/security](../cli-reference/interface/wifi/security.md) | authentication types, passphrase, EAP, management frame protection, fast roaming (802.11r) |
+| channel | [/interface/wifi/channel](../cli-reference/interface/wifi/channel.md) | band, frequencies, channel width, DFS |
+| datapath | [/interface/wifi/datapath](../cli-reference/interface/wifi/datapath.md) | bridge, VLAN ID, client isolation |
+| aaa | [/interface/wifi/aaa](../cli-reference/interface/wifi/aaa.md) | RADIUS attributes for MAC authentication and accounting |
+| steering | [/interface/wifi/steering](../cli-reference/interface/wifi/steering.md) | 802.11k neighbor reports and 802.11v BSS transition requests |
+| interworking | [/interface/wifi/interworking](../cli-reference/interface/wifi/interworking.md) | 802.11u and Hotspot 2.0 information |
 
 A configuration profile can use the other profiles and can also hold their parameters directly, for example `security.passphrase`. So one parameter can get a value in several places. RouterOS uses the first value it finds in this order:
 
@@ -186,7 +186,7 @@ add ssid=MikroTik security.authentication-types=wpa2-psk,wpa3-psk \
 add configuration.country=Latvia
 ```
 
-On the hAP be³ Media, this gives one interface per radio and an MLD interface that joins them for [Multi-Link Operation](multi-link-operation/). The interfaces are dynamic (flag `D`):
+On the hAP be³ Media, this gives one interface per radio and an MLD interface that joins them for [Multi-Link Operation](wifi/multi-link-operation.md). The interfaces are dynamic (flag `D`):
 
 ```ros
 /interface/wifi/print
@@ -302,7 +302,7 @@ set wifi1 configuration.country=Latvia configuration.ssid=MikroTik_OWE \
 
 The access list decides which clients may connect and can change settings for single clients. RouterOS checks each new connection against the rules in list order, and only the first matching rule applies. A client that matches no rule connects with the settings of the interface.
 
-A rule has matchers (MAC address and mask, interface, SSID, signal range, time and days) and actions: accept, reject or ask a RADIUS server, and settings for the client such as its own passphrase, a VLAN ID or client isolation. All parameters are in the [access list CLI reference](../../cli-reference/interface/wifi/access-list/).
+A rule has matchers (MAC address and mask, interface, SSID, signal range, time and days) and actions: accept, reject or ask a RADIUS server, and settings for the client such as its own passphrase, a VLAN ID or client isolation. All parameters are in the [access list CLI reference](../cli-reference/interface/wifi/access-list.md).
 
 RouterOS keeps checking accepted connections against the time, days and signal range of their rule, and disconnects a client that falls outside them. When the list changes, connected clients are checked against the new rules.
 
@@ -310,7 +310,7 @@ Take care with rules that reject clients: a client device that an access point r
 
 ### MAC address authentication
 
-The `query-radius` action sends a RADIUS Access-Request with the client's MAC address as the user name when the client connects. If the server answers with Access-Accept, the client continues with the authentication the interface uses (passphrase or EAP). For a tested configuration with User Manager, see [Enterprise Wi-Fi and MAC authentication](configuring-enterprise-and-mac-authentication/).
+The `query-radius` action sends a RADIUS Access-Request with the client's MAC address as the user name when the client connects. If the server answers with Access-Accept, the client continues with the authentication the interface uses (passphrase or EAP). For a tested configuration with User Manager, see [Enterprise Wi-Fi and MAC authentication](wifi/configuring-enterprise-and-mac-authentication.md).
 
 ### Accept guests nearby and in office hours
 
@@ -346,7 +346,7 @@ add mac-address=02:00:00:00:30:01 interface=wifi1 \
     passphrase="passphrase for one device" action=accept
 ```
 
-For many devices with their own passphrases, use [PPSK](configuring-ppsk/).
+For many devices with their own passphrases, use [PPSK](wifi/configuring-ppsk.md).
 
 ### Allow only listed devices
 
@@ -463,7 +463,7 @@ The interface stops serving clients during the scan: an access point disconnects
 
 ![Spectral scan output for wifi1 from 5180 to 5805 MHz with magnitude, peak and a text graph per frequency](./img/wifi-spectral-scan.png)
 
-Each line is one bucket of the spectrogram: the frequency, the magnitude in dBm, the peak, and a bar. The bar shows the power with `:` characters and the average peak hold with `.` characters. The parameters, such as `range`, `data` (`avg`, `min` or `max`) and `peak-mode`, are in the [spectral scan CLI reference](../../cli-reference/interface/wifi/spectral-scan/). `min` helps to find frequencies with a constant signal on them, and `max` shows the strongest signal of the interval.
+Each line is one bucket of the spectrogram: the frequency, the magnitude in dBm, the peak, and a bar. The bar shows the power with `:` characters and the average peak hold with `.` characters. The parameters, such as `range`, `data` (`avg`, `min` or `max`) and `peak-mode`, are in the [spectral scan CLI reference](../cli-reference/interface/wifi/spectral-scan.md). `min` helps to find frequencies with a constant signal on them, and `max` shows the strongest signal of the interval.
 
 With `show-interference=yes`, the scan classifies interference:
 
@@ -561,15 +561,15 @@ The product page shows the widest channel a radio supports, too. Take the number
 
 ## WiFi CAPsMAN
 
-CAPsMAN (Controlled Access Point system Manager) configures many access points from one router. See [WiFi CAPsMAN](capsman/).
+CAPsMAN (Controlled Access Point system Manager) configures many access points from one router. See [WiFi CAPsMAN](wifi/capsman.md).
 
 ## WiFi EasyMesh
 
-EasyMesh is a Wi-Fi Alliance standard for networks of several access points, where a controller manages agents, including certified devices of other vendors. See [Configuring EasyMesh](configuring-easymesh/).
+EasyMesh is a Wi-Fi Alliance standard for networks of several access points, where a controller manages agents, including certified devices of other vendors. See [Configuring EasyMesh](wifi/configuring-easymesh.md).
 
 ## WiFi MeshPoint
 
-MeshPoint is an IEEE 802.11s Layer 2 mesh. It works on `wifi-qcom-be` and `wifi-mediatek`, and does not work on `wifi-qcom` or `wifi-qcom-ac`. See [Configuring MeshPoint](configuring-meshpoint/).
+MeshPoint is an IEEE 802.11s Layer 2 mesh. It works on `wifi-qcom-be` and `wifi-mediatek`, and does not work on `wifi-qcom` or `wifi-qcom-ac`. See [Configuring MeshPoint](wifi/configuring-meshpoint.md).
 
 ## Replacing 'wireless' package
 
@@ -581,7 +581,7 @@ The `wifi-qcom-ac` drivers use more resources: the device has less free RAM with
 
 ### Compatibility
 
-The `wifi-qcom-ac` package has drivers for IPQ4018/4019 and QCA9984 radios. For the package combinations, see [the package tables of the Wireless section](../).
+The `wifi-qcom-ac` package has drivers for IPQ4018/4019 and QCA9984 radios. For the package combinations, see [the package tables of the Wireless section](../wireless.md).
 
 As a rule of thumb, the package works on 802.11ac products with an ARM CPU, and does not work on 802.11ac products with a MIPS CPU.
 

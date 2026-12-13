@@ -9,7 +9,7 @@
 Some MikroTik devices use high-performance and feature-rich Marvell Prestera Ethernet switches. These devices can be designed into various Ethernet applications including unmanaged switch, Layer 2 managed switch, carrier switch, inter-VLAN router, and wired unified packet processor.
 
 :::warning
-This article applies only to MikroTik devices with Marvell Prestera switch, not to [CRS1xx/CRS2xx series switches](../user-guides/crs1xx-2xx-series-switches-examples/).
+This article applies only to MikroTik devices with Marvell Prestera switch, not to [CRS1xx/CRS2xx series switches](user-guides/crs1xx-2xx-series-switches-examples.md).
 :::
 
 ## Features
@@ -47,7 +47,7 @@ This table clarifies the main differences between Cloud Router Switch models and
 
 |  |  |  |  |  |  |  |  |  |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| **Model** | **Switch Chip** | **CPU** | **Size of RAM** | **Ethernet** | **[PoE out](../hardware/poe-out.mdx)** | **ACL rules** | **Unicast FDB entries** | **Jumbo Frame (Bytes)** |
+| **Model** | **Switch Chip** | **CPU** | **Size of RAM** | **Ethernet** | **[PoE out](../hardware/poe-out.md)** | **ACL rules** | **Unicast FDB entries** | **Jumbo Frame (Bytes)** |
 | **CRS318-1Fi-15Fr-2S-OUT (netPower 15FR)** | Marvell-98DX224S | ARM 2-core 800MHz | 256 MB | 16x 10/100M Ethernet  2x 1G SFP | 1x passive | 128 | up to 16K | 10218 |
 | **CRS318-16P-2S+OUT (netPower 16P)** | Marvell-98DX226S | ARM 2-core 800MHz | 256 MB | 16x 10/100/1000M Ethernet  2x 10G SFP+ | 16x 802.3af/at | 128 | up to 16K | 10218 |
 | **CRS310-1G-5S-4S+ (netFiber 9/IN)** | Marvell-98DX226S | ARM 2-core 800MHz | 256 MB | 1x 10/100/1000M Ethernet  5x 1G SFP  4x 10G SFP+ |  | 128 | up to 16K | 10218 |
@@ -94,7 +94,7 @@ This table clarifies the main differences between Cloud Router Switch models and
 
 ---
 
-In order to set up port switching, check the [Bridge Hardware Offloading](index.md#bridge-hardware-offloading) page.
+In order to set up port switching, check the [Bridge Hardware Offloading](../bridging-and-switching.md#bridge-hardware-offloading) page.
 
 :::danger
 Currently, it is possible to create only one bridge with hardware offloading. Use the `hw=yes/no` parameter to select which bridge will use hardware offloading.
@@ -112,13 +112,13 @@ Since RouterOS version 6.41, a bridge provides VLAN aware Layer2 forwarding and 
 
 ### VLAN Filtering
 
-Detailed architectural concepts and configuration steps are covered in the main [Bridge VLAN Filtering](index.md#bridge-vlan-filtering) section.
+Detailed architectural concepts and configuration steps are covered in the main [Bridge VLAN Filtering](../bridging-and-switching.md#bridge-vlan-filtering) section.
 
 #### Supported VLAN Implementations
 
 Depending on your network design, you can implement several hardware-offloaded VLAN topologies:
 
-- **Port-Based VLAN:** See the step-by-step configuration guide in the [Bridge VLAN Filtering](index.md#bridge-vlan-filtering) section.
+- **Port-Based VLAN:** See the step-by-step configuration guide in the [Bridge VLAN Filtering](../bridging-and-switching.md#bridge-vlan-filtering) section.
 - **Protocol-Based VLAN:** Configured via the switch rule table to map specific network protocols.
 - **MAC-Based VLAN:** Maps specific source MAC addresses to a designated VLAN ID.
 
@@ -248,14 +248,14 @@ Enable bridge VLAN filtering:
 :::warning
 Bidirectional communication is limited only between two switch ports. Translating VLAN ID between more ports can cause traffic flooding or incorrect forwarding between the same VLAN ports.
 
-**Caution:** By enabling `vlan-filtering` you will be filtering out traffic destined to the CPU. Before enabling VLAN filtering you should make sure that you set up a [Management port](index.md#management-access-configuration).
+**Caution:** By enabling `vlan-filtering` you will be filtering out traffic destined to the CPU. Before enabling VLAN filtering you should make sure that you set up a [Management port](../bridging-and-switching.md#management-access-configuration).
 :::
 
 ## (R/M)STP
 
 ---
 
-MikroTik devices with a Marvell Prestera switch are capable of running STP, RSTP, and MSTP on a hardware level. For more detailed information, you should check out the [Spanning Tree Protocol](./user-guides/spanning-tree-protocol.md) manual page and for relevant configuration/monitoring options see the [Bridging and Switching](../) page.
+MikroTik devices with a Marvell Prestera switch are capable of running STP, RSTP, and MSTP on a hardware level. For more detailed information, you should check out the [Spanning Tree Protocol](./user-guides/spanning-tree-protocol.md) manual page and for relevant configuration/monitoring options see the [Bridging and Switching](../bridging-and-switching.md) page.
 
 ## Bonding
 
@@ -505,7 +505,7 @@ Double-check if port-based VLANs are set up properly. If a mistake is made, you 
 :::
 
 :::note
-VLAN filtering is described in greater detail in the [Bridge VLAN Filtering](index.md#bridge-vlan-filtering) section.
+VLAN filtering is described in greater detail in the [Bridge VLAN Filtering](../bridging-and-switching.md#bridge-vlan-filtering) section.
 :::
 
 #### Configure InterVLAN routing
@@ -636,7 +636,7 @@ MikroTik devices with Marvell Prestera switch are capable of using IGMP/MLD Snoo
 
 ---
 
-MikroTik devices with a Marvell Prestera switch are capable of using DHCP Snooping with custom Option 82 (Circuit ID, Remote ID) on a hardware level. The switch will create a dynamic ACL rule to capture the DHCP packets and redirect them to the main CPU for further processing. To see more detailed information, please visit the [DHCP Snooping and DHCP Option 82](index.md#dhcp-snooping-and-dhcp-option-82) manual page.
+MikroTik devices with a Marvell Prestera switch are capable of using DHCP Snooping with custom Option 82 (Circuit ID, Remote ID) on a hardware level. The switch will create a dynamic ACL rule to capture the DHCP packets and redirect them to the main CPU for further processing. To see more detailed information, please visit the [DHCP Snooping and DHCP Option 82](../bridging-and-switching.md#dhcp-snooping-and-dhcp-option-82) manual page.
 
 :::info
 Starting from RouterOS v7.17, DHCP snooping is supported with hardware offloading bonding interfaces.
@@ -646,13 +646,13 @@ Starting from RouterOS v7.17, DHCP snooping is supported with hardware offloadin
 
 ---
 
-MikroTik devices with Marvell Prestera switch are capable of using DHCPv6 Snooping with custom Option 18 (Interface ID) and Option 37 (Remote ID) on a hardware level since RouterOS v7.23. The switch will create a dynamic ACL rule to capture the DHCPv6 packets and redirect them to the main CPU for further processing. To see more detailed information, please visit the [DHCPv6 Snooping / DHCPv6 Shield](../#dhcpv6-snooping--dhcpv6-shield) manual page.
+MikroTik devices with Marvell Prestera switch are capable of using DHCPv6 Snooping with custom Option 18 (Interface ID) and Option 37 (Remote ID) on a hardware level since RouterOS v7.23. The switch will create a dynamic ACL rule to capture the DHCPv6 packets and redirect them to the main CPU for further processing. To see more detailed information, please visit the [DHCPv6 Snooping / DHCPv6 Shield](../bridging-and-switching.md#dhcpv6-snooping--dhcpv6-shield) manual page.
 
 ## RA Guard
 
 ---
 
-MikroTik devices with a Marvell Prestera switch are capable of using RA Guard on a hardware level since RouterOS v7.22. The switch will create a dynamic ACL rule to capture the relevant IPv6 packets and redirect them to the main CPU for further processing. To see more detailed information, please visit the [RA Guard](../#ra-guard) manual page.
+MikroTik devices with a Marvell Prestera switch are capable of using RA Guard on a hardware level since RouterOS v7.22. The switch will create a dynamic ACL rule to capture the relevant IPv6 packets and redirect them to the main CPU for further processing. To see more detailed information, please visit the [RA Guard](../bridging-and-switching.md#ra-guard) manual page.
 
 ## Mirroring
 
@@ -686,7 +686,7 @@ set switch1 mirror-source=ether2 mirror-target=ether3
 
 #### VLAN Based Mirroring
 
-Using ACL rules, it is possible to mirror packets from multiple interfaces using the `ports` setting. Additionally, you can specify more detailed criteria such as VLAN ID, MAC/IP address or TCP/UDP port. Only **ingress** packets are mirrored to the `mirror-target` interface. This example will mirror incoming VLAN 11 traffic from the **ether2** interface, and send copies to the **ether3** interface. To use an ACL rule with a `vlan-id` matcher, you need to have [bridge vlan-filtering](index.md#bridge-vlan-filtering) enabled.
+Using ACL rules, it is possible to mirror packets from multiple interfaces using the `ports` setting. Additionally, you can specify more detailed criteria such as VLAN ID, MAC/IP address or TCP/UDP port. Only **ingress** packets are mirrored to the `mirror-target` interface. This example will mirror incoming VLAN 11 traffic from the **ether2** interface, and send copies to the **ether3** interface. To use an ACL rule with a `vlan-id` matcher, you need to have [bridge vlan-filtering](../bridging-and-switching.md#bridge-vlan-filtering) enabled.
 
 ```ros
 /interface/bridge
@@ -788,7 +788,7 @@ add ports=ether1 switch=switch1 vlan-id=11 rate=10M
 ```
 
 :::danger
-By enabling `vlan-filtering` you will be filtering out traffic destined to the CPU. Before enabling VLAN filtering you should make sure that you set up a [Management port](index.md#management-access-configuration).
+By enabling `vlan-filtering` you will be filtering out traffic destined to the CPU. Before enabling VLAN filtering you should make sure that you set up a [Management port](../bridging-and-switching.md#management-access-configuration).
 :::
 
 ### Protocol-based traffic policer
@@ -1075,7 +1075,7 @@ Starting from RouterOS version 7.17, device-mode restricts SwOS/RouterOS transit
 
 [Basic VLAN switching](./user-guides/basic-vlan-switching.md)
 
-[Bridge Hardware Offloading](index.md#bridge-hardware-offloading)
+[Bridge Hardware Offloading](../bridging-and-switching.md#bridge-hardware-offloading)
 
 [L3HW Route Hardware Offloading](./l3-hardware-offloading.md)
 

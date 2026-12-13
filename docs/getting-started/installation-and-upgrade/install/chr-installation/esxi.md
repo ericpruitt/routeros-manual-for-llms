@@ -4,7 +4,7 @@
 
 # CHR: VMware ESXi Installation
 
-Create the virtual machine as described in [CHR: Installation](../), with the VMDK image or the OVA
+Create the virtual machine as described in [CHR: Installation](../chr-installation.md), with the VMDK image or the OVA
 appliance from the download page, and the network adapters and disk controller from this page.
 
 ## Supported network adapters and disk controllers
@@ -47,4 +47,4 @@ Flags: X - disabled, R - running, S - slave
  1 R  ether2        1500 00:0C:29:35:37:66 enabled
 ```
 
-More hypervisor topics are on [CHR: Troubleshooting](../troubleshooting/).
+More hypervisor topics are on [CHR: Troubleshooting](troubleshooting.md).

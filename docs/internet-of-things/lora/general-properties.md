@@ -287,7 +287,7 @@ To clear the list (to remove all entries), issue the `clear` command:
 
 The Traffic tab displays "LoRa" payloads. As soon as the LoRa interface is enabled with the `/iot/lora/enable [find]` command, all the payloads from the list will be converted into TCP/UDP packets (depending on whether you use UDP 1700 or LNS/CUPS protocol) and forwarded to the configured server.
 
-If you do not wish to use LoRaWAN topology, and if you wish to forward "raw" LoRa payloads to your own server, you have an option to do so, using [MQTT](../mqtt/index.md) or [Fetch](../../system-information-and-utilities/fetch.md) to run the script with an interval of your choice to constantly send the data.
+If you do not wish to use LoRaWAN topology, and if you wish to forward "raw" LoRa payloads to your own server, you have an option to do so, using [MQTT](../mqtt.md) or [Fetch](../../system-information-and-utilities/fetch.md) to run the script with an interval of your choice to constantly send the data.
 
 A basic example (first step in the script) on how to convert traffic payloads into a variable called "traffic":
 
@@ -324,4 +324,4 @@ A successful connection would look like this:
  13:50:52 lora,info gateway-0 forwarder is ready
 ```
 
-More logging information can be found in our [Log](../../diagnostics-monitoring-and-troubleshooting/log/index.md) guide.
+More logging information can be found in our [Log](../../diagnostics-monitoring-and-troubleshooting/log.md) guide.

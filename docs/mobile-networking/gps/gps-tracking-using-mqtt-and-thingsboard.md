@@ -4,13 +4,13 @@
 
 # GPS-tracking using MQTT and ThingsBoard
 
-Many RouterOS devices have [GPS](./index.md) support. It allows RouterOS to determine the precise location of its GPS receiver. GPS coordinates will indicate the latitude and the longitude values (among other parameters) of the current position.
+Many RouterOS devices have [GPS](../gps.md) support. It allows RouterOS to determine the precise location of its GPS receiver. GPS coordinates will indicate the latitude and the longitude values (among other parameters) of the current position.
 
 Let's say, you have [LTAP](https://mikrotik.com/product/ltap) (or any other RouterOS device with GPS support) and you wish to track its location. You want the router to send this data to a server, where the data will be stored and integrated into a map, as it is more convenient to monitor. In this guide, we will showcase how you can do that. This scenario will utilize MQTT protocol communication with a platform called [ThingsBoard](https://thingsboard.io/).
 
 ThingsBoard has a cloud solution and different local installation options (on different OSes).
 
-Since we've added a [container](../../containers/index.md) feature, it has become possible to also run the platform within the RouterOS. This means, you can build this scenario solely on RouterOS units → devices with GPS support that you wish to track (for example, cars equipped with [LTAP](https://mikrotik.com/product/ltap)s → RouterOS devices that act as **MQTT publishers**), and a ThingsBoard server running within a more powerful RouterOS device (like a [CHR](../../getting-started/routeros-licensing/chr/index.md) machine → RouterOS device that acts as an **MQTT broker**).
+Since we've added a [container](../../containers.md) feature, it has become possible to also run the platform within the RouterOS. This means, you can build this scenario solely on RouterOS units → devices with GPS support that you wish to track (for example, cars equipped with [LTAP](https://mikrotik.com/product/ltap)s → RouterOS devices that act as **MQTT publishers**), and a ThingsBoard server running within a more powerful RouterOS device (like a [CHR](../../getting-started/routeros-licensing/chr.md) machine → RouterOS device that acts as an **MQTT broker**).
 
 If you want to choose this route (container route), make sure to pick the devices that you plan on using as "servers" carefully, because this implementation can be heavy on RAM usage (it is suggested to have a device that has at least **2 GB** **RAM** or **1 GB RAM** **with minimal load** and is either **ARM64** or **AMD64** architecture).
 

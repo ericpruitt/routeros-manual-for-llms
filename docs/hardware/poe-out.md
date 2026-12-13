@@ -62,7 +62,7 @@ RouterOS provides an option to configure and monitor PoE over Winbox, Webfig, an
 
 ### SwOS
 
-SwOS interface provides basic PoE out configuration and monitoring options, see more details in the [SwOS manual](https://manual.mikrotik.com/docs/bridging-and-switching/swos/).
+SwOS interface provides basic PoE out configuration and monitoring options, see more details in the [SwOS manual](../bridging-and-switching/swos.md).
 
 ## Monitoring
 
@@ -154,7 +154,7 @@ To get a very specific OID value, use the `snmp-get` tool (displays current mA o
 
 ### Logging
 
-PoE events are [logged](../diagnostics-monitoring-and-troubleshooting/log/index.md) by default. PoE out state changes use the `poe-out` topic, PoE in events (for example, LLDP power negotiation on boards that are powered with PoE) use the `poe-in` topic. Important events (for example, overload or short-circuit) are logged with the "warning" topic, informational state changes with the "info" topic, for example:
+PoE events are [logged](../diagnostics-monitoring-and-troubleshooting/log.md) by default. PoE out state changes use the `poe-out` topic, PoE in events (for example, LLDP power negotiation on boards that are powered with PoE) use the `poe-in` topic. Important events (for example, overload or short-circuit) are logged with the "warning" topic, informational state changes with the "info" topic, for example:
 
 ```text
 2026-10-08 11:42:45 poe-out,info ether16 detected poe-out status: on
@@ -162,7 +162,7 @@ PoE events are [logged](../diagnostics-monitoring-and-troubleshooting/log/index.
 
 To avoid unnecessary logging in cases when PD is not powered because of current-too-low, RouterOS will filter such events, and add one log per 512 current-too-low events.
 
-The `poe-out` and `poe-in` topics follow the standard [logging](../diagnostics-monitoring-and-troubleshooting/log/index.md) mechanism - they can be excluded, filtered by severity or sent to a separate log target like any other topic.
+The `poe-out` and `poe-in` topics follow the standard [logging](../diagnostics-monitoring-and-troubleshooting/log.md) mechanism - they can be excluded, filtered by severity or sent to a separate log target like any other topic.
 
 Detailed LLDP power negotiation messages use the "debug" topic, for example:
 
@@ -258,7 +258,7 @@ PoE out can be configured per port in this menu. Each port can be controlled ind
 | **poe-priority** (*integer: 0..99*; Default: **10**) | poe-priority specifies the importance of PoE out ports, in cases when a total PoE out limit is reached, the interface with the lowest port priority will be powered off first. Highest priority is 0, the lowest priority is 99. If there are 2 or more ports with the same priority then the port with the smallest port number will have a higher priority. Every 6 seconds ports will be checked for a possibility to provide PoE out if it was turned off due to port priority. |
 | **poe-voltage** (*auto \| low \| high*; Default: **auto**) | A feature that allows to manually switch between two voltage outputs on PoE out ports. It will take effect only on PSEs with switchable voltage modes ([CRS112-8P-4S-IN](https://mikrotik.com/product/crs112_8p_4s_in), [CRS328-24P-4S+RM](https://mikrotik.com/product/crs328_24p_4s_rm), [netPower 16P](https://mikrotik.com/product/netpower_16p), [CRS354-48P-4S+2Q+RM](https://mikrotik.com/product/crs354_48p_4s_2q_rm)). |
 
-Starting from RouterOS 7.15, the old **poe-lldp-enabled** port property was removed. LLDP power negotiation between a PSE and a PD is configured with the [Neighbor Discovery](../../cli-reference/ip/neighbor/discovery-settings/) `lldp-poe-power` property.
+Starting from RouterOS 7.15, the old **poe-lldp-enabled** port property was removed. LLDP power negotiation between a PSE and a PD is configured with the [Neighbor Discovery](../cli-reference/ip/neighbor/discovery-settings.md) `lldp-poe-power` property.
 
 #### Power-cycle settings
 
@@ -267,7 +267,7 @@ RouterOS provides a possibility to monitor PD using a ping, and power-cycle a Po
 | Property | Description |
 | :-- | :-- |
 | **power-cycle-ping-enabled** (*yes \| no*; Default: **no**) | Enables ping watchdog, power-cycles port if a host does not respond to ICMP or MAC-Telnet packets. |
-| **power-cycle-ping-address** (*IPv4 \| IPv6 \| MAC*) | An address which will be monitored. Since RouterOS 6.46beta16, an active route towards PD is required in case an IP address is configured, so make sure PSE can reach the PD. In case the MAC address is specified, PSE will send MAC-Telnet ping requests only from a specified ethernet interface. When configuring a [bridge vlan-filtering](../bridging-and-switching/index.md#bridge-vlan-filtering) or some way of [VLAN switching](../bridging-and-switching/user-guides/basic-vlan-switching.md), it is recommended to use the IP address for monitoring your PD. |
+| **power-cycle-ping-address** (*IPv4 \| IPv6 \| MAC*) | An address which will be monitored. Since RouterOS 6.46beta16, an active route towards PD is required in case an IP address is configured, so make sure PSE can reach the PD. In case the MAC address is specified, PSE will send MAC-Telnet ping requests only from a specified ethernet interface. When configuring a [bridge vlan-filtering](../bridging-and-switching.md#bridge-vlan-filtering) or some way of [VLAN switching](../bridging-and-switching/user-guides/basic-vlan-switching.md), it is recommended to use the IP address for monitoring your PD. |
 | **power-cycle-ping-timeout** (*time: 0..1h*; Default: **5s**) | If the host does not respond for more than the timeout period of time, then PoE out port is switched off for 5s. |
 | **power-cycle-interval** (*time \| none*; Default: **none**) | Periodically power-cycles the PoE out port (switches the power off for 5s and then on again) every specified interval. Not related to the power-cycle-ping feature. |
 
@@ -343,7 +343,7 @@ When powering a device with PoE in, the power source must match the device input
 - Passive PoE in on MikroTik devices uses Mode B polarity (pins 4,5 (+) and 7,8 (-)), except devices with 802.3bt PoE in, which accept power over all four pairs.
 - Powering devices that support PoE out and 802.3bt (PoE++) PoE in with an 802.3af/at PSE or a passive 2-pair injector is not considered a valid power source: PoE out will not work and the monitor shows the `no-valid-PSU` status on the PoE out ports. Use an 802.3bt PSE or a 4-pair passive injector instead.
 
-When the device itself is powered with PoE and LLDP power negotiation is used (see [Neighbor Discovery](../../cli-reference/ip/neighbor/discovery-settings/) `lldp-poe-power`), the device communicates its requested power to the upstream PSE, which approves power accordingly. If the approved power is below the requested power, the monitor displays the `power-limiting port` message (see [PoE in ports](#poe-in-ports)) and some PoE out ports may not be powered.
+When the device itself is powered with PoE and LLDP power negotiation is used (see [Neighbor Discovery](../cli-reference/ip/neighbor/discovery-settings.md) `lldp-poe-power`), the device communicates its requested power to the upstream PSE, which approves power accordingly. If the approved power is below the requested power, the monitor displays the `power-limiting port` message (see [PoE in ports](#poe-in-ports)) and some PoE out ports may not be powered.
 
 ## Examples
 
@@ -455,4 +455,4 @@ If a PD does not power up or restarts unexpectedly when powered with PoE out, wo
 7. **Update RouterOS.** PoE functionality receives regular fixes and updates, make sure you are running the latest [RouterOS version](https://mikrotik.com/download).
 8. **Isolate the PD.** Power it from a matching passive PoE injector. If it works from the injector but not from the PSE port, the problem is the port or its configuration.
 
-If none of these steps solve the issue, collect the monitor output and logs, generate a [supout.rif file](../../cli-reference/system/sup-output/), and contact MikroTik support.
+If none of these steps solve the issue, collect the monitor output and logs, generate a [supout.rif file](../cli-reference/system/sup-output.md), and contact MikroTik support.

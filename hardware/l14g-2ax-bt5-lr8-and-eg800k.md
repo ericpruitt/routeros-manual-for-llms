@@ -113,7 +113,7 @@ The maximum power consumption can reach up to 9 W.
 
 Sub-menu: `/interface lte`
 
-For band selection, roaming, or advanced options, please refer to the [LTE/5G manual](/docs/mobile-networking/lte-5g).
+For band selection, roaming, or advanced options, please refer to the [LTE/5G manual](../docs/mobile-networking/lte-5g.md).
 
 ## Reset button
 

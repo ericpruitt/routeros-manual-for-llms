@@ -62,6 +62,16 @@ trim:
 	| xargs -t rm -f
 	rm -f references.tmp
 
+# Rewrite the links in the downloaded pages so that they resolve from the file
+# that contains them. MikroTik authors its links relative to the directory that
+# the page is served from, which is one level deeper than the mirrored tree, so
+# the links as downloaded resolve in no Markdown tool. Run this after "trim" so
+# that links are never made to files that are about to be deleted. The script
+# restores the modification times of the files it changes, so "timestamps.sh"
+# needs no adjustment for it.
+links:
+	./rewrite-links --write
+
 # Fractional seconds get stripped because HTTP's Last-Modified header only has
 # whole-second granularity.
 timestamps.sh: ALWAYS_RUN
@@ -86,11 +96,12 @@ timestamps.sh: ALWAYS_RUN
 
 commit:
 	$(MAKE) trim
+	$(MAKE) links
 	if git diff --quiet; then \
 		echo "Nothing to commit."; \
 	else \
 		$(MAKE) timestamps.sh; \
 		git add .; \
-		git reset Makefile build-indexes; \
+		git reset Makefile build-indexes rewrite-links; \
 		git commit -m "Refresh documentation"; \
 	fi

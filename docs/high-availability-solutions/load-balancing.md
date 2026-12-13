@@ -24,12 +24,12 @@ There are two kinds of balancing:
 
 | You want to | See |
 | :-- | :-- |
-| Use the second internet link only when the first fails | [Failover (WAN Backup)](failover-wan-backup/) |
-| Use two internet links at the same time | [Per connection classifier](per-connection-classifier/) |
-| Join several links between two of your own devices | [Bonding](../bonding/) |
-| Check how a recursive route picks its next hop | [Routing decision](../../user-guides/routing-and-networking-protocols/routing-decision/) |
-| Balance over equal routes of a routing protocol | [OSPF](../../user-guides/routing-and-networking-protocols/unicast/ospf/) |
-| Mark packets and connections for your own balancing rules | [Mangle](../../firewall-and-quality-of-service/firewall/mangle/) |
+| Use the second internet link only when the first fails | [Failover (WAN Backup)](load-balancing/failover-wan-backup.md) |
+| Use two internet links at the same time | [Per connection classifier](load-balancing/per-connection-classifier.md) |
+| Join several links between two of your own devices | [Bonding](bonding.md) |
+| Check how a recursive route picks its next hop | [Routing decision](../user-guides/routing-and-networking-protocols/routing-decision.md) |
+| Balance over equal routes of a routing protocol | [OSPF](../user-guides/routing-and-networking-protocols/unicast/ospf.md) |
+| Mark packets and connections for your own balancing rules | [Mangle](../firewall-and-quality-of-service/firewall/mangle.md) |
 
 ## Simple failover
 
@@ -40,7 +40,7 @@ The simplest setup with two gateways uses one gateway and changes to the other w
 /ip/route/add gateway=192.168.2.1 distance=2 check-gateway=ping
 ```
 
-The router pings the gateway of each route. When the first gateway does not answer, its route becomes inactive and the second route takes over. When the first gateway answers again, its route is active again and the second is the backup. [Failover (WAN Backup)](failover-wan-backup/) has the complete setup and a way to check the path behind the gateway.
+The router pings the gateway of each route. When the first gateway does not answer, its route becomes inactive and the second route takes over. When the first gateway answers again, its route is active again and the second is the backup. [Failover (WAN Backup)](load-balancing/failover-wan-backup.md) has the complete setup and a way to check the path behind the gateway.
 
 ## In this section
 

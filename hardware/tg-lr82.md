@@ -10,9 +10,9 @@ temperature sensor node
 
 ## Documentation
 
-- [TG-LR82 / TG-LR92 User Manual](/hardware/tg-lr-setup-guide)
-- [Quick Start Guide](/hardware/tg-lr-setup-guide#quickstart-guide)
-- [Device Commands](/hardware/tg-lr-setup-guide#device-commands)
+- [TG-LR82 / TG-LR92 User Manual](tg-lr-setup-guide.md)
+- [Quick Start Guide](tg-lr-setup-guide.md#quickstart-guide)
+- [Device Commands](tg-lr-setup-guide.md#device-commands)
 - [Hardware Specifications](#overview)
 - [Safety Warnings](#safety-warnings)
 - [Regulatory Information](#ce-declaration-of-conformity)

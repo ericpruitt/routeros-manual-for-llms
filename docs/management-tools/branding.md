@@ -59,7 +59,7 @@ The WebFig login page is a customized default RouterOS login interface that appe
      `<input id="password">`
   4. **Error Display Section:**  
       ``
-- Here is an example of a user-customized login page with a "Show Password" button, achieved using a modified [`index2.html`](pathname:///assets/295239801_index2.html) along with additional [toggle_button.css](pathname:///assets/295239803_toggle_button.css) and [show_password.js](pathname:///assets/295239802_show_password.js) files.  
+- Here is an example of a user-customized login page with a "Show Password" button, achieved using a modified [`index2.html`](https://manual.mikrotik.com/assets/295239801_index2.html) along with additional [toggle_button.css](https://manual.mikrotik.com/assets/295239803_toggle_button.css) and [show_password.js](https://manual.mikrotik.com/assets/295239802_show_password.js) files.  
   The HTML file must be named "index2.html" and should use properly nested HTML to ensure compatibility with all browsers.
 - The uploaded images or JavaScript files must reference the same path as the index file. No custom folder names can be used.
 
@@ -99,6 +99,6 @@ Custom files will be copied into a folder named "branding" and will be accessibl
 A RouterOS CAPs mode script that will override the RouterOS default CAPs mode script. It is possible to reapply the factory passwords by utilizing the read-only variables *$defconfPassword* and *$defconfWifiPassword* (available starting from RouterOS 7.15).
 
 :::warning
-The CAPs mode script can only be applied via the GUI or CLI by performing a [configuration reset](../getting-started/configuration-management/index.md#reset-the-configuration) after the device has fully booted.
+The CAPs mode script can only be applied via the GUI or CLI by performing a [configuration reset](../getting-started/configuration-management.md#reset-the-configuration) after the device has fully booted.
 
 :::

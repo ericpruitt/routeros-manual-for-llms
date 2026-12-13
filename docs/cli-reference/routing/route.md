@@ -77,7 +77,7 @@ c - connect, s - static, r - rip, b - bgp, o - ospf, d - dhcp, v - vpn, m - mode
 <ArgTableRow arg="c" typ="connect">connect</ArgTableRow>
 <ArgTableRow arg="s" typ="static">static</ArgTableRow>
 <ArgTableRow arg="r" typ="rip">rip</ArgTableRow>
-<ArgTableRow arg="b" typ="bgp">A flag indicates whether this route was added by the [BGP](../../user-guides/routing-and-networking-protocols/unicast/bgp/index.md) protocol.</ArgTableRow>
+<ArgTableRow arg="b" typ="bgp">A flag indicates whether this route was added by the [BGP](../../user-guides/routing-and-networking-protocols/unicast/bgp.md) protocol.</ArgTableRow>
 <ArgTableRow arg="n" typ="bgp-net">bgp-net</ArgTableRow>
 <ArgTableRow arg="o" typ="ospf">ospf</ArgTableRow>
 <ArgTableRow arg="i" typ="isis">isis</ArgTableRow>
@@ -118,8 +118,8 @@ c - connect, s - static, r - rip, b - bgp, o - ospf, d - dhcp, v - vpn, m - mode
 <ArgTableRow arg="route-cost" typ="num"></ArgTableRow>
 <ArgTableRow arg="total-cost" typ="num"></ArgTableRow>
 <ArgTableRow arg="rpki" typ="enum (unknown | valid | invalid)" unset="1">Prefix origin validation status from the [RPKI](../../user-guides/routing-and-networking-protocols/unicast/rpki.md) process.</ArgTableRow>
-<ArgTableRow arg="rpki-aspa" typ="enum (unknown | valid | invalid)" unset="1">ASPA validation status of the route AS path from the [RPKI](../../../user-guides/routing-and-networking-protocols/unicast/rpki/#aspa-validation) process. `valid` means the ASPA data authorizes every hop of the AS path for the direction the route comes from, `invalid` means the ASPA data proves the path is a route leak (an AS that is not an authorized provider where the path must go up, or a path from a provider that goes down and then up again), and `unknown` means the path is neither proven valid nor invalid because ASes of the path have no ASPA object. The attribute is not shown when ASPA validation has not run.</ArgTableRow>
-<ArgTableRow arg="bgp.session" typ="enum">[BGP](../../user-guides/routing-and-networking-protocols/unicast/bgp/index.md) session that installed the route. See `/routing/bgp/session` menu.</ArgTableRow>
+<ArgTableRow arg="rpki-aspa" typ="enum (unknown | valid | invalid)" unset="1">ASPA validation status of the route AS path from the [RPKI](../../user-guides/routing-and-networking-protocols/unicast/rpki.md#aspa-validation) process. `valid` means the ASPA data authorizes every hop of the AS path for the direction the route comes from, `invalid` means the ASPA data proves the path is a route leak (an AS that is not an authorized provider where the path must go up, or a path from a provider that goes down and then up again), and `unknown` means the path is neither proven valid nor invalid because ASes of the path have no ASPA object. The attribute is not shown when ASPA validation has not run.</ArgTableRow>
+<ArgTableRow arg="bgp.session" typ="enum">[BGP](../../user-guides/routing-and-networking-protocols/unicast/bgp.md) session that installed the route. See `/routing/bgp/session` menu.</ArgTableRow>
 <ArgTableRow arg="bgp.aggregator" typ="string"></ArgTableRow>
 <ArgTableRow arg="bgp.as-path" typ="string">Value of the **`AS_PATH`** BGP attribute.</ArgTableRow>
 <ArgTableRow arg="bgp.cluster-list" typ="string"></ArgTableRow>
@@ -130,7 +130,7 @@ c - connect, s - static, r - rip, b - bgp, o - ospf, d - dhcp, v - vpn, m - mode
 <ArgTableRow arg="bgp.large-communities" typ="multi { value: string
  }">Value of the **`LARGE_COMMUNITIES`** BGP attribute.</ArgTableRow>
 <ArgTableRow arg="bgp.unknown" typ="multi { value: string
- }">Hex blob of unknown [BGP](../../user-guides/routing-and-networking-protocols/unicast/bgp/index.md) attributes.</ArgTableRow>
+ }">Hex blob of unknown [BGP](../../user-guides/routing-and-networking-protocols/unicast/bgp.md) attributes.</ArgTableRow>
 <ArgTableRow arg="bgp.originator-id" typ="address (flags=4)"></ArgTableRow>
 <ArgTableRow arg="bgp.nexthop" typ="multi { gw: address (flags=4)
  }"></ArgTableRow>

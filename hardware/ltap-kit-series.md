@@ -92,7 +92,7 @@ Make sure that the GPS package is installed on your device. Check by following c
 - Enabling - /system gps set enable=yes;
 - Setting antenna to external - /system gps set gps-antenna-select=external;
 - Checking configuration - /system gps print.
-Configuration information - [GPS manual, basic examples](/docs/mobile-networking/gps/#basic-examples)
+Configuration information - [GPS manual, basic examples](../docs/mobile-networking/gps.md#basic-examples)
 
 ## Powering
 

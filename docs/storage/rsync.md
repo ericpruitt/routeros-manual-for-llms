@@ -5,7 +5,7 @@
 # Rsync
 
 :::info
-This feature requires the `rose-storage` package; see [Storage](./index.md).
+This feature requires the `rose-storage` package; see [Storage](../storage.md).
 :::
 
 `/file/sync` keeps a file or folder in sync with another RouterOS device. When a file changes, only the changes are transferred.

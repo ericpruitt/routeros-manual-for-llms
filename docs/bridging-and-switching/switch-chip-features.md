@@ -9,7 +9,7 @@
 There are several types of switch chips on Routerboards and they have different sets of features.
 
 :::info
-Cloud Router Switch (CRS) series devices have highly advanced switch chips built-in. They support a wide variety of features. For MikroTik devices with Marvell Prestera switch (e.g. CRS3xx), see the [Marvell Prestera switch chip features](./marvell-prestera-switch-chip-features.md) manual. For more details about switch chip capabilities on CRS1xx/CRS2xx series devices, check the [CRS1xx/CRS2xx series switches](../user-guides/crs1xx-2xx-series-switches-examples/) manual.
+Cloud Router Switch (CRS) series devices have highly advanced switch chips built-in. They support a wide variety of features. For MikroTik devices with Marvell Prestera switch (e.g. CRS3xx), see the [Marvell Prestera switch chip features](./marvell-prestera-switch-chip-features.md) manual. For more details about switch chip capabilities on CRS1xx/CRS2xx series devices, check the [CRS1xx/CRS2xx series switches](user-guides/crs1xx-2xx-series-switches-examples.md) manual.
 :::
 
 | Switch Chip | Port Switching | Port Mirroring | TX limit¹ | RX limit¹ | Host table | Vlan table² | Rule table |
@@ -28,7 +28,7 @@ Cloud Router Switch (CRS) series devices have highly advanced switch chips built
 | QCA8386 | ✓ | ✓ | ✗ | ✗ | up to 2K | via bridge² | up to 96 rules |
 
 1. For RTL8367, 88E6393X, 88E6191X, 88E6190, MT7621, MT7531 and EN7523 Tx/Rx rate limit can be changed with `egress-rate` and `ingress-rate` properties on `/interface/ethernet/switch/port` menu. For QCA8337, Atheros8327, Atheros8316, Atheros8227, and Atheros7240 the Tx/Rx rate limits can be changed with the `bandwidth` property on the `/interface/ethernet` menu, see more details in the [Ethernet manual](../wired-connections/ethernet.md).
-2. For 88E6393X, 88E6191X, 88E6190, MT7621, MT7531, EN7523, RTL8367, QCA8386 switch chips, the VLAN table is configured through [bridge HW vlan-filtering](index.md#bridge-vlan-filtering) using the `/interface/bridge` menu. For other switches with VLAN table support, see [VLAN Table](./switch-chip-features.md#vlan-table) and configure the VLAN table using the `/interface/ethernet/switch/vlan` menu.
+2. For 88E6393X, 88E6191X, 88E6190, MT7621, MT7531, EN7523, RTL8367, QCA8386 switch chips, the VLAN table is configured through [bridge HW vlan-filtering](../bridging-and-switching.md#bridge-vlan-filtering) using the `/interface/bridge` menu. For other switches with VLAN table support, see [VLAN Table](./switch-chip-features.md#vlan-table) and configure the VLAN table using the `/interface/ethernet/switch/vlan` menu.
 
 | RouterBoard | Switch-chip description |
 | :-- | :-- |
@@ -98,7 +98,7 @@ Depending on the switch type there can be different configuration capabilities a
 
 ### Port Switching
 
-To set up port switching on non-CRS series devices, check the [Bridge Hardware Offloading](index.md#bridge-hardware-offloading) page.
+To set up port switching on non-CRS series devices, check the [Bridge Hardware Offloading](../bridging-and-switching.md#bridge-hardware-offloading) page.
 
 :::warning
 Port switching in RouterOS v6.41 and newer is done using the bridge configuration. Before RouterOS v6.41 port switching was done using the master-port property.
@@ -178,7 +178,7 @@ On **QCA8337** and **Atheros8327** switch chips, a default `vlan-header=leave-as
 
 ### VLAN Table
 
-The VLAN table specifies certain forwarding rules for packets that have a specific 802.1Q tag. Those rules are of higher priority than switch groups configured using the [Bridge Hardware Offloading](index.md#bridge-hardware-offloading) feature. Basically, the table contains entries that map specific VLAN tag IDs to a group of one or more ports. Packets with VLAN tags leave the switch chip through one or more ports that are set in the corresponding table entry. The exact logic that controls how packets with VLAN tags are treated is controlled by a `vlan-mode` parameter that is changeable per switch port.
+The VLAN table specifies certain forwarding rules for packets that have a specific 802.1Q tag. Those rules are of higher priority than switch groups configured using the [Bridge Hardware Offloading](../bridging-and-switching.md#bridge-hardware-offloading) feature. Basically, the table contains entries that map specific VLAN tag IDs to a group of one or more ports. Packets with VLAN tags leave the switch chip through one or more ports that are set in the corresponding table entry. The exact logic that controls how packets with VLAN tags are treated is controlled by a `vlan-mode` parameter that is changeable per switch port.
 
 VLAN ID based forwarding takes into account the MAC addresses dynamically learned or manually added in the host table. QCA8337 and Atheros8327 switch-chips also support Independent VLAN Learning (IVL) which does the learning based on both - MAC addresses and VLAN IDs, thus allowing the same MAC to be used in multiple VLANs.
 
@@ -193,7 +193,7 @@ Packets without a VLAN tag are treated just as if they had a VLAN tag with port`
 | **vlan-id** (*integer: 0..4095*; Default:) | The VLAN ID for certain switch port configurations. |
 
 :::warning
-Devices with **MT7621**, **MT7531**, **EN7523, RTL8367**, **88E6393X**, **88E6191X**, **88E6190** switch chips support [HW offloaded vlan-filtering](index.md#bridge-vlan-filtering) in RouterOS v7. VLAN-related configuration on the `/interface/ethernet/switch` menu is not available.
+Devices with **MT7621**, **MT7531**, **EN7523, RTL8367**, **88E6393X**, **88E6191X**, **88E6190** switch chips support [HW offloaded vlan-filtering](../bridging-and-switching.md#bridge-vlan-filtering) in RouterOS v7. VLAN-related configuration on the `/interface/ethernet/switch` menu is not available.
 :::
 
 #### VLAN Forwarding
@@ -376,7 +376,7 @@ add interface=ether3 bridge=bridge1 hw=yes
 ```
 
 :::warning
-By default, the bridge interface is configured with `protocol-mode` set to `rstp`. For some devices, this can disable hardware offloading because specific switch chips do not support this feature. See the [Bridge Hardware Offloading](index.md#bridge-hardware-offloading) section with supported features.
+By default, the bridge interface is configured with `protocol-mode` set to `rstp`. For some devices, this can disable hardware offloading because specific switch chips do not support this feature. See the [Bridge Hardware Offloading](../bridging-and-switching.md#bridge-hardware-offloading) section with supported features.
 :::
 
 Override the egress port for each switch port that needs to be isolated (excluding the uplink port):
@@ -418,7 +418,7 @@ add bridge=bridge1 interface=ether5 hw=yes
 ```
 
 :::warning
-By default, the bridge interface is configured with `protocol-mode` set to `rstp`. For some devices, this can disable hardware offloading because specific switch chips do not support this feature. See the [Bridge Hardware Offloading](index.md#bridge-hardware-offloading) section with supported features.
+By default, the bridge interface is configured with `protocol-mode` set to `rstp`. For some devices, this can disable hardware offloading because specific switch chips do not support this feature. See the [Bridge Hardware Offloading](../bridging-and-switching.md#bridge-hardware-offloading) section with supported features.
 :::
 
 Then specify in the `forwarding-override` property all ports that you want to be in the same isolated switch group (except the port on which you are applying the property), for example, to create an isolated switch group for **A** devices:
@@ -559,7 +559,7 @@ When allowing access to the CPU, you are allowing access from a certain port to 
 :::
 
 :::warning
-Devices with **MT7621**, **MT7531**, **EN7523, RTL8367**, **88E6393X**, **88E6191X,** **88E6190** switch chips support [HW offloaded vlan-filtering](index.md#bridge-vlan-filtering) in RouterOS v7. VLAN-related configuration on the `/interface/ethernet/switch` menu is not available.
+Devices with **MT7621**, **MT7531**, **EN7523, RTL8367**, **88E6393X**, **88E6191X,** **88E6190** switch chips support [HW offloaded vlan-filtering](../bridging-and-switching.md#bridge-vlan-filtering) in RouterOS v7. VLAN-related configuration on the `/interface/ethernet/switch` menu is not available.
 :::
 
 :::warning
@@ -585,7 +585,7 @@ add bridge=bridge1 interface=ether5 hw=yes
 ```
 
 :::warning
-By default, the bridge interface is configured with `protocol-mode` set to `rstp`. For some devices, this can disable hardware offloading because specific switch chips do not support this feature. See the [Bridge Hardware Offloading](index.md#bridge-hardware-offloading) section with supported features.
+By default, the bridge interface is configured with `protocol-mode` set to `rstp`. For some devices, this can disable hardware offloading because specific switch chips do not support this feature. See the [Bridge Hardware Offloading](../bridging-and-switching.md#bridge-hardware-offloading) section with supported features.
 :::
 
 Add VLAN table entries to allow frames with specific VLAN IDs between ports:
@@ -635,7 +635,7 @@ add bridge=bridge1 interface=ether5 hw=yes
 ```
 
 :::warning
-By default, the bridge interface is configured with `protocol-mode` set to `rstp`. For some devices, this can disable hardware offloading because specific switch chips do not support this feature. See the [Bridge Hardware Offloading](index.md#bridge-hardware-offloading) section with supported features.
+By default, the bridge interface is configured with `protocol-mode` set to `rstp`. For some devices, this can disable hardware offloading because specific switch chips do not support this feature. See the [Bridge Hardware Offloading](../bridging-and-switching.md#bridge-hardware-offloading) section with supported features.
 :::
 
 Add VLAN table entries to allow frames with specific VLAN IDs between ports.
@@ -674,7 +674,7 @@ add interface=ether2 bridge=bridge1 hw=yes
 ```
 
 :::warning
-By default, the bridge interface is configured with `protocol-mode` set to `rstp`. For some devices, this can disable hardware offloading because specific switch chips do not support this feature. See the [Bridge Hardware Offloading](index.md#bridge-hardware-offloading) section with supported features.
+By default, the bridge interface is configured with `protocol-mode` set to `rstp`. For some devices, this can disable hardware offloading because specific switch chips do not support this feature. See the [Bridge Hardware Offloading](../bridging-and-switching.md#bridge-hardware-offloading) section with supported features.
 :::
 
 In these examples, it will be assumed that **ether1** is the trunk port and **ether2** is the access port, for configuration as follows:
@@ -862,8 +862,8 @@ add dst-address=192.168.10.0/24 new-dst-ports="" ports=ether3 switch=switch1
 
 - [Switch Router](./switch-chip-features.md#inter-vlan-routing)
 - [Basic VLAN Switching](./user-guides/basic-vlan-switching.md)
-- [Bridge Hardware Offloading](index.md#bridge-hardware-offloading)
+- [Bridge Hardware Offloading](../bridging-and-switching.md#bridge-hardware-offloading)
 - [Spanning Tree Protocol](./user-guides/spanning-tree-protocol.md)
-- [DHCP Snooping and Option 82](index.md#dhcp-snooping-and-dhcp-option-82)
+- [DHCP Snooping and Option 82](../bridging-and-switching.md#dhcp-snooping-and-dhcp-option-82)
 - [MTU on RouterBOARD](../hardware/mtu-in-routeros.md)
 - [Layer2 misconfiguration](./user-guides/layer2-misconfiguration.md)

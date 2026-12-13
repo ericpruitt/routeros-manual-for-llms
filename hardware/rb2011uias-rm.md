@@ -84,7 +84,7 @@ The IP rating of this device is IPX0. Use Cat6 shielded cables.
 - Serial port.
 - LCD for configuration.
 
-Please see the [MikroTik SFP module compatibility table](/docs/wired-connections/mikrotik-wired-interface-compatibility).
+Please see the [MikroTik SFP module compatibility table](../docs/wired-connections/mikrotik-wired-interface-compatibility.md).
 
 ## Reset button
 

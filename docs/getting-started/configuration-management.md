@@ -7,7 +7,7 @@
 RouterOS records every configuration change, so you can undo it, and offers safe mode, which
 undoes your changes when the connection to the router is lost. The configuration can be exported
 as a script, imported on the same or another router, and reset to the defaults. For a binary copy
-of the whole configuration, see [Backup](backup/).
+of the whole configuration, see [Backup](configuration-management/backup.md).
 
 ## Undo and redo changes
 
@@ -122,7 +122,7 @@ By default, the export contains only settings that differ from the defaults. Arg
 - `verbose` also exports default values.
 - `terse` writes every command on one line with its full menu path.
 - `show-sensitive` includes passwords, keys and other secrets, which are left out by default (see
-  [List of menus with sensitive parameters](list-of-menus-with-sensitive-parameters/)).
+  [List of menus with sensitive parameters](configuration-management/list-of-menus-with-sensitive-parameters.md)).
 - `hide-sensitive` leaves the secrets out. This is the default, so the output is the same as a plain
   `export`.
 - `path` exports only the listed menus. A menu with `!` in front is left out.
@@ -188,9 +188,9 @@ The export does not contain:
 - User accounts and their passwords. User groups and SSH public keys (`/user/ssh-keys`) are
   exported, so create the users on the new router before you import.
 - Certificates. Export and import them separately, see
-  [Certificates](../../authentication-authorization-accounting/certificates/#export-certificates).
-- The databases of [The Dude](../../management-tools/dude/) and
-  [User Manager](../../authentication-authorization-accounting/user-manager/).
+  [Certificates](../authentication-authorization-accounting/certificates.md#export-certificates).
+- The databases of [The Dude](../management-tools/dude.md) and
+  [User Manager](../authentication-authorization-accounting/user-manager.md).
 
 Import the file on the same RouterOS version where possible: a command or parameter that does not
 exist in the other version stops the import.
@@ -354,14 +354,14 @@ if ($i = $t) do={
 ## Reset the configuration
 
 `/system/reset-configuration` removes the configuration, reboots the router and applies the default
-configuration (see [Default configurations](default-configurations/)). In an interactive session
+configuration (see [Default configurations](configuration-management/default-configurations.md)). In an interactive session
 it asks `Dangerous! Reset anyway? [y/N]:` first. To reset with the button on the router, see
-[RouterOS configuration reset](routeros-configuration-reset/).
+[RouterOS configuration reset](configuration-management/routeros-configuration-reset.md).
 
 - Users are removed, and `admin` gets its default password back: none, or the password printed
   on the device sticker. Without a password, the router asks you to set one at the first login.
 - Before the reset, the router saves the old configuration to `auto-before-reset.backup`, so a
-  reset made by mistake can be undone by [restoring it](backup/#restore-a-backup). Files on the router are kept.
+  reset made by mistake can be undone by [restoring it](configuration-management/backup.md#restore-a-backup). Files on the router are kept.
 - At the first interactive login after a reset, the router offers to show the software license.
 - If a custom default configuration script is installed, for example with Netinstall or TR-069,
   the reset runs that script instead of MikroTik's default configuration.
@@ -389,7 +389,7 @@ The same in WinBox:
 
 ![WinBox Reset Configuration dialog with No Default Configuration and Do Not Backup selected](./img/configuration-management-02.webp)
 
-For all arguments, see [`/system/reset-configuration`](../../cli-reference/system/reset-configuration/).
+For all arguments, see [`/system/reset-configuration`](../cli-reference/system/reset-configuration.md).
 
 ## Related topics
 

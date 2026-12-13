@@ -65,7 +65,7 @@ The default value depends on the installed amount of RAM:
 </ArgTableRow>
 
 <ArgTableRow arg="ipv4-fragment-time" typ="num">Time in seconds to keep an IPv4 fragment in memory.</ArgTableRow>
-<ArgTableRow arg="allow-fast-path" typ="bool">Allows [Fast Path](../../../firewall-and-quality-of-service/packet-flow-in-routeros/#fast-path)</ArgTableRow>
+<ArgTableRow arg="allow-fast-path" typ="bool">Allows [Fast Path](../../firewall-and-quality-of-service/packet-flow-in-routeros.md#fast-path)</ArgTableRow>
 </ArgTable>
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">

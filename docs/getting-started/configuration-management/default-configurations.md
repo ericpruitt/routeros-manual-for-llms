@@ -18,7 +18,7 @@ All MikroTik devices come with a default configuration. Each device uses one of 
 ## Read the default configuration of your device
 
 The default configuration is a script stored on the device. RouterOS runs it after an installation and
-after a [configuration reset](../routeros-configuration-reset/), unless the reset uses `no-defaults=yes`
+after a [configuration reset](routeros-configuration-reset.md), unless the reset uses `no-defaults=yes`
 or `run-after-reset`. To
 see the script, run:
 
@@ -44,7 +44,7 @@ The output shows these fields:
 - `caps-mode-script` is the CAP configuration, used instead of `script` when the device starts in CAP
   mode (see the CAP section of this page).
 - `custom-script` is a custom default configuration script installed with
-  [Netinstall](../../installation-and-upgrade/netinstall/) or [TR-069](../../../management-tools/tr-069/).
+  [Netinstall](../installation-and-upgrade/netinstall.md) or [TR-069](../../management-tools/tr-069.md).
   It replaces the script supplied with RouterOS and is empty when none is installed.
   `/system/default-configuration/custom-script/print` shows it on its own.
 
@@ -109,7 +109,7 @@ List of routers using this type of configuration:
 - admin user is protected by a password
 
 **Configuration preview**:  
-[CPE_Router.txt](pathname:///assets/167706794_CPE_Router.txt).
+[CPE_Router.txt](https://manual.mikrotik.com/assets/167706794_CPE_Router.txt).
 
 ## LTE CPE AP router
 
@@ -150,7 +150,7 @@ List of routers using this type of configuration:
 - admin user is protected by a password
 
 **Configuration preview** :  
-[LTE_CPE_AP_router.txt](pathname:///assets/167706791_LTE_CPE_AP_router.txt).
+[LTE_CPE_AP_router.txt](https://manual.mikrotik.com/assets/167706791_LTE_CPE_AP_router.txt).
 
 ## AP router
 
@@ -212,7 +212,7 @@ List of routers using this type of configuration:
 - admin user is protected by a password
 
 **Configuration preview**:  
-[RouterMode.txt](pathname:///assets/167706790_RouterMode.txt)
+[RouterMode.txt](https://manual.mikrotik.com/assets/167706790_RouterMode.txt)
 
 ## PTP bridge
 
@@ -231,7 +231,7 @@ List of routers using this type of configuration:
 - admin user is protected by a password
 
 **Configuration preview**:  
-[PTP_Bridge.txt](pathname:///assets/167706792_PTP_Bridge.txt)
+[PTP_Bridge.txt](https://manual.mikrotik.com/assets/167706792_PTP_Bridge.txt)
 
 ## W60G bridge
 
@@ -262,7 +262,7 @@ List of routers using this type of configuration:
 - admin user is protected by a password
 
 **Configuration preview**:  
-[W60G_Bridge.txt](pathname:///assets/167706793_W60G_Bridge.txt)
+[W60G_Bridge.txt](https://manual.mikrotik.com/assets/167706793_W60G_Bridge.txt)
 
 ## WISP bridge
 
@@ -317,7 +317,7 @@ List of routers using this type of configuration:
 - admin user is protected by a password
 
 **Configuration preview**:  
-[WISP_Bridge.txt](pathname:///assets/167706789_WISP_Bridge.txt)
+[WISP_Bridge.txt](https://manual.mikrotik.com/assets/167706789_WISP_Bridge.txt)
 
 ## Switch
 
@@ -345,7 +345,7 @@ List of routers using this type of configuration:
   as expired, so RouterOS asks for a new password at the first login.
 
 **Configuration preview**:  
-[switch.txt](pathname:///assets/234914118_switch.txt)
+[switch.txt](https://manual.mikrotik.com/assets/234914118_switch.txt)
 
 ## IP only
 
@@ -367,13 +367,13 @@ List of routers using this type of configuration:
 - admin user has no password.
 
 **Configuration preview**:  
-[ccr.txt](pathname:///assets/234914117_ccr.txt)
+[ccr.txt](https://manual.mikrotik.com/assets/234914117_ccr.txt)
 
 ## CAP
 
 This configuration type is used when a device needs to operate as an access point controlled by
-CAPsMAN: [WiFi CAPsMAN](../../../wireless/wifi/capsman/) for devices with a WiFi package
-(`wifi-qcom`, `wifi-qcom-ac`), [CAPsMAN](../../../wireless/abgn/capsman/) for devices with the
+CAPsMAN: [WiFi CAPsMAN](../../wireless/wifi/capsman.md) for devices with a WiFi package
+(`wifi-qcom`, `wifi-qcom-ac`), [CAPsMAN](../../wireless/abgn/capsman.md) for devices with the
 `wireless` package. The CAP script supports both packages. Devices such as cAP start with the AP router
 configuration. They get the CAP configuration only after a reset into CAPs mode.
 
@@ -383,4 +383,4 @@ on the bridge. The wireless interfaces are
 set to be managed by CAPsMAN, and the CAP looks for CAPsMAN on the bridge. If the device has a default
 password printed on it, the `admin` user is protected by that password.
 
-To load the CAP configuration, see [RouterOS configuration reset](../routeros-configuration-reset/).
+To load the CAP configuration, see [RouterOS configuration reset](routeros-configuration-reset.md).

@@ -92,7 +92,7 @@ The package includes the following accessories that come with the device:
 
 ![Accessories: two hose clamps, fastening set and screw set](./img/image-2023-4-4_14-9-5.webp)
 
-See the [MikroTik wired interface compatibility](/docs/wired-connections/mikrotik-wired-interface-compatibility) table for supported SFP modules.
+See the [MikroTik wired interface compatibility](../docs/wired-connections/mikrotik-wired-interface-compatibility.md) table for supported SFP modules.
 
 ## Specifications
 

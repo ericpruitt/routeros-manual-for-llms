@@ -66,7 +66,7 @@ Drop precedence - an internal CRS switch QoS attribute used for packet enqueuing
 
 ---
 
-To set up port switching on CRS1xx/2xx series switches, check the [Bridge Hardware Offloading](../../#bridge-hardware-offloading) page.
+To set up port switching on CRS1xx/2xx series switches, check the [Bridge Hardware Offloading](../../bridging-and-switching.md#bridge-hardware-offloading) page.
 
 :::warning
 Dynamic reserved VLAN entries (VLAN4091; VLAN4090; VLAN4089; etc.) are created in the CRS switch when switched port groups are added when a hardware offloaded bridge is created. These VLANs are necessary for internal operation and have lower precedence than user-configured VLANs.
@@ -179,7 +179,7 @@ Using multiple hardware-offloaded bridges is a fast way to achieve simple port i
 ### Port Based VLAN
 
 :::warning
-For CRS3xx series devices, you must use bridge VLAN filtering; you can read more about it in the [Bridge VLAN Filtering](../index.md#bridge-vlan-filtering) section.
+For CRS3xx series devices, you must use bridge VLAN filtering; you can read more about it in the [Bridge VLAN Filtering](../../bridging-and-switching.md#bridge-vlan-filtering) section.
 :::
 
 #### Example 1 (Trunk and Access ports)
@@ -1078,9 +1078,9 @@ add port=ether5 rate=5k meter-unit=packet packet-types=broadcast,arp-or-nd,unreg
 ---
 
 - [Basic VLAN switching](./basic-vlan-switching.md)
-- [Bridge Hardware Offloading](../../#bridge-hardware-offloading)
+- [Bridge Hardware Offloading](../../bridging-and-switching.md#bridge-hardware-offloading)
 - [Spanning Tree Protocol](./spanning-tree-protocol.md)
 - [IGMP Snooping](./bridge-igmp-mld-snooping.md)
-- [DHCP Snooping and Option 82](../../#dhcp-snooping-and-dhcp-option-82)
+- [DHCP Snooping and Option 82](../../bridging-and-switching.md#dhcp-snooping-and-dhcp-option-82)
 - [MTU on RouterBOARD](../../hardware/mtu-in-routeros.md)
 - [Layer2 misconfiguration](./layer2-misconfiguration.md)

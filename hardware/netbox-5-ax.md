@@ -117,7 +117,7 @@ The LEDs are located under the bottom cover.
 
 ![Drawing of the NetBox 5 ax bottom with the cover open, LED row outlined in red beside the Ethernet port](./img/wlnmsbmkak.webp)
 
-RouterOS allows configuring each LED's activity the way that the user wishes. It is possible to configure the LEDs to display wireless strength, blink the LEDs on interface traffic activity and many other options. See the [LEDs](/docs/hardware/leds) page for further information.
+RouterOS allows configuring each LED's activity the way that the user wishes. It is possible to configure the LEDs to display wireless strength, blink the LEDs on interface traffic activity and many other options. See the [LEDs](../docs/hardware/leds.md) page for further information.
 Default factory configuration for this device:
 
 ![Status LED panel: numbered LEDs 1 to 8 labeled PWR, USR, ETH and four signal strength bars](../img/worddavfc8cb32c664b6251e59a76428f25b4f9.webp)
@@ -160,7 +160,7 @@ SMA connectors located under the upper cover (see [Removing upper cover](#removi
 
 Please connect and disconnect the antenna, when the device is turned off!
 
-See [Wireless Interface](/docs/wireless/abgn/wireless-interface) for configuration information.
+See [Wireless Interface](../docs/wireless/abgn/wireless-interface.md) for configuration information.
 
 ## Specifications
 

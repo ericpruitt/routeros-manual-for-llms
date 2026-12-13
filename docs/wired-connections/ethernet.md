@@ -7,7 +7,7 @@
 MikroTik RouterOS supports various types of Ethernet interfaces - ranging from 10Mbps to 10Gbps Ethernet over copper twisted pair, 1Gbps, 10Gbps, 25Gbps SFP/SFP+/SFP28 interfaces and 40Gbps, 100Gbps, 200Gbps, 400Gbps QSFP+/QSFP28/QSFP56/QSFP56-DD interfaces. Certain RouterBoard devices are equipped with a combo interface that simultaneously contains two interface types (e.g. Ethernet over twisted pair and SFP/SFP+ interface) allowing selection of the most suitable option or creation of a physical link failover. Through RouterOS, it is possible to control different Ethernet-related properties like link speed, auto-negotiation, duplex mode, etc, monitor transceiver diagnostic information and see a wide range of Ethernet-related statistics.
 
 :::info
-For additional information about MikroTik SFP and QSFP type of interfaces and their compatibility, please refer to the [wired interface compatibility](./mikrotik-wired-interface-compatibility.mdx) page.
+For additional information about MikroTik SFP and QSFP type of interfaces and their compatibility, please refer to the [wired interface compatibility](mikrotik-wired-interface-compatibility.md) page.
 :::
 
 ## Auto-negotiation and Forced Link Mode
@@ -231,8 +231,8 @@ This section describes the Ethernet interface configuration options.
 | **name** (*string*; Default: ) | Name of an interface |
 | **orig-mac-address** (*read-only: MAC*; Default: ) | Original Media Access Control number of an interface. |
 | **passthrough-interface** (*interface*; Default: ) | Sets an interface in passthrough mode on the CCR2004-1G-2XS-PCIe device. By default, the PCIe interface will show up as four virtual Ethernet interfaces. Two interfaces in passthrough mode to the 25G SFP28 cages. The remaining two virtual Ethernet-PCIe interfaces are bridged with the Gigabit Ethernet port for management access. |
-| **poe-out** (*auto-on \| forced-on \| off*; Default: **off**) | Poe Out settings. [`Read more`](../hardware/poe-out.mdx). |
-| **poe-priority** (*integer [0..99]*; Default: ) | Poe Out settings. [`Read more`](../hardware/poe-out.mdx). |
+| **poe-out** (*auto-on \| forced-on \| off*; Default: **off**) | Poe Out settings. [`Read more`](../hardware/poe-out.md). |
+| **poe-priority** (*integer [0..99]*; Default: ) | Poe Out settings. [`Read more`](../hardware/poe-out.md). |
 | **sfp-shutdown-temperature** (*integer*; Default: **95** \| **80**) | The temperature in Celsius at which the interface will be temporarily turned off due to too high detected SFP module temperature (introduced v6.48). The default value for SFP/SFP+/SFP28 interfaces is 95, and for QSFP+/QSFP28 interfaces 80 (introduced v7.6). |
 | **sfp-rate-select**(*high \| low*; Default: **high**) | Allows control of the rate select pin for SFP ports. |
 | **speed** (*link mode, see [Advertise](#advertise)*; Default: ) | Sets the link mode of the interface, only applies when auto-negotiation is disabled. Setting higher speeds than the actual interface supported speed can result in undefined behavior. Single option is allowed. |
@@ -242,7 +242,7 @@ This section describes the Ethernet interface configuration options.
 | Property | Description |
 | :-- | :-- |
 | **running** (*yes \| no*) | Whether the interface is running. Note that some interfaces do not have running check and they are always reported as "running". |
-| **slave** (*yes \| no*) | Whether the interface is configured as a slave of another interface (for example [Bonding](../high-availability-solutions/bonding.md) or [Bridge](../bridging-and-switching/index.md) |
+| **slave** (*yes \| no*) | Whether the interface is configured as a slave of another interface (for example [Bonding](../high-availability-solutions/bonding.md) or [Bridge](../bridging-and-switching.md) |
 | **switch** (*integer*) | ID to which the switch chip interface belongs. |
 
 ## Menu specific commands

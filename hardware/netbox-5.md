@@ -104,7 +104,7 @@ When mounting on the DIN rail, please find a special bracket in the package and 
 
 ## Front status LED behavior
 
-RouterOS allows configuring each LED's activity the way that the user wishes. It is possible to configure the LEDs to display wireless strength, blink the LEDs on interface traffic activity and many other options. For further information please visit the [LEDs](/docs/hardware/leds) manual page.
+RouterOS allows configuring each LED's activity the way that the user wishes. It is possible to configure the LEDs to display wireless strength, blink the LEDs on interface traffic activity and many other options. For further information please visit the [LEDs](../docs/hardware/leds.md) manual page.
 Default factory configuration for this device:
 
 ![Status LED panel: numbered LEDs 1 to 8 labeled PWR, USR, ETH and four signal strength bars](../img/worddavfc8cb32c664b6251e59a76428f25b4f9.webp)
@@ -148,7 +148,7 @@ SMA connectors located under the upper cover (see [Removing upper cover](#removi
 
 Please connect and disconnect the antenna, when the device is turned off!
 
-See [Wireless Interface](/docs/wireless/abgn/wireless-interface) for configuration information.
+See [Wireless Interface](../docs/wireless/abgn/wireless-interface.md) for configuration information.
 
 ## Specifications
 

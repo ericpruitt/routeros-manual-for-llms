@@ -183,7 +183,7 @@ On the Main toolbar's left side is located:
 - **Safe Mode**
 - Currently loaded session
 
-More about Safe mode and undoing performed actions can be read [in this article](../getting-started/configuration-management/index.md).
+More about Safe mode and undoing performed actions can be read [in this article](../getting-started/configuration-management.md).
 
 On the right side is located:
 

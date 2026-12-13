@@ -46,7 +46,7 @@ Except for CRS212-1G-10S-1+IN, which only accepts 8-30V direct input, with no Po
 - For CRS210: Two SFP+ cages, SFP+1 compatible with 1.25G and 10G, SFP+2 compatible 10G SFPmodules only.
 - For CRS212: Ten SFP cages, one SFP+ cage, one Gigabit Ethernet port.
 The device is equipped with an RJ45 serial port, set by default to 115200bit/s, 8 data bits, 1 stop bit, no
-parity. Standard RJ45 to COM cable can be used, pinout can be found in the [Serial Console manual](/docs/management-tools/serial-console#rj45-type-serial-port)
+parity. Standard RJ45 to COM cable can be used, pinout can be found in the [Serial Console manual](../docs/management-tools/serial-console.md#rj45-type-serial-port)
 
 ## Configuration
 
@@ -65,7 +65,7 @@ For recovery purposes, it is possible to boot the device from the network, see a
 - All other models all the ports are switched.
 Both models can be accessed through the IP 192.168.88.1, the username is admin and there is no password.
 Please connect with your web browser to this IP address to configure it. See this page for connection and
-configuration guides: [RouterOS documentation](/docs/introduction)
+configuration guides: [RouterOS documentation](../docs/introduction.md)
 
 ## Reset button
 

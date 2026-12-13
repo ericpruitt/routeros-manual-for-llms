@@ -120,7 +120,7 @@ The package includes the following accessories that come with the device:
 - ADAPT1_EU/US switching power supply, 24 V, 1.5 A, 36 W.
 - SET1_ K-55 fastening set
 - PAD1_ 4 pcs Pad D=7; H=1.5 mm, one side adhesive 3M988T
-See the [MikroTik wired interface compatibility](/docs/wired-connections/mikrotik-wired-interface-compatibility) table for supported SFP modules.
+See the [MikroTik wired interface compatibility](../docs/wired-connections/mikrotik-wired-interface-compatibility.md) table for supported SFP modules.
 
 ## Specifications
 

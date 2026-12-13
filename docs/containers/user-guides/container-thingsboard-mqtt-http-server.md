@@ -10,9 +10,9 @@ With containers, RouterOS can run servers that would otherwise need a separate d
 
 Many users need a server that collects data, stores it and shows it in a way that is easy to understand. [ThingsBoard](https://thingsboard.io/) is such a platform. It is positioned as an IoT platform; see its [use cases](https://thingsboard.io/iot-use-cases/).
 
-For RouterOS, ThingsBoard works as an MQTT broker and as an HTTP server: RouterOS can send data to it with [MQTT publish](../../internet-of-things/mqtt/index.md) or with an [HTTP POST](../../system-information-and-utilities/fetch.md). See the ThingsBoard [MQTT API](https://thingsboard.io/docs/reference/mqtt-api/) and [HTTP API](https://thingsboard.io/docs/reference/http-api/).
+For RouterOS, ThingsBoard works as an MQTT broker and as an HTTP server: RouterOS can send data to it with [MQTT publish](../../internet-of-things/mqtt.md) or with an [HTTP POST](../../system-information-and-utilities/fetch.md). See the ThingsBoard [MQTT API](https://thingsboard.io/docs/reference/mqtt-api/) and [HTTP API](https://thingsboard.io/docs/reference/http-api/).
 
-With [scripting](../../developer-guides/scripting/index.md), you can collect RouterOS statistics (uptime, GPS coordinates, packet counters and almost anything that you can print in the terminal), build a JSON message from them, and send it to ThingsBoard from the [scheduler](../../system-information-and-utilities/scheduler.md). See [MQTT and ThingsBoard configuration](../../internet-of-things/mqtt/mqtt-and-thingsboard-configuration.md) for an example script. ThingsBoard stores the data and shows it in dashboards with [widgets](https://thingsboard.io/docs/user-guide/ui/widget-library/): graphs, tables, maps and more.
+With [scripting](../../developer-guides/scripting.md), you can collect RouterOS statistics (uptime, GPS coordinates, packet counters and almost anything that you can print in the terminal), build a JSON message from them, and send it to ThingsBoard from the [scheduler](../../system-information-and-utilities/scheduler.md). See [MQTT and ThingsBoard configuration](../../internet-of-things/mqtt/mqtt-and-thingsboard-configuration.md) for an example script. ThingsBoard stores the data and shows it in dashboards with [widgets](https://thingsboard.io/docs/user-guide/ui/widget-library/): graphs, tables, maps and more.
 
 ThingsBoard provides single-instance images with different databases, for example:
 
@@ -23,14 +23,14 @@ This guide uses **tb-postgres**, a single instance of ThingsBoard with a Postgre
 
 ## Summary
 
-Read the [container](../../) guide first, especially the [disclaimer](../../#disclaimer) and the [requirements](../../#requirements): the `container` package must be installed and containers enabled in device-mode. The MQTT test needs the `iot` package.
+Read the [container](../../containers.md) guide first, especially the [disclaimer](../../containers.md#disclaimer) and the [requirements](../../containers.md#requirements): the `container` package must be installed and containers enabled in device-mode. The MQTT test needs the `iot` package.
 
 The tb-postgres image is available for ARM64 and AMD64 (CHR and x86) only; check its [tags](https://hub.docker.com/r/thingsboard/tb-postgres/tags) for the current list.
 
 ThingsBoard is a server that needs more resources than most containers:
 
 - **Disk** - the image takes about 1 GB to download and about 1.1 GB after extraction, and the database grows with the data that you store. This example uses an external disk, `disk1`; plan a reserve, especially if you run more containers.
-- **RAM** - the ThingsBoard documentation recommends at least 1 GB of RAM for a single instance with PostgreSQL and a light load (a few messages per second), and 2-4 GB for more. ThingsBoard alone, without load, uses about 750 MB; on a router with 1 GB of RAM, little memory is left for RouterOS and other services, so use a device with more RAM. See [Memory](../../#memory) for how to limit the memory that a container uses.
+- **RAM** - the ThingsBoard documentation recommends at least 1 GB of RAM for a single instance with PostgreSQL and a light load (a few messages per second), and 2-4 GB for more. ThingsBoard alone, without load, uses about 750 MB; on a router with 1 GB of RAM, little memory is left for RouterOS and other services, so use a device with more RAM. See [Memory](../../containers.md#memory) for how to limit the memory that a container uses.
 
 ## Configuration
 
@@ -98,7 +98,7 @@ Mount folders for the data (including the database) and for the logs:
 
 ### Image
 
-This example downloads the image from Docker Hub (see [Registry](../../#registry)); you can also import it from a [.tar](../../#option-b-import-image-from-pc) file. Set the directory where the downloaded image is extracted:
+This example downloads the image from Docker Hub (see [Registry](../../containers.md#registry)); you can also import it from a [.tar](../../containers.md#option-b-import-image-from-pc) file. Set the directory where the downloaded image is extracted:
 
 ```routeros
 /container/config/set tmpdir=disk1/pull
@@ -157,7 +157,7 @@ Select the new device and open **Manage credentials**. Copy the access token, or
 
 ![ThingsBoard device credentials dialog with the access token](./img/container-thingsboard-mqtt-http-server-04.webp)
 
-On the router, add ThingsBoard as an [MQTT broker](../../internet-of-things/mqtt/index.md), with the access token as the user name:
+On the router, add ThingsBoard as an [MQTT broker](../../internet-of-things/mqtt.md), with the access token as the user name:
 
 ```routeros
 /iot/mqtt/brokers/add name=tb address=172.22.0.2 port=1883 username=YOUR_TOKEN
@@ -306,4 +306,4 @@ Add the broker with the router's address from the 8883 forwarding rule, and publ
 
 The value appears in the device's **Latest telemetry** tab in ThingsBoard.
 
-For the commands used in this guide, see [`/container`](../../cli-reference/container/container.md), [`/container/config`](../../../cli-reference/container/config/), [`/container/mounts`](../../../cli-reference/container/mounts/), [`/container/envs`](../../../cli-reference/container/envs/), [`/certificate`](../../cli-reference/certificate/certificate.md), [`/iot/mqtt/brokers`](../../../cli-reference/iot/mqtt/brokers/) and [`/iot/mqtt/publish`](../../../cli-reference/iot/mqtt/publish/).
+For the commands used in this guide, see [`/container`](../../cli-reference/container.md), [`/container/config`](../../cli-reference/container/config.md), [`/container/mounts`](../../cli-reference/container/mounts.md), [`/container/envs`](../../cli-reference/container/envs.md), [`/certificate`](../../cli-reference/certificate.md), [`/iot/mqtt/brokers`](../../cli-reference/iot/mqtt/brokers.md) and [`/iot/mqtt/publish`](../../cli-reference/iot/mqtt/publish.md).
