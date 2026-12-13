@@ -19,7 +19,8 @@ not track file modification times, file timestamps are maintained in that
 script. If you do not run `./timestamps.sh` first, then _wget(1)_ may not
 update the local Markdown files because it will erroneously believe your files
 are newer than what is on the server. After that, run `make` to refresh your
-repository.
+repository. Note that the Makefile shell scripts include commands that depend
+on GNU extensions.
 
   [manual]: https://manual.mikrotik.com/
   [llms.txt]: https://llmstxt.org/
