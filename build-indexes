@@ -12,7 +12,8 @@ split out into different sections by topic. This is an overview of what the \
 indexes contain. To get the paths to the actual documentation, you will have \
 to read the indexes. Since all of the text in this listing comes from the \
 indexes verbatim, you can search/grep for it to get the documentation paths \
-for a particular piece of text.
+for a particular piece of text. Only text files are included, so even if you \
+have vision capabilities, do not try to read image files.
 
 Any URLs that begin with "https://manual.mikrotik.com/" usually have a local \
 copy in this repository; the exceptions are files that were never downloaded, \

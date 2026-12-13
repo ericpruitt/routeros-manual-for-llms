@@ -1,6 +1,6 @@
 # MikroTik RouterOS Manual
 
-This repository contains documentation for MikroTik RouterOS. The indexes are split out into different sections by topic. This is an overview of what the indexes contain. To get the paths to the actual documentation, you will have to read the indexes. Since all of the text in this listing comes from the indexes verbatim, you can search/grep for it to get the documentation paths for a particular piece of text.
+This repository contains documentation for MikroTik RouterOS. The indexes are split out into different sections by topic. This is an overview of what the indexes contain. To get the paths to the actual documentation, you will have to read the indexes. Since all of the text in this listing comes from the indexes verbatim, you can search/grep for it to get the documentation paths for a particular piece of text. Only text files are included, so even if you have vision capabilities, do not try to read image files.
 
 Any URLs that begin with "https://manual.mikrotik.com/" usually have a local copy in this repository; the exceptions are files that were never downloaded, like images and site pages such as the changelog. If the URL is a directory or does not have an extension, then the local Markdown file can be found at the basename with ".md" appended; the local path for <https://manual.mikrotik.com/some/dir/> would be "some/dir.md" and for <https://manual.mikrotik.com/another/path> would be "another/path.md".
 
