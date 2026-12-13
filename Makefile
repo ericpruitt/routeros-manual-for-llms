@@ -4,6 +4,8 @@
 WGET = wget --max-redirect=0
 
 all: AGENTS.md download
+	$(MAKE) trim
+	$(MAKE) links
 
 ALWAYS_RUN:  # Dummy target
 
