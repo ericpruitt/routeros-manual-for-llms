@@ -1913,4 +1913,3 @@ touch -d 2026-12-11T08:39:16Z 'manual.mikrotik.com/hardware/wireless-wire-cube.m
 touch -d 2026-12-11T08:39:16Z 'manual.mikrotik.com/hardware/wireless-wire-dish.md'
 touch -d 2026-12-11T08:39:16Z 'manual.mikrotik.com/hardware/woobm-usb.md'
 touch -d 2026-12-11T08:39:16Z 'manual.mikrotik.com/hardware/wsap-ac-lite.md'
-touch -d 2026-12-13T06:31:29Z 'manual.mikrotik.com/x.md'
