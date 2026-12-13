@@ -9,7 +9,8 @@ the documentation, rewriting URLs to reference local files, and generating
 AGENTS.md & indexes to reduce the amount of context required for models to get
 their bearings in the documentation. [MikroTik's llms.txt][mikrotik-llms.txt]
 consumes around 115k tokens on most models while this repository's AGENTS.md
-uses about 20k.
+uses about 20k. Point your AI to the "manual.mikrotik.com/" folder to get
+started.
 
 The author has a scheduled, automatic job that will update this repository when
 MikroTik's website is changed. If you wish to update your copy of this

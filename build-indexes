@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import itertools
+import os
 import re
 import sys
 
@@ -30,6 +31,8 @@ def main(argv):
     index = None
 
     with open(argv[1]) as fd:
+        os.chdir(argv[2])
+
         for line in itertools.chain(fd, (None, )):
             if line is not None:
                 # Skip this reference since we never download this file.

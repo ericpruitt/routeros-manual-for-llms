@@ -3,7 +3,9 @@
 # Disallow redirects with wget for security.
 WGET = wget --max-redirect=0
 
-all: AGENTS.md download
+ROOT = manual.mikrotik.com
+
+all: $(ROOT)/AGENTS.md download
 	$(MAKE) trim
 	$(MAKE) links
 
@@ -16,14 +18,17 @@ llms.txt: ALWAYS_RUN
 	$(WGET) --timestamping https://manual.mikrotik.com/llms.txt
 
 # Generate AGENTS.md from llms.txt.
-AGENTS.md: llms.txt build-indexes
-	rm -f AGENTS.md index-??-*.md
-	./build-indexes llms.txt
+$(ROOT)/AGENTS.md: llms.txt build-indexes
+	rm -f $@ $(ROOT)/index-??-*.md
+	./build-indexes llms.txt $(ROOT)
 
 # Downloaded the latest files from Mikrotik.
 download: llms.txt
 	@set -f -u; \
-	urls="$$(grep -Eo ']\(https://[^)]+\.md' llms.txt | cut -b3-)"; \
+	cd $(ROOT); \
+	urls="$$( \
+		grep -Eo ']\(https://[^)]+\.md' $(PWD)/llms.txt | cut -b3- \
+	)"; \
 	url_count="$$(printf '%s\n' $$urls | wc -l)"; \
 	i=0; \
 	for url in $$urls; do \
@@ -50,14 +55,13 @@ download: llms.txt
 	done
 
 # Delete unreferenced Markdown files.
-trim:
-	grep -h -o -r -E ']\(https://manual.mikrotik.com/[^)]+\.md' * \
-	| cut -d/ -f4- \
+trim: llms.txt
+	grep -h -o -r -E ']\(https://[^)]+\.md' llms.txt \
+	| sed 's@^](https://manual.mikrotik.com/@$(ROOT)/@' \
 	| sort -u  > references.tmp
-	find \
+	find $(ROOT) \
 		\! -iname AGENTS.md \
 		\! -name "index-??-*.md" \
-		\! -name "README.md" \
 		-iname "*.md" \
 	| grep -F -v -f references.tmp \
 	| grep -E -v '(/|^)\.\.(/|$$)|\s' \
@@ -72,7 +76,7 @@ trim:
 # restores the modification times of the files it changes, so "timestamps.sh"
 # needs no adjustment for it.
 links:
-	./rewrite-links --write
+	./rewrite-links --write $(ROOT)
 
 # Fractional seconds get stripped because HTTP's Last-Modified header only has
 # whole-second granularity.
@@ -81,10 +85,9 @@ timestamps.sh: ALWAYS_RUN
 		"#!/bin/sh" \
 		"set -e -u -f" \
 	;
-	TZ=UTC find \
+	TZ=UTC find $(ROOT) \
 		\! -iname AGENTS.md \
 		\! -name "index-??-*.md" \
-		\! -name "README.md" \
 		-iname "*.md" \
 		-printf "touch -d %TY-%Tm-%TdT%TH:%TM:%TSZ '%p'\\n" \
 	| sed "s/[.][0-9]*Z '/Z '/" \
@@ -103,7 +106,6 @@ commit:
 		echo "Nothing to commit."; \
 	else \
 		$(MAKE) timestamps.sh; \
-		git add .; \
-		git reset Makefile build-indexes rewrite-links; \
+		git add timestamps.sh $(ROOT); \
 		git commit -m "Refresh documentation"; \
 	fi

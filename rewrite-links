@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Usage: rewrite-links [--write]
+Usage: rewrite-links [--write] DOCUMENTATION_ROOT
 
 Make every link in the documentation resolve from its own file.
 
@@ -34,7 +34,8 @@ Options:
 
 Exit Statuses:
 - 0: The report was printed or the files were rewritten.
-- 2: Bad usage / invalid command line options.
+- 2: Bad usage, invalid command line options or a documentation root that is
+     not a folder.
 """
 import collections
 import glob
@@ -267,30 +268,48 @@ def usage(name):
 
     Return: The exit status for bad usage.
     """
-    print(f"usage: {name} [--write]", file=sys.stderr)
+    print(f"usage: {name} [--write] DOCUMENTATION_ROOT", file=sys.stderr)
 
     return 2
 
 
 def main(argv):
     """
-    Report or apply the rewrites for every Markdown file in this repository.
+    Report or apply the rewrites for every Markdown file below a root folder.
 
     Arguments:
-    - argv: Command line arguments.
+    - argv: Command line arguments, including the documentation root to walk
+      and an optional --write to apply the rewrites instead of reporting them.
 
     Return: 0 when the report was printed or the files were rewritten, 2 when
-    an unrecognized option was given.
+    the arguments were bad or the documentation root is not a folder.
     """
     write = False
 
-    for arg in argv[1:]:
-        if arg != "--write":
+    parameters = argv[1:]
+
+    if len(parameters) not in (1, 2):
+        return usage(argv[0])
+    else:
+        try:
+            parameters.remove("--write")
+            write = True
+        except ValueError:
+            pass
+
+        if len(parameters) != 1:
             return usage(argv[0])
 
-        write = True
+        folder = parameters[0]
 
-    paths = sorted(glob.glob("**/*.md", recursive=True))
+        if not os.path.isdir(folder):
+            print(f"{argv[0]}: {folder!r}: does not exist or is not a folder",
+                file=sys.stderr)
+            return 2
+
+        pattern = os.path.join(folder, "**", "*.md")
+
+    paths = sorted(glob.glob(pattern, recursive=True))
     texts = {}
     # Times are taken before the read, which can itself move the access
     # time, so that a rewritten file keeps the times it had before this
