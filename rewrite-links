@@ -22,7 +22,9 @@ Each link is resolved with the site's conventions and rewritten to the target
 that resolves against the file containing it. Links that already resolve that
 way, links to other sites and links to images and files that were never
 downloaded are left alone. A link to a ".mdx" page becomes a link to the ".md"
-copy of it, but only when that copy was downloaded.
+copy of it, but only when that copy was downloaded. A link to a page that the
+site never lists in llms.txt is rewritten to the page it is about when
+REDIRECTS pairs the two.
 
 The modification time of a rewritten file is restored, because the download in
 the Makefile compares it against the server's Last-Modified header and a bumped
@@ -50,6 +52,15 @@ LINK_RE = re.compile(r"\]\(([^)\s]*)[^)]*\)")
 PAGE_DIR_RE = re.compile(r"^(.*)/([^/]+)/\2(?:\.mdx?)?$")
 SCHEME_RE = re.compile(r"^[a-z][a-z0-9+.-]*:")
 DOC_EXTS = ("", ".md", ".mdx")
+
+# Pages that the site links to but never lists in llms.txt, so they are never
+# downloaded, paired with the page the link is actually about. The keys are
+# paths that the site serves, so a link is looked up here only after it has
+# been read the way the site reads it.
+REDIRECTS = {
+    "docs/tags/netinstall":
+        "docs/getting-started/installation-and-upgrade/netinstall",
+}
 
 
 def candidates(base, target):
@@ -156,22 +167,45 @@ def link_to(path, document, frag):
     return link + "#" + frag if frag else link
 
 
-def classify(documents, path, link):
+def site_path(root, path, target, rooted):
+    """
+    Return the path that the site serves `target` from.
+
+    Arguments:
+    - root: Documentation root that `path` lives under.
+    - path: Path of the file that contains the link.
+    - target: Path part of the link, without its fragment.
+    - rooted: Whether the link was written against the site's root.
+
+    Return: A path with no leading or trailing separator, or None when the
+    link is relative to another site.
+    """
+    if rooted:
+        return target.strip("/")
+
+    joined = os.path.normpath(os.path.join(path.removesuffix(".md"), target))
+
+    return os.path.relpath(joined, root).strip("/")
+
+
+def classify(documents, root, path, link):
     """
     Return what should be done with one link in one file.
 
     Arguments:
     - documents: Paths of the documents that exist.
+    - root: Documentation root that `path` lives under.
     - path: Path of the file that contains the link.
     - link: The link as it was written, including its fragment.
 
     Return: The state of the link and the link that should replace it, if any.
     The states are "conforming" when the link already resolves from the file
-    that has it, "rewrite" when its path is changed, "url" when a rooted link
-    names no local document and is replaced with the site's URL, "asset" when
-    an image or file is named, "anchor" for a self-reference, "external" for a
-    link to another site and "missing" when nothing in this repository matches
-    the link.
+    that has it, "rewrite" when its path is changed, which includes a link to
+    an undownloaded page that REDIRECTS pairs with a downloaded one, "url"
+    when a rooted link names no local document and is replaced with the site's
+    URL, "asset" when an image or file is named, "anchor" for a
+    self-reference, "external" for a link to another site and "missing" when
+    nothing in this repository matches the link.
     """
     target, _, frag = link.partition("#")
 
@@ -197,6 +231,12 @@ def classify(documents, path, link):
         document = find(documents, "", target)
     else:
         document = resolve(documents, path, target, frag)
+
+    if not document:
+        subject = REDIRECTS.get(site_path(root, path, target, rooted))
+
+        if subject:
+            document = find(documents, root, subject)
 
     if document:
         literal = os.path.normpath(os.path.join(os.path.dirname(path),
@@ -334,7 +374,7 @@ def main(argv):
 
         for match in LINK_RE.finditer(text):
             link = match.group(1)
-            state, new = classify(documents, path, link)
+            state, new = classify(documents, folder, path, link)
 
             states[state] += 1
 
