@@ -7,7 +7,7 @@ import sys
 AGENTS_MD_HEADER = """\
 # MikroTik RouterOS Manual
 
-This repository contains documentation for MikroTik RouterOS. The indexes are \
+This directory contains documentation for MikroTik RouterOS. The indexes are \
 split out into different sections by topic. This is an overview of what the \
 indexes contain. To get the paths to the actual documentation, you will have \
 to read the indexes. Since all of the text in this listing comes from the \
