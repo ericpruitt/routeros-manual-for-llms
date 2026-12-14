@@ -8,6 +8,7 @@ ROOT = manual.mikrotik.com
 all: $(ROOT)/AGENTS.md download
 	$(MAKE) trim
 	$(MAKE) links
+	$(MAKE) remove-sections-from-introduction
 
 ALWAYS_RUN:  # Dummy target
 
@@ -68,6 +69,15 @@ trim: llms.txt
 	| xargs -t rm -f
 	rm -f references.tmp
 
+# These sections reference information that's not available in the repo and/or
+# not relevant to an LLM.
+remove-sections-from-introduction:
+	./remove-sections $(ROOT)/docs/introduction.md \
+		"Getting support" \
+		"Machine-readable access for AI tools" \
+		"Release notes and documentation updates" \
+	;
+
 # Rewrite the links in the downloaded pages so that they resolve from the file
 # that contains them. MikroTik authors its links relative to the directory that
 # the page is served from, which is one level deeper than the mirrored tree, so
@@ -102,6 +112,7 @@ timestamps.sh: ALWAYS_RUN
 commit:
 	$(MAKE) trim
 	$(MAKE) links
+	$(MAKE) remove-sections-from-introduction
 	if git diff --quiet; then \
 		echo "Nothing to commit."; \
 	else \

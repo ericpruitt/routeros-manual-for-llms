@@ -1,0 +1,20 @@
+#!/usr/bin/env python3
+import os
+import re
+import sys
+
+sections = sys.argv[2:]
+assert sections
+
+with open(sys.argv[1]) as fd:
+    stats = os.fstat(fd.fileno())
+    section_pattern = "|".join(map(re.escape, sections))
+    pattern = rf"^\s*(#+)\s*({section_pattern})[\s#]*?.*?(?=\n\1\s*\S|\Z)"
+    updated_contents = re.sub(
+        pattern, "", fd.read(), flags=re.DOTALL | re.IGNORECASE | re.MULTILINE
+    )
+
+with open(sys.argv[1], "w") as fd:
+    print(updated_contents.rstrip(), file=fd)
+
+os.utime(sys.argv[1], ns=(stats.st_atime_ns, stats.st_mtime_ns))
