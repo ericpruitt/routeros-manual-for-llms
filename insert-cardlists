@@ -126,7 +126,6 @@ def main(argv):
             fd.write("\n".join(lines))
 
         os.utime(argv[1], ns=(info.st_atime_ns, info.st_mtime_ns))
-        print(f"{argv[1]}: {len(items)} entries")
 
     return 0
 
