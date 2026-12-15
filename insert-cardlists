@@ -4,6 +4,13 @@ Usage: insert-cardlists MARKDOWN_PAGE HTML_FILE
 
 Replace the card list tags in a page with a Markdown list.
 
+AI Disclosure:
+- Authorship: AI-generated
+- Models: qwen3.8-flash-next
+- Scope: User dictated task to agent. Agent's first two implementations were
+  far too complex, so the user outlined exactly how the HTML should be parsed
+  which is reflected in the implementation below.
+
 The mirrored pages carry "<DocCardList />" and "<SectionCardList />" tags,
 which are components that nothing here renders. The site builds those cards
 from metadata that the Markdown does not carry, so the list has to come from
