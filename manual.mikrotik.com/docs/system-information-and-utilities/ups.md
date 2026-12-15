@@ -1,9 +1,5 @@
 # UPS
 
-> UPS monitor feature for APC UPS units supports serial/USB connections, enabling graceful power outage handling with hibernate and safe reboot capabilities. It monitors battery status, runs tests, logs power changes,...
-
-# UPS
-
 ## Summary
 
 **Sub-menu:** `/system/ups`

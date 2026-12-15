@@ -1,9 +1,5 @@
 # Configuration Management
 
-> Manage the RouterOS configuration: undo and redo changes, use safe mode to avoid locking yourself out, export the configuration as a script and import it on another router, run scripts automatically after upload, and...
-
-# Configuration Management
-
 RouterOS records every configuration change, so you can undo it, and offers safe mode, which
 undoes your changes when the connection to the router is lost. The configuration can be exported
 as a script, imported on the same or another router, and reset to the defaults. For a binary copy

@@ -1,9 +1,5 @@
 # Identity
 
-> The system identity is the router's name, shown in the CLI prompt, in neighbor discovery, as the SNMP system name and as the DHCP client host name. Set it in the CLI, in WinBox or over SNMP.
-
-# Identity
-
 The system identity is the name of the router. The default is `MikroTik`. Give each router its own name so that you can tell them apart. The identity appears in several places, including:
 
 - In the command-line prompt, for example `[admin@Riga-Office-GW] >`, and in the title of the WinBox connection.

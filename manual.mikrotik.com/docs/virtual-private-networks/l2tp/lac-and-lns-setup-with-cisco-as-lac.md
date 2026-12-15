@@ -1,9 +1,5 @@
 # LAC and LNS setup with Cisco as LAC
 
-> This page explains how to configure a MikroTik RouterOS device as an L2TP Network Server (LNS) to establish VPDN connections with a Cisco router acting as an LAC. It includes basic configuration examples for PPPoE...
-
-# LAC and LNS setup with Cisco as LAC
-
 LAC/LNS setup, otherwise known as Virtual Private DialUp Network (VPDN), allows long-distance point-to-point connection between remote dial-up users and private networks.
 
 A Dial-up client uses PPPOE to connect to a L2TP access concentrator (LAC), LAC determines that the session should be forwarded through an IP network to the L2TP Network Server (LNS), creates L2TP tunnel and forwards PPP frames to the server where the client is authenticated and the session is established (see diagram below).

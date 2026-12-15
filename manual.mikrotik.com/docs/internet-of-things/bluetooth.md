@@ -1,9 +1,5 @@
 # Bluetooth
 
-> This page documents MikroTik RouterOS's Bluetooth IoT functionality, covering Bluetooth channel structure, advertising packet formats, and configuration via the /iot/bluetooth submenu. It explains PDU types, antenna...
-
-# Bluetooth
-
 This section covers Bluetooth-based IoT examples. Use it to configure Bluetooth tag tracking and integrate collected data with MQTT and ThingsBoard.
 
 - [MikroTik Beacon Manager](bluetooth/mikrotik-beacon-manager.md): 4 items

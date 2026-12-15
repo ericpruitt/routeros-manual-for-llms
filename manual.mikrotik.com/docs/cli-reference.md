@@ -1,9 +1,5 @@
 # CLI Reference
 
-> The CLI reference documents RouterOS command menus and properties by console path. Use this section to look up command syntax, configuration objects, and operational commands for RouterOS features.
-
-# CLI Reference
-
 The CLI reference documents RouterOS command menus and properties by console path. Use this section to look up command syntax, configuration objects, and operational commands for RouterOS features.
 
 ## Argument types

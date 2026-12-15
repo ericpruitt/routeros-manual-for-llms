@@ -1,9 +1,5 @@
 # Layer7
 
-> Layer7 protocol inspection matches regular expressions against the payload of IPv4 ICMP, TCP and UDP streams. The page covers the inspection window, direction requirements, regular expression syntax, examples for RDP...
-
-# Layer7
-
 Layer7-protocol matches a regular expression against the payload of an IPv4 ICMP, TCP or UDP stream. Use it when the port does not identify the protocol reliably, for example when an application runs on non-standard ports, and the payload contains a recognizable signature. The examples use RDP and Telnet because both payloads contain distinctive strings.
 
 :::warning

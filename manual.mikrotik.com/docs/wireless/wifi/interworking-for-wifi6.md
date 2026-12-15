@@ -1,9 +1,5 @@
 # Interworking for WiFi6
 
-> Advertise IEEE 802.11u Interworking and Hotspot 2.0 information from a RouterOS access point with interworking profiles: which values beacons carry, which ones clients query with ANQP, how to encode NAI realms by...
-
-# Interworking for WiFi6
-
 **Package:** `wifi-qcom`
 
 Beacons and probe responses carry only a little information about a network: its name, security and capabilities. IEEE 802.11u (Interworking with External Networks) adds more, so that a client can choose an access point by the networks and services behind it before it associates.

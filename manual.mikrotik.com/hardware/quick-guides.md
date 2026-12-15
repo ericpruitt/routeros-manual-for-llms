@@ -1,9 +1,5 @@
 # Quick Guides
 
-> One-page quick guides for MikroTik products: first steps, safety and regulatory information in 30 languages.
-
-# Quick Guides
-
 One-page quick guides for MikroTik products. Each guide contains first steps, safety and regulatory information, and the technical specifications, in 30 languages.
 
 - [Quick Guide - 5GHz RouterBOARD ax series](quick-guide-5ghz-routerboard-ax-series.md): Quick guide for the MikroTik 5GHz RouterBOARD ax series: first steps, safety and regulatory information.

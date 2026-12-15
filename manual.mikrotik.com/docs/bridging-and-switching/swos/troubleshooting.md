@@ -1,9 +1,5 @@
 # Cannot upgrade SwOS
 
-> MikroTik switches that support SwOS store two separate firmware images in flash memory: a primary (active) image and a backup image. Under normal operation, the device boots from the primary image. When a firmware...
-
-# Cannot upgrade SwOS
-
 ---
 
 ## Overview

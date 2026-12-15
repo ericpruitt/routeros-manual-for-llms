@@ -1,9 +1,5 @@
 # SSTP
 
-> SSTP in RouterOS: set up an SSTP server and client, secure the tunnel with a server certificate, require client certificates, choose the TLS settings, open the firewall, and find why a client does not connect.
-
-# SSTP
-
 The Secure Socket Tunneling Protocol (SSTP) carries a PPP link inside a TLS session. It uses TCP port 443, the port of HTTPS, so it passes most firewalls, NAT devices and web proxies. Use SSTP where networks block other VPN protocols.
 
 - The users and their settings are in the PPP user database or on a RADIUS server: see [PPP AAA](../authentication-authorization-accounting/ppp-aaa.md).

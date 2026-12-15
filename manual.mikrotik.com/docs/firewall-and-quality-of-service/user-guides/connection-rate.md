@@ -1,9 +1,5 @@
 # Connection rate
 
-> Connection Rate is a MikroTik RouterOS firewall feature that monitors and filters traffic based on connection speed, using 'connection-bytes' and 'connection-rate' to detect high-speed connections for prioritization...
-
-# Connection rate
-
 Connection rate is a firewall matcher that selects packets by the present speed of their connection. Together with the `connection-bytes` matcher it finds the connections that transfer a lot of data at a high rate, for example to give them a lower priority.
 
 ## How it works

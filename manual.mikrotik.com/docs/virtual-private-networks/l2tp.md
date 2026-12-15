@@ -1,9 +1,5 @@
 # L2TP
 
-> L2TP in RouterOS: set up an L2TP server and client, protect the tunnel with IPsec, open the firewall for it, carry large packets and bridge Ethernet over the PPP link, use L2TPv3, and connect two sites at layer 2...
-
-# L2TP
-
 The Layer Two Tunneling Protocol (L2TP, [RFC 2661](https://tools.ietf.org/html/rfc2661)) carries a PPP link over an IP network. RouterOS uses it in two ways:
 
 - An L2TP server gives remote users and remote routers a PPP connection into the network. The users and their settings are in the PPP user database or on a RADIUS server: see [PPP AAA](../authentication-authorization-accounting/ppp-aaa.md).

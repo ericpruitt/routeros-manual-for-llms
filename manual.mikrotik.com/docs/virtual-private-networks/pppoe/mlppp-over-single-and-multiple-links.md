@@ -1,9 +1,5 @@
 # MLPPP over single and multiple links
 
-> Multilink PPP in RouterOS: use MRRU on a single PPP link to carry full-size packets without lowering the TCP MSS, and join several PPPoE links to one provider into a single connection.
-
-# MLPPP over single and multiple links
-
 Multilink PPP (MP, MLPPP, [RFC 1990](https://tools.ietf.org/html/rfc1990)) splits packets into fragments, sends them over one or more PPP links, and joins them again on the other side. Both sides must support it: they agree on it with an LCP option when the link starts. RouterOS uses it in two ways:
 
 - On a single link, to carry packets that are larger than the MTU of the link.

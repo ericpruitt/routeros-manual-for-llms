@@ -1,9 +1,5 @@
 # Traceroute
 
-> The RouterOS traceroute tool: list the routers on the path to a host, read the per-hop loss and round-trip statistics, find where a path breaks, loops or is filtered, and trace from a VRF or a chosen source address.
-
-# Traceroute
-
 Traceroute lists the routers that packets pass on their way to a remote host, and shows for each of them how many probes it answered and how long the answers took. Use it to find where a connection fails or slows down: in your own network, at the ISP gateway or further away. To test only whether one host answers, use [ping](ping.md).
 
 Traceroute relies on the time to live (TTL) field in the IP header, which prevents routing loops: every router decrements the TTL of a packet it forwards, and when the TTL reaches zero, the router discards the packet and sends an ICMP time exceeded message back to the sender. Traceroute sends its first probe with TTL 1, so the first router on the path answers; the next probe has TTL 2 and reaches the second router, and so on, until the probe reaches the destination, which answers the probe itself.

@@ -1,9 +1,5 @@
 # PPTP
 
-> PPTP is a legacy VPN protocol that carries a PPP session over TCP 1723 and GRE. The page covers a router-to-router client and server example, PPP authentication and encryption profiles, MTU, static and dynamic server...
-
-# PPTP
-
 PPTP (Point-to-Point Tunneling Protocol) is a legacy VPN protocol that carries a PPP session
 between a client and a server. RouterOS can be either end: [`/interface/pptp-client`](../cli-reference/interface/pptp-client.md)
 connects to a remote server, and [`/interface/pptp-server`](../cli-reference/interface/pptp-server.md)

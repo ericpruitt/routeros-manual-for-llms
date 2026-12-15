@@ -1,9 +1,5 @@
 # Upgrade
 
-> Upgrade RouterOS from the router with check-for-updates and the release channels (long-term, stable, testing, development), upgrade from uploaded package files, automate upgrades with the scheduler, troubleshoot the...
-
-# Upgrade
-
 MikroTik devices are preinstalled with RouterOS, so installation is usually not needed, except in the case of installing RouterOS on a bare metal x86 PC or a virtual machine with CHR images. The upgrade procedure on already installed devices is straightforward.
 
 ## Version numbering

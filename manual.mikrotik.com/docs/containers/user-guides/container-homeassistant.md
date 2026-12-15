@@ -1,9 +1,5 @@
 # Container - HomeAssistant
 
-> Run Home Assistant in a RouterOS container: network, configuration mount, time zone, image download, first start and resource use.
-
-# Container - HomeAssistant
-
 ## Introduction
 
 With containers, RouterOS can run servers that would otherwise need a separate device or machine on your network.

@@ -1,9 +1,5 @@
 # Routing Table Calculation
 
-> Basic understanding of shortest path calculation.
-
-# Routing Table Calculation
-
 The link-state database describes the routers and links that interconnect them and are appropriate for forwarding. It also contains the cost (metric) of each link. This metric is used to calculate the shortest path to the destination network.
 
 Each router can advertise a different cost for its own link direction. This creates asymmetric links where packets to the destination travel over one path, but the response travels a different path. Asymmetric paths complicate troubleshooting.

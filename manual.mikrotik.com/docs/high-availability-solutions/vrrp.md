@@ -1,9 +1,5 @@
 # VRRP
 
-> VRRP provides a redundant default gateway by combining RouterOS routers into a virtual router. The page covers the protocol, virtual MAC addresses, master election and preemption, IPv4 and IPv6 configuration,...
-
-# VRRP
-
 VRRP (Virtual Router Redundancy Protocol) gives a LAN a redundant default gateway. Two or more
 routers form a virtual router with a shared virtual IP address and a shared virtual MAC address. One
 router is the master and forwards traffic for that address; the others are backups and take over if

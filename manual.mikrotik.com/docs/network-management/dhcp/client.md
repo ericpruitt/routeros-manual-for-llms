@@ -1,9 +1,5 @@
 # DHCP Client
 
-> The RouterOS DHCP client gets an IPv4 address and network settings for an interface from a DHCP server. This page explains what the client applies from a lease, the options it requests and sends, the routes it adds,...
-
-# DHCP Client
-
 **Sub-menu:** `/ip/dhcp-client`
 
 The DHCP client gets an IPv4 address and network settings for an interface from a DHCP server. It is typically used on the interface that connects the router to an ISP or another upstream network, and it can be enabled on any Ethernet-like interface. For how the DHCP exchange, leases and renewal work, see [DHCP concepts](../../network-management.md).

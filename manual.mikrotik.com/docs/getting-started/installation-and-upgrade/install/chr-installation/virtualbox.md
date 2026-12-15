@@ -1,9 +1,5 @@
 # CHR: VirtualBox Installation
 
-> Install MikroTik CHR in Oracle VirtualBox step by step: create the virtual machine with the CHR VDI image, set the boot order and the network adapter, start it and log in; supported network adapters and disk controllers.
-
-# CHR: VirtualBox Installation
-
 The MikroTik video "CHR: installing on VirtualBox" shows the installation:
 
 [![Thumbnail of the MikroTik video CHR: installing on VirtualBox](./img/chr_video.png)](https://www.youtube.com/watch?v=oHXkaHkSVVo)

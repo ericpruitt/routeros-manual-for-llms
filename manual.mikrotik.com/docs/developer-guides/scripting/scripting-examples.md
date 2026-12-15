@@ -1,9 +1,5 @@
 # Scripting examples
 
-> This page provides scripting examples for MikroTik RouterOS, demonstrating how to create and modify files, append text, check IP changes, strip netmasks, and resolve hostnames using RouterOS scripting commands.
-
-# Scripting examples
-
 It is not possible to create a file directly; however, you can use the following workaround:
 
 ```ros

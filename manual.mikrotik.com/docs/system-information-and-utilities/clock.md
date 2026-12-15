@@ -1,9 +1,5 @@
 # Clock
 
-> The RouterOS system clock: time sources (NTP client, MikroTik cloud service, GPS), time zone selection and automatic detection, manual GMT offset and daylight saving rules, and clock behavior at startup.
-
-# Clock
-
 The RouterOS system clock provides the local date and time for log entries, the [scheduler](scheduler.md), file creation times, certificate validity checks and other time-dependent functions. RouterOS keeps the time in UTC and applies the configured GMT offset, including daylight saving time (DST), when the time is displayed.
 
 No configuration is needed on a router with internet access: the time zone is detected automatically, and the MikroTik cloud service sets the clock when the router starts. For accurate timekeeping, enable the [NTP client](ntp.md).

@@ -1,9 +1,5 @@
 # Connection tracking
 
-> Connection tracking records the connections that pass through or end at the router. It is the basis of the stateful firewall and NAT: view the connection list, use connection states in firewall rules, adjust the...
-
-# Connection tracking
-
 Connection tracking records the logical connections that pass through the router or end at it, and relates each packet to its connection. The stateful firewall and NAT are built on it:
 
 - Firewall rules can match the state of the connection that a packet belongs to, also for protocols that have no connections of their own, such as UDP and ICMP.

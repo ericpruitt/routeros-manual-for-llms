@@ -1,9 +1,5 @@
 # Log
 
-> RouterOS logs system events in topics; rules in /system/logging send them to memory, a disk, the console, a syslog server (UDP, TCP or TLS; syslog or CEF format), email or a script. Read the log with /log/print.
-
-# Log
-
 RouterOS writes events to the system log: logins and login failures, configuration changes and who made them, interfaces going up and down, DHCP leases, protocol state changes and errors. Each entry has a time, one or more topics that say where it comes from and how important it is (for example `dhcp,info` or `system,error,critical`), and a message.
 
 Two menus decide what is kept and where it goes:

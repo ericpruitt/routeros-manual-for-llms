@@ -1,9 +1,5 @@
 # Port knocking
 
-> Port knocking keeps the management ports of a RouterOS router closed until a client connects to a secret sequence of ports; the firewall then adds the client to a trusted address list. Covers the knock rules in the...
-
-# Port knocking
-
 Every public IP address is scanned constantly, by bots and by services such as Shodan, and anyone can use the results to try brute-force attacks or known exploits against the open ports. Port knocking keeps the ports closed instead: the router only watches for connection attempts to a secret sequence of ports. A client that knocks on the right ports in the right order is added to the `secured` address list, and the firewall accepts its connections.
 
 A typical use is a router at a remote site that you manage from changing addresses, where a fixed list of allowed source addresses does not work.

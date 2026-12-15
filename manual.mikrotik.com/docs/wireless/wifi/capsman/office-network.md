@@ -1,9 +1,5 @@
 # Wi-Fi for an office with CAPsMAN
 
-> Build the Wi-Fi of an office with CAPsMAN: one staff SSID and one guest SSID on every access point, each in its own VLAN with DHCP, guests kept out of the office LAN by the default firewall, access points pinned to...
-
-# Wi-Fi for an office with CAPsMAN
-
 **Package:** `wifi-qcom`, `wifi-qcom-ac`
 
 This guide builds the Wi-Fi of an office with several access points that one router manages with CAPsMAN:

@@ -1,9 +1,5 @@
 # Try Before RMA
 
-> A pre-RMA diagnostic checklist for MikroTik hardware. Rule out common power, boot, connectivity, and LTE issues before submitting a warranty request.
-
-# Try Before RMA
-
 Before submitting a device for warranty repair (RMA), work through the checks below. Many apparent hardware issues are caused by power supplies, cables, software versions, or configuration — and can be resolved without sending the device back.
 
 ## Power and boot

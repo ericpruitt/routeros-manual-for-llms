@@ -1,9 +1,5 @@
 # Areas and Virtual Links
 
-> Understand the concept of OSPF areas and virtual links.
-
-# Areas and Virtual Links
-
 A distinctive feature of OSPF is the possibility to divide an AS into multiple routing areas, each with its own set of neighbors. Imagine a large network with 300+ routers and multiple links between them. Whenever a link flaps or some other topology change happens in the network, this change is flooded to all OSPF devices in the network. This results in a heavy load on the network and even downtime because [network convergence](../../routing-decision.md) can take some time for such a large network.
 
 A large single-area network can produce serious issues:

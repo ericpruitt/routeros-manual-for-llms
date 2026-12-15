@@ -1,9 +1,5 @@
 # Graphing
 
-> RouterOS graphing: record CPU, memory and disk usage and interface and simple queue traffic over time, view the daily, weekly, monthly and yearly graphs on the router's /graphs/ web page or in WinBox, choose who can...
-
-# Graphing
-
 Graphing records how the router is used over time and draws graphs of it:
 
 - CPU, memory and disk usage.

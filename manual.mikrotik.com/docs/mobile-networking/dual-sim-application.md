@@ -1,9 +1,5 @@
 # Dual SIM Application
 
-> The page describes how to configure and automate SIM card switching in MikroTik RouterOS for dual SIM LTE devices, including initial setup steps, roaming status checks, and sample scripts to switch between...
-
-# Dual SIM Application
-
 ## Summary
 
 The first script example shows how to switch between SIM slots in case mobile roaming is detected for LtAP mini devices. This could be useful for mobile vehicle applications, where cars, buses or trains could drive abroad and should use two SIM cards (one for a home network, the other for a roaming network). Since RouterOS has a roaming status in the LTE monitor (displayed only when roaming), we can use this in RouterOS scripts to change SIM cards accordingly.

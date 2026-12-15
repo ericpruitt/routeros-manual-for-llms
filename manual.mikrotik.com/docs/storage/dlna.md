@@ -1,9 +1,5 @@
 # DLNA Media Server
 
-> The DLNA media server shares video, music and picture files from a disk folder with TVs, phones and players on one interface. It covers limiting a server to one device, the servers that disk sharing creates, and how...
-
-# DLNA Media Server
-
 DLNA (Digital Living Network Alliance) is a set of network protocols that devices use to share digital media such as videos, photos and music. DLNA is built on UPnP (Universal Plug and Play), which gives devices discovery and control: devices find each other with SSDP (Simple Service Discovery Protocol), exchange control messages with SOAP (Simple Object Access Protocol), and describe themselves and their services in XML.
 
 The RouterOS media server shares the media files of a folder on a disk, for example a USB disk, another disk or a [tmpfs](tmpfs.md) folder, with TVs, phones and player applications such as VLC. Each server runs on one interface. Players on that interface find the server by its name and play the files from the router. The router serves the files as they are and does not convert them, so the player must support the file format.

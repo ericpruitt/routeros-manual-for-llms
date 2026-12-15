@@ -1,9 +1,5 @@
 # LTE products
 
-> LTE and 5G routers and modems: Chateau, LtAP, SXT/LHG/SXTsq kits, ATL, wAP LTE and related models.
-
-# LTE products
-
 LTE and 5G routers and modems, including Chateau, LtAP, SXT/LHG/SXTsq kits, ATL and wAP LTE. Pages cover SIM installation, antennas, powering and specifications.
 
 - [ATLGM&EG18-EA](atlgm-and-eg18-ea.md): User manual for the MikroTik ATLGM&EG18-EA: first-time setup, powering, ports, mounting, configuration, reset button, accessories and safety warnings. An advanced technology level (ATL) LTE solution with wide range MIMO 4x4 antennas for fast and stable connectivity in rural and urban areas.

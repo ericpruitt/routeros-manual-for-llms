@@ -1,9 +1,5 @@
 # WinBox v3 (Legacy)
 
-> WinBox v3 is the legacy GUI utility for administering MikroTik RouterOS: a native Windows program that runs on Linux and macOS with Wine. Use WinBox v4 for a native cross-platform application.
-
-# WinBox v3 (Legacy)
-
 :::warning
 This page documents the legacy WinBox v3 application, a Windows program that runs on Linux and macOS only with Wine. MikroTik now provides **WinBox v4**, a native cross-platform application for Windows, Linux, and macOS. See the [WinBox v4 documentation](./winbox.md) for the current version.
 

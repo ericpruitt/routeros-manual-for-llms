@@ -1,9 +1,5 @@
 # Upgrading to v7
 
-> Upgrade a router from RouterOS v6 to v7: what to prepare, how to run the upgrade, what the one-time configuration conversion does with BGP, OSPF, MPLS, routing filters, PIM-SM and User Manager, and what to check...
-
-# Upgrading to v7
-
 Upgrading from RouterOS v6 to v7 works the same way as an upgrade within v6: the router installs the new packages and reboots. During the first boot on v7, RouterOS converts the v6 configuration to the v7 format. Most routers need no further steps and work right after the reboot.
 
 Routing is the part that changed most between the two major releases. Read the sections about BGP, OSPF, MPLS and routing filters before you upgrade a router that runs them, and check the result after the upgrade. PIM-SM configuration is not converted, and the User Manager database is migrated with a separate command.

@@ -1,9 +1,5 @@
 # Netinstall for Linux
 
-> netinstall-cli is the Linux command-line version of Netinstall: prepare the network interface, run it with the RouterOS packages, and use its options for the configuration, scripts, license keys, branding, several...
-
-# Netinstall for Linux
-
 `netinstall-cli` is the Linux version of [Netinstall](../../installation-and-upgrade.md), a command-line program with almost the
 same functions as the Windows version.
 

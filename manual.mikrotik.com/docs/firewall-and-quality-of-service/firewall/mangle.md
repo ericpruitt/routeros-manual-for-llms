@@ -1,9 +1,5 @@
 # Mangle
 
-> The firewall mangle table of RouterOS marks packets, connections and routing decisions for other facilities, such as queues and policy routing, and changes fields of the IP header, such as the TCP MSS and DSCP.
-
-# Mangle
-
 The mangle table marks packets for later processing. Other facilities of RouterOS, such as queues, NAT and routing, find a packet by its mark and process it accordingly. There are three kinds of marks: packet marks, connection marks and routing marks. The marks exist only inside the router: they are not sent to the network.
 
 The mangle table is also used to change some fields of the IP header, such as the DSCP and TTL fields, and the MSS of TCP connections.

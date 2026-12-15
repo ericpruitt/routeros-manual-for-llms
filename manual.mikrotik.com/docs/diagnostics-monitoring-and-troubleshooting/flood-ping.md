@@ -1,9 +1,5 @@
 # Flood Ping
 
-> Flood ping sends a series of up to 1000 ICMP echo requests in one run and shows only the totals: requests sent, replies received and the shortest, average and longest round-trip time. It needs the traffic-gen...
-
-# Flood Ping
-
 Flood ping sends a series of ICMP echo requests to one host and, instead of a line for every reply as [ping](ping.md) prints, shows only the totals: how many requests it sent, how many replies came back, and the shortest, average and longest round-trip time. Use it to check a link for packet loss with many requests, for example a wireless link or a VPN tunnel. It works with IPv4 and IPv6 addresses and is not available on devices with the SMIPS architecture.
 
 Flood ping loads the link and the target, so use it only on links and hosts that you manage.

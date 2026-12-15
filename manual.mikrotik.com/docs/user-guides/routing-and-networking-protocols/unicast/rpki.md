@@ -1,9 +1,5 @@
 # RPKI
 
-> RPKI in RouterOS: connect to an RPKI validator with the RTR protocol, check prefixes, reject BGP routes with an invalid origin in a routing filter, and validate AS paths with ASPA. RTR versions, validator selection...
-
-# RPKI
-
 Resource Public Key Infrastructure (RPKI) lets the holder of an IP address block publish which
 autonomous system (AS) is authorized to originate routes for it. The published object is a Route Origin
 Authorization (ROA): a prefix, a maximum prefix length and an origin AS. An Autonomous System Provider Authorization (ASPA)

@@ -1,9 +1,5 @@
 # Bridging and Switching
 
-> Ethernet-like networks (Ethernet, Ethernet over IP, IEEE 802.11 in ap-bridge or bridge mode, WDS, VLAN) can be connected together using MAC bridges. The bridge feature allows the interconnection of hosts connected to...
-
-# Bridging and Switching
-
 ---
 
 ![Station A on LAN 1 and Station B on LAN 2, joined by a bridge device whose bridge connects MAC 1 and MAC 2 below the IP layer](./img/index-01.webp)

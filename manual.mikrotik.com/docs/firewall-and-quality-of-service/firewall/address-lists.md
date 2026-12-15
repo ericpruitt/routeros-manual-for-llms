@@ -1,9 +1,5 @@
 # Address lists
 
-> Address lists group IP addresses, prefixes, ranges and DNS names under one name for firewall rules. Entries can be static, added by rules with a timeout, or resolved from names.
-
-# Address lists
-
 An address list is a named set of IP addresses, prefixes and, for IPv4, address ranges. Filter, NAT, mangle and raw rules match it with `src-address-list` and `dst-address-list`, and `!` in front of the name matches every address that is not in the list. One rule then covers many addresses, and you change who it applies to by changing the list, not the rule.
 
 Entries come from three sources: you add them, firewall rules add them with the `add-src-to-address-list` and `add-dst-to-address-list` actions, and the router resolves DNS names you put in a list. IPv4 lists are in `/ip/firewall/address-list` and IPv6 lists in `/ipv6/firewall/address-list`. The two are separate, even when a list has the same name in both.

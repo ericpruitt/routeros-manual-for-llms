@@ -1,9 +1,5 @@
 # Btrfs RAID
 
-> This page provides step-by-step instructions for setting up a Btrfs RAID array in RouterOS, covering disk preparation, formatting, adding devices, balancing data, expanding the array, replacing members, and ensuring...
-
-# Btrfs RAID
-
 :::info
 This feature requires the `rose-storage` package; see [Storage](../../storage.md).
 :::

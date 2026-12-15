@@ -1,9 +1,5 @@
 # IP Packing
 
-> IP Packing collects outgoing packets on a link into larger packets and can compress them; the other router unpacks them. Both routers need neighbor discovery on the link.
-
-# IP Packing
-
 IP Packing collects the outgoing packets of an interface into larger packets (aggregation) and can also compress them. The router at the other end of the link unpacks them again. Both routers run RouterOS; packing is part of the system package. Use it on links where many small packets cost more than a few large ones.
 
 :::warning

@@ -1,9 +1,5 @@
 # Routing and Networking Protocols
 
-> Routing in RouterOS: how the router chooses routes, routing filters, policy routing, VRF and L3VPN, unicast, MPLS and multicast protocols, multi-core routing and the changes from RouterOS v6 to v7.
-
-# Routing and Networking Protocols
-
 These pages explain how RouterOS chooses and installs routes, and how to configure the routing protocols.
 
 | Task | Page | Menu |

@@ -1,9 +1,5 @@
 # Policy Routing
 
-> Policy routing in RouterOS allows steering traffic based on criteria to specific gateways, using custom routing tables and rules. It supports dynamic routing decisions with firewall mangle marking or basic routing...
-
-# Policy Routing
-
 Policy routing steers traffic that matches criteria to a specific gateway. Use it to force selected customers or protocols, such as HTTP traffic, to always use a particular gateway. It can also route local and overseas traffic through different gateways.
 
 RouterOS provides these components for policy routing:

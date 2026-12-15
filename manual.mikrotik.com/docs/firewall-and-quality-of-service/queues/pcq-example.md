@@ -1,9 +1,5 @@
 # PCQ example
 
-> Per Connection Queue (PCQ) is a RouterOS queuing method for equalizing bandwidth among users, with examples showing how to set download/upload limits using Queue Tree and Simple Queues.
-
-# PCQ example
-
 Per Connection Queue (PCQ) gives every device on a network its own speed limit with one queue, instead of one queue for each device. PCQ sorts the traffic into sub-streams with its classifier, for example one sub-stream for each destination address, and limits each sub-stream to `pcq-rate`.
 
 ## Limit every device on a LAN

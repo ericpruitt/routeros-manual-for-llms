@@ -1,9 +1,5 @@
 # CHR: Vultr Installation
 
-> Install MikroTik CHR on a Vultr cloud server: deploy the server with the SystemRescue ISO, write the CHR raw disk image to its disk with wget, unzip and dd, remove the ISO, set the admin password and connect by SSH.
-
-# CHR: Vultr Installation
-
 Vultr has more than [two dozen data center locations](https://www.vultr.com/features/datacenter-locations/)
 where you can deploy MikroTik CHR. To install CHR, deploy a server that starts from the
 SystemRescue ISO, write the CHR raw disk image to its disk, and start the server from the disk.

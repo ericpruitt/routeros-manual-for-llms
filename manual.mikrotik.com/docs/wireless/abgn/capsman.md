@@ -1,9 +1,5 @@
 # CAPsMAN for the wireless package
 
-> CAPsMAN for the wireless package (/caps-man): which CAPsMAN to use, what runs on the CAPsMAN router and on the access points, and the pages of this section: how CAPsMAN works and an office setup with VLANs. The...
-
-# CAPsMAN for the wireless package
-
 **Package:** `wireless`
 
 CAPsMAN (Controlled Access Point system Manager) manages many access points from one router. This section covers the CAPsMAN of the `wireless` package (`/caps-man`), for access points with `/interface/wireless`: 802.11a/b/g/n/ac access points that run the `wireless` package. `/system/package/print` shows the package of a device.

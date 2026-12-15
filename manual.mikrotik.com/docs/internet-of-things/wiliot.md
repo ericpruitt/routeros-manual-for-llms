@@ -1,9 +1,5 @@
 # Wiliot
 
-> Wiliot is an IoT company offering battery-free Bluetooth tags that broadcast telemetry data, requiring MikroTik RouterOS devices with Bluetooth support for gateway and bridge modes. The documentation guides users...
-
-# Wiliot
-
 **[Wiliot](https://www.wiliot.com/company)** is an **Internet of Things** company that is known for their [IoT Pixels](https://www.wiliot.com/product/iot-pixels) (labels) amongst other solutions. The great benefit of the pixel is that it is a battery free and label-size (compact) Bluetooth "tag" (that broadcasts Bluetooth beacons with telemetry data).
 
 - To power the IoT Pixel, you need a bridge ("energizer") device. It provides "energy" over radio waves and powers the IoT pixels from a distance.

@@ -1,9 +1,5 @@
 # Enterprise wireless security with User Manager
 
-> Use User Manager as the RADIUS server for standalone access points with PEAP and EAP-TLS: certificates for the server and a client, User Manager groups and users, an access point with the wireless package and one...
-
-# Enterprise wireless security with User Manager
-
 User Manager authenticates users with the Extensible Authentication Protocol (EAP). This guide sets up User Manager as the authentication server for standalone MikroTik access points, and offers the users the PEAP and EAP-TLS methods. One access point runs the `wireless` package and the other the `wifi-qcom` package.
 
 For access points managed by CAPsMAN, and for MAC address authentication, see [Enterprise Wi-Fi and MAC authentication with User Manager](../wifi/configuring-enterprise-and-mac-authentication.md). That guide also shows how to check the authentication on the client and in User Manager.

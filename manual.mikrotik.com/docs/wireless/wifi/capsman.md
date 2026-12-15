@@ -1,9 +1,5 @@
 # WiFi CAPsMAN
 
-> WiFi CAPsMAN manages the access points (CAPs) of the wifi-qcom and wifi-qcom-ac packages from one router: how a CAP finds CAPsMAN and which ports it uses, how provisioning rules give each radio its configuration,...
-
-# WiFi CAPsMAN
-
 **Package:** `wifi-qcom`, `wifi-qcom-ac`
 
 CAPsMAN (Controlled Access Point system Manager) manages many access points from one router. The access points are CAPs (controlled access points): they connect to CAPsMAN, get their Wi-Fi settings from it, and serve the clients. The settings are kept on the CAPsMAN router only, so a change there reaches all access points.

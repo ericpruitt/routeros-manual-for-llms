@@ -1,9 +1,5 @@
 # Queue Burst
 
-> Queue Burst feature allows temporary bandwidth bursts beyond configured limits when average traffic stays below a threshold, using burst-limit and burst-time parameters to control the burst duration and size.
-
-# Queue Burst
-
 Burst is a feature that allows satisfying queue requirements for additional bandwidth even if the required rate is bigger than **MIR** (**max-limit**) for a limited period of time.
 
 Burst can occur only if the average rate of the queue for the last **burst-time** seconds is smaller than **burst-threshold**. Burst will stop if the average rate of the queue for the last **burst-time** seconds is bigger than or equal to **burst-threshold**.

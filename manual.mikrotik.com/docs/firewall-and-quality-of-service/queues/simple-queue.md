@@ -1,9 +1,5 @@
 # Simple queue
 
-> A simple queue in RouterOS limits the upload and download rate of a target: an address, a network or an interface. This page shows how to limit a device or a network, order queues, guarantee a rate, limit by time of...
-
-# Simple queue
-
 A simple queue limits the traffic of a target in both directions with one entry. The target is an IP address, a network or an interface. Simple queues are in `/queue/simple`.
 
 Upload and download are seen from the target: upload is the traffic that the target sends, and download is the traffic that it receives. Properties with two values, such as `max-limit=5M/25M`, take the upload value first and the download value second.

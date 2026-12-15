@@ -1,9 +1,5 @@
 # Container - mosquitto MQTT server
 
-> This page introduces using MikroTik RouterOS containers to run an eclipse-mosquitto MQTT server for IoT applications, detailing container setup steps including networking, environment variables, and mounts with SSL...
-
-# Container - mosquitto MQTT server
-
 ## Introduction
 
 With containers, RouterOS can run servers that would otherwise need a separate device or machine on your network.

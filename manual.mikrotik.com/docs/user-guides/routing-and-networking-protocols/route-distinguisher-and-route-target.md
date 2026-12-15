@@ -1,9 +1,5 @@
 # Route Distinguisher and Route Target
 
-> Route distinguishers make equal customer prefixes unique VPN routes, and route targets decide which VRF or VPN instance imports a route. Formats, encoding and an L3VPN example.
-
-# Route Distinguisher and Route Target
-
 BGP VPN services use two values to keep the routes of different customers apart:
 
 - The route distinguisher (RD) makes a customer prefix unique in BGP, so that customers can use the same address

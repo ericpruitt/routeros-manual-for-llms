@@ -1,9 +1,5 @@
 # Packages
 
-> RouterOS features come in packages (.npk files): the routeros package and optional extra packages such as container, wifi-qcom or user-manager. Install, disable, uninstall and downgrade packages from the router or...
-
-# Packages
-
 RouterOS features come in packages, files with the `.npk` extension. Most features are in the
 `routeros` package. Some features come as extra packages, for example Containers, The Dude or the
 drivers for Wi-Fi hardware. Packages are made only by MikroTik. Download them from the

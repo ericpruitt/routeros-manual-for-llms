@@ -1,9 +1,5 @@
 # SSH
 
-> RouterOS includes a built-in SSH server and client. The server is customizable (ciphers, key types, forwarding, password and public-key authentication) and its host key can be exported, imported and regenerated. The...
-
-# SSH
-
 RouterOS provides an SSH (SSH v2) server for managing the router remotely, and an SSH client for connecting from the router to other devices. It has two client commands: [`/system/ssh`](../cli-reference/system/ssh.md) for interactive sessions and manual commands, and [`/system/ssh-exec`](../cli-reference/system/ssh-exec.md) for non-interactive use in scripts and the scheduler.
 
 ## SSH server

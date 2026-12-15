@@ -1,9 +1,5 @@
 # Btrfs subvolumes and snapshots
 
-> This page guides users through creating Btrfs subvolumes and snapshots in RouterOS, explaining how to organize data, format disks, set up subvolumes like Documents and Photos, and create snapshots for efficient...
-
-# Btrfs subvolumes and snapshots
-
 :::info
 This feature requires the `rose-storage` package; see [Storage](../../storage.md).
 :::

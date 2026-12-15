@@ -1,9 +1,5 @@
 # Building Advanced Firewall
 
-> This page guides building an advanced firewall on MikroTik RouterOS by configuring interface lists, filtering rules for IPv4 and IPv6, accepting ICMP/DHCPv6 while blocking invalid addresses, and managing traffic...
-
-# Building Advanced Firewall
-
 This example builds a complete firewall for a router that connects a local network to the Internet. It uses as many firewall features as possible to show how they work together: interface lists, address lists, connection states, FastTrack, NAT, user-defined chains and RAW rules, for IPv4 and for IPv6.
 
 Most of the filtering is done in the [RAW](../firewall/raw.md) table, before connection tracking. The [filter](../firewall/filter.md) table has only a basic rule set: it accepts established, related and untracked connections and drops everything else that does not come from the LAN.

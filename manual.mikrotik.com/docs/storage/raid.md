@@ -1,9 +1,5 @@
 # RAID
 
-> RAID technology in RouterOS enables data storage across multiple drives with improved performance and protection, supporting RAID levels 0,1,4,5,6, linear, and nested configurations. Includes configuration examples...
-
-# RAID
-
 :::info
 This feature requires the `rose-storage` package; see [Storage](../storage.md).
 :::

@@ -1,9 +1,5 @@
 # NVIDIA DGX Spark clusters
 
-> Plan an NVIDIA DGX Spark cluster with a MikroTik switch: choose the hardware, configure the switch and the units, and find example model servers for a small team.
-
-# NVIDIA DGX Spark clusters
-
 NVIDIA DGX Spark is a desktop AI computer with 128 GB of memory. Connect several units into a cluster to run a model too large for one unit, or to share a local AI assistant with a team. A model that fits on one unit can also answer faster when several units share the work.
 
 A MikroTik switch configured as on this page runs a model across several units as fast as direct cables between the units, and adds what direct cables cannot. Every unit reaches every other unit through one high-speed cable, so you can add units or split them into separate model servers without recabling. The same network can distribute model files, carry other transfers while the model runs, and connect the units to a storage server or router if you leave ports available.

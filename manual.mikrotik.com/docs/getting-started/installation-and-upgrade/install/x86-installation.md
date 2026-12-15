@@ -1,9 +1,5 @@
 # x86 Installation
 
-> Install RouterOS on an x86 computer from the CD image (ISO) on a USB drive or CD, or over the network with Netinstall: UEFI, BIOS and NVMe requirements, the installer steps, the first login with the 24-hour trial,...
-
-# x86 Installation
-
 RouterOS runs on x86 computers (PCs and servers) as well as on MikroTik hardware. There are two ways
 to install it:
 

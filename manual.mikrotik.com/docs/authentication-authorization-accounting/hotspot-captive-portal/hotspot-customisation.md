@@ -1,9 +1,5 @@
 # Hotspot customisation
 
-> Customise the HotSpot login, status, and logout pages: where the page files are, how to use your own directory, the variables and conditions that the pages can use, error messages, translations, and examples such as...
-
-# Hotspot customisation
-
 The pages that the [HotSpot](../../authentication-authorization-accounting.md) shows to its users are HTML files on the router. You can edit them, or give each HotSpot server profile its own set of pages. The pages contain variables, for example `$(username)`, which the router replaces with their values when it serves a page.
 
 ## Where the pages are

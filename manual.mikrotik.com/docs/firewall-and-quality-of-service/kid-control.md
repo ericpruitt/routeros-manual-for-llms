@@ -1,9 +1,5 @@
 # Kid Control
 
-> Kid Control limits the internet access of the devices of a child: allowed hours for each day of the week, a rate limit, and pause and resume. RouterOS identifies the devices by their MAC address.
-
-# Kid Control
-
 Kid Control is a parental control feature that limits the internet access of devices in the local network. You create a profile for each child with the hours of each day in which internet access is allowed, add the devices of the child to it, and the router blocks or limits these devices according to the profile.
 
 A device is identified by its MAC address. The router takes the IP address of the device from the ARP table and adds firewall rules and queues for that address.

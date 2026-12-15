@@ -1,9 +1,5 @@
 # Bonding Examples
 
-> Bonding example for RouterOS: join two EoIP tunnels over two separate links between two routers into one bonded link, test it, and add ARP link monitoring so that a failed link is not used.
-
-# Bonding Examples
-
 ## Bond two EoIP tunnels over two links
 
 Two routers are connected with two separate IP links, for example two wireless links. This example joins the two links into one, to use the capacity of both and to keep the connection when one fails.

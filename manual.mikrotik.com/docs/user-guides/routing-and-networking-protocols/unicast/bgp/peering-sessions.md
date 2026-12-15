@@ -1,9 +1,5 @@
 # Peering sessions
 
-> Configure BGP peering in RouterOS: an eBGP session, iBGP with a route reflector that accepts dynamic sessions from a loopback range, BGP unnumbered over IPv6 link-local addresses, how the local address is chosen, and...
-
-# Peering sessions
-
 A BGP session in RouterOS is built from three menus:
 
 - The instance ([`/routing/bgp/instance`](../../../../cli-reference/routing/bgp/instance.md)) holds the local

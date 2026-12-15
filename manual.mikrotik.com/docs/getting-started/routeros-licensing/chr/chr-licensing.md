@@ -1,9 +1,5 @@
 # CHR: Licensing
 
-> CHR license levels (free, P1, P10, P-Unlimited) and the 60-day trial: what each level limits, how to start a trial, how the license is renewed, what an expired license blocks, and how to upgrade, pay for and transfer...
-
-# CHR: Licensing
-
 A Cloud Hosted Router (CHR) runs at the free license level after installation. The paid levels raise
 the interface speed limit, and a paid perpetual license adds the cloud services; all other RouterOS
 features work at every level. A license is bound to the

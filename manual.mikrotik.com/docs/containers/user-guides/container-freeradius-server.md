@@ -1,9 +1,5 @@
 # Container - FreeRADIUS server
 
-> Run a FreeRADIUS server in a RouterOS container, add a RADIUS client and a user, and log in to the router with that user.
-
-# Container - FreeRADIUS server
-
 ## Introduction
 
 With containers, RouterOS can run servers that would otherwise need a separate device or machine on your network.

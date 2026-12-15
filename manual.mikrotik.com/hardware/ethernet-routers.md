@@ -1,9 +1,5 @@
 # Ethernet routers
 
-> RouterBOARD Ethernet routers: CCR, hEX, RB1100/RB2011/RB3011/RB4011/RB5009, L009, PowerBox and the ROSE Data Server.
-
-# Ethernet routers
-
 RouterBOARD Ethernet routers, from the hEX and PowerBox to the CCR series, RB5009 and ROSE Data Server. Pages cover ports, powering, expansion slots and specifications.
 
 - [CCR1009-7G-1C-1S+PC](ccr1009-7g-1c-1s-plus-pc.md): User manual for the MikroTik CCR1009-7G-1C-1S+PC: first-time setup, reset button, accessories, specifications, safety warnings and regulatory compliance. Cloud Core Router - Fully independent Ethernet ports each with a direct connection to the CPU.

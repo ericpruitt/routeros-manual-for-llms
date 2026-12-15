@@ -1,9 +1,5 @@
 # Dot1X
 
-> Dot1X is the IEEE 802.1X implementation of RouterOS: authenticate the devices on Ethernet ports with RADIUS, assign VLANs, use guest, reject and server-fail VLANs, authenticate by MAC address, add dynamic switch...
-
-# Dot1X
-
 Dot1X is the RouterOS implementation of IEEE 802.1X, port-based network access control. A device must authenticate before the Ethernet port that it is connected to passes its traffic. The authentication uses EAP over LAN (EAPOL). 802.1X has three roles:
 
 - The supplicant is the device that connects, the client. RouterOS can be a supplicant: `/interface/dot1x/client`.

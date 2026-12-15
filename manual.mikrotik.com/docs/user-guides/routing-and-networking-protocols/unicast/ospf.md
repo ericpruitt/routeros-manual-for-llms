@@ -1,9 +1,5 @@
 # OSPF
 
-> Configure OSPF in RouterOS: instances, areas and interface templates, a multi-area example for OSPFv2 and OSPFv3, passive interfaces, cost, authentication, BFD, redistribution, default route and troubleshooting.
-
-# OSPF
-
 OSPF (Open Shortest Path First) is a link-state Interior Gateway Protocol (IGP). RouterOS runs OSPF
 version 2 for IPv4 and OSPF version 3 for IPv6. Each version is a separate instance with its own areas,
 neighbors and link-state database.

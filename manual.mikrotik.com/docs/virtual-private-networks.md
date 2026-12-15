@@ -1,9 +1,5 @@
 # Virtual Private Networks
 
-> The VPN and tunnel types of RouterOS and when to use each: WireGuard, IPsec, L2TP, SSTP, OpenVPN, PPPoE, GRE, IPIP, EoIP, 6to4, ZeroTier and PPTP.
-
-# Virtual Private Networks
-
 RouterOS has several ways to connect networks and remote users over another network. Some encrypt the traffic and some only carry it, so choose by what you need:
 
 | You want to | Use |

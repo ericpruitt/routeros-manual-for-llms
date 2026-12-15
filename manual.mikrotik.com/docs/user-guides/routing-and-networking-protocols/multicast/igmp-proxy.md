@@ -1,9 +1,5 @@
 # IGMP Proxy
 
-> Forward multicast from one upstream interface to the LAN with the RouterOS IGMP proxy: configure the upstream and downstream interfaces, accept streams from sources in other subnets, read the multicast forwarding...
-
-# IGMP Proxy
-
 The Internet Group Management Protocol (IGMP) proxy forwards IPv4 multicast from one upstream interface to downstream
 interfaces, without a multicast routing protocol. It follows the IGMP-based forwarding model of
 [RFC 4605](https://www.rfc-editor.org/rfc/rfc4605) in these parts:

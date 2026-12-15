@@ -1,9 +1,5 @@
 # Set a hot spare disk
 
-> This page explains how to configure a hot spare disk for a RAID array in RouterOS, enabling automatic rebuild on disk failure by assigning a spare disk to the RAID setup.
-
-# Set a hot spare disk
-
 A hot spare is a disk that waits in the array for a member to fail. When a member fails, the rebuild starts on the spare at once. The spare is a member of the array with `raid-role=spare`.
 
 Add the RAID array with the desired number of disks:

@@ -1,9 +1,5 @@
 # Per connection classifier
 
-> Per connection classifier (PCC) in RouterOS: balance connections over two internet links with mangle rules, routing tables and failover, a complete example, and how the classifier divides connections.
-
-# Per connection classifier
-
 The per connection classifier (PCC) is a firewall matcher that divides connections into groups and keeps all packets of a connection in the same group. Its most common use is to share the connections of a network between two or more internet links.
 
 PCC takes selected fields of the packet headers (addresses from the IP header, ports from the transport header), makes a 32-bit hash of them, divides the hash by a number (the denominator) and compares the remainder with a given value. The syntax is:

@@ -1,9 +1,5 @@
 # LTE/5G
 
-> This page documents LTE and 5G configuration in MikroTik RouterOS, covering interface setup, APN profiles, LTE settings, and operational modes including MBIM support in RouterOS v7. It includes CLI commands for...
-
-# LTE/5G
-
 ```ros
 Package: system
 Optional lte-mipsbe.npk package is only required for SXT 3-7 built-in modem.

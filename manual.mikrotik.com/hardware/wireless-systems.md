@@ -1,9 +1,5 @@
 # Wireless systems
 
-> Outdoor wireless systems: BaseBox, DynaDish, Groove, LDF, LHG, NetMetal, SXT and related radios.
-
-# Wireless systems
-
 Outdoor wireless systems, including BaseBox, DynaDish, Groove, LDF, LHG, NetMetal and SXT. Pages cover mounting, alignment, powering and radio specifications.
 
 - [BaseBox-series](basebox-series.md): User manual for the MikroTik BaseBox-series: ports, reset button, safety warnings and regulatory compliance. The Basebox is a solid and weatherproof outdoor device based on the RB912 wireless router model.

@@ -1,9 +1,5 @@
 # Firewall and routing for IPsec
 
-> Firewall and routing for IPsec in RouterOS: allow IKE and ESP, accept only traffic that came through IPsec, drop unencrypted traffic with a policy, and make a tunnel use a certain WAN link or public address.
-
-# Firewall and routing for IPsec
-
 This page has the firewall rules that IPsec needs, the ways to accept only encrypted traffic, and what to do when a router has several WAN links or several public addresses.
 
 ## Allow IKE and ESP

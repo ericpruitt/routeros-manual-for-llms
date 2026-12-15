@@ -1,9 +1,5 @@
 # Supout.rif
 
-> A supout.rif file is a diagnostic snapshot of the router for MikroTik support. Create it from the CLI, WinBox or WebFig, download it and open it with the Supout.rif viewer.
-
-# Supout.rif
-
 A support output file (`supout.rif`) is a diagnostic snapshot of the router for MikroTik support. It holds the router's configuration, its logs, the state of its processes, the output of monitor commands such as the status of the interfaces and, when RouterOS has crashed, the crash data. Create it while the problem is present, so that it shows the router in that state, and send it with your request through the [MikroTik support](https://mikrotik.com/support) page.
 
 After an unexpected reboot or a crash, create the file right away, before you upgrade or reboot the router again. Also send `autosupout.rif` and `autosupout.old.rif` if they are in the file list.

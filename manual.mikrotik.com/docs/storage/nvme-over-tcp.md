@@ -1,9 +1,5 @@
 # NVMe over TCP
 
-> NVMe over TCP enables network-attached NVMe storage access for both initiators and targets, with configurable IP addresses, ports, and host-based access control. Examples show mounting a disk from a RouterOS client...
-
-# NVMe over TCP
-
 :::info
 This feature requires the `rose-storage` package; see [Storage](../storage.md).
 :::

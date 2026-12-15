@@ -1,9 +1,5 @@
 # Default configurations
 
-> Default configuration types of MikroTik devices (CPE router, AP router, bridge, switch, IP only, CAP), what each sets up, and how to read the default configuration script on your device.
-
-# Default configurations
-
 All MikroTik devices come with a default configuration. Each device uses one of these configuration types, depending on the board type:
 
 - CPE Router

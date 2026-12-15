@@ -1,9 +1,5 @@
 # Enterprise Wi-Fi and MAC authentication with User Manager
 
-> Log Wi-Fi users in with their own user name and password (WPA2/WPA3-Enterprise) and let devices without a login in by MAC address, with User Manager on the CAPsMAN router: certificates, User Manager users and...
-
-# Enterprise Wi-Fi and MAC authentication with User Manager
-
 **Packages:** `wifi-qcom`, `wifi-qcom-ac`, `user-manager`
 
 With one shared Wi-Fi passphrase, everybody who leaves the company still knows it. With WPA2/WPA3-Enterprise each person logs in with their own user name and password, which User Manager checks. Devices that cannot log in this way, such as printers and sensors, join a separate SSID with a passphrase, and only the devices whose MAC address is on the list are let in.

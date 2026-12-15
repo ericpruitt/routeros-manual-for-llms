@@ -1,9 +1,5 @@
 # Switches
 
-> CRS and CSS switches, from compact desktop units to rackmount and data-center models.
-
-# Switches
-
 CRS and CSS switches, from compact desktop units to rackmount and data-center models. Pages cover ports, PoE, switching features and specifications.
 
 - [CRS-series](crs-series.md): User manual for the MikroTik CRS-series: powering, ports, configuration, reset button and regulatory compliance. The CRS is a highly configurable switch, powered by RouterOS.

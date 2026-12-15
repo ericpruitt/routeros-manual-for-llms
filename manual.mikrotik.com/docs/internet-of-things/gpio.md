@@ -1,9 +1,5 @@
 # GPIO
 
-> GPIO allows configuring digital and analog input/output pins on MikroTik routers for tasks like voltage measurement, dry contact sensing, and relay control. Settings are managed via CLI under /iot/gpio with submenus...
-
-# GPIO
-
 ***note**: In order to access GPIO settings, make sure that the **iot** [package](../getting-started/installation-and-upgrade/packages.md) is installed beforehand.*
 
 For more about GPIO, see [General-purpose input/output on Wikipedia](https://en.wikipedia.org/wiki/General-purpose_input/output).

@@ -1,9 +1,5 @@
 # RED
 
-> Random Early Drop (RED) is a RouterOS queue type that drops packets at random before the queue is full. This page describes the RED settings and shows how to use a RED queue type in a simple queue.
-
-# RED
-
 Random Early Drop (RED) is one queue for all traffic, like a FIFO queue. The difference is in how it drops packets. RED follows the average queue size:
 
 - While the average is less than `red-min-threshold`, RED drops no packets.

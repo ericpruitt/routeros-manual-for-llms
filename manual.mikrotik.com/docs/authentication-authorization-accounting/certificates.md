@@ -1,9 +1,5 @@
 # Certificates
 
-> Certificates in MikroTik RouterOS: create a certificate authority and sign certificates on the router, use them for services, export and import them, trust other authorities, request certificates, check revocation...
-
-# Certificates
-
 RouterOS keeps certificates and their private keys in the `/certificate` menu. Services such as WebFig over HTTPS, the API, VPN servers and clients, CAPsMAN, RADIUS and Fetch refer to a certificate by its name, and verify the certificates of other devices against the authorities this menu trusts.
 
 The page covers these tasks:

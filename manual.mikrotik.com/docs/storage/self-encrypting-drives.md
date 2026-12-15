@@ -1,9 +1,5 @@
 # Self-encrypting drives (SED)
 
-> RouterOS supports Self-Encrypting Drives (SED) using the TCG-Opal standard, requiring the Storage package. Supported drives show o (inactive) / O (active) flags in /disk/print, and encryption can be enabled with...
-
-# Self-encrypting drives (SED)
-
 :::info
 This feature requires the [Storage](../storage.md) package.
 :::

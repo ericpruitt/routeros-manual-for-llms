@@ -1,9 +1,5 @@
 # Speed Test
 
-> Speed test measures ping, jitter and TCP and UDP throughput in both directions between two MikroTik routers in one run, through the bandwidth test server of the remote router.
-
-# Speed Test
-
 Speed test measures the link between this router and another MikroTik router in one command: latency and jitter with pings, then TCP and UDP throughput in both directions. It connects to the bandwidth test server of the other router and shows the CPU load of the routers next to the throughput results. Use it to check what a link between two sites, a wireless backhaul or a VPN tunnel delivers. To test one protocol or one direction, or to set packet sizes and speed limits, use [Bandwidth test](bandwidth-test.md) instead.
 
 ## Prerequisites

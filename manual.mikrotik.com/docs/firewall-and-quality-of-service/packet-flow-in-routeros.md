@@ -1,9 +1,5 @@
 # Packet Flow in RouterOS
 
-> The order in which RouterOS facilities process a packet: bridging, routing, MPLS, the firewall chains, NAT, queues, IPsec, VRF, FastPath and FastTrack, with the packet flow diagrams.
-
-# Packet Flow in RouterOS
-
 A packet passes through several RouterOS facilities on its way through the router: bridging, routing, MPLS, the firewall, queues and others. This page shows the order in which these facilities process a packet. Use it when a configuration combines several facilities, for example packet marks with queues, or NAT with policy routing.
 
 The packet flow diagram has these parts:

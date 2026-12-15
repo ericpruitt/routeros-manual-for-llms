@@ -1,9 +1,5 @@
 # USB Features
 
-> This page documents USB features in MikroTik RouterOS, including USB power reset functionality with configurable duration and bus selection, USB port type routing options (auto/USB-type-A/mini-PCIe), and micro USB...
-
-# USB Features
-
 ## Summary
 
 **Sub-menu:** `/system/routerboard/usb`  

@@ -1,9 +1,5 @@
 # Container - HAProxy
 
-> Run HAProxy in a RouterOS container as a reverse proxy for other containers, and serve HTTPS with Let's Encrypt certificates that Certbot renews and installs in HAProxy without a restart.
-
-# Container - HAProxy
-
 [HAProxy](https://www.haproxy.org/) is a reverse proxy and load balancer. In a container, it sits between users and the services that other containers run, so that those services are not exposed to the network directly. HAProxy can also terminate HTTPS for them.
 
 This guide first runs HAProxy with a minimal HTTP configuration, then adds HTTPS with [Let's Encrypt](https://letsencrypt.org/) certificates that [Certbot](https://certbot.eff.org/) obtains and renews in a second container.

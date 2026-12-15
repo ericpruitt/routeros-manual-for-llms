@@ -1,9 +1,5 @@
 # Understanding OSPF
 
-> Overview of OSPF protocol basics.
-
-# Understanding OSPF
-
 OSPF is an Interior Gateway Protocol (IGP) designed to distribute routing information between routers in the same Autonomous System (AS).
 
 The protocol is based on link-state technology with several advantages over distance-vector protocols such as RIP:

@@ -1,9 +1,5 @@
 # IPv6 PD over PPP
 
-> IPv6 prefix delegation over PPP in RouterOS: give each PPPoE user an IPv6 prefix from a pool with a dynamic DHCPv6 server, request the prefix on the client, and use it on the LAN.
-
-# IPv6 PD over PPP
-
 A PPP server can give each user an IPv6 prefix for the network behind the user's router. This is DHCPv6 prefix delegation (PD) over the PPP link: when a user connects, the server adds a dynamic [DHCPv6 server](../../network-management/dhcp/dhcpv6-server.md) on the interface of the user, and the router of the user asks it for a prefix with a DHCPv6 client.
 
 The example uses PPPoE.

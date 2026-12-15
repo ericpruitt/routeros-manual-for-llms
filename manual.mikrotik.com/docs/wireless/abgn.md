@@ -1,9 +1,5 @@
 # 802.11 a/b/g/n
 
-> MikroTik 802.11 a/b/g/n devices use the legacy /interface/wireless menu provided by the wireless package. This section covers the wireless interface, MikroTik-proprietary protocols (Nstreme, Nv2), HWMP+ mesh,...
-
-# 802.11 a/b/g/n
-
 **Package:** `wireless`
 
 This section covers the `wireless` package and its `/interface/wireless` menu. Devices with 802.11a/b/g/n radios use it, and so do 802.11ac devices that run it instead of `wifi-qcom-ac`. `/system/package/print` shows which package a device runs.

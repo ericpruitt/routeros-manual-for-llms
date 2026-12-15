@@ -1,9 +1,5 @@
 # LDP
 
-> Configure LDP in RouterOS: loopback addresses and IGP prerequisites, a four-router example with label mappings and the forwarding table, traceroute in MPLS networks, label binding filters, and LDP on IPv6 and...
-
-# LDP
-
 RouterOS implements the Label Distribution Protocol (LDP, [RFC 5036](https://www.rfc-editor.org/rfc/rfc5036)
 and [RFC 7552](https://www.rfc-editor.org/rfc/rfc7552)) for IPv4 and IPv6. LDP routers (label switching
 routers, LSRs) exchange labels for the routes in their routing tables and so build label switched paths (LSPs)

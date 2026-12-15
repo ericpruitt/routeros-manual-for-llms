@@ -1,9 +1,5 @@
 # GPS-tracking using MQTT and ThingsBoard
 
-> This page documents configuring GPS-tracking on MikroTik RouterOS using MQTT and ThingsBoard, detailing setup steps for GPS-enabled devices to send location data to a server. It covers broker configuration, device...
-
-# GPS-tracking using MQTT and ThingsBoard
-
 Many RouterOS devices have [GPS](../gps.md) support. It allows RouterOS to determine the precise location of its GPS receiver. GPS coordinates will indicate the latitude and the longitude values (among other parameters) of the current position.
 
 Let's say, you have [LTAP](https://mikrotik.com/product/ltap) (or any other RouterOS device with GPS support) and you wish to track its location. You want the router to send this data to a server, where the data will be stored and integrated into a map, as it is more convenient to monitor. In this guide, we will showcase how you can do that. This scenario will utilize MQTT protocol communication with a platform called [ThingsBoard](https://thingsboard.io/).

@@ -1,9 +1,5 @@
 # Troubleshooting
 
-> Find why OSPF neighbors do not reach the Full state or routes are missing: neighbor states, OSPF log messages, firewall, parameter mismatches, MTU, Router ID and authentication.
-
-# Troubleshooting
-
 ## Check the neighbor state
 
 Start with the neighbor list on both routers:

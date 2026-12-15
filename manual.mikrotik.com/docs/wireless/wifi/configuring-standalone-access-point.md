@@ -1,9 +1,5 @@
 # Configuring standalone access point
 
-> Turn a MikroTik Wi-Fi router with its default configuration into a standalone access point behind your main router: the same network name and passphrase on both bands, an extra SSID for smart home devices, addresses...
-
-# Configuring standalone access point
-
 **Packages:** `wifi-qcom`, `wifi-qcom-be`
 
 A Wi-Fi router, the device most homes have, connects the home network to the internet. It has a WAN port for the internet connection, LAN ports and Wi-Fi for the home devices, a firewall, and a [DHCP server](../../network-management/dhcp/server.md) that gives the home devices their IP addresses.

@@ -1,9 +1,5 @@
 # Route Selection and Filtering
 
-> Routing filters in RouterOS accept, reject and change the routes that routing protocols receive and send, with script-like rules grouped in chains. Select rules choose which candidate routes BGP sends to a peer.
-
-# Route Selection and Filtering
-
 Routing filters accept, reject and change the routes that a routing protocol receives or sends. Filter rules are grouped in named chains in the [`/routing/filter/rule`](../../cli-reference/routing/filter/rule.md) menu. A protocol uses a chain by its name, for example `input.filter` and `output.filter-chain` of a [BGP connection](../../cli-reference/routing/bgp/connection.md), or `in-filter-chain` and `out-filter-chain` of an [OSPF instance](../../cli-reference/routing/ospf/instance.md). Select rules in [`/routing/filter/select-rule`](../../cli-reference/routing/filter/select-rule.md) choose which of the candidate routes BGP sends to a peer.
 
 The examples on this page use eBGP. The router is in AS 65001. It receives routes from the BGP connection `peer1` (AS 65002) and `peer2` (AS 65004), and sends routes to `peer3` (AS 65003).

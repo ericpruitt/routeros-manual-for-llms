@@ -1,9 +1,5 @@
 # Feature support based on architecture
 
-> Which RouterOS features are not supported, or supported only, on each CPU architecture (ARM, ARM64, MIPSBE, MMIPS, SMIPS, TILE, PPC, x86 and CHR), how to find the architecture of a router, and where to read about...
-
-# Feature support based on architecture
-
 ## Feature Support by Architecture
 
 Most features work the same on every CPU architecture, with a few exceptions. The table shows which

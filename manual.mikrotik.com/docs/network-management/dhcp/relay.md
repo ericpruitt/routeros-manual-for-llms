@@ -1,9 +1,5 @@
 # DHCP Relay
 
-> DHCP relay forwards DHCP and DHCPv6 requests from clients to a DHCP server in another network, with optional relay agent information (option 82) and VRF support.
-
-# DHCP Relay
-
 A DHCP relay forwards requests from DHCP clients on one network to a DHCP server on another network, and delivers the replies back to the clients. Use it when one central DHCP server serves several networks it is not directly connected to. For how a relay and the DHCP server work together, see [DHCP concepts](../../network-management.md).
 
 ## DHCPv4 Relay

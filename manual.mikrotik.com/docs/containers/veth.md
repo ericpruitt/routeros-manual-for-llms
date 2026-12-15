@@ -1,9 +1,5 @@
 # VETH
 
-> A veth connects a container to RouterOS: one end is a router interface, the other the container's network interface. Put a container behind NAT or on the LAN with DHCP, IPv4 and IPv6.
-
-# VETH
-
 A veth (virtual Ethernet) is a pair of connected Ethernet ends. One end is a RouterOS interface in `/interface/veth`; the other end is the network interface of a container. Inside the container, that interface has the veth's name and the `container-mac-address`. The address, gateway and DHCP settings of the veth are applied inside the container, not on the router.
 
 A veth is not running until a container that uses it starts. Until then, its MAC addresses show as `00:00:00:00:00:00` and an IP address that the router has on it is marked invalid.

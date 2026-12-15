@@ -1,9 +1,5 @@
 # First steps with the hAP be³ Media
 
-> First steps with a hAP be³ Media: connect it, log in, what the default configuration does (internet on ether1, the LAN with DHCP, the firewall, one Wi-Fi 7 SSID on three bands joined with Multi-Link Operation and an...
-
-# First steps with the hAP be³ Media
-
 **Package:** `wifi-qcom-be`
 
 The hAP be³ Media is a home router with Wi-Fi 7 on three bands: 2.4 GHz, 5 GHz and 6 GHz. It works out of the box: the default configuration connects it to the internet on `ether1`, serves the other ports and the Wi-Fi as your home network, and protects it with a firewall. This guide shows what the default configuration does, and replaces the default Wi-Fi with your own network name and passphrase in the `/interface/wifi/network` menu.

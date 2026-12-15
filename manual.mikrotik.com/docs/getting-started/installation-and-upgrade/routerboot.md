@@ -1,9 +1,5 @@
 # RouterBOOT
 
-> RouterBOOT is the boot loader of MikroTik hardware: the main and backup loaders, the reset button functions, the RouterBOOT setup menu on the serial console and its options, and how to check and upgrade the...
-
-# RouterBOOT
-
 RouterBOOT is the boot loader of MikroTik hardware (routers, switches, access points and other
 devices). It starts RouterOS, and it can start the device from the network for
 [Netinstall](netinstall.md). The term RouterBOARD on this page means all MikroTik hardware that runs

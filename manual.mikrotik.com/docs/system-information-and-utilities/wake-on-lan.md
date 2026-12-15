@@ -1,9 +1,5 @@
 # Wake on LAN
 
-> Wake a computer on the LAN with a Wake on LAN magic packet from RouterOS: on demand, from outside the network through the router, on a schedule, or several computers with one command.
-
-# Wake on LAN
-
 Wake on LAN (WoL) turns on a computer that is switched off or asleep by sending it a magic packet: data that holds six `FF` bytes followed by the computer's MAC address 16 times. The router is always on and connected to the LAN, so it can wake a computer when you are away, or at a set time.
 
 The computer must support Wake on LAN and have it enabled in its firmware (BIOS or UEFI) and in the settings of its network adapter. Most computers wake only through a wired Ethernet connection. SecureOn passwords are not supported.

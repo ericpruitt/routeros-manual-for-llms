@@ -1,9 +1,5 @@
 # Multi-Link Operation (MLO)
 
-> Multi-Link Operation (MLO) in RouterOS: how a Wi-Fi 7 client uses the 2.4, 5 and 6 GHz radios of an access point at the same time through one MLD interface, which radios support it, how to set it up with...
-
-# Multi-Link Operation (MLO)
-
 **Package:** `wifi-qcom-be`
 
 With Multi-Link Operation (MLO), a Wi-Fi 7 client connects to an access point once and keeps a link on several of its radios, for example 2.4 GHz, 5 GHz and 6 GHz. How the client uses the links, one at a time or several together, depends on the client.

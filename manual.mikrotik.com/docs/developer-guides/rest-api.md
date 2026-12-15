@@ -1,9 +1,5 @@
 # REST API
 
-> RouterOS REST API: enable HTTPS access with a least-privilege user, read and change the configuration with GET, PUT, PATCH and DELETE, run any console command with POST, work within the 60-second limit and per-user...
-
-# REST API
-
 The REST API gives HTTP access to the RouterOS command line. Every menu is a URL under `/rest`: the `/ip/address` menu is `https://192.168.88.1/rest/ip/address`. JSON requests read, create, change and delete configuration and run any console command. Scripts, monitoring systems, automation tools and web dashboards use it to manage routers without WinBox or SSH.
 
 The REST API is a JSON wrapper of the [API](api.md): the web server logs in to the API as the authenticated user and runs each request as an API command. The REST API therefore offers the same menus, parameters and permissions as the console, and the [CLI reference](../cli-reference.md) describes them. The web server serves the REST API over HTTPS through the `www-ssl` service (`https://<router>/rest`) and over HTTP through the `www` service (`http://<router>/rest`).

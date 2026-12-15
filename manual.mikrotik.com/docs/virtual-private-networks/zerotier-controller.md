@@ -1,9 +1,5 @@
 # Self-hosted ZeroTier controller on a hAP ax³
 
-> Host your own private ZeroTier network on a hAP ax³ with the controller built into RouterOS: turn ZeroTier on in device mode, install the zerotier package, create the network, authorize the hAP and an office router...
-
-# Self-hosted ZeroTier controller on a hAP ax³
-
 **Package:** `zerotier`
 
 A ZeroTier network has a controller. The controller decides which devices may join the network and gives them their addresses and routes. ZeroTier's own service, ZeroTier Central, is one such controller. The `zerotier` package of RouterOS has a controller too, so a router can host the network itself. The network and its members are then part of the router's configuration.

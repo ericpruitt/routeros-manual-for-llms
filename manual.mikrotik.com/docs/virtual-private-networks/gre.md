@@ -1,9 +1,5 @@
 # GRE
 
-> Generic Routing Encapsulation (GRE) is a tunneling protocol that encapsulates IP over IP as a virtual point-to-point link in RouterOS, with keepalive monitoring, MTU and MSS handling, DSCP settings and an optional...
-
-# GRE
-
 Generic Routing Encapsulation (GRE) is a tunneling protocol originally developed by Cisco to encapsulate a wide variety of network layer protocols over an IP network. It creates a virtual point-to-point link between tunnel endpoints, allowing different protocol traffic to be carried across routed infrastructure.
 
 In RouterOS, GRE is implemented as virtual interfaces in the [`/interface/gre`](../cli-reference/interface/gre.md) (over IPv4) and [`/interface/gre6`](../cli-reference/interface/gre6.md) (over IPv6) menus. The interfaces are routed (Layer 3) tunnels: a GRE tunnel carries only IP and IPv6 packets between the two endpoints. For Layer 2 connectivity over an IP network (bridging Ethernet frames), use [EoIP](eoip.md) instead.

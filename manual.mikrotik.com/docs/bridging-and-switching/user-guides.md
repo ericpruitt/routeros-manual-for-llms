@@ -1,9 +1,5 @@
 # Bridging and Switching Case Studies
 
-> This page presents practical case studies for RouterOS bridging and switching, covering VLAN configurations, IGMP/MLD snooping, spanning tree protocols, loop prevention, and switch-chip behavior to aid Layer 2...
-
-# Bridging and Switching Case Studies
-
 These case studies show common RouterOS bridging and switching designs, including VLAN switching, IGMP and MLD snooping, spanning tree, loop protection, and switch-chip behavior. Use them as practical examples for Layer 2 deployments and troubleshooting.
 
 - [Basic VLAN switching](user-guides/basic-vlan-switching.md): This page provides an overview of basic VLAN switching configuration on MikroTik RouterOS, covering setup for devices with Marvell Prestera and RTL8367/CRS series switch chips, including hardware-offloaded VLAN filtering and port configuration examples.

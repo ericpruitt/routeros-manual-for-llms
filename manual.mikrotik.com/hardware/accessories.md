@@ -1,9 +1,5 @@
 # Accessories
 
-> Power supplies, PoE injectors, GPeR units, FTC converters, mounting hardware and other accessories for MikroTik devices.
-
-# Accessories
-
 Power supplies, PoE injectors, GPeR units, FTC converters, mounting hardware and other accessories for MikroTik devices. Each page lists the compatible models, connectors and ratings.
 
 - [APA-1](apa-1.md): User manual for the MikroTik APA-1: powering, mounting, accessories, specifications, safety warnings and regulatory compliance. APA-1 is an automotive power adapter with overvoltage protection and other safety features to protect your LtAP and other devices from aggressive vehicle environments.

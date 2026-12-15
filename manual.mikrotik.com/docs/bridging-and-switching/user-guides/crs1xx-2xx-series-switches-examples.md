@@ -1,9 +1,5 @@
 # CRS1xx/2xx series switch examples
 
-> This page provides configuration examples and use cases for Cloud Router Switch features on CRS1xx/2xx series switches, covering port switching, management access setup with VLAN filtering, and security...
-
-# CRS1xx/2xx series switch examples
-
 The Cloud Router Switch series is highly integrated switches with a high-performance MIPS CPU and feature-rich packet processors. The CRS switches can be designed into various Ethernet applications including unmanaged switch, Layer 2 managed switch, carrier switch, and wireless/wired unified packet processing.
 
 :::danger

@@ -1,9 +1,5 @@
 # IoT products
 
-> IoT gateways, sensors and radios: KNOT, TG-BT5, IAQM/Claire, LoRa kits and embedded LTE modules.
-
-# IoT products
-
 IoT gateways, sensors and radios: KNOT, TG-BT5, IAQM/Claire, the LoRa (LR) kits and embedded LTE modules. Pages cover powering, installation and connectivity.
 
 - [CME22-2n-BG77](cme22-2n-bg77.md): User manual for the MikroTik CME22-2n-BG77: powering, ports, mounting and grounding, configuration, buttons, accessories and safety warnings. A rugged low-cost, low-bandwidth modem to connect Ethernet devices to CAT-M mobile network... on the tightest budget ever!

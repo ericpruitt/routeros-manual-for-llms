@@ -1,9 +1,5 @@
 # Routing Protocol Multi-core Support
 
-> RouterOS runs routing tasks such as FIB updates, routing protocols and BGP sessions in separate processes. How to see the processes and their memory, and how BGP input and output affinity places sessions in processes.
-
-# Routing Protocol Multi-core Support
-
 RouterOS splits the routing work into tasks that run in separate processes, so that they can use more than one CPU
 core. One "main" task starts and stops the other tasks and processes the data between them. Each task can
 allocate "private" memory, which only that task can use, and "shared" memory, which all routing tasks can use.

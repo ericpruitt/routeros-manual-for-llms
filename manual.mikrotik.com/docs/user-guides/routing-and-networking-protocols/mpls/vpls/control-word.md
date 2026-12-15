@@ -1,9 +1,5 @@
 # Control word
 
-> The VPLS control word in RouterOS: the 4-byte header that lets a pseudowire fragment and reassemble Ethernet frames that do not fit the MPLS MTU of the path, its fields, the pw-control-word setting and an example...
-
-# Control word
-
 VPLS connects remote sites into one Ethernet broadcast domain through pseudowires (PW) over a packet
 switched network (PSN). VPLS encapsulation adds overhead, so every interface of the label switched path must
 carry a larger packet than the customer sends.

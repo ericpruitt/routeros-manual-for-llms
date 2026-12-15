@@ -1,9 +1,5 @@
 # Product Naming
 
-> MikroTik product naming follows a structured convention for RouterBOARD models, detailing board series, wired/wireless interfaces, CPU cores, and wireless features like bands and power levels to help users identify...
-
-# Product Naming
-
 ## Introduction
 
 MikroTik product naming can appear confusing at first glance, but all product codes follow a logical naming convention. Understanding this naming structure helps users identify key product features and specifications at a glance. This documentation explains the meaning behind each segment of MikroTik product codes and provides examples to help you decode any model number.

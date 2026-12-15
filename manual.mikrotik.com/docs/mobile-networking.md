@@ -1,9 +1,5 @@
 # Mobile Networking
 
-> Mobile networking documentation provides configuration guides for LTE, 5G, GPS, SMS, PPP, Dual SIM, and MikroTik connectivity features to set up cellular services on RouterOS.
-
-# Mobile Networking
-
 Mobile networking documentation covers LTE, 5G, GPS, SMS, PPP, Dual SIM, and MikroTik Connectivity features. Use this section to configure cellular connectivity and mobile-device services.
 
 - [LTE/5G](mobile-networking/lte-5g.md): This page documents LTE and 5G configuration in MikroTik RouterOS, covering interface setup, APN profiles, LTE settings, and operational modes including MBIM support in RouterOS v7. It includes CLI commands for enabling PPP emulation, managing roaming, and configuring modem parameters like MTU and PIN codes.

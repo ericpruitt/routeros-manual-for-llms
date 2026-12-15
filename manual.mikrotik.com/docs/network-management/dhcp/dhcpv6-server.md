@@ -1,9 +1,5 @@
 # DHCPv6 Server
 
-> The RouterOS DHCPv6 server delegates IPv6 prefixes (DHCPv6-PD) and assigns IPv6 addresses to clients, with static bindings, RADIUS support and per-binding rate limiting.
-
-# DHCPv6 Server
-
 **Sub-menu:** `/ipv6/dhcp-server`
 
 **Standards:** RFC 8415

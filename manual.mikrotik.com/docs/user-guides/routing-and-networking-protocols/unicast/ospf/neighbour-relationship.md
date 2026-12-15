@@ -1,9 +1,5 @@
 # Neighbor Relationship
 
-> Introduction on how neighbor relationships and adjacencies are formed.
-
-# Neighbor Relationship
-
 OSPF is a link-state protocol that considers the router interface an OSPF link. Whenever OSPF is started, it adds the state of all the links in the local **link-state database**.
 
 Several steps must complete before the OSPF network becomes fully functional:

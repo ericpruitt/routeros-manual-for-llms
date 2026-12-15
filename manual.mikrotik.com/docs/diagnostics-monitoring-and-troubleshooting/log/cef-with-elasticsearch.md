@@ -1,9 +1,5 @@
 # CEF with Elasticsearch
 
-> How to configure CEF log collection and analysis using Elasticsearch, Kibana, and Fleet Server with MikroTik RouterOS devices. It covers prerequisites, setup steps for both Elastic and RouterOS components, including...
-
-# CEF with Elasticsearch
-
 ## Introduction
 
 Elasticsearch is a popular NoSQL database that can be used to store a wide range of data, including CEF logs. Along with Kibana you can create a powerful tool to analyze CEF logs from your RouterOS devices. The steps rely on Elasticsearch integrations and for it to work you need to have a working Elasticsearch setup. The steps below do not cover setup instructions for Elasticsearch and Kibana, but will cover the relevant steps to set up CEF log collection and analysis.

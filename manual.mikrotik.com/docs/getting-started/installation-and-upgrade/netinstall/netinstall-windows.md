@@ -1,9 +1,5 @@
 # Netinstall for Windows
 
-> Install or reinstall RouterOS with Netinstall on Windows: prepare the computer with a static IP address, start Netinstall, connect the device in Etherboot mode, choose the packages and options such as keep old...
-
-# Netinstall for Windows
-
 This guide explains how to install RouterOS on a MikroTik device with [Netinstall](../../installation-and-upgrade.md) on a Windows computer.
 
 ## Prerequisites

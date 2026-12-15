@@ -1,9 +1,5 @@
 # RIP
 
-> Configure RIP in RouterOS: a three-router RIPv2 example, checking neighbors and routes, default route, passive and strict interfaces, static neighbors, interface cost, MD5 authentication, routing filters and RIPng...
-
-# RIP
-
 RIP (Routing Information Protocol) is a distance-vector routing protocol. Each router sends its routes to
 its neighbors about every 30 seconds, and the neighbors add the cost of the interface the update arrived
 on, by default 1, to the metric. A route with a metric of 16 is unreachable, so RIP works in networks

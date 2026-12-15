@@ -1,9 +1,5 @@
 # Configuring EasyMesh
 
-> Configure a Wi-Fi EasyMesh network in RouterOS: set up the controller and agents, create fronthaul and backhaul configurations, onboard agents with WPS, and monitor the mesh.
-
-# Configuring EasyMesh
-
 **Package:** `wifi-qcom`, `wifi-qcom-ac`
 
 :::warning

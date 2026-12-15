@@ -1,9 +1,5 @@
 # Ports
 
-> This page documents MikroTik RouterOS port configuration options, covering serial and USB ports for initial setup, 3G modem connections, remote access via RFC 2217, and detailed port properties like baud rate, flow...
-
-# Ports
-
 ## Summary
 
 The router provides multiple options for utilizing its ports. The most common use is the serial port, which is used for the initial RouterOS configuration after installation. By default, serial0 is used by the serial terminal.

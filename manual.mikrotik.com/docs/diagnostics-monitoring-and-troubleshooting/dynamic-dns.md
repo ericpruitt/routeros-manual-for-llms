@@ -1,9 +1,5 @@
 # DNS update
 
-> The DNS update tool sends an RFC 2136 dynamic update, signed with a TSIG hmac-md5 key, to the authoritative DNS server of a zone to point a name at an IPv4 address.
-
-# DNS update
-
 The `/tool/dns-update` command sends one dynamic update (RFC 2136) to the authoritative DNS server of a zone and points a name in that zone at an IPv4 address. The update is signed with a TSIG key (RFC 8945), so the server can check that it comes from you, as in a secure dynamic update (RFC 3007). Use it for a zone that you run yourself, for example on a BIND server.
 
 You do not need this command in two common cases:

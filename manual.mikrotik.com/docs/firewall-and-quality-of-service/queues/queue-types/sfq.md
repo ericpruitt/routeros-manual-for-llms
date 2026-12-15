@@ -1,9 +1,5 @@
 # SFQ
 
-> Stochastic Fairness Queuing (SFQ) is a RouterOS queue type that gives each flow its own queue and lets the flows take turns. This page describes the SFQ settings and shows how to use an SFQ queue type in a simple queue.
-
-# SFQ
-
 Stochastic Fairness Queuing (SFQ) sorts packets into flows and lets the flows take turns. One flow that sends much data does not take the whole rate from the other flows.
 
 ![SFQ operation: a classifier with a hash algorithm sorts the incoming data flows into separate FIFO queues, and a round-robin algorithm takes packets from the queues in turn for the output.](../img/queues-03.webp)

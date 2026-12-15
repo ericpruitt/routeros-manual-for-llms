@@ -1,9 +1,5 @@
 # Switch Chip Features
 
-> This page introduces MikroTik RouterOS switch chip features, detailing supported functionalities like Port Switching and Mirroring across various models, along with limitations in bandwidth controls and VLAN...
-
-# Switch Chip Features
-
 ---
 
 There are several types of switch chips on Routerboards and they have different sets of features.

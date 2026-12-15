@@ -1,9 +1,5 @@
 # Serial Console
 
-> The Serial Console and Terminal tools enable direct device communication through serial ports for initial or recovery configuration, supporting up to 132 devices. The page explains null-modem cable configurations for...
-
-# Serial Console
-
 The Serial Console and Serial Terminal are tools used to communicate with devices and other systems that are interconnected through the serial port. The serial terminal is used to monitor and configure many devices - including modems, network devices (including MikroTik routers), and any device that can be connected to a serial (asynchronous) port.
 
 The Serial Console feature is for configuring direct-access configuration facilities (monitor/keyboard and serial port) that are mostly used for initial or recovery configuration. A special null-modem cable is needed to connect two hosts (like two PCs, or two routers; not modems). A terminal emulation program (for example, HyperTerminal on Windows or minicom on Linux) is required to access the serial console from another computer. Default settings of the router's serial port are 115200 bits/s, 8 data bits, 1 stop bit, no parity, hardware (RTS/CTS) flow control. On x86 and CHR the default is 9600 bits/s without flow control. `/port/print detail` shows the settings of a port.

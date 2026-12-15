@@ -1,9 +1,5 @@
 # Precision Time Protocol
 
-> Precision Time Protocol (PTP, IEEE 1588-2008) clock synchronization on RouterOS: supported hardware, profiles (802.1AS, AES67, G.8275.1, SMPTE 2059), ports, hardware timestamping and synchronization monitoring.
-
-# Precision Time Protocol
-
 The Precision Time Protocol (PTP, IEEE 1588-2008, also known as PTPv2) synchronizes clocks across a local network, which matters in telecommunications, broadcast, audio production and industrial automation. MikroTik's implementation features:
 
 - Two-step Ordinary Clock and Boundary Clock.

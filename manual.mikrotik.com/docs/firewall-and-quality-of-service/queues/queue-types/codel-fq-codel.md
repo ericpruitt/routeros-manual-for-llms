@@ -1,9 +1,5 @@
 # CoDel and FQ-CoDel
 
-> CoDel and FQ-CoDel are RouterOS queue types that control how long packets wait in a queue. This page shows how to use FQ-CoDel on a rate-limited Internet connection with a simple queue or a queue tree, and CoDel on...
-
-# CoDel and FQ-CoDel
-
 Controlled Delay (CoDel) controls the time that packets wait in the queue, not the number of packets in it. When packets wait longer than the target time for a whole interval, CoDel starts to drop packets. The senders then slow down and the queue gets shorter.
 
 RouterOS has two kinds:

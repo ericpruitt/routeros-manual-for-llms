@@ -1,9 +1,5 @@
 # TFTP
 
-> The RouterOS TFTP server: serve boot, firmware and configuration files to devices, accept uploads, match requested file names with access rules and regular expressions, and troubleshoot block sizes, large files and...
-
-# TFTP
-
 RouterOS includes a TFTP server. Trivial File Transfer Protocol (TFTP) is a simple file transfer protocol over UDP, without authentication, that network devices use at startup: IP phones and access points fetch their configuration or firmware with it, network-booting computers load a boot loader, and switches upload configuration backups. The server serves files from the router's storage and accepts uploads when a rule allows them.
 
 The server runs while `/ip/tftp` holds at least one enabled access rule. Each request is checked against the rules in order: the first rule that matches the client address and the requested file name decides, and a request that no rule matches is refused. To download a file from another TFTP server, use [`/tool/fetch`](fetch.md) with `mode=tftp`.

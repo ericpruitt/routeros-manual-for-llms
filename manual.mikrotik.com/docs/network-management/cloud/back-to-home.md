@@ -1,9 +1,5 @@
 # Back To Home
 
-> Back To Home turns a RouterOS device into a WireGuard VPN server you can reach from anywhere, also behind NAT through a MikroTik relay. Set it up with the phone app, share tunnels with other people and computers, or...
-
-# Back To Home
-
 :::info
 Back To Home works on devices with an ARM, ARM64 or TILE CPU, in RouterOS 7.12 and later.
 :::

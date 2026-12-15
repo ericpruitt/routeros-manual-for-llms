@@ -1,9 +1,5 @@
 # MAC server
 
-> The RouterOS MAC server lets you reach a router by its MAC address on the same layer-2 segment, without IP configuration: connect with MAC Telnet, find routers with MAC scan, limit MAC Telnet and MAC WinBox to...
-
-# MAC server
-
 The MAC server lets you reach a router by its MAC address from a device on the same layer-2 segment, without any IP configuration on either side. It serves three things:
 
 - MAC Telnet - A console session, like Telnet over IP. The RouterOS client is `/tool/mac-telnet`.

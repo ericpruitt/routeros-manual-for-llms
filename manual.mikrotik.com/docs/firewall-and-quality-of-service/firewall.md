@@ -1,9 +1,5 @@
 # Firewall
 
-> Overview of the RouterOS firewall: the filter, NAT, mangle and RAW tables, their predefined chains, how the rules of a chain are processed, and how to group rules in your own chains.
-
-# Firewall
-
 ![A local network behind a router with a firewall: authorized access to and from the internet passes, unauthorized access from the internet is stopped](img/firewall-01.webp)
 
 The firewall manages the data flow to the router, from the router and through the router. It filters packets with and without regard to their connection: [connection tracking](connection-tracking.md) gives the firewall the state of each connection. Together with network address translation (NAT), it prevents unauthorized access to the networks behind the router and to the router itself, and it can filter outgoing traffic.

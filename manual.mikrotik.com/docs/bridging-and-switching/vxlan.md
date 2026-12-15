@@ -1,9 +1,5 @@
 # VXLAN
 
-> Configure VXLAN interfaces and static VTEPs, bridge Layer 2 networks and VLANs over IPv4 or IPv6, check the forwarding database, plan MTU, and understand hardware-offload restrictions.
-
-# VXLAN
-
 Virtual eXtensible Local Area Network (VXLAN) carries Layer 2 frames over a routed IP network. It uses UDP and a 24-bit VXLAN Network Identifier (VNI) to distinguish overlay networks. The larger identifier space addresses the 4096-VLAN limit of IEEE 802.1Q. [RFC 7348](https://www.rfc-editor.org/rfc/rfc7348) defines the protocol.
 
 A VXLAN Tunnel Endpoint (VTEP) encapsulates and decapsulates frames. A VXLAN interface can have multiple remote VTEPs, so it forms a one-to-many overlay rather than a point-to-point link. Configure static remote VTEPs in `/interface/vxlan/vteps`, or use [EVPN](../user-guides/routing-and-networking-protocols/unicast/evpn.md) to discover VTEPs and distribute MAC reachability through BGP.

@@ -1,9 +1,5 @@
 # IKEv2 EAP between NordVPN and RouterOS
 
-> This page guides users through configuring an IKEv2 secured tunnel to NordVPN servers using EAP authentication in RouterOS v6.45+, covering root CA installation, server hostname lookup, IPsec tunnel setup with Phase...
-
-# IKEv2 EAP between NordVPN and RouterOS
-
 Starting from RouterOS v6.45, it is possible to establish an IKEv2 secured tunnel to NordVPN servers using EAP authentication. This manual page explains how to configure it.
 
 ![Diagram of a router with a workstation behind it and an IPsec tunnel over the Internet to NordVPN](./img/ikev2-eap-between-nordvpn-and-routeros-01.webp)

@@ -1,9 +1,5 @@
 # Securing your router
 
-> This page provides security recommendations for MikroTik RouterOS, including upgrading RouterOS versions, changing default usernames and passwords, securing access with firewall rules and VPNs, disabling unnecessary...
-
-# Securing your router
-
 The following steps are recommendations on how to additionally protect your device with already configured [strong firewall rules](../firewall-and-quality-of-service/firewall/filter.md).
 
 ## RouterOS Version

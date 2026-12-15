@@ -1,9 +1,5 @@
 # TG-LR82 / TG-LR92 User Manual
 
-> User manual for MikroTik TG-LR82 and TG-LR92 LoRaWAN sensor tags, covering FW 2.0.1 activation, network join, telemetry and sensor configuration, data rules, magnet switch commands, command encoding for downlinks,...
-
-# TG-LR82 / TG-LR92 User Manual
-
 <Anchor id="tg-lr" />
 
 ## Quickstart Guide

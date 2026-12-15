@@ -1,9 +1,5 @@
 # User Manager
 
-> User Manager is the RADIUS server of RouterOS: add routers and users, send RADIUS attributes, limit speed, traffic and time with profiles, change the plan of a connected user with CoA, limit simultaneous sessions,...
-
-# User Manager
-
 User Manager is a RADIUS server that runs on RouterOS. It keeps one user database for many routers, and each router asks it to authenticate users with the [RADIUS](radius.md) client. DHCP, [Dot1X](dot1x.md), HotSpot, IPsec, [PPP](ppp-aaa.md), wireless and the router login can use it.
 
 - User Manager is a separate [package](../getting-started/installation-and-upgrade/packages.md), `user-manager`. It is available for all architectures except SMIPS. The database is stored on the router, so check the free space of a device with a small disk.

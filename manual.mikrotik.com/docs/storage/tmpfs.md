@@ -1,9 +1,5 @@
 # Tmpfs
 
-> A tmpfs is a folder in RAM for temporary files such as packet captures and downloads. Its size is capped, and its contents are lost on reboot.
-
-# Tmpfs
-
 A tmpfs is a folder in RAM. RouterOS shows it as a disk, for example `tmp1`, and files go into it like into any other disk. Use it for files that are needed only for a while and should not wear out or fill the flash: packet captures, files that a script downloads and imports, and other temporary files. Tmpfs is part of the base RouterOS package and works on every device that has the `/disk` menu, which SMIPS devices do not have.
 
 :::warning

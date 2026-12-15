@@ -1,9 +1,5 @@
 # General Properties
 
-> This page documents the configuration settings for setting up a LoRaWAN gateway on MikroTik RouterOS, including antenna gain, channel plans, server connections, and traffic forwarding rules. It explains how to enable...
-
-# General Properties
-
 Every RouterBOARD with a miniPCI-e slot which supports LTE modems can also be used as a LoRaWAN gateway by installing an **R11e-LR8** or **R11e-LR9** card. Both UDP and LNS (starting with **v7.12rc1** testing version) protocols are supported.
 
 :::info

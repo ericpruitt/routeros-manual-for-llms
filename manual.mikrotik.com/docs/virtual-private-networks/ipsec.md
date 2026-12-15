@@ -1,9 +1,5 @@
 # IPsec
 
-> IPsec in RouterOS: what the menus do, which setup to choose, how IKE and its two phases work, Diffie-Hellman groups, AH and ESP, tunnel and transport mode, the supported algorithms and hardware acceleration.
-
-# IPsec
-
 Internet Protocol Security (IPsec) is a set of protocols of the Internet Engineering Task Force (IETF) that protect IP packets on networks that are not trusted, such as the internet. It encrypts and authenticates the traffic between two routers, or between a router and a remote device, and it works with the devices of most vendors.
 
 The protocols are in three groups:

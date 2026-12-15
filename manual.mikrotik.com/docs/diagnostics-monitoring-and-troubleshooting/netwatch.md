@@ -1,9 +1,5 @@
 # Netwatch
 
-> Netwatch monitors network hosts with simple, ICMP, TCP, HTTP, HTTPS or DNS probes at configurable intervals and thresholds, and runs scripts when a host goes up or down.
-
-# Netwatch
-
 Netwatch monitors the state of hosts on the network and runs scripts when a host's state changes. Each probe monitors one host and has a state (`unknown` until the first test completes, then `up` or `down`), test statistics and its own interval and timeout.
 
 Six probe types are available:

@@ -1,9 +1,5 @@
 # Bridge VLAN Table
 
-> This page introduces MikroTik RouterOS's Bridge VLAN Table feature, explaining how to configure VLAN filtering in bridges using tagged/untagged ports, PVIDs, and ingress/egress rules. It includes setup examples for...
-
-# Bridge VLAN Table
-
 ---
 
 It is possible to use a bridge to filter out VLANs in your network. To achieve this, you should use the [Bridge VLAN Filtering](../../bridging-and-switching.md#bridge-vlan-filtering) feature. This feature should be used instead of many known VLAN misconfigurations that are most likely causing you either performance issues or connectivity issues. You can read about one of the most popular misconfigurations in the [VLAN in a bridge with a physical interface](layer2-misconfiguration.md#vlan-in-a-bridge-with-a-physical-interface) section. The most important part of the bridge VLAN filtering feature is the bridge VLAN table, which specifies which VLANs are allowed on each port, but configuring it might get quite complex if you are trying to make a more advanced setup, for generic setups you should be able to configure your device using the [Trunk and Access ports](../../bridging-and-switching.md#vlan-example-trunk-and-access-ports) example, but the purpose of this guide is to provide an in-depth explanation and point out some of the behavior characteristics when using bridge VLAN Filtering.

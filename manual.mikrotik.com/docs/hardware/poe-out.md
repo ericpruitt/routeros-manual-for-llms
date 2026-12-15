@@ -1,9 +1,5 @@
 # PoE
 
-> This page documents PoE (Power over Ethernet) on MikroTik devices: supported standards and power classes, configuring and monitoring PoE out (PSE) and PoE in (PD) ports in RouterOS and SwOS, logging, warnings,...
-
-# PoE
-
 ## Summary
 
 This page explains PoE (Power over Ethernet) on MikroTik devices: powering other devices with **PoE out** ports (the device acts as PSE, Power Sourcing Equipment) and, on some models, being powered with a **PoE in** port (the device acts as PD, Powered Device). MikroTik devices utilize an RJ45 mode B pinout for power delivery, with PoE supplied through pins 4 and 5 (+) and pins 7 and 8 (-).

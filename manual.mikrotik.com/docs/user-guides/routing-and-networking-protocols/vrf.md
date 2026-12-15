@@ -1,9 +1,5 @@
 # VRF
 
-> Configure VRFs in RouterOS: create a VRF and its routing table, routes and gateways in a VRF, VRF-aware services, firewall rules for VRF interfaces, VRF-lite internet access with NAT, route leaking with static routes...
-
-# VRF
-
 A Virtual Routing and Forwarding instance (VRF) is a separate routing table with its own set of interfaces. Traffic
 that arrives on an interface of a VRF is routed by the routes of that VRF (unless a firewall mangle rule sets another
 routing mark), so several customers or networks can use the same router, even with overlapping IP prefixes, and

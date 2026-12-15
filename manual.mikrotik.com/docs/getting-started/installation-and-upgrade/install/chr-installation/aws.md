@@ -1,9 +1,5 @@
 # CHR: AWS Installation
 
-> Deploy MikroTik CHR on Amazon Web Services (AWS): launch it from the AWS Marketplace with a key pair and log in by SSH, or import the raw disk image as an AMI and launch an EC2 instance from it.
-
-# CHR: AWS Installation
-
 There are two ways to deploy CHR on Amazon Web Services (AWS):
 
 - Launch it from the MikroTik listing on the AWS Marketplace. This is the quickest way: the

@@ -1,9 +1,5 @@
 # Spectral scan
 
-> The spectral scan of the wireless package: the spectral-scan and spectral-history console commands, their options, the interference types they classify, the radios that support them, and the graphical spectral scan...
-
-# Spectral scan
-
 **Package:** `wireless`
 
 The spectral scan measures the signal power on all frequencies the wireless card supports and plots it in the console. The exact frequency span depends on the card. For example, the R52nM card allows the ranges 4790-6085 MHz and 2182-2549 MHz.

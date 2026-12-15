@@ -1,9 +1,5 @@
 # IPIP
 
-> IPIP (IP-in-IP) tunnels carry IPv4 packets inside IPv4 or IPv6 packets between two routers. The page covers encapsulation, a routed-site example, keepalive, MTU and fragmentation, firewall matching, IPsec protection...
-
-# IPIP
-
 IPIP (IP-in-IP) places an IPv4 packet inside another IP header and sends it between two tunnel
 endpoints. Use it for a routed link between two networks over a plain IP path, for example a
 site-to-site connection that does not need Layer 2 or encryption. The tunnel carries IPv4 only and

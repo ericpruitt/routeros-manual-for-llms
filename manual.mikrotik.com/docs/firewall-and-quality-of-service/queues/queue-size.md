@@ -1,9 +1,5 @@
 # Queue size
 
-> This page explains how to configure queue size limits in MikroTik RouterOS, detailing the impact of setting maximum packet counts on traffic shaping and scheduling. It includes examples comparing 100% shapers,...
-
-# Queue size
-
 The maximum permissible queue size could be specified as a maximum memory limit, but a lot of algorithms simplify it to a maximum number of packets, so the actual memory used varies depending on the size of the packets.
 
 The queue size is a property of the [queue type](queue-types.md). The `pfifo`, `mq-pfifo` and `red` kinds count packets (`pfifo-limit`, `mq-pfifo-limit`, `red-limit`). The `bfifo` and `pcq` kinds count bytes (`bfifo-limit`, `pcq-limit`). The smallest value is 1 for `pfifo-limit` and `pcq-limit`, and 1000 for `bfifo-limit`.

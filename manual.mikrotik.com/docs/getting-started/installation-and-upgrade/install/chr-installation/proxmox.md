@@ -1,9 +1,5 @@
 # CHR: Proxmox VE Installation
 
-> Install MikroTik CHR on Proxmox VE: create the virtual machine, download and convert the raw disk image to qcow2, attach it as the system disk, or do all of it with a script; supported network adapters and disk...
-
-# CHR: Proxmox VE Installation
-
 Proxmox VE runs virtual machines with KVM/QEMU. CHR runs on it from the raw disk image, converted to
 the qcow2 format. Run the commands on this page in the shell of the Proxmox host. The installation
 script does all the steps in one run.

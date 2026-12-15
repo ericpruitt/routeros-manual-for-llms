@@ -1,9 +1,5 @@
 # FAQ
 
-> Answers to common BGP questions in RouterOS: eBGP to a loopback address, network synchronization, hiding or removing AS numbers from the path, best-path selection across instances, routes that are not advertised, and...
-
-# FAQ
-
 ## Why does eBGP not connect to a loopback address?
 
 An eBGP session without [`multihop`](../../../../cli-reference/routing/bgp/connection.md#multihop) connects only

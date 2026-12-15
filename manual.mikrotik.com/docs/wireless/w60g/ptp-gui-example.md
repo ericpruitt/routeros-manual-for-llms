@@ -1,9 +1,5 @@
 # PtP GUI example
 
-> This guide demonstrates configuring a transparent wireless bridge between two MikroTik W60G devices using WinBox, covering interface setup, bridge creation, wireless mode configuration for both bridge and station...
-
-# PtP GUI example
-
 ## Summary
 
 This example shows how to configure a transparent wireless bridge in the GUI from one W60G device to another.

@@ -1,9 +1,5 @@
 # Container
 
-> This page documents MikroTik RouterOS container support, covering configuration, virtual interfaces, storage, and security considerations. It details properties like restart intervals, DNS settings, CPU allocation,...
-
-# Container
-
 This section covers RouterOS container support, including container configuration, virtual Ethernet interfaces, storage, and application examples. Use it to run supported containerized services on RouterOS devices.
 
 - [Apps](containers/apps.md): 1 item

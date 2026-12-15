@@ -1,9 +1,5 @@
 # EVPN
 
-> Configure BGP EVPN with VXLAN in RouterOS: a spine and leaf overlay with dynamic VTEP discovery and MAC learning over BGP, route distinguishers and route targets, several VLANs per leaf, multihoming with an Ethernet...
-
-# EVPN
-
 Ethernet Virtual Private Network (EVPN) extends Layer 2 networks between sites or racks over a routed IP network.
 BGP is the control plane: the routers exchange the MAC addresses of the hosts behind them and the addresses of their
 tunnel endpoints in BGP updates, instead of learning them from flooded traffic. RouterOS carries the Ethernet frames

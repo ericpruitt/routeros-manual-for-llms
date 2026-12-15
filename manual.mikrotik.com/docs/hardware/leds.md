@@ -1,9 +1,5 @@
 # LEDs
 
-> RouterOS allows customizing LED behavior for wireless strength, interface traffic activity, and other status indicators across supported devices. Users can configure individual LEDs for specific functions like...
-
-# LEDs
-
 ## Summary
 
 **Sub-menu:** `/system/leds`

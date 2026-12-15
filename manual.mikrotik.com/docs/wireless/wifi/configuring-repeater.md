@@ -1,9 +1,5 @@
 # Configuring a wireless repeater
 
-> Turn a MikroTik Wi-Fi router with its default configuration into a wireless repeater: one radio connects to the main router as a station-bridge, the other radio and a virtual interface broadcast the network again,...
-
-# Configuring a wireless repeater
-
 **Package:** `wifi-qcom`
 
 One access point does not always cover a whole home, and the best way to add another one is an Ethernet cable from the main router. When no cable can be laid, a repeater (also called an extender) helps: it connects to the main router's Wi-Fi as a client (a station), uses that connection as its uplink, and broadcasts a Wi-Fi network of its own at the same time.

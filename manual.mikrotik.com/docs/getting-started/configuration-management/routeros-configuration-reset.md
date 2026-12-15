@@ -1,9 +1,5 @@
 # RouterOS configuration reset
 
-> Reset a MikroTik device to its default configuration with the reset button or from RouterOS, and use the button to load the backup RouterBOOT loader, start CAPs mode or Netinstall.
-
-# RouterOS configuration reset
-
 A configuration reset removes the current configuration, including users and their passwords (unless
 you keep them with `keep-users=yes`), and starts the device with its [default configuration](default-configurations.md)
 (or with the custom default configuration, if one is installed). The `admin` user

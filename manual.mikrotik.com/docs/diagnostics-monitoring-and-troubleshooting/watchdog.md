@@ -1,9 +1,5 @@
 # Watchdog
 
-> Watchdog reboots the router when the system stops responding or when one IP address stops answering pings, and writes a support output file after a software failure.
-
-# Watchdog
-
 The watchdog reboots the router by itself in two cases, each with its own settings in `/system/watchdog`:
 
 - The software watchdog timer reboots the router when the system stops responding. This is mostly caused by a hardware malfunction, and the reboot lets the device recover by itself. It is on by default (`watchdog-timer=yes`).

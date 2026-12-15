@@ -1,9 +1,5 @@
 # NFS
 
-> NFS enables network directory sharing in RouterOS using NFS v4, requiring the Storage package. It uses port TCP/2049 and is configured via the nfs-sharing, nfs-address and nfs-share arguments of /disk.
-
-# NFS
-
 :::info
 This feature requires the `rose-storage` package; see [Storage](../storage.md).
 :::

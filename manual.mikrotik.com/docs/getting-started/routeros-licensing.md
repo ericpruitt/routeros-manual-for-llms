@@ -1,9 +1,5 @@
 # RouterOS License Keys
 
-> How RouterOS licensing works on MikroTik hardware, x86 and Cloud Hosted Router (CHR): the Software ID and the System ID, how to see the license of a router, and the guide for each platform.
-
-# RouterOS License Keys
-
 Every RouterOS installation runs at a license level, which sets a few limits: on MikroTik hardware
 and x86, for example, the number of tunnels and HotSpot users; on Cloud Hosted Router (CHR), the
 interface speed and the cloud services.

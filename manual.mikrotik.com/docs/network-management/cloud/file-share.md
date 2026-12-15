@@ -1,9 +1,5 @@
 # File Share
 
-> File Share serves a directory or a single file from the router's storage over HTTPS through a secret link, with a Let's Encrypt certificate and a routingthecloud.net name, directly or through a MikroTik relay,...
-
-# File Share
-
 File Share makes a directory or a single file on the router's storage, for example a USB drive, available on the internet through a link. The router serves each share over HTTPS at `https://<serial>.routingthecloud.net/s/<key>`, where `<serial>` is the router's serial number and `<key>` is the random key of the share. The router gets a Let's Encrypt certificate for the name by itself. When the router cannot be reached from the internet directly, the connection goes through a MikroTik relay server (see [How the router reaches the cloud](../cloud.md#how-the-router-reaches-the-cloud)). Visitors need only the link, and you can let them upload files as well.
 
 ## Share a directory or file

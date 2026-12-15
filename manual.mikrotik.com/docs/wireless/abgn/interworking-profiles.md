@@ -1,9 +1,5 @@
 # Interworking profiles
 
-> Interworking profiles of the wireless package: IEEE 802.11u and Hotspot 2.0 information that an access point gives to clients in beacons and ANQP responses, the NAI realm encoding, and a Hotspot 2.0 access point for...
-
-# Interworking profiles
-
 **Package:** `wireless`
 
 **Sub-menu:** `/interface/wireless/interworking-profiles`

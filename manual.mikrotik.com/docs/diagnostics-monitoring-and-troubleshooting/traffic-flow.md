@@ -1,9 +1,5 @@
 # Traffic Flow
 
-> Traffic-Flow exports statistics about the flows of packets passing through the router in Cisco NetFlow (v1/v5/v9) or IPFIX formats to a collector: enable the service, pick interfaces and timeouts, add targets, verify...
-
-# Traffic Flow
-
 MikroTik Traffic-Flow provides statistical information about packets that pass through the router. Besides network monitoring and accounting, system administrators can identify various problems that occur in the network, and analyze and optimize overall network performance. Traffic-Flow is compatible with Cisco NetFlow, so utilities designed for NetFlow work with it.
 
 Traffic Flow only processes traffic that passes through the router's CPU. HW-offloaded traffic (for example, HW-offloaded bridged traffic between switch-chip ports) never shows up in Traffic Flow.

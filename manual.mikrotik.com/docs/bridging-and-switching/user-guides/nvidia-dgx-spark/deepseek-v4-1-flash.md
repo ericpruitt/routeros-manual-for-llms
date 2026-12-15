@@ -1,9 +1,5 @@
 # DeepSeek V4.1 Flash for a small team
 
-> Run DeepSeek V4.1 Flash on four NVIDIA DGX Spark units connected to a MikroTik switch, as a coding assistant for a small team: model server settings, setup steps and measured speed.
-
-# DeepSeek V4.1 Flash for a small team
-
 A team of four developers wants a coding assistant that runs in the office and keeps the source code there. Four DGX Spark units on one of the networks of [NVIDIA DGX Spark clusters](../../user-guides.md) serve DeepSeek V4.1 Flash, and each developer connects a coding agent to it. Each developer gets 40 to 75 tok/s, depending on how many are active at once. The server runs on all four units, and each unit keeps a 510 GB copy of the model on its disk.
 
 ## What you need

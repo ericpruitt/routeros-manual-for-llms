@@ -1,9 +1,5 @@
 # Container - Matrix (Synapse)
 
-> Run a Synapse Matrix server with a PostgreSQL database in RouterOS containers, register a user, and add a Discord bridge.
-
-# Container - Matrix (Synapse)
-
 ## Introduction
 
 [Matrix](https://matrix.org/) is a decentralized communication protocol. Each Matrix server operates independently, with its own users, rules and policies. With containers, you can host your own Matrix server on a RouterOS device and keep full control over your communication.

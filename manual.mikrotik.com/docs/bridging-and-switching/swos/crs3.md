@@ -1,9 +1,5 @@
 # CRS3xx and CSS3xx Series Manual
 
-> SwOS is an operating system designed specifically for the administration of MikroTik switch products. It provides fundamental managed switch functionalities alongside advanced features such as port-to-port...
-
-# CRS3xx and CSS3xx Series Manual
-
 ## Summary
 
 SwOS is an operating system designed specifically for the administration of MikroTik switch products. It provides fundamental managed switch functionalities alongside advanced features such as port-to-port forwarding, broadcast storm control, MAC/IP/port filtering via ACL rules, VLAN configuration, traffic mirroring, and bandwidth limitation.

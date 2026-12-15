@@ -1,9 +1,5 @@
 # Fail-over PtMP CLI example
 
-> This page provides a step-by-step CLI guide for configuring automatic failover between 60Ghz and 5Ghz wireless links using MikroTik RouterOS, including bridge setup, interface bonding, and W60G device connection...
-
-# Fail-over PtMP CLI example
-
 ## Summary
 
 This example shows how to configure an automatic fail-over (bonding) 5Ghz link in combination with 60Ghz devices in the CLI.  

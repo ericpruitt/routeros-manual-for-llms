@@ -1,9 +1,5 @@
 # Queues
 
-> Overview of queues in RouterOS: rate limiting principles, committed and maximum rates, interface queues, and links to the Simple queue, Queue tree, queue type, HTB, burst and queue size pages.
-
-# Queues
-
 This section covers RouterOS queueing and bandwidth management. Use it to configure HTB, PCQ, burst behavior, [queue sizes](queues/queue-size.md), and queue types for traffic shaping.
 
 - [Simple queue](queues/simple-queue.md): A simple queue in RouterOS limits the upload and download rate of a target: an address, a network or an interface. This page shows how to limit a device or a network, order queues, guarantee a rate, limit by time of day and by destination.

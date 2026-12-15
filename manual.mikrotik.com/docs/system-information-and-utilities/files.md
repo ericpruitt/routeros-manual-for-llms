@@ -1,9 +1,5 @@
 # Files
 
-> The File menu manages user files on the router: creating, editing, copying and deleting files and directories, reading file contents, and viewing details of uploaded RouterOS packages.
-
-# Files
-
 The `/file` menu shows all user files on the router's storage, for example uploaded packages, backups, scripts and exports. You can create files and directories, edit file contents, and copy or delete entries. For an uploaded RouterOS `.npk` package, the menu also shows package-specific information, such as the architecture, version and build time:
 
 ```ros

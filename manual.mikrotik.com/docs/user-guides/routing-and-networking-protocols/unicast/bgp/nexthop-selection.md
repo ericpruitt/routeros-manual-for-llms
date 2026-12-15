@@ -1,9 +1,5 @@
 # Nexthop selection
 
-> How RouterOS BGP handles the next hop: what it checks on received routes, how it resolves them, and how it chooses the next hop it sends to each peer with nexthop-choice, route reflection and routing filters.
-
-# Nexthop selection
-
 The NEXT_HOP attribute of a BGP route is the address to which the receiving router forwards the traffic. This page
 describes how RouterOS reads the next hop of received routes, and how it chooses the next hop it sends.
 

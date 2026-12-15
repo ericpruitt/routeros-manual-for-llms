@@ -1,9 +1,5 @@
 # PtP CLI example
 
-> This page provides a step-by-step CLI example for configuring a transparent wireless bridge between two MikroTik W60G devices, including connecting via MAC-Telnet, setting up a bridge with interface members, and...
-
-# PtP CLI example
-
 ## Summary
 
 This example shows how to configure a transparent wireless bridge in CLI from one W60G device to another.

@@ -1,9 +1,5 @@
 # MikroTik Connectivity
 
-> MikroTik Connectivity introduces an eSIM solution for seamless device connectivity without physical SIM swaps, featuring activation steps through the MikroTik account portal and RouterOS CLI/WinBox interfaces.
-
-# MikroTik Connectivity
-
 ## Summary
 
 MikroTik Connectivity is our new built-in eSIM solution that ensures your devices stay connected anywhere, without the need for physical SIM swaps or external activation steps. For additional info visit [https://mikrotik.com/connectivity](https://mikrotik.com/connectivity)

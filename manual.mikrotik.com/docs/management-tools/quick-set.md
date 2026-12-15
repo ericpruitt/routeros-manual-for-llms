@@ -1,9 +1,5 @@
 # Quick Set
 
-> Set up a MikroTik home router with Quick Set in WinBox: choose a mode, configure Wi-Fi, select the internet connection type, and review local network settings with annotated screenshots.
-
-# Quick Set
-
 ## Summary
 
 **Quick Set** brings the main settings for a home router together on one page. In WinBox, connect to the router and select **Quick Set** in the left menu. Quick Set is also available in the router's web interface at its IP address, usually `192.168.88.1` in the default configuration.

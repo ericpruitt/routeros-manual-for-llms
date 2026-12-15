@@ -1,9 +1,5 @@
 # NTP
 
-> RouterOS includes an NTP client and server in the main package: synchronize the router's clock with NTP servers, serve time to other devices, use symmetric key authentication, and monitor synchronization status.
-
-# NTP
-
 RouterOS includes a Network Time Protocol (NTP, [RFC 5905](https://www.rfc-editor.org/rfc/rfc5905.html)) client and server in the main RouterOS package. The client synchronizes the router's clock with NTP servers, and the server distributes the router's time to other devices on the network. Both are disabled by default. NTP exchanges Universal Coordinated Time (UTC); the time zone and daylight saving rules for the displayed time are configured in [`/system/clock`](clock.md).
 
 ## Synchronize the router's clock

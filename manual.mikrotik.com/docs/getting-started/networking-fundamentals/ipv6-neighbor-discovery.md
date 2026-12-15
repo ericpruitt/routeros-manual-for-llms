@@ -1,9 +1,5 @@
 # IPv6 Neighbor Discovery
 
-> IPv6 Neighbor Discovery and stateless address autoconfiguration in RouterOS (RFC 4861, RFC 4862): router advertisements, address states and lifetimes, prefixes from a delegated pool, and advertising DNS servers.
-
-# IPv6 Neighbor Discovery
-
 RouterOS supports IPv6 Neighbor Discovery and stateless address autoconfiguration with its router advertisement daemon (RADVD). Hosts on a link use the router advertisements to configure their IPv6 addresses and their default router.
 
 ## Standards

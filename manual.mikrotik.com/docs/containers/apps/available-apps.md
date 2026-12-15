@@ -1,9 +1,5 @@
 # List of available Apps
 
-> Reference list of the container apps in the RouterOS app catalog, with a short description of each and the CPU architectures it supports.
-
-# List of available Apps
-
 This page lists the apps of the RouterOS [Apps](../../containers.md) catalog. The router shows only the apps that support its CPU architecture, so the list in `/app` is shorter on some devices. The architecture of a device is shown as `architecture-name` in `/system/resource`. To see the catalog on your router, run `/app/print`.
 
 | App | Description | Architectures |

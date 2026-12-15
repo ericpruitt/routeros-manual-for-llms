@@ -1,9 +1,5 @@
 # Detect Internet
 
-> Detect Internet gives each watched interface a state (lan, wan, internet and others) from its link, its routes and MikroTik cloud reachability, and keeps interface lists up to date with the result.
-
-# Detect Internet
-
 Detect Internet watches the interfaces in `detect-interface-list` and gives each one a state: whether it has a link, whether the router's route to the internet goes through it, and whether MikroTik's cloud server answers through it. It adds each interface to the LAN, WAN or internet interface list you name, so settings and scripts that use those lists follow the current state of the interfaces.
 
 Detect Internet is off by default (`detect-interface-list=none`), and no board enables it in its default configuration. While it runs, the router contacts `cloud.mikrotik.com` on UDP port 30000 to check the internet state, see [Communication with MikroTik Cloud Services](../network-management/cloud/communication-mikrotik-cloud-servers.md).

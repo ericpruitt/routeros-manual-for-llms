@@ -1,9 +1,5 @@
 # Moving from ROSv6 to ROSv7
 
-> What works differently in RouterOS v7 routing compared with v6: routing tables and rules, policy routing with mangle, nexthop lookup, OSPF, BGP (instance, connection, template, networks, advertisements), routing...
-
-# Moving from ROSv6 to ROSv7
-
 This page describes what works differently in RouterOS v7 routing compared with v6, and how the v7
 configuration looks. To upgrade a router and to see what the upgrade converts automatically, read
 [Upgrading to RouterOS v7](../../getting-started/upgrading-to-v7.md).

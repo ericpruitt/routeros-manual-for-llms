@@ -1,9 +1,5 @@
 # Scripting Tips and Tricks
 
-> This page provides scripting tips for MikroTik RouterOS, emphasizing the importance of using internal IDs instead of literal values to avoid errors when objects are renumbered. It explains how to correctly reference...
-
-# Scripting Tips and Tricks
-
 Let's start with the basics. When you work from the terminal, you are used to the following syntax for accessing parameters:
 
 ```text

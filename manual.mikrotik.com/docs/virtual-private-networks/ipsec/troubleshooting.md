@@ -1,9 +1,5 @@
 # Troubleshooting
 
-> Troubleshooting IPsec in RouterOS: where to look, what the log messages mean, and how to solve tunnels that do not come up, tunnels without traffic, slow connections and XFRM problems.
-
-# Troubleshooting
-
 ## Where to look
 
 Check a tunnel in this order:

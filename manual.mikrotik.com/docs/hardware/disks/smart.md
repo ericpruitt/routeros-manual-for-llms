@@ -1,9 +1,5 @@
 # S.M.A.R.T. info
 
-> S.M.A.R.T. drive health monitoring in RouterOS: read drive health, temperature, use and error counters with the /disk smart-info command, and what the reported attributes mean.
-
-# S.M.A.R.T. info
-
 [*S.M.A.R.T. info CLI Reference*](../../cli-reference/disk/smart-info.md)
 
 S.M.A.R.T. (Self-Monitoring, Analysis and Reporting Technology) is a monitoring system built into modern storage drives. It lets you read diagnostics of the drive: overall health, temperature, use, error counters and, for NVMe drives, the SMART/Health attributes.

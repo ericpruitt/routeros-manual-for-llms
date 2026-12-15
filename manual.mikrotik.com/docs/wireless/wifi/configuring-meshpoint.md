@@ -1,9 +1,5 @@
 # Configuring MeshPoint
 
-> Configure an IEEE 802.11s MeshPoint network in RouterOS: set the Mesh ID and WPA3-PSK security, bridge the mesh and AP interfaces, and verify peer links.
-
-# Configuring MeshPoint
-
 **Package:** `wifi-qcom-be`, `wifi-mediatek`
 
 :::warning

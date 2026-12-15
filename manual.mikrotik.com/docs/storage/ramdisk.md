@@ -1,9 +1,5 @@
 # Ramdisk
 
-> A ramdisk is a block device in RAM. Format it before use, or use it as a RAID member. It needs the rose-storage package and is empty after every reboot.
-
-# Ramdisk
-
 A ramdisk is a block device in RAM. Like a disk, it needs a file system before it can hold files, and it can be a member of a RAID or be used anywhere else a device is needed. A [tmpfs](tmpfs.md) is a folder in RAM instead: it holds files without formatting, but it is not a device and cannot be formatted or be a RAID member.
 
 :::info

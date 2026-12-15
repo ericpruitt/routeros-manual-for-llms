@@ -1,9 +1,5 @@
 # Manual Network Setup (No Default Configuration)
 
-> Set up the local network of a MikroTik router that has no default configuration: start from a clean configuration, create a bridge, add the LAN IP address and run the DHCP server setup, in the CLI or in WinBox and...
-
-# Manual Network Setup (No Default Configuration)
-
 Most MikroTik routers ship with a [default configuration](configuration-management/default-configurations.md) that already has a bridge, a LAN IP address, a DHCP server and a basic firewall. If you keep the default configuration, skip this page.
 
 Follow these steps only if your device has **no default configuration**, or if you have reset it to a clean state. At the end, your computer gets an IP address from the router, and you can continue with the internet connection in [First Time Configuration](first-time-configuration.md).

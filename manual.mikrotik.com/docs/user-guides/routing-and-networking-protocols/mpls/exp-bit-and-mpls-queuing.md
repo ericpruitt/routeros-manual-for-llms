@@ -1,9 +1,5 @@
 # EXP bit and MPLS queuing
 
-> The EXP bits of an MPLS label and how RouterOS handles them: priority and ingress priority on label push, swap, penultimate hop popping and local delivery, and MPLS mangle rules that mark packets by EXP and rewrite...
-
-# EXP bit and MPLS queuing
-
 An MPLS label adds 32 bits (4 bytes) to the packet. The 32 bits are:
 
 - The label value (20 bits).

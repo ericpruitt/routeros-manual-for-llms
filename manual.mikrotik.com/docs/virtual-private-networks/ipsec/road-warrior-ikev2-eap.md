@@ -1,9 +1,5 @@
 # Road warrior with EAP and User Manager
 
-> IKEv2 road warrior server with EAP-MSCHAPv2 in RouterOS: users log in with a user name and a password that User Manager or another RADIUS server checks, with a Let's Encrypt certificate on the server, static...
-
-# Road warrior with EAP and User Manager
-
 With EAP, the users of an IKEv2 server log in with a user name and a password. The router passes the authentication to a RADIUS server. This page uses [User Manager](../../authentication-authorization-accounting/user-manager.md), the RADIUS server of RouterOS, on the same router. The computers and phones of the users need no client certificate, and their built-in IKEv2 clients work.
 
 ```mermaid

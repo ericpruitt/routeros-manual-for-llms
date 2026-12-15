@@ -1,9 +1,5 @@
 # Indoor wireless
 
-> Indoor access points and wireless routers: hAP, cAP, wAP, Audience, Chateau PRO ax and similar.
-
-# Indoor wireless
-
 Indoor access points and wireless routers, including hAP, cAP, wAP, Audience and Chateau PRO ax. Pages cover ports, mounting, powering and radio specifications.
 
 - [Audience](audience.md): User manual for the MikroTik Audience (RBD25G-5HPacQD2HPnD): first-time setup, powering, ports, mounting, LEDs, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. Audience is a home access point for building a mesh network.

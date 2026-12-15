@@ -1,9 +1,5 @@
 # ChirpStack
 
-> This page guides MikroTik RouterOS users through registering LoRaWAN gateways with ChiprStack open-source server.
-
-# ChirpStack
-
 [ChirpStack](https://www.chirpstack.io/) is an open-source LoRaWAN server, which you can install locally.
 
 After the server is up and running, log into the ChirpStack management portal.

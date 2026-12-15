@@ -1,9 +1,5 @@
 # RAW
 
-> The RAW firewall table in RouterOS processes packets before connection tracking. Use it to drop unwanted packets early, or to exclude traffic from connection tracking with action=notrack.
-
-# RAW
-
 The firewall RAW table processes packets before [connection tracking](../connection-tracking.md). It has two uses:
 
 - Drop unwanted packets before connection tracking and the mangle, NAT and filter rules process them.

@@ -1,9 +1,5 @@
 # Profiler
 
-> The Profiler tool shows CPU usage for each RouterOS process classifier, summed or per core, to identify which process consumes CPU resources.
-
-# Profiler
-
 The Profiler tool shows CPU usage for each process running in RouterOS. It helps to identify which process is using most of the CPU resources. See the [video about this feature](https://youtu.be/BkRaW14p8_s).
 
 ```ros

@@ -1,9 +1,5 @@
 # Disks
 
-> How RouterOS detects, formats and manages disks and partitions: slot names, automatic mounting, mount points, partitions, swap space, RAM-backed folders, file system checks and performance tests.
-
-# Disks
-
 [*Disks CLI Reference*](../cli-reference/disk.md)
 
 RouterOS detects the storage drives connected to the router (USB, SATA, NVMe and microSD drives) and mounts them automatically at boot or when they are plugged in. You can use as many drives as the router supports, for example for the User Manager database, the web proxy cache, container storage or log files.

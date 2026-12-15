@@ -1,9 +1,5 @@
 # Note
 
-> The system note is a text that RouterOS shows to administrators at login: the router's purpose, contacts or a warning. Set it in the CLI, in WinBox or from a sys-note.txt file, and show it before the Telnet login prompt.
-
-# Note
-
 The system note is a text that RouterOS shows to every administrator who logs in: in the command line right after the banner, and in WinBox in a window after login. Use it to say what the router does, whom to contact, or what not to do, for example during a maintenance window. The note is empty by default.
 
 ## Set a note

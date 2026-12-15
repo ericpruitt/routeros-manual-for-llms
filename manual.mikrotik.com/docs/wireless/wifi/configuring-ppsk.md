@@ -1,9 +1,5 @@
 # Per-device passphrases and VLANs on one SSID
 
-> Give groups of devices their own passphrase on one SSID (PPSK, multi-passphrase): staff laptops, IoT devices and guests share the SSID but use different passphrases, IoT devices and guests are put in their own VLANs...
-
-# Per-device passphrases and VLANs on one SSID
-
 **Package:** `wifi-qcom`
 
 With one passphrase for the whole Wi-Fi network, changing it means entering the new passphrase on every laptop, printer and sensor. With per-device passphrases (PPSK, `multi-passphrase` in RouterOS), one SSID accepts several passphrases. A passphrase can belong to one device or to a group of devices, and the access point treats each client by the passphrase it used: it can put the client in a VLAN, isolate it from other clients, or stop accepting the passphrase on a given date.

@@ -1,9 +1,5 @@
 # Bluetooth tag-tracking using MQTT and ThingsBoard
 
-> This page documents Bluetooth tag-tracking using MikroTik RouterOS with MQTT and ThingsBoard, detailing how Bluetooth advertising packets are captured by KNOT devices, processed into MQTT messages, and visualized in...
-
-# Bluetooth tag-tracking using MQTT and ThingsBoard
-
 Bluetooth interface implementation in RouterOS allows the device to capture Bluetooth advertising packets that are broadcasted over 37, 38, and 39 advertising channels. More information can be found in the [guide here](../../bluetooth.md).
 
 Bluetooth tags like, for example, [TG-BT5-IN](https://mikrotik.com/product/tg_bt5_in) and [TG-BT5-OUT](https://mikrotik.com/product/tg_bt5_out), do exactly that. They broadcast advertising payloads over the mentioned channels. To understand what kind of information is stored in the payload, see [MikroTik PDU Payload structure](../mikrotik-beacon-manager/mikrotik-tag-advertisement-formats.md#mikrotik-pdu-payload-structure). The tags can be configured (using the [MikroTik Beacon Manager](https://help.mikrotik.com/docs/display/UM/MikroTik+Beacon+Manager) app) to broadcast the payloads automatically, with an interval and/or when a movement, tilt, or free-fall trigger is detected. In simple terms, the tag will "tell" (broadcast to) all the surrounding Bluetooth scanners (like the [KNOT](https://mikrotik.com/product/knot)) information about itself periodically.

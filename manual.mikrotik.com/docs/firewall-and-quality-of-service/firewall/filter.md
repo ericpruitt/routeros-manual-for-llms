@@ -1,9 +1,5 @@
 # Filter
 
-> The firewall filter of RouterOS accepts or drops packets in the input, forward and output chains. Add rules to the default firewall, for example to allow a service from the internet, block a device or isolate a guest...
-
-# Filter
-
 The firewall filter decides which packets the router accepts and which it drops: packets that pass through the router to and from your network, packets for the router itself, and packets that the router sends.
 
 Filter rules are in the `/ip/firewall/filter` menu for IPv4 and in the `/ipv6/firewall/filter` menu for IPv6. The default configuration of MikroTik home and office routers already has a firewall that protects the router and the local network from the internet. The first part of this page adds rules to that firewall. The second part builds a firewall from the start.

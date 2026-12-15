@@ -1,9 +1,5 @@
 # Common Firewall Matchers and Actions
 
-> Commands and rules that are common to the firewall filter, NAT, mangle and RAW tables of RouterOS: view and reset the rule counters, show or hide dynamic rules, and the order in which the matchers of a rule are checked.
-
-# Common Firewall Matchers and Actions
-
 The firewall tables [filter](filter.md), [NAT](nat.md), [mangle](mangle.md) and [RAW](raw.md) have several things in common. Each rule counts the packets that it matches. The same commands show and reset these counters. The router checks the matchers of a rule in a fixed order.
 
 The examples on this page use the IPv4 filter table. The counter commands are the same in the other tables and in the IPv6 firewall, for example `/ip/firewall/nat/print stats` or `/ipv6/firewall/filter/print stats`.

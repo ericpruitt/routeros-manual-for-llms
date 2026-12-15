@@ -1,9 +1,5 @@
 # User Guides
 
-> This section provides user guides for MikroTik LoRa devices and gateways, including step-by-step installation instructions, AWS LoRaWAN and The Things Stack configuration examples, and the TG-LR sensor tag setup guide.
-
-# User Guides
-
 This section covers LoRa user guides and setup examples. Use it to connect RouterOS LoRa gateways to AWS LoRaWAN, The Things Stack, and related deployments, or to set up MikroTik LoRa sensor devices.
 
 - [AWS LoRaWAN configuration](user-guides/aws-lorawan-configuration.md): This page guides users through configuring AWS LoRaWAN integration on MikroTik RouterOS, covering gateway registration in AWS IoT Core, certificate generation and importation, and server setup for LNS connectivity.

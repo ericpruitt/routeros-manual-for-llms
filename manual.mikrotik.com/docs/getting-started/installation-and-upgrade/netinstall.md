@@ -1,9 +1,5 @@
 # Netinstall
 
-> Netinstall installs or reinstalls RouterOS over the network on MikroTik devices and x86 computers: what it erases and keeps, how to choose between the Windows, Linux and RouterOS package versions, and the common...
-
-# Netinstall
-
 Netinstall installs RouterOS over the network. Use it to recover a device that no longer starts or
 cannot be reached, to make a clean installation, or to reinstall RouterOS when the system is damaged
 or misconfigured. It works with MikroTik devices and with x86 computers.

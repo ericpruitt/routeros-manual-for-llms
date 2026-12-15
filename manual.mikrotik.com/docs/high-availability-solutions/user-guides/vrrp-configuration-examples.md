@@ -1,9 +1,5 @@
 # VRRP Configuration Examples
 
-> Basic VRRP configuration examples for RouterOS: a master and backup pair with a shared gateway, load sharing with two virtual routers, and a pair without preemption.
-
-# VRRP Configuration Examples
-
 These examples configure a redundant gateway with two RouterOS routers, R1 and R2. The examples use
 `ether5` as the LAN-facing interface; replace it with the interface or bridge that connects to the
 LAN. The routers share the VRID, the virtual address and the advertisement interval, and both run the

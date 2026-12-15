@@ -1,9 +1,5 @@
 # Syslog with Elasticsearch
 
-> How to configure Syslog data collection and analysis using Elasticsearch, Kibana, and Fleet Server with MikroTik RouterOS devices. It covers prerequisites, setup steps for both Elastic and RouterOS components,...
-
-# Syslog with Elasticsearch
-
 ## Introduction
 
 Elasticsearch is a popular NoSQL database that can be used to store a wide range of data, including Syslog data. Alongside Kibana you can create a powerful tool to analyze Syslog data from your RouterOS devices. The steps rely on Elasticsearch integrations and for it to work you need to have a working Elasticsearch setup. The steps below do not cover setup instructions for Elasticsearch and Kibana, but will cover the relevant steps to set up Syslog data collection and analysis.

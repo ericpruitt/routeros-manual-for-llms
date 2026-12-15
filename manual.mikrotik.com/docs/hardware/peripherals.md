@@ -1,9 +1,5 @@
 # Peripherals
 
-> This article describes supported add-on peripherals for RouterBOARD hardware devices.
-
-# Peripherals
-
 This article describes supported add-on peripherals for RouterBOARD hardware devices.
 
 ## Cellular modems

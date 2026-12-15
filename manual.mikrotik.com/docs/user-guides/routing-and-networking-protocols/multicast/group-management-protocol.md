@@ -1,9 +1,5 @@
 # Group Management Protocol
 
-> Make a RouterOS interface a multicast receiver with /routing/gmp: the router joins IPv4 groups with IGMP and IPv6 groups with MLD, so you can test multicast routing and IGMP or MLD snooping without a separate client.
-
-# Group Management Protocol
-
 The Group Management Protocol (GMP) menu, `/routing/gmp`, makes a RouterOS interface a multicast receiver. For each
 configured group, the router sends membership reports out of the interface the way a host does: IGMP reports for
 IPv4 groups and Multicast Listener Discovery (MLD) reports for IPv6 groups. It answers the queries of the multicast

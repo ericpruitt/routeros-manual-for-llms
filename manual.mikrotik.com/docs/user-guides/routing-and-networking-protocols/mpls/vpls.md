@@ -1,9 +1,5 @@
 # VPLS
 
-> Configure VPLS in RouterOS: transparent Ethernet segments between customer sites over MPLS, with LDP-signalled pseudowires or BGP autodiscovery and signaling, a three-site example with split horizon, and how to check...
-
-# VPLS
-
 A Virtual Private LAN Service (VPLS) interface is a tunnel interface, like an [EoIP](../../../virtual-private-networks/eoip.md)
 interface, that forwards a transparent Ethernet segment between customer sites over an MPLS network. Each
 VPLS interface is one pseudowire to one remote router. A bridge on each provider edge (PE) router connects the

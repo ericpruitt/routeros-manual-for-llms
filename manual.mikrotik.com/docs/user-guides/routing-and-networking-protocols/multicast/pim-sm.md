@@ -1,9 +1,5 @@
 # PIM-SM
 
-> Route IP multicast with PIM-SM in RouterOS: multicast routing between two networks on one router, several routers with a static rendezvous point (RP), RP election with a bootstrap router (BSR), IGMP and MLD queriers,...
-
-# PIM-SM
-
 IP multicast delivers the same data to many receivers. A sender transmits to a multicast group address, and receivers
 tell the network that they want the data sent to that group. The network delivers the data from the senders to the
 receivers.

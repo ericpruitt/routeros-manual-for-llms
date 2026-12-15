@@ -1,9 +1,5 @@
 # Data over Powerlines
 
-> PWR-LINE devices that carry Ethernet over the existing electrical wiring.
-
-# Data over Powerlines
-
 PWR-LINE devices carry Ethernet over the existing electrical wiring. Pages cover the AP, PRO and base models, including pairing and network setup.
 
 - [PWR-LINE AP](pwr-line-ap.md): User manual for the MikroTik PWR-LINE AP: first-time setup, powering, ports, buttons, specifications, safety warnings and regulatory compliance. The PWR-LINE AP is a small wireless access point with a single Ethernet port, a built-in 2.4 GHz 802.11b/g/n WiFi access point, and integrated PWR-LINE support.

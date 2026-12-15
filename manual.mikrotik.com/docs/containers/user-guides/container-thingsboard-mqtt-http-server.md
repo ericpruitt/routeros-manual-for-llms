@@ -1,9 +1,5 @@
 # Container - ThingsBoard MQTT/HTTP server
 
-> Run the ThingsBoard IoT platform in a RouterOS container, send data to it from RouterOS with MQTT, and enable HTTPS and MQTT over TLS with a certificate made on the router.
-
-# Container - ThingsBoard MQTT/HTTP server
-
 ## Introduction
 
 With containers, RouterOS can run servers that would otherwise need a separate device or machine on your network.

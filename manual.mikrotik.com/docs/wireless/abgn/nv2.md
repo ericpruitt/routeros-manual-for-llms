@@ -1,9 +1,5 @@
 # Nv2
 
-> Nv2, the MikroTik TDMA wireless protocol of the wireless package: how the access point schedules the medium, how it compares with 802.11 and Nstreme, the wireless-protocol values, the settings of an Nv2 access point,...
-
-# Nv2
-
 **Package:** `wireless`
 
 Nv2 is a MikroTik wireless protocol for Atheros 802.11 wireless chips. It uses TDMA (Time Division Multiple Access) media access instead of the CSMA (Carrier Sense Multiple Access) of regular 802.11 devices. TDMA solves the hidden node problem and uses the medium better, which gives better throughput and latency, especially in point-to-multipoint networks.

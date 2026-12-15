@@ -1,9 +1,5 @@
 # Understanding BGP
 
-> How BGP works in RouterOS: terms, sessions and messages, the BGP menus, the ORIGIN attribute, the best-path selection steps and what changes when a router runs several BGP instances.
-
-# Understanding BGP
-
 The Border Gateway Protocol (BGP) is an exterior gateway protocol (EGP). It exchanges reachability
 information between autonomous systems: which prefixes can be reached through which sequence of
 autonomous systems. BGP is a path-vector protocol. It does not describe the network topology, so it suits

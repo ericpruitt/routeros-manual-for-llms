@@ -1,9 +1,5 @@
 # Netinstall package
 
-> The netinstall package makes a RouterOS router the Netinstall server for other devices: install it, add a Netinstall interface with the packages, version and configuration options, watch the devices and the package...
-
-# Netinstall package
-
 The `netinstall` package is an extra RouterOS package that makes a router a
 [Netinstall](../../installation-and-upgrade.md) server: the router reinstalls RouterOS on other devices in the same Layer 2
 network. The package exists for all architectures except SMIPS.

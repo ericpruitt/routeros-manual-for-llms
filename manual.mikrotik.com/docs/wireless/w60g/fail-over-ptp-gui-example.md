@@ -1,9 +1,5 @@
 # Fail-over PtP GUI example
 
-> This guide demonstrates configuring automatic failover between a 60GHz wireless bridge and a bonded 5GHz interface using MikroTik RouterOS GUI, including bridge setup, wireless mode selection, and security profile...
-
-# Fail-over PtP GUI example
-
 ## Summary
 
 This example shows how to configure an automatic fail-over (bonding) 5Ghz link in combination with 60Ghz devices in the GUI.  

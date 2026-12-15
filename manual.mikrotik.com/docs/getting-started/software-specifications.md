@@ -1,9 +1,5 @@
 # Software Specifications
 
-> RouterOS software specifications: supported hardware and requirements, installation and configuration methods, backup, and the main features for firewall, routing, MPLS, VPN, wireless, DHCP, HotSpot, QoS, proxy and...
-
-# Software Specifications
-
 This page lists what RouterOS supports: the hardware it runs on, how to install and configure it, and
 its main features by area. Some features depend on the CPU architecture of the router or need an
 extra package; see [Feature support based on architecture](software-specifications/feature-support-based-on-architecture.md).

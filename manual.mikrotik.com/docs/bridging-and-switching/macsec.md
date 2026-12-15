@@ -1,9 +1,5 @@
 # MACsec
 
-> Configure MACsec on RouterOS with manual CAK/CKN keys, direct and bridged links, cipher selection, MTU planning, monitoring, and troubleshooting.
-
-# MACsec
-
 Media Access Control Security (MACsec), defined by IEEE 802.1AE, protects Ethernet traffic with confidentiality, integrity and authenticity. After negotiation, MACsec protects Layer 2 payloads, including ARP, DHCP, LLDP and higher-layer protocols.
 
 RouterOS can run MACsec in software without special hardware. Hardware offload is available only on selected ports and modules; the `H` flag indicates that offload is active.

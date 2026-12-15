@@ -1,9 +1,5 @@
 # Configuring outdoor CPE to AP links
 
-> Set up a long-distance Wi-Fi link between an outdoor access point and a CPE with the wifi-qcom package: choose the frequency range with the most allowed power, configure the AP and the station, set the distance,...
-
-# Configuring outdoor CPE to AP links
-
 **Package:** `wifi-qcom`
 
 An indoor access point has omnidirectional antennas with a low gain: they send the signal around the access point in a "donut" shape. In open space with no interference, this reaches up to about 100 meters, and much less inside buildings.

@@ -1,9 +1,5 @@
 # HWMP+ mesh
 
-> HWMP+, the MikroTik layer 2 routing protocol for mesh networks of the wireless package: a mesh of access points connected with WDS links, how the reactive and proactive modes work, topology change detection, answers...
-
-# HWMP+ mesh
-
 **Package:** `wireless`
 
 **Sub-menu:** `/interface/mesh`

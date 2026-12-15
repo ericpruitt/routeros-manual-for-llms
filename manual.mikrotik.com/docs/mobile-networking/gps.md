@@ -1,9 +1,5 @@
 # GPS
 
-> This page documents GPS configuration and monitoring in MikroTik RouterOS, covering properties like channel selection, coordinate formats, GPS initialization strings, and monitoring commands with parameters such as...
-
-# GPS
-
 This section covers GPS tracking examples. Use it to send RouterOS GPS data to HTTP endpoints, MQTT brokers, and IoT platforms.
 
 - [GPS-tracking using HTTP POST](gps/gps-tracking-using-http-post.md): This page explains how to set up a vehicle tracking system using MikroTik RouterOS GPS functionality and HTTP POST to send coordinates to a web server, which stores them in an SQLite3 database for visualization with Leaflet.js.

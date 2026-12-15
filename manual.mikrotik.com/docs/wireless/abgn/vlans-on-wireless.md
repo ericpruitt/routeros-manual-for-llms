@@ -1,9 +1,5 @@
 # VLANs on wireless
 
-> Put two wireless access points of the wireless package into separate VLANs: a router with VLAN interfaces, an access point with a virtual AP, bridge VLAN filtering and vlan-mode=use-tag, two stations, and a check...
-
-# VLANs on wireless
-
 **Package:** `wireless`
 
 VLANs isolate devices into separate layer 2 segments on the same physical medium. On an access point, each virtual AP can have its own VLAN, and a firewall on the router can then restrict which services and networks each VLAN reaches. A common case is a guest network and a work network on one access point.

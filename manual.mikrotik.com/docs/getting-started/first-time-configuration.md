@@ -1,9 +1,5 @@
 # First Time Configuration
 
-> Set up a new MikroTik router for a home or office: connect and log in, set a password, keep or replace the default configuration, connect to the internet with DHCP, a static address or PPPoE, check the connection,...
-
-# First Time Configuration
-
 This page sets up a new MikroTik router as the gateway of a home or office network: the internet connection on `ether1`, the local network on the other ports and Wi-Fi, and the address translation (NAT) that lets local devices reach the internet.
 
 ## Before You Begin

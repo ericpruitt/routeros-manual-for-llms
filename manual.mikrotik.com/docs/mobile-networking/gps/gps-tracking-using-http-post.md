@@ -1,9 +1,5 @@
 # GPS-tracking using HTTP POST
 
-> This page explains how to set up a vehicle tracking system using MikroTik RouterOS GPS functionality and HTTP POST to send coordinates to a web server, which stores them in an SQLite3 database for visualization with...
-
-# GPS-tracking using HTTP POST
-
 The following article explains how to create a simple vehicle tracking system using the RouterOS GPS function and scripting.
 
 ## Method

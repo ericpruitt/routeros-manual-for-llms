@@ -1,9 +1,5 @@
 # Wireless Station Modes
 
-> The station modes of RouterOS wireless interfaces and how each one handles layer 2 addresses: station, station-wds, station-pseudobridge, station-pseudobridge-clone and station-bridge, the 802.11 limits for bridging,...
-
-# Wireless Station Modes
-
 ## Overview
 
 A wireless interface in any of the *station* modes searches for a matching access point (AP) and connects to it. The connection between the station and the AP behaves differently in each *station* mode, so choose the mode for the application and the equipment. This page describes the differences between the *station* modes.

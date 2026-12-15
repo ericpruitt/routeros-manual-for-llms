@@ -1,9 +1,5 @@
 # How CAPsMAN works (wireless package)
 
-> How CAPsMAN for the wireless package works: how a CAP finds and connects to CAPsMAN (Layer 2 or IP, UDP 5246 and 5247, DTLS), certificates and CAP locking, how provisioning rules give each radio its interfaces,...
-
-# How CAPsMAN works (wireless package)
-
 **Package:** `wireless`
 
 :::info

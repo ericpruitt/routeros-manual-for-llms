@@ -1,9 +1,5 @@
 # Distance guide
 
-> This page provides a distance guide for Point To Multi Point applications using MikroTik devices, specifying required license levels and listing compatible products such as Cube-60ad, LHG-60ad, and wAPG-60ad-A.
-
-# Distance guide
-
 ![Chart of recommended distances between 60 GHz LHG, nRAY, Cube and wAP series: 1500 m plus, 800 m, 500 m and 200 m](./img/distance-guide-01.webp)
 
 ![wAP 60Gx3 AP with 180 degree coverage and up to 8 devices, with LHG, nRAY, Cube and wAP series at set distances](./img/distance-guide-02.webp)![60 GHz point-to-multipoint coverage: wAP 60G AP, 60° angle, up to 8 devices, ranges 200, 500 and 800 m](./img/distance-guide-03.webp)

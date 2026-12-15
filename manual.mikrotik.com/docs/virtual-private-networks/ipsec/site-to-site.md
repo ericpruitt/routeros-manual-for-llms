@@ -1,9 +1,5 @@
 # Site-to-site tunnel
 
-> Site-to-site IPsec in RouterOS: connect the networks of two offices with an IKEv2 tunnel, keep NAT and FastTrack away from the tunnel traffic, open the firewall, and carry a GRE tunnel over IPsec when one office has...
-
-# Site-to-site tunnel
-
 A site-to-site tunnel connects the local networks of two offices over the internet. Each router encrypts the traffic for the other network and sends it to the other router. This page shows a tunnel between two routers with static public addresses, and a GRE tunnel over IPsec for an office without a static address.
 
 In the examples, Office 1 has the public address 203.0.113.1 and the network 10.1.202.0/24. Office 2 has 203.0.113.2 and 10.1.101.0/24:

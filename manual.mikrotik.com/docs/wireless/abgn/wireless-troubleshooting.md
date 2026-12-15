@@ -1,9 +1,5 @@
 # Wireless troubleshooting
 
-> Troubleshoot the wireless package: enable the wireless debug log, read the access point and station log messages and their reasons, check retransmissions in the registration table, and answers to common questions...
-
-# Wireless troubleshooting
-
 **Package:** `wireless`
 
 ## Wireless debug logs

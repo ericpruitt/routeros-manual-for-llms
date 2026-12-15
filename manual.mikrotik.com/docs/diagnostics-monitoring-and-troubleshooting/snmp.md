@@ -1,9 +1,5 @@
 # SNMP
 
-> Enable the SNMP agent, control which communities can read the router and what they can change, and receive traps. Covers the community access model, SNMPv3 security, finding OIDs, traps, and writing router settings...
-
-# SNMP
-
 Simple Network Management Protocol (SNMP) is an Internet-standard protocol used to monitor and manage devices on IP networks. RouterOS runs an SNMP agent that answers queries about the router and its interfaces. Tools such as [The Dude](https://mikrotik.com/product/the-dude), LibreNMS, Zabbix, Cacti, or MRTG use those answers to collect, visualize, and graph system data.
 
 The agent is disabled until you turn it on. Enable it with `/snmp/set enabled=yes`; the router then answers SNMP queries on UDP port 161. By default a single community, `public`, can read anything, so restrict it before you put the router on an untrusted network.

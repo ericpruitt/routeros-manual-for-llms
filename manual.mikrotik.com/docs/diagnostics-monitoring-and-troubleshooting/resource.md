@@ -1,9 +1,5 @@
 # Resource
 
-> The /system/resource menu shows the router's identity and usage: uptime, RouterOS version, memory, disk/NAND, CPU model and load; submenus break load down per core (cpu), per interrupt (irq), steer packet handling...
-
-# Resource
-
 The [`/system/resource`](../cli-reference/system/resource.md) menu shows the overall resource usage and identity of the router: uptime, version, memory, disk, CPU model, architecture and the bad-block percentage of the NAND. All values are read-only.
 
 ```ros

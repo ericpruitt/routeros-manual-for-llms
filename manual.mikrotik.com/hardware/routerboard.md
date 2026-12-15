@@ -1,9 +1,5 @@
 # RouterBOARD
 
-> RouterBOARD boards and embedded devices: L11UG, L23UGSR, RB450Gx4, RB911/RB912/RB922 series, RBM11G and RBM33G.
-
-# RouterBOARD
-
 RouterBOARD boards and embedded devices, including L11UG, L23UGSR, RB450Gx4, the RB911/RB912/RB922 series, RBM11G and RBM33G. Pages cover ports, powering and expansion.
 
 - [L11UG-5HaxD](l11ug-5haxd.md): User manual for the MikroTik L11UG-5HaxD: first-time setup, powering, ports, mounting, configuration, reset button, accessories, antennas, specifications and safety warnings. MMCX connectors allow creating versatile omnidirectional access points and powerful point-to-point links.

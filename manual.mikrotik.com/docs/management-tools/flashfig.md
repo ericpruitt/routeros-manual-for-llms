@@ -1,9 +1,5 @@
 # FlashFig
 
-> FlashFig is a Windows utility for rapid, high-volume configuration of MikroTik RouterBOARDs by transmitting RouterOS settings through Layer-2 networks in seconds. It supports flash-boot mode for automated...
-
-# FlashFig
-
 FlashFig is a Windows-based utility designed for high-volume configuration of MikroTik RouterBOARDs. It is intended for use by MikroTik distributors, Internet Service Providers, and other organizations that must deploy RouterOS configurations to multiple devices rapidly.
 
 When a RouterBOARD is placed in flash-boot mode and powered on within a Layer-2 broadcast domain that hosts FlashFig, the application transmits the target RouterOS configuration file to the device in about three seconds. Consequently, a batch of routers can be provisioned concurrently by connecting each RouterBOARD to the same Layer-2 network and supplying power to the FlashFig-enabled units.

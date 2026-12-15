@@ -1,9 +1,5 @@
 # Neighbor Discovery
 
-> Neighbor discovery finds MikroTik and third-party devices on the Layer 2 network using MNDP, CDP and LLDP: the neighbor list, per-protocol settings, interface participation, LLDP TLVs and the LLDP-MED voice VLAN example.
-
-# Neighbor Discovery
-
 Neighbor Discovery protocols allow you to find devices compatible with MNDP (MikroTik Neighbor Discovery Protocol), CDP (Cisco Discovery Protocol), or LLDP (Link Layer Discovery Protocol) in the Layer 2 broadcast domain. They can be used to map out your network.
 
 `/ip/neighbor` lists all discovered neighbors, whichever of the protocols announced them (the `discovered-by` value shows which), with the common summary fields. The read-only [`/ip/neighbor/lldp`](../cli-reference/ip/neighbor/lldp.md) menu shows only LLDP-discovered entries and the LLDP-specific fields, named after the LLDP standard. The read-only parameters of `/ip/neighbor` are described in its [`/ip/neighbor`](../cli-reference/ip/neighbor.md) CLI reference:

@@ -1,9 +1,5 @@
 # Wi-Fi
 
-> The /interface/wifi menu for Wi-Fi 6 and 7 devices and Wi-Fi 5 devices with the wifi-qcom-ac package: set up an access point, group settings in profiles, use the network menu, limit clients with the access list, scan...
-
-# Wi-Fi
-
 The `/interface/wifi` menu configures the Wi-Fi interfaces of **Wi-Fi 6 and later** (802.11ax/be) devices, **Wi-Fi HaLow** (802.11ah) interfaces, and Wi-Fi 5 (802.11ac) devices that run the `wifi-qcom-ac` driver package.
 
 Which driver package a device needs depends on its wireless chipset and standard.

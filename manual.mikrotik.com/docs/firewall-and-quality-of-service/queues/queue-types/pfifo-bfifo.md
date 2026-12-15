@@ -1,9 +1,5 @@
 # FIFO queue types
 
-> PFIFO, BFIFO and MQ-PFIFO are the first-in, first-out queue types of RouterOS. This page shows how to set the queue size in packets or in bytes, and describes the default FIFO queue types and only-hardware-queue.
-
-# FIFO queue types
-
 A first-in, first-out (FIFO) queue sends packets in the order in which they arrive. When the queue is full, it drops every new packet until there is space again. A FIFO queue does not separate devices or connections.
 
 RouterOS has three FIFO kinds:

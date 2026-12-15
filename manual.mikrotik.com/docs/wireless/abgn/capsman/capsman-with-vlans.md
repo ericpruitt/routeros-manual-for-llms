@@ -1,9 +1,5 @@
 # Wi-Fi for an office with CAPsMAN (wireless package)
 
-> Build the Wi-Fi of an office with the CAPsMAN of the wireless package: a staff SSID and a guest SSID on every access point, each in its own VLAN with DHCP, guests kept out of the office LAN by the default firewall,...
-
-# Wi-Fi for an office with CAPsMAN (wireless package)
-
 **Package:** `wireless`
 
 This guide builds the Wi-Fi of an office with access points that run the `wireless` package, managed by one router with its CAPsMAN (`/caps-man`):

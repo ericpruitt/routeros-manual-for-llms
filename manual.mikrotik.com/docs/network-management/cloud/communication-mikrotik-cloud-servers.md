@@ -1,9 +1,5 @@
 # Communication with MikroTik Cloud Services
 
-> Every connection RouterOS makes to MikroTik servers: the menu that starts it, the server, whether it runs by default, and how to turn it off.
-
-# Communication with MikroTik Cloud Services
-
 RouterOS connects to MikroTik servers only for the services in the following table. By default, the router asks the cloud server for the time and time zone when it starts, and a Cloud Hosted Router (CHR) checks its license. Everything else runs only after you enable it or run the command.
 
 | Menu | Server | On by default | How to turn it off |

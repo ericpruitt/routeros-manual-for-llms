@@ -1,9 +1,5 @@
 # Unicast routing protocols
 
-> Unicast routing protocols in RouterOS: BGP, OSPF, RIP and IS-IS, BFD for fast failure detection, RPKI route origin validation and BGP EVPN with VXLAN.
-
-# Unicast routing protocols
-
 RouterOS supports these unicast routing protocols and related services:
 
 | Task | Page | Menu |

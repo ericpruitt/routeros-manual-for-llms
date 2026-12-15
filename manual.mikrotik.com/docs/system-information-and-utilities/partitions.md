@@ -1,9 +1,5 @@
 # Partitions
 
-> RouterOS allows repartitioning NAND flash on compatible devices to enable multiple OS installations with automatic fallback, ensuring system reliability during upgrades. The feature supports up to 8 partitions,...
-
-# Partitions
-
 Partitioning is supported on ARM, ARM64, MIPS, TILE, and PowerPC RouterBOARD devices that use NAND flash.
 
 RouterOS allows repartitioning of NAND flash, enabling:

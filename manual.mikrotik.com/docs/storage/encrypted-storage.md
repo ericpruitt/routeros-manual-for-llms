@@ -1,9 +1,5 @@
 # Encrypted storage (dm-crypt)
 
-> Encrypted storage (dm-crypt) enables transparent disk encryption for block devices in RouterOS, configured with type=crypted and an encryption key. Examples show creating encrypted file systems on USB drives or on...
-
-# Encrypted storage (dm-crypt)
-
 :::info
 This feature requires the `rose-storage` package; see [Storage](../storage.md).
 :::

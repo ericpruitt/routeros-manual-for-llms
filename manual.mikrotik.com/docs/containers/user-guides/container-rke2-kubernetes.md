@@ -1,9 +1,5 @@
 # Container - Kubernetes (RKE2) single-node cluster
 
-> This guide shows how to install a single-node Kubernetes cluster on a ROSE Data Server (RDS) with the RKE2 container for RouterOS: storage, network, configuration files, the container itself, and access with kubectl...
-
-# Container - Kubernetes (RKE2) single-node cluster
-
 [RKE2](https://docs.rke2.io/) is a Kubernetes distribution from Rancher. MikroTik publishes an RKE2 container image for RouterOS, [mikrotik/rke2](https://hub.docker.com/r/mikrotik/rke2). This guide runs it as a single-node Kubernetes cluster on a ROSE Data Server (RDS) with the [Calico](https://docs.tigera.io/calico/latest/about/) network plugin.
 
 :::warning

@@ -1,9 +1,5 @@
 # PPPoE
 
-> PPPoE in RouterOS: connect a router to an internet provider with a PPPoE client, run a PPPoE server (access concentrator) for subscribers, choose service names, handle the 1492-byte MTU, and how the PPPoE discovery...
-
-# PPPoE
-
 Point-to-Point Protocol over Ethernet (PPPoE, [RFC 2516](https://tools.ietf.org/html/rfc2516)) carries PPP links over an Ethernet network. Internet providers use it to give each subscriber a connection with a user name and a password, in place of a static address or DHCP. RouterOS has both sides:
 
 - The PPPoE client connects a router to any PPPoE server, for example to an internet provider.

@@ -1,9 +1,5 @@
 # SSH brute-force protection
 
-> Protect an internet-facing SSH service on RouterOS with firewall rules that count new connections per source address and block a source that opens too many in a short time. Covers what to do before exposing SSH,...
-
-# SSH brute-force protection
-
 Every public IP address receives a steady stream of automated login attempts. RouterOS delays its answer to each failed login, which slows guessing down, but it does not block the source address. If SSH on your router is reachable from the internet, a bot can keep guessing passwords for as long as it likes.
 
 The firewall rules on this page count the new SSH connections from each source address and block a source that opens too many in a short time. With the [default configuration](../../getting-started/configuration-management/default-configurations.md), the firewall drops all management access from the WAN side, and you do not need these rules.

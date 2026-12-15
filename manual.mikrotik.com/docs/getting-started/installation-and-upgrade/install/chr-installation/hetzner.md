@@ -1,9 +1,5 @@
 # CHR: Hetzner Cloud Installation
 
-> Install MikroTik CHR on a Hetzner Cloud server: start the rescue system, write the CHR raw disk image over the system disk, reboot, and secure the router.
-
-# CHR: Hetzner Cloud Installation
-
 To run CHR on [Hetzner Cloud](https://www.hetzner.com/cloud), start a cloud server in the rescue
 system and write the CHR raw disk image over its system disk.
 

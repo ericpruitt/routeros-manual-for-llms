@@ -1,9 +1,5 @@
 # MACVLAN
 
-> MACVLAN creates additional virtual interfaces with their own MAC addresses on one parent interface, for several DHCP or PPPoE sessions on a single port. The page covers parent requirements, VLAN precedence, private...
-
-# MACVLAN
-
 A MACVLAN interface adds a virtual interface with its own MAC address on top of an existing
 interface. It shares the parent's Layer 2 segment, and its frames are not tagged. Use it to make
 one port appear as more than one host: an ISP that assigns an address per MAC, two DHCP client

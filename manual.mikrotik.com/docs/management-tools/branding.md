@@ -1,9 +1,5 @@
 # Branding
 
-> RouterOS Branding package enables customization of system elements including router name, company URLs, ASCII logos, and WebFig interfaces. It supports custom file inclusion for login pages, skins, and hotspot logos...
-
-# Branding
-
 RouterOS allows slight system customization with the help of a branding package (modify default configuration, LCD logo, WebFig homepage, etc.).
 
 This is a special system package, which you can generate from within your [mikrotik.com](https://mikrotik.com) account, in the account section "Branding maker". The resulting file will have a .dpk extension and can be installed by all the same means as an .npk package.

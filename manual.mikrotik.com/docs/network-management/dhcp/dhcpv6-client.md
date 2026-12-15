@@ -1,9 +1,5 @@
 # DHCPv6 Client
 
-> The RouterOS DHCPv6 client requests IPv6 addresses and delegated prefixes (DHCPv6-PD) from a DHCPv6 server, adds received prefixes to IPv6 pools, and can run scripts on status changes.
-
-# DHCPv6 Client
-
 **Sub-menu:** `/ipv6/dhcp-client`
 
 The DHCPv6 client requests IPv6 configuration from a DHCPv6 server. It is typically used on the interface towards an ISP, to receive a delegated prefix for the local networks. The `request` property selects what the client asks for, and one client can request more than one of these:

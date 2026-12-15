@@ -1,9 +1,5 @@
 # Queue types
 
-> Queue types in RouterOS are named sets of settings for a queuing algorithm: FIFO, RED, SFQ, PCQ, CoDel, FQ-CoDel or CAKE. Create a queue type in /queue/type and assign it to a simple queue, a queue tree or an...
-
-# Queue types
-
 A queue type is a named set of settings for one queuing algorithm. The algorithm is the `kind` of the queue type. It decides which packet a queue sends next, how many packets the queue holds and which packets it drops.
 
 Queue types are in `/queue/type`. A queue type processes no traffic until a queue uses it. Three places use queue types:

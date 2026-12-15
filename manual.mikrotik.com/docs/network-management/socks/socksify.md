@@ -1,9 +1,5 @@
 # Socksify
 
-> Socksify forwards traffic chosen by firewall NAT rules through an upstream SOCKS5 server, so applications without SOCKS support can use a SOCKS proxy. Includes a Tor proxy example.
-
-# Socksify
-
 Socksify forwards traffic selected by firewall rules through an upstream SOCKS5 server, for applications that do not support SOCKS themselves. A destination NAT rule with `action=socksify` redirects the matching connections to the service, and the service asks the SOCKS server to connect to the connection's original destination.
 
 Multiple socksify services can be configured at once, each forwarding to its own upstream server, so different traffic classes can use different proxies.

@@ -1,9 +1,5 @@
 # CHR: Hyper-V Installation
 
-> Run MikroTik CHR on Microsoft Hyper-V: use a Generation 1 virtual machine with the VHDX image on an IDE controller, the supported network adapters (synthetic and legacy) and disk controllers, and VLAN configuration.
-
-# CHR: Hyper-V Installation
-
 Create the virtual machine as described in [CHR: Installation](../chr-installation.md), with the VHDX image from the
 download page. Only Generation 1 virtual machines are supported.
 

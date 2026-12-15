@@ -1,9 +1,5 @@
 # CMR
 
-> CMR is the centralized monitoring platform for fleets of RouterOS devices. It allows for the fleet-wide updates, monitoring and alert management.
-
-# CMR
-
 :::info
 CMR is under active development: menus, parameters, and behavior can change between RouterOS versions.
 :::

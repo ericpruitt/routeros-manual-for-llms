@@ -1,9 +1,5 @@
 # Apps
 
-> Install, manage, and create container applications with the RouterOS Apps menu, including the setup wizard and custom compose YAML files.
-
-# Apps
-
 The Apps menu provides a catalog of applications you can run on RouterOS. An app can contain one or more containers, and RouterOS creates the required container configuration, VETH interface, bridge port, firewall rules, and reverse proxy entry. The catalog is maintained by MikroTik and sources images from Docker Hub, GCR, Quay, and other registries. You can edit an app's configuration before you enable it and view its YAML at any time.
 
 The [list of available Apps](apps/available-apps.md) shows the catalog. The same YAML format is used by catalog apps and custom apps.

@@ -1,9 +1,5 @@
 # MQTT and ThingsBoard configuration
 
-> This page guides MikroTik RouterOS users through configuring MQTT data publishing to ThingsBoard, covering device setup, authentication scenarios (access tokens, basic credentials, SSL/TLS), and certificate...
-
-# MQTT and ThingsBoard configuration
-
 ## Introduction
 
 One of the many cloud services that you can use to monitor information that is sent by an MQTT publisher is [Thingsboard](https://thingsboard.io/). This article will demonstrate how to configure both Thingsboard and RouterOS to publish the data using the MQTT protocol. RouterOS, in this scenario, is going to act as a gateway and publish the data from the RouterBoard to the Thingsboard server. Thingsboard, in this scenario, will act as an MQTT broker (server, where data will be posted).

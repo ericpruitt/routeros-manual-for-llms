@@ -1,9 +1,5 @@
 # Rsync
 
-> Rsync in RouterOS allows efficient file synchronization between systems, with configurable local/remote paths and modes for upload/download. Dynamic IPsec entries are created when a password is set, ensuring secure...
-
-# Rsync
-
 :::info
 This feature requires the `rose-storage` package; see [Storage](../storage.md).
 :::

@@ -1,9 +1,5 @@
 # Multicast Routing Protocols
 
-> Multicast in RouterOS: route multicast with PIM-SM, forward it from one upstream interface with the IGMP proxy, and join groups for tests with the Group Management Protocol.
-
-# Multicast Routing Protocols
-
 RouterOS forwards IP multicast between networks in two ways, and it can act as a multicast receiver for tests:
 
 | Task | Page | Menu |

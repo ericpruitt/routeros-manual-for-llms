@@ -1,9 +1,5 @@
 # Btrfs maintenance
 
-> This page covers Btrfs maintenance tasks including periodic scrubbing to detect and correct data corruption in RAID arrays, balancing to optimize storage space usage, and creating snapshots for data recovery. It...
-
-# Btrfs maintenance
-
 Similar to other feature-rich filesystems, Btrfs needs periodic maintenance. This page covers the routine tasks relevant to Btrfs.
 
 ## Scrub periodically

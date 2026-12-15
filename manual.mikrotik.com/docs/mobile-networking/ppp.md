@@ -1,9 +1,5 @@
 # PPP
 
-> PPP in RouterOS enables point-to-point protocol communication for transporting multi-protocol datagrams, featuring LCP and NCP components. It supports PPP client and server configurations with examples like...
-
-# PPP
-
 ## Overview
 
 The Point-to-Point Protocol (PPP) provides a standard method for transporting multi-protocol datagrams over point-to-point links. PPP in RouterOS is based on [RFC 1661 standard.](https://tools.ietf.org/html/rfc1661)

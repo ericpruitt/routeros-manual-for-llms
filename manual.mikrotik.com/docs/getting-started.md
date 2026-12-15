@@ -1,9 +1,5 @@
 # Getting Started
 
-> Getting Started: connect to a new MikroTik router, set up internet access, the local network and Wi-Fi, secure the router, install and upgrade RouterOS, manage the configuration and licences, and learn the networking...
-
-# Getting Started
-
 These pages bring a new router into service and keep the base system maintained. If you have a new MikroTik router, start with [First Time Configuration](getting-started/first-time-configuration.md): it shows how to connect to the router and log in, then how to set up internet access.
 
 | Task | Page | Menu |

@@ -1,9 +1,5 @@
 # AAA and User Management
 
-> Authentication, authorization and accounting in RouterOS: router users, certificates, RADIUS, User Manager, PPP users and profiles, Dot1X and the HotSpot captive portal.
-
-# AAA and User Management
-
 This section is about who can use the router and the network behind it, what each user can do, and how the use is counted.
 
 - [User](authentication-authorization-accounting/user.md) has the accounts that manage the router itself.

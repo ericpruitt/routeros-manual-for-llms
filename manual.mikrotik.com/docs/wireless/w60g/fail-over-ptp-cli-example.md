@@ -1,9 +1,5 @@
 # Fail-over PtP CLI example
 
-> This page provides a step-by-step CLI example for configuring automatic failover between 60Ghz and 5Ghz wireless links using bonding, including bridge setup and W60G interface configuration for both bridge and...
-
-# Fail-over PtP CLI example
-
 ## Summary
 
 This example shows how to configure an automatic fail-over (bonding) 5Ghz link in combination with 60Ghz devices in CLI.  

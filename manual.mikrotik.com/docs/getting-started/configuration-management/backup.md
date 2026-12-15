@@ -1,9 +1,5 @@
 # Backup
 
-> Save the RouterOS configuration to a binary file, encrypt it, and restore it later on the same device.
-
-# Backup
-
 The system backup saves the whole router configuration to a single binary file. Save a backup before a risky change, for example before an upgrade or a batch of firewall edits, and restore it when the configuration breaks. For a change that can cut your connection, or one you plan to undo, [safe mode](../configuration-management.md#work-safely-with-safe-mode) and [undo/redo](../configuration-management.md#undo-and-redo-changes) are lighter alternatives.
 
 Use the backup for disaster recovery on the device it was made on. The backup stores the private keys of certificates encrypted with a key bound to the device hardware, and it contains the MAC addresses of the device. Restored on another device, the backup brings the certificates back with unusable private keys, the device uses the SSH host key of the old device, and on a device of the same model the Ethernet ports take the MAC addresses of the old device. If the old device is lost, restore the backup on the replacement anyway, and then:

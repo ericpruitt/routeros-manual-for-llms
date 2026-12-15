@@ -1,9 +1,5 @@
 # Bridge IGMP/MLD snooping
 
-> This page documents MikroTik RouterOS bridge features for IGMP/MLD snooping, enabling efficient multicast traffic forwarding by filtering streams to subscribed ports. It covers configuration options for IGMP/MLD...
-
-# Bridge IGMP/MLD snooping
-
 ---
 
 IGMP (Internet Group Management Protocol) and MLD (Multicast Listener Discovery) snooping are bridge features that enable the bridge to passively listen to IGMP/MLD network communication and use this information to make intelligent forwarding decisions for multicast traffic. By default, bridges flood all multicast traffic to every bridge port, similar to how broadcast traffic is handled. This default behavior may not be ideal for certain applications such as multicast video streaming or SDVoE (Software Defined Video over Ethernet) deployments. IGMP/MLD snooping addresses this issue by forwarding multicast traffic only to ports where interested clients are subscribed. See the IGMP/MLD network concept diagram below.

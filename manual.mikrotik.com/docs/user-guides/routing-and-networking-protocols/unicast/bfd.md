@@ -1,9 +1,5 @@
 # BFD
 
-> Bidirectional Forwarding Detection (BFD) in RouterOS: allow sessions in /routing/bfd/configuration, use BFD with BGP (single-hop and multihop), OSPF, RIP and static routes, set the timers, check sessions, ports and...
-
-# BFD
-
 Bidirectional Forwarding Detection (BFD) checks that the path to a neighbor router forwards packets in
 both directions. The two routers send each other BFD control packets at a short interval. When no packet
 arrives for the detection time, the session goes down and the routing protocol that uses it reacts

@@ -1,9 +1,5 @@
 # VLAN
 
-> This page introduces VLAN functionality in MikroTik RouterOS, explaining how to create and manage Virtual LANs using IEEE 802.1Q standards for efficient network segmentation, with details on VLAN interfaces,...
-
-# VLAN
-
 **Sub-menu:** `/interface/vlan`
 
 **Standards:** `IEEE 802.1Q, IEEE 802.1ad`

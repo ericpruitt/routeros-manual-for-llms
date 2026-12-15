@@ -1,9 +1,5 @@
 # Wireless
 
-> Start here for wireless on MikroTik RouterOS: find the section for your device family and driver package (wifi-qcom, wifi-qcom-be, wifi-qcom-ac, wireless, W60G), the guide for your task (access point, repeater,...
-
-# Wireless
-
 This section covers Wi-Fi (802.11) and 60 GHz (W60G) wireless in RouterOS: access points and clients for homes and offices, controllers for many access points, and point-to-point and point-to-multipoint links.
 
 ## Which section is for my device?

@@ -1,9 +1,5 @@
 # MikroTik mobile app
 
-> The MikroTik mobile app provides both basic and advanced configuration options for MikroTik routers on Android and iOS, offering a user-friendly setup interface with QR code download links and quick configuration steps.
-
-# MikroTik mobile app
-
 ## Summary
 
 The application is available for both Android and iOS operating systems. It is a good way to configure a new device, as it provides a simple and user-friendly setup screen for the most basic settings of your new router. It also features an advanced menu, for the more experienced user.

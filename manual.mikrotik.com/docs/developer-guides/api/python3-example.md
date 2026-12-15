@@ -1,9 +1,5 @@
 # Python3 Example
 
-> This page provides a Python3 example client for interacting with RouterOS via its API, demonstrating sentence exchange, plain-text and legacy challenge-response login, and socket communication over the API and...
-
-# Python3 Example
-
 A simple Python3 API client.
 
 - usage: `api.py <ip-address> <username> <password> <secure(True|False)>`,

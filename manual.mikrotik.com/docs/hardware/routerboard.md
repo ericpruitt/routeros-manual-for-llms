@@ -1,9 +1,5 @@
 # RouterBOARD
 
-> This page documents the /system/routerboard menu in MikroTik RouterOS, providing hardware and firmware information such as model, serial number, and current/upgrade firmware versions. It includes upgrade instructions...
-
-# RouterBOARD
-
 On RouterBOARD devices, you can view basic hardware and firmware information from the `/system/routerboard` menu.
 
 To display this information, run the following command:

@@ -1,9 +1,5 @@
 # Multi-chassis Link Aggregation Group
 
-> MLAG in RouterOS enables physical redundancy by configuring LACP bonds across two devices, allowing the client to perceive a single connection while ensuring failover. It uses ICCP for peer communication, supports...
-
-# Multi-chassis Link Aggregation Group
-
 ## Introduction
 
 MLAG (Multi-chassis Link Aggregation Group) implementation in RouterOS allows configuring LACP bonds on two separate devices, while the client device believes it is connected to the same machine. This provides a physical redundancy in case of switch failure.

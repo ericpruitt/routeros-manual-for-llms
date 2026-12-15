@@ -1,9 +1,5 @@
 # LCD Touchscreen
 
-> The page documents the LCD touchscreen functionality on MikroTik RouterOS, covering configuration options like backlight timeout, color schemes, and screen defaults. It explains calibration procedures, screenshot...
-
-# LCD Touchscreen
-
 ## Summary
 
 RouterBOARD 2011U and CCR series devices are equipped with a resistive touchscreen for quick access to device statistics and simple configuration options. The touchscreen requires pressure against the surface to register a touch; therefore, light swipes and quick or short taps might not be registered (unlike capacitive touchscreens commonly found on phones). If you encounter difficulty operating the screen with your finger, you can also try a stylus or the opposite end of a pen.

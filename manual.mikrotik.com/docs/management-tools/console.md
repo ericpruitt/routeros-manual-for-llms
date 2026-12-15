@@ -1,9 +1,5 @@
 # Console
 
-> The console provides text-based access to MikroTik RouterOS configuration and management features using text terminals, either remotely by using a serial port, telnet, SSH, or console screen within WinBox, or...
-
-# Console
-
 ## Overview
 
 The console is used for accessing the MikroTik Router's configuration and management features by using text terminals, either remotely by using a serial port, telnet, SSH, or console screen within [WinBox](winbox.md), or directly by using a monitor and keyboard. The console is also used for writing scripts. This manual describes the general console operation principles. Consult the [Scripting Manual](../developer-guides/scripting.md) on some advanced console commands and on how to write scripts.

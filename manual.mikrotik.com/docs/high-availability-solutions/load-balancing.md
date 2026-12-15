@@ -1,9 +1,5 @@
 # Load Balancing
 
-> Load balancing in RouterOS: use two or more links at the same time, the difference between per-connection and per-packet balancing, which method does which, and a simple failover example.
-
-# Load Balancing
-
 Load balancing spreads traffic over two or more links. A router with two internet links can use both at the same time, and keep working when one of them fails.
 
 There are two kinds of balancing:

@@ -1,9 +1,5 @@
 # Scheduler
 
-> The RouterOS scheduler runs commands or scripts at a set time, at an interval, at startup or on selected weekdays: nightly backups, time-of-day changes, update checks and notifications.
-
-# Scheduler
-
 The scheduler runs RouterOS commands, or a script from `/system/script`, at a set time, repeatedly at an interval, every time the router starts, or on selected weekdays. Use it for tasks such as nightly backups, switching interfaces or bandwidth limits by time of day, and notifications. Each entry in `/system/scheduler` holds the schedule and the commands to run in `on-event`.
 
 The scheduler is not available when the [device mode](device-mode.md) is `home`, and entries cannot be created or enabled while the device is flagged.

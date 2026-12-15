@@ -1,9 +1,5 @@
 # PCQ
 
-> Per Connection Queue (PCQ) is a RouterOS queue type that gives each address or port its own queue and rate limit. This page shows how to share a rate equally between devices and how to limit networks instead of...
-
-# PCQ
-
 Per Connection Queue (PCQ) sorts traffic into sub-streams and gives each sub-stream its own FIFO queue. One queue with a PCQ type replaces a separate queue for each device.
 
 Two properties define how PCQ works:

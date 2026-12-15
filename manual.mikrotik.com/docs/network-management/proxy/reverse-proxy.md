@@ -1,9 +1,5 @@
 # Reverse Proxy
 
-> The RouterOS reverse proxy accepts HTTPS connections, selects a rule by the TLS server name and forwards the requests as HTTP to a server or container app behind the router.
-
-# Reverse Proxy
-
 **Sub-menu:** `/ip/reverse-proxy`
 
 The reverse proxy makes web servers behind the router reachable over HTTPS by host name, without a destination NAT rule for each server. The router accepts HTTPS connections on port 443 and selects a rule by the host name the client requests. It terminates TLS with the certificate of that rule and forwards the requests as HTTP to the server of the rule. Several servers can share one public address and port, each with its own host name and certificate.

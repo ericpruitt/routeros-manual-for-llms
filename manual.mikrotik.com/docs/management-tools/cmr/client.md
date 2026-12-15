@@ -1,9 +1,5 @@
 # CMR-Client
 
-> The CMR-client is the device-side component that connects to a CMR server and is managed centrally from it.
-
-# CMR-Client
-
 :::info
 CMR is under active development: menus, parameters, and behavior can change between RouterOS versions.
 :::

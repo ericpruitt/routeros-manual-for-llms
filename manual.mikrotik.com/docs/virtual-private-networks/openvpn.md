@@ -1,9 +1,5 @@
 # OpenVPN
 
-> OpenVPN in RouterOS: set up an OpenVPN server with a certificate, connect a RouterOS client, choose the cipher and the transport, require client certificates, push routes, export and import .ovpn files, open the...
-
-# OpenVPN
-
 OpenVPN is a VPN protocol that uses TLS. Clients exist for Linux, Windows, macOS and other systems, which makes it a common choice for remote access from computers and phones. RouterOS has its own implementation of an OpenVPN server and client.
 
 - A tunnel carries routed IP traffic (`mode=ip`, known as `tun`) or Ethernet frames (`mode=ethernet`, known as `tap`).

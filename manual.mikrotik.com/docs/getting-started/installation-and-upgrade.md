@@ -1,9 +1,5 @@
 # Installation and Upgrade
 
-> Install RouterOS on MikroTik devices, x86 computers and virtual machines (CHR), add and remove packages, upgrade or downgrade RouterOS, and manage the RouterBOOT boot loader.
-
-# Installation and Upgrade
-
 These pages explain how to install RouterOS, keep it up to date and recover a device that does not start.
 
 | Task | Page | Menu |

@@ -1,9 +1,5 @@
 # IP Scan
 
-> IP scan finds the devices on a network: scan an address range to list the hosts with their MAC addresses, response times, DNS and SNMP names, or listen on an interface to see the addresses that devices use, including...
-
-# IP Scan
-
 IP scan finds the devices on a network. It works in two ways:
 
 - Scan an address range: the router probes every address in the range and lists the hosts that answer, with their MAC address, response time, DNS name and SNMP name.

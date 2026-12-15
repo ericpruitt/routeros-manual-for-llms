@@ -1,9 +1,5 @@
 # WMM and VLAN priority
 
-> This page explains how MikroTik RouterOS implements WMM (Wi-Fi MultiMedia) and VLAN priority for QoS, detailing how traffic is categorized into access categories (background, best effort, video, voice), VLAN priority...
-
-# WMM and VLAN priority
-
 ## How WMM works
 
 ---

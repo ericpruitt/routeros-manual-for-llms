@@ -1,9 +1,5 @@
 # MPLS
 
-> How MPLS works in RouterOS: label switched paths built by LDP or RSVP-TE, what label switching changes for firewall and queues, the MPLS menus, supported and unsupported MPLS features, and links to the LDP, traffic...
-
-# MPLS
-
 MPLS (Multiprotocol Label Switching) forwards packets by a label attached to the packet instead of by the
 destination address in the IP header. The forwarding decision (outgoing interface and next-hop router) is a
 lookup of the label, which is simpler than a routing lookup (the longest matching prefix).

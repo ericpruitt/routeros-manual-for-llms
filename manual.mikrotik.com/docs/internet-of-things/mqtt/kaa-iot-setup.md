@@ -1,9 +1,5 @@
 # Kaa IoT setup
 
-> This page introduces Kaa IoT setup for MikroTik RouterOS, covering MQTT and HTTP protocol support, system resource monitoring via scripting, and Kaa IoT portal configuration steps including application/device...
-
-# Kaa IoT setup
-
 [MQTT](../mqtt.md) and [HTTP](../../system-information-and-utilities/fetch.md) are among the most popular protocols that are used for transferring all kinds of data. Both protocols are heavily utilized in different IoT setups, and they both are supported by [RouterOS](../../getting-started/software-specifications.md).
 
 What kind of data, you might ask? Pretty much anything... RouterOS [scripting](../../developer-guides/scripting.md) is a very powerful tool that can help you automate your devices with the help of [scheduling](../../system-information-and-utilities/scheduler.md).

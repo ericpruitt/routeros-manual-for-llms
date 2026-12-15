@@ -1,9 +1,5 @@
 # HTB (Hierarchical Token Bucket)
 
-> HTB (Hierarchical Token Bucket) is a queuing discipline in RouterOS for rate limiting and burst handling, using a token bucket algorithm to manage data rates with configurable capacity and limits.
-
-# HTB (Hierarchical Token Bucket)
-
 HTB (Hierarchical Token Bucket) is a classful queuing discipline for rate limiting and burst handling. RouterOS uses a modified version of HTB in [Simple queues](simple-queue.md) and [Queue trees](queue-tree.md). This page describes HTB as RouterOS implements it: the token bucket of a queue, the two rate limits, priority, and how a queue structure shares a rate.
 
 ## How a queue passes packets

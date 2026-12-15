@@ -1,9 +1,5 @@
 # CHR: Troubleshooting
 
-> Troubleshoot MikroTik CHR virtual machines: IPv6 through a Linux bridge with IGMP snooping, traffic from VLAN, EoIP or bridge interfaces blocked by the hypervisor security settings, VLAN tagging on the hypervisor...
-
-# CHR: Troubleshooting
-
 ## IPv6 does not work through a Linux bridge
 
 If the Linux bridge of the host has IGMP snooping enabled and IPv6 traffic does not pass, disable

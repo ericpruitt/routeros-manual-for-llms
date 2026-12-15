@@ -1,9 +1,5 @@
 # NAT
 
-> Network address translation in RouterOS: masquerade and source NAT for a local network, destination NAT for port forwarding, hairpin NAT, redirect, 1:1 NAT, CGNAT, endpoint-independent NAT and the NAT helpers.
-
-# NAT
-
 Network address translation (NAT) lets the hosts of a local network use one set of IP addresses inside the network and another set of addresses outside it. The NAT router rewrites the addresses of the packets on their way to and from the local network.
 
 NAT rules are in the `/ip/firewall/nat` menu for IPv4 and in the `/ipv6/firewall/nat` menu for IPv6. RouterOS does not support NAT64.

@@ -1,9 +1,5 @@
 # PPP AAA
 
-> PPP users and profiles in RouterOS: create profiles and secrets for PPPoE, L2TP, SSTP and other PPP servers, assign addresses, routes and IPv6 prefixes, limit speed and traffic, filter user traffic, run scripts on...
-
-# PPP AAA
-
 All PPP servers of RouterOS ([PPPoE](../virtual-private-networks/pppoe.md), [L2TP](../virtual-private-networks/l2tp.md), [SSTP](../virtual-private-networks/sstp.md), [OpenVPN](../virtual-private-networks/openvpn.md), [PPTP](../virtual-private-networks/pptp.md)) share one user database:
 
 - `/ppp/secret` has the users: a name, a password and the settings of one user.

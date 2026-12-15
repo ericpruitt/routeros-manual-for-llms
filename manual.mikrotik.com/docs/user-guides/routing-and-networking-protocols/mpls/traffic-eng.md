@@ -1,9 +1,5 @@
 # Traffic engineering
 
-> Configure RSVP-TE traffic engineering tunnels in RouterOS: OSPF TE extensions, TE interfaces, CSPF and explicit paths, a tunnel with a primary and a secondary path, VPLS over the tunnel, how to check the tunnel and...
-
-# Traffic engineering
-
 A traffic engineering (TE) tunnel is a label switched path that the head-end router sets up with RSVP-TE.
 The tunnel follows an explicit path, or a path that the head-end router calculates with constraint-based
 shortest path first (CSPF) from the TE information that OSPF floods: the TE metric and the available

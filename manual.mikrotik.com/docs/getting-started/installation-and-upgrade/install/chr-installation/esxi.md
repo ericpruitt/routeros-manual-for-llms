@@ -1,9 +1,5 @@
 # CHR: VMware ESXi Installation
 
-> Run MikroTik CHR on VMware ESXi: the supported network adapters (vmxnet3, E1000) and disk controllers, promiscuous mode for VLANs, and jumbo frames with a higher MTU.
-
-# CHR: VMware ESXi Installation
-
 Create the virtual machine as described in [CHR: Installation](../chr-installation.md), with the VMDK image or the OVA
 appliance from the download page, and the network adapters and disk controller from this page.
 

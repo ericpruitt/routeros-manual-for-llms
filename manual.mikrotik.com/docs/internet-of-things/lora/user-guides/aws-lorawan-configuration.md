@@ -1,9 +1,5 @@
 # AWS LoRaWAN configuration
 
-> This page guides users through configuring AWS LoRaWAN integration on MikroTik RouterOS, covering gateway registration in AWS IoT Core, certificate generation and importation, and server setup for LNS connectivity.
-
-# AWS LoRaWAN configuration
-
 :::info
 This scenario will work starting with RouterOS version **7.14beta8**.
 :::

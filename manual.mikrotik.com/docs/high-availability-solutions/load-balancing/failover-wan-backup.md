@@ -1,9 +1,5 @@
 # Failover (WAN Backup)
 
-> WAN failover in RouterOS: use a second internet link when the first one fails, check the link with check-gateway, detect a failure behind the provider's gateway with recursive routes, and see which link is in use.
-
-# Failover (WAN Backup)
-
 A router with two internet links can use the second link when the first one fails. This page shows two ways to do it with routes only:
 
 - Check the gateway of each provider. This is simple, but it does not see a failure inside the network of the provider.

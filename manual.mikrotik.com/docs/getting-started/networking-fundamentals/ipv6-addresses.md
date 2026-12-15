@@ -1,9 +1,5 @@
 # IPv6 Addresses
 
-> IPv6 addressing in RouterOS: why IPv6, address notation and zero compression, prefixes, unicast, link-local, unique local, special-purpose, multicast and anycast addresses, interface identifiers and EUI-64, and how...
-
-# IPv6 Addresses
-
 Internet Protocol version 6 (IPv6) is the newer version of the Internet Protocol (IP). It was expected to replace IPv4 quickly, but the two versions coexist on the internet and will do so for a long time. IPv6 becomes more important as the pool of unallocated IPv4 addresses runs out.
 
 IPv6 has four main benefits over IPv4:

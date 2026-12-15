@@ -1,9 +1,5 @@
 # High Availability Solutions
 
-> High availability in RouterOS: bonding, multi-chassis link aggregation (MLAG), VRRP, WAN failover and load balancing over several internet links, and which one to use for what.
-
-# High Availability Solutions
-
 This section is about keeping the network working when a link or a device fails, and about using several links at the same time.
 
 | You want to | See |

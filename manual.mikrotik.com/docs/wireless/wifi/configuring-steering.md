@@ -1,9 +1,5 @@
 # Steering clients between access points
 
-> Steer Wi-Fi clients from a weak access point to a better one: a CAPsMAN configuration with a steering profile for several access points, how the access points build the neighbor list, when they send 802.11v BSS...
-
-# Steering clients between access points
-
 **Packages:** `wifi-qcom`, `wifi-qcom-ac`
 
 A phone or laptop that joins one access point often stays with it after its owner walks to the other end of the office, even when another access point is much closer. Steering lets the access points help such a client move. Each access point knows the other access points of the same network, its neighbor group, and suggests a move to a client whose signal has stayed weak. The suggestion is an 802.11v BSS transition management request.

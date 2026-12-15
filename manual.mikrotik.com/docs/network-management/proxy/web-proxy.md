@@ -1,9 +1,5 @@
 # Web Proxy
 
-> The RouterOS web proxy fetches web content for the clients on your network. It filters requests by host name, path and method, caches plain HTTP content, sends requests through a parent proxy, and works as a regular...
-
-# Web Proxy
-
 **Sub-menu:** `/ip/proxy`
 
 The web proxy accepts web requests from the clients on your network and fetches the content from the servers for them. Use it to:

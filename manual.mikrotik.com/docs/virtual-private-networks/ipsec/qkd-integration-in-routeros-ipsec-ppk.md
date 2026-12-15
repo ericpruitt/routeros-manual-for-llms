@@ -1,9 +1,5 @@
 # QKD Integration in RouterOS IPsec (PPK)
 
-> This page introduces RouterOS IPsec's Post-Quantum Pre-shared Key (PPK) feature, detailing its integration with Quantum Key Distribution (QKD), supported key sources (static, PSK, QKD), security recommendations, and...
-
-# QKD Integration in RouterOS IPsec (PPK)
-
 ## 1. Introduction
 
 This manual describes the Post-Quantum Pre-shared Key (RFC9867) feature in RouterOS IPsec and its integration with Quantum Key Distribution (QKD).

@@ -1,9 +1,5 @@
 # IS-IS
 
-> Configure IS-IS in RouterOS: instances, areas and system IDs, Level 1 and Level 2 routing, point-to-point and broadcast links, passive interfaces, metrics, default route, redistribution, route filters and IPv6, with...
-
-# IS-IS
-
 IS-IS (Intermediate System to Intermediate System) is an Interior Gateway Protocol (IGP) that distributes
 IP routing information inside one autonomous system. It was designed for CLNP and later extended for IP
 (Integrated IS-IS). RouterOS uses it for IPv4 and IPv6.

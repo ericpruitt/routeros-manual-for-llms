@@ -1,9 +1,5 @@
 # Networking Fundamentals
 
-> Networking basics for RouterOS users: the OSI and TCP/IP models, Ethernet and MAC addresses, IPv4 addresses and netmasks, point-to-point addressing, ARP and its interface modes, proxy ARP, and how TCP opens, paces...
-
-# Networking Fundamentals
-
 A computer network is built from many components and protocols that work together. This page explains the basics that the rest of the manual relies on: how the layers of a network fit together, how Ethernet and IPv4 address devices, how ARP connects the two, and how TCP carries data reliably. The IPv6 basics are on separate pages:
 
 - [IPv6 Addresses](networking-fundamentals/ipv6-addresses.md): address types, notation, link-local and EUI-64 addresses.

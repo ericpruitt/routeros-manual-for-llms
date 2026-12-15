@@ -1,9 +1,5 @@
 # Btrfs
 
-> Btrfs is a stable copy-on-write file system with features like bitrot protection, subvolumes, and snapshots. It is available with the Storage package and supports RAID configurations, subvolume management, and...
-
-# Btrfs
-
 :::info
 This feature requires the `rose-storage` package; see [Storage](../storage.md).
 :::

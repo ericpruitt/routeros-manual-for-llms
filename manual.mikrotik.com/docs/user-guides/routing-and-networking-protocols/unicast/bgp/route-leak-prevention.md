@@ -1,9 +1,5 @@
 # Route leak prevention
 
-> Prevent route leaks with BGP roles (RFC 9234) in RouterOS: the roles of local.role, role negotiation in the OPEN message, the Only to Customer (OTC) attribute, and examples for a transit provider, a customer, a...
-
-# Route leak prevention
-
 A route leak happens when a BGP speaker advertises routes to a peer that, by the business relationship between
 them, should not receive them. For example, a customer that advertises the routes of one transit provider to
 another provider can draw the second provider's traffic through its own network.

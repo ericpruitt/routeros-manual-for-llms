@@ -1,9 +1,5 @@
 # S+RJ10 general guidance
 
-> S+RJ10 is a MikroTik 6-speed RJ45 SFP+ module offering 10 Gbps speeds via copper cables, with guidance on its use in MikroTik devices, including recommended placement to prevent overheating when used alongside...
-
-# S+RJ10 general guidance
-
 ## Summary
 
 [MikroTik S+RJ10](https://mikrotik.com/product/s_rj10) is a unique 6-speed RJ-45 SFP+ module based on a Marvell 88X3310P transceiver. It offers up to 10 Gbps speeds using twisted-pair copper cables. All the current MikroTik devices with an SFP+ cage support the S+RJ10 module. This article serves as a guideline for S+RJ10 usage in MikroTik devices with both passive and active cooling.

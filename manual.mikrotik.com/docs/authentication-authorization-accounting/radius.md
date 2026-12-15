@@ -1,9 +1,5 @@
 # RADIUS
 
-> RouterOS RADIUS client: add RADIUS servers, authenticate PPP, router login, DHCP and HotSpot users, send accounting, accept Disconnect and CoA requests, use RadSec, and look up the supported RADIUS attributes.
-
-# RADIUS
-
 RADIUS (Remote Authentication Dial-In User Service) keeps user accounts on a central server. The RouterOS RADIUS client asks the server whether a user is allowed to connect, applies the settings that the server returns for the user (an address, a rate limit, a session time), and reports the session to the server for accounting. One server can manage the users of many routers.
 
 The `/radius` menu holds the list of servers. Each entry names the router services that use it: `ppp`, `login` ([router users](user.md)), `hotspot` ([HotSpot](hotspot-captive-portal.md)), `dhcp` ([DHCP server](../network-management/dhcp/server.md)), `dot1x` ([Dot1X](dot1x.md)), `ipsec` ([IPsec](../virtual-private-networks/ipsec.md)) and `wireless`. The `ppp` service covers all PPP servers: PPPoE, L2TP, SSTP and the others. Each service also has its own setting that turns RADIUS on.

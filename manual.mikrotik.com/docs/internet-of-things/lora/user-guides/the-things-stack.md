@@ -1,9 +1,5 @@
 # The Things Stack
 
-> This page guides MikroTik RouterOS users through registering LoRaWAN gateways with The Things Stack, covering UDP and LNS/CUPS protocols. It explains how to find Gateway EUI values, configure server settings,...
-
-# The Things Stack
-
 [The Things Stack](https://console.cloud.thethings.network/) is a new version of The Things network.
 
 ![The Things Network cluster picker with Europe 1, North America 1 and Australia 1](./img/the-things-stack-01.webp)

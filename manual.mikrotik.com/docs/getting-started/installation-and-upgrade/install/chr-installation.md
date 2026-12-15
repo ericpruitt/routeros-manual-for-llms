@@ -1,9 +1,5 @@
 # CHR: Installation
 
-> Run RouterOS as a virtual machine or a cloud instance with Cloud Hosted Router (CHR): system requirements, the disk image formats, creating the virtual machine, virtual network adapters and disk controllers, the...
-
-# CHR: Installation
-
 Cloud Hosted Router (CHR) is the edition of RouterOS that runs as a virtual machine or a cloud
 instance. It has the same routing, firewall, VPN and management features as RouterOS on MikroTik
 devices. A new CHR runs on the free license level, which limits the upload speed of each interface

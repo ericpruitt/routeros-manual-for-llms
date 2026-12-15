@@ -1,9 +1,5 @@
 # List of menus with sensitive parameters
 
-> RouterOS menus with sensitive parameters (passwords, keys and secrets), how print and export hide them, and how to show them with show-sensitive.
-
-# List of menus with sensitive parameters
-
 Sensitive parameters are passwords, pre-shared keys, private keys and other secrets. RouterOS leaves
 them out of `print` and `export` output: the export line has no such parameter, and `print` has no
 column or field for it. To see the values, add `show-sensitive`:

@@ -1,9 +1,5 @@
 # iSCSI
 
-> iSCSI enables IP-based storage access with RouterOS supporting both target and initiator modes, featuring properties like iscsi-address, IQN identifiers, and configurable ports for both client and server roles.
-
-# iSCSI
-
 :::info
 This feature requires the `rose-storage` package; see [Storage](../storage.md).
 :::

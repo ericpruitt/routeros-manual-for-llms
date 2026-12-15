@@ -1,9 +1,5 @@
 # Cloud backup
 
-> Store one encrypted RouterOS backup on the MikroTik cloud server, replace or delete it, and download or restore it on the same or another router with its secret download key.
-
-# Cloud backup
-
 Cloud backup stores an encrypted [backup](../../getting-started/configuration-management/backup.md) of the router's configuration on the MikroTik cloud server. You can download it later to the same router, or with its secret download key to another router, for example a replacement device. Each device has one backup slot.
 
 ## Upload a backup

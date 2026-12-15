@@ -1,9 +1,5 @@
 # Queue tree
 
-> A queue tree in RouterOS limits traffic in one direction, selected by packet mark, on an interface or globally. This page shows how to limit an Internet connection without mangle rules, give priority to voice traffic...
-
-# Queue tree
-
 A queue tree entry limits traffic in one direction. It selects packets by their packet mark, not by address. Queue trees are in `/queue/tree`.
 
 Two properties define what a queue limits:

@@ -1,9 +1,5 @@
 # Step by step installation
 
-> This page provides a step-by-step guide for installing and configuring LoRa mini-PCIe cards on MikroTik RouterOS, including hardware installation, GUI setup, package management, and initial network server configuration.
-
-# Step by step installation
-
 ## LoRa card installation
 
 LtAP LTE kit will be used as an example in this section.

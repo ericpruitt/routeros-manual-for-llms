@@ -1,9 +1,5 @@
 # Routing Decision
 
-> Routing decision in MikroTik RouterOS involves selecting paths for packet transmission using FIB and RIB tables, managing connected networks, default routes, and hardware offloading for efficient packet forwarding.
-
-# Routing Decision
-
 Routing is the process of selecting paths across networks to move packets from one host to another. The path selection, also called the routing decision, relies on a routing information table. That table contains route entries, each of which specifies a destination and the next hop used to reach it. A *hop* occurs when a packet passes from one network segment to another.
 
 ![Host A sends a packet to host B through Router1 and Router2: hop 1 from Router1 to Router2, hop 2 from Router2 to host B](img/hop_by_hop.jpg)

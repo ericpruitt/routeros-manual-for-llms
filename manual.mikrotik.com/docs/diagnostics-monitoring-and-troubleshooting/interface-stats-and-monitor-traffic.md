@@ -1,9 +1,5 @@
 # Interface stats and monitor-traffic
 
-> Interface statistics and real-time traffic monitoring on MikroTik RouterOS: print interface counters (stats, stats-detail), watch per-second rates with monitor-traffic, and run script triggers when a rate crosses a...
-
-# Interface stats and monitor-traffic
-
 Every RouterOS interface contains various counters, for example the number of received and transmitted packets, [Fast Path](../firewall-and-quality-of-service/packet-flow-in-routeros.md#fast-path) bytes, the number of link downs on the physical side, and packets dropped by the interface queue. These statistics give real-time visibility into network utilization and hardware performance; the `monitor-traffic` command shows a live per-second rate view for verifying throughput and troubleshooting bottlenecks.
 
 ## Inspect the counters

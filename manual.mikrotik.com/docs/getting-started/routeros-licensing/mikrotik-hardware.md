@@ -1,9 +1,5 @@
 # MikroTik Hardware Licensing
 
-> MikroTik hardware comes with a preinstalled RouterOS license. This page lists what each license level limits (wireless AP mode, tunnels, HotSpot users, User Manager sessions), how to buy a higher level or convert a...
-
-# MikroTik Hardware Licensing
-
 MikroTik hardware that runs RouterOS comes with a license preinstalled. If you bought a RouterOS-based
 device, no license steps are needed.
 
