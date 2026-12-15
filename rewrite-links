@@ -11,20 +11,22 @@ AI Disclosure:
   was tasked with implementing rewrite logic for any scenarios it did not catch
   and cleaning up the code.
 
-MikroTik's pages are written in a source tree one directory deeper than the
-published tree mirrored here: a page is a directory holding an index.md, so the
-links in it are written relative to the page's own directory instead of the
-directory that holds the page's Markdown file. llms.txt resolves its file lists
-against a base URL and AGENTS.md tells models to do the same for the pages, but
-no other Markdown tooling resolves links that way.
+MikroTik writes the links of a page against the root of the site, following the
+"Base URL" convention of llms.txt: "./docs/wireless/", "/docs/wireless.md" and
+"pathname:///docs/wireless.md" all name the same page wherever they are
+written, and a path that ends in a slash names the page that the site serves
+from that directory. No other Markdown tooling resolves links that way, so each
+one is rewritten to the path that resolves against the file that holds it. A
+path is left as it is when it is already relative, when it is an in-page anchor
+or when it points at another site, which is why a path to an image or to
+another file that was never downloaded becomes a path below the documentation
+root rather than a URL.
 
-Each link is resolved with the site's conventions and rewritten to the target
-that resolves against the file containing it. Links that already resolve that
-way, links to other sites and links to images and files that were never
-downloaded are left alone. A link to a ".mdx" page becomes a link to the ".md"
-copy of it, but only when that copy was downloaded. A link to a page that the
-site never lists in llms.txt is rewritten to the page it is about when
-REDIRECTS pairs the two.
+Pages that the site links to but never lists in llms.txt are paired with the
+page that the link is about, since the former is never downloaded.
+
+A relative link that names no page here is reported, because nothing in the
+link itself says where its target was meant to be.
 
 The modification time of a rewritten file is restored, because the download in
 the Makefile compares it against the server's Last-Modified header and a bumped
@@ -49,213 +51,111 @@ SITE = "https://manual.mikrotik.com"
 SITE_PREFIX = SITE + "/"
 
 LINK_RE = re.compile(r"\]\(([^)\s]*)[^)]*\)")
-PAGE_DIR_RE = re.compile(r"^(.*)/([^/]+)/\2(?:\.mdx?)?$")
+LEADING_RE = re.compile(r"^(?:\./+|/)+")
 SCHEME_RE = re.compile(r"^[a-z][a-z0-9+.-]*:")
-DOC_EXTS = ("", ".md", ".mdx")
+DOC_EXTS = ("", ".md")
 
-# Pages that the site links to but never lists in llms.txt, so they are never
-# downloaded, paired with the page the link is actually about. The keys are
-# paths that the site serves, so a link is looked up here only after it has
-# been read the way the site reads it.
+# Pages that the site links to but never lists in llms.txt, paired with the
+# page that the link is about. Both sides are paths that the site takes against
+# its own root.
 REDIRECTS = {
     "docs/tags/netinstall":
         "docs/getting-started/installation-and-upgrade/netinstall",
 }
 
 
-def candidates(base, target):
+def page_at(target):
     """
-    Yield the documents that `target` may name once it is joined to `base`, in
-    the order they should be tried. A trailing slash names the page that the
-    site serves from that directory, so "x/y/" may mean "x/y.md" and
-    "x/y/index.md" is the same page as "x/y.md". A page named after the
-    directory holding it is collapsed, so "x/y/y.md" is also "x/y.md".
+    Return the file that a path names.
 
     Arguments:
-    - base: Path of the directory that the link is relative to.
-    - target: Path part of a link, without its fragment.
+    - target: Path without its fragment. A path that carries no extension
+      names a page, which is held in a file named after it with the Markdown
+      extension added.
 
-    Yields: Paths of documents, most literal first. There is no guarantee that
-    any of them exists.
+    Return: The path in its normal form.
     """
-    root = os.path.normpath(os.path.join(base, target)) if target else base
+    document = os.path.normpath(target)
 
-    yield root
+    if not os.path.splitext(document)[1]:
+        document = document + ".md"
 
-    if root.endswith(".mdx"):
-        yield root.removesuffix(".mdx") + ".md"
-
-    if not root.endswith(".md"):
-        yield root + ".md"
-
-    if root.endswith("/index.md"):
-        yield root.removesuffix("/index.md") + ".md"
-
-    match = PAGE_DIR_RE.match(root)
-
-    if match:
-        yield f"{match.group(1)}/{match.group(2)}.md"
+    return document
 
 
-def find(documents, base, target):
+def link_to(path, target, frag):
     """
-    Return the document that `target` names once it is joined to `base`.
+    Return the link that reaches `target` from the file it is written in.
 
     Arguments:
-    - documents: Paths of the documents that exist.
-    - base: Path of the directory that the link is relative to.
-    - target: Path part of a link, without its fragment.
-
-    Return: The path of a document, or None if no document is named.
-    """
-    for candidate in candidates(base, target):
-        if candidate in documents:
-            return candidate
-
-    return None
-
-
-def resolve(documents, path, target, frag):
-    """
-    Return the document that a relative link names, if any does.
-
-    A link that reaches a document when it is read as a path relative to the
-    containing directory is taken at face value. Otherwise, the containing page
-    is read as the directory that the site serves it from, which is how the
-    link was written. When both readings reach a document, the shape of the
-    target picks one: a target that carries a fragment and no file extension
-    names a site directory, and the sections of a site directory live in the
-    page for that directory, not in the page above it.
-
-    Arguments:
-    - documents: Paths of the documents that exist.
-    - path: Path of the file that contains the link.
-    - target: Path part of the link, without its fragment.
-    - frag: Fragment of the link, without the "#".
-
-    Return: The path of a document, or None if the link names no document.
-    """
-    here = find(documents, os.path.dirname(path), target)
-    below = find(documents, path.removesuffix(".md"), target)
-
-    if here and below and here != below and frag:
-        if os.path.splitext(target)[1].lower() in (".md", ".mdx"):
-            return here
-
-        return below
-
-    return here or below
-
-
-def link_to(path, document, frag):
-    """
-    Return the link that reaches `document` from the file it is written in.
-
-    Arguments:
-    - path: Path of the file that contains the link.
-    - document: Path of the document that the link should reach.
+    - path: Path of the file that contains the link, taken against the
+      documentation root.
+    - target: Path taken against the documentation root, without its fragment.
     - frag: Fragment to append, without the "#".
 
     Return: A path relative to the directory of `path`, or just a fragment when
     the link points at its own file and no section is named.
     """
+    document = page_at(target)
+
     if document == path:
-        return "#" + frag if frag else os.path.basename(path)
+        return "#" + frag if frag else os.path.basename(document)
 
     link = os.path.relpath(document, os.path.dirname(path))
 
     return link + "#" + frag if frag else link
 
 
-def site_path(root, path, target, rooted):
-    """
-    Return the path that the site serves `target` from.
-
-    Arguments:
-    - root: Documentation root that `path` lives under.
-    - path: Path of the file that contains the link.
-    - target: Path part of the link, without its fragment.
-    - rooted: Whether the link was written against the site's root.
-
-    Return: A path with no leading or trailing separator, or None when the
-    link is relative to another site.
-    """
-    if rooted:
-        return target.strip("/")
-
-    joined = os.path.normpath(os.path.join(path.removesuffix(".md"), target))
-
-    return os.path.relpath(joined, root).strip("/")
-
-
-def classify(documents, root, path, link):
+def classify(documents, path, link):
     """
     Return what should be done with one link in one file.
 
     Arguments:
-    - documents: Paths of the documents that exist.
-    - root: Documentation root that `path` lives under.
-    - path: Path of the file that contains the link.
+    - documents: Paths of the files that are here.
+    - path: Path of the file that contains the link, taken against the
+      documentation root.
     - link: The link as it was written, including its fragment.
 
     Return: The state of the link and the link that should replace it, if any.
-    The states are "conforming" when the link already resolves from the file
-    that has it, "rewrite" when its path is changed, which includes a link to
-    an undownloaded page that REDIRECTS pairs with a downloaded one, "url"
-    when a rooted link names no local document and is replaced with the site's
-    URL, "asset" when an image or file is named, "anchor" for a
-    self-reference, "external" for a link to another site and "missing" when
-    nothing in this repository matches the link.
+    The states are "rewrite" when the link is taken against the site's root and
+    so has to be made relative to the file that has it, "kept" when a relative
+    link is left as it is, "anchor" for a reference to a section of the same
+    page, "external" for a link to another site and "unresolved" when a
+    relative link names no page here.
     """
     target, _, frag = link.partition("#")
 
-    if not target or target.startswith("#"):
+    if not target:
         return "anchor", None
 
-    rooted = False
+    rooted = True
 
     if target.startswith("pathname:"):
         target = target.removeprefix("pathname:")
-        rooted = True
     elif target.startswith(SITE_PREFIX):
         target = target[len(SITE_PREFIX):]
-        rooted = True
     elif SCHEME_RE.match(target):
         return "external", None
-    elif target.startswith("/"):
-        rooted = True
+    elif not LEADING_RE.match(target):
+        rooted = False
 
-    target = target.lstrip("/")
+    if not rooted:
+        if os.path.splitext(target)[1].lower() not in DOC_EXTS:
+            return "kept", None
 
-    if rooted:
-        document = find(documents, "", target)
-    else:
-        document = resolve(documents, path, target, frag)
+        if page_at(os.path.join(os.path.dirname(path), target)) in documents:
+            return "kept", None
 
-    if not document:
-        subject = REDIRECTS.get(site_path(root, path, target, rooted))
+        return "unresolved", None
 
-        if subject:
-            document = find(documents, root, subject)
+    target = LEADING_RE.sub("", target)
 
-    if document:
-        literal = os.path.normpath(os.path.join(os.path.dirname(path),
-                                                target))
+    if not target:
+        return "kept", None
 
-        if not rooted and literal == document:
-            return "conforming", None
+    target = REDIRECTS.get(target.strip("/"), target.strip("/"))
 
-        return "rewrite", link_to(path, document, frag)
-
-    if rooted:
-        url = SITE_PREFIX + target + ("#" + frag if frag else "")
-
-        return ("url", url) if url != link else ("external", None)
-
-    if os.path.splitext(target)[1].lower() not in DOC_EXTS:
-        return "asset", None
-
-    return "missing", None
+    return "rewrite", link_to(path, target, frag)
 
 
 def revise(text, edits):
@@ -349,7 +249,8 @@ def main(argv):
 
         pattern = os.path.join(folder, "**", "*.md")
 
-    paths = sorted(glob.glob(pattern, recursive=True))
+    listing = sorted(glob.glob(pattern, recursive=True))
+    paths = [os.path.relpath(path, folder) for path in listing]
     texts = {}
     # Times are taken before the read, which can itself move the access
     # time, so that a rewritten file keeps the times it had before this
@@ -357,15 +258,16 @@ def main(argv):
     stamps = {}
 
     for path in paths:
-        stamps[path] = os.stat(path)
+        name = os.path.join(folder, path)
+        stamps[path] = os.stat(name)
 
-        with open(path) as fd:
+        with open(name) as fd:
             texts[path] = fd.read()
 
     documents = set(paths)
     states = collections.Counter()
     rewrites = collections.Counter()
-    missing = collections.Counter()
+    unresolved = collections.Counter()
     revised = {}
 
     for path in paths:
@@ -374,22 +276,22 @@ def main(argv):
 
         for match in LINK_RE.finditer(text):
             link = match.group(1)
-            state, new = classify(documents, folder, path, link)
+            state, new = classify(documents, path, link)
 
             states[state] += 1
 
-            if state in ("rewrite", "url"):
+            if state == "rewrite":
                 rewrites[(path, link, new)] += 1
                 edits.append((match.start(1), match.end(1), new))
-            elif state == "missing":
-                missing[(path, link)] += 1
+            elif state == "unresolved":
+                unresolved[(path, link)] += 1
 
         if edits:
             revised[path] = (revise(text, edits), len(edits))
 
     if write:
         for path, (text, count) in sorted(revised.items()):
-            overwrite(path, text, stamps[path])
+            overwrite(os.path.join(folder, path), text, stamps[path])
             print(f"  {path}: {count} links")
     else:
         print("Rewrites, as file: old link -> new link:")
@@ -398,10 +300,10 @@ def main(argv):
             print(f"  {path}: {link} -> {new}" +
                   (f"  [{count}x]" if count > 1 else ""))
 
-    if missing:
+    if unresolved:
         print("\nNot rewritten, they name nothing in this repository:")
 
-        for (path, link), count in sorted(missing.items()):
+        for (path, link), count in sorted(unresolved.items()):
             print(f"  {path}: {link}" + (f"  [{count}x]" if count > 1
                                          else ""))
 
@@ -410,11 +312,9 @@ def main(argv):
 
     print(f"""
 {total} links in {len(paths)} files:
-  {states["conforming"]:>5} already resolve from the file that has them
   {states["rewrite"]:>5} rewritten to resolve from the file that has them
-  {states["url"]:>5} rewritten to site URLs, they name no local document
-  {states["asset"]:>5} name images or files, none of which are here
-  {states["missing"]:>5} left as written, nothing here matches them
+  {states["kept"]:>5} left as written, they are already relative
+  {states["unresolved"]:>5} left as written, nothing here matches them
   {elsewhere:>5} in-page anchors and links to other sites
   {len(revised):>5} files {'rewritten' if write else 'to rewrite'}""")
 
