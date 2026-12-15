@@ -59,9 +59,9 @@ Full documentation for both RouterOS and SwOS is available at [https://mt.lv/hel
 
 Open `http://192.168.88.1` in a web browser to start setup. If the IP address is unavailable, use **WinBox** and choose the "**Neighbors**" tab to find the device. Proceed to connect using the MAC address. The username is "**admin**", and there is no password (or, for some models, check user and wireless passwords on the sticker).
 
-The device is equipped with an RJ45 serial console port set by default to 115200 bit/s, 8 data bits, 1 stop bit, no parity. For recovery purposes, it is possible to reinstall the device from the network, see the [Reset button](#reset-button).
+The device is equipped with an RJ45 serial console port set by default to 115200 bit/s, 8 data bits, 1 stop bit, no parity. For recovery purposes, it is possible to reinstall the device from the network, see the [Reset button](./hardware/crs326-24s-plus-2q-plus-rm/#reset-button).
 
-The Marvell Prestera switch chip features are described in the [Marvell Prestera switch chip features](../docs/bridging-and-switching/marvell-prestera-switch-chip-features.md) manual.
+The Marvell Prestera switch chip features are described in the [Marvell Prestera switch chip features](./docs/bridging-and-switching/marvell-prestera-switch-chip-features/) manual.
 
 The device supports booting either RouterOS or SwOS. By default, the device boots into RouterOS. To switch to the other operating system:
 
@@ -89,7 +89,7 @@ It is also possible to choose the operating system and configure other boot opti
 | **Operating Temperature** | -20 °C to +60 °C |
 | **Case Dimensions** | 443 × 200 × 44 mm |
 
-See the [MikroTik wired interface compatibility](../docs/wired-connections/mikrotik-wired-interface-compatibility.md) table for supported SFP modules.
+See the [MikroTik wired interface compatibility](./docs/wired-connections/mikrotik-wired-interface-compatibility/) table for supported SFP modules.
 
 ## Reset button
 

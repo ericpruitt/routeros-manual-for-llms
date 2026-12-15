@@ -55,7 +55,7 @@ The device has dual removable (hot-swap compatible) power supply units AC **⏦*
 
 Once logged in, we recommend clicking the "Check for updates" button in the QuickSet menu, as updating your RouterOS software to the latest version ensures the best performance and stability. For wireless models, please make sure you have selected the country where the device will be used, to conform with local regulations.
 RouterOS includes many configuration options in addition to what is described in this document. We suggest starting here to get yourself accustomed to the possibilities: https://mt.lv/help In case IP connection is not available, the WinBox tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default).
-For recovery purposes, it is possible to boot the device for reinstallation, see the [Reset button](#reset-button).
+For recovery purposes, it is possible to boot the device for reinstallation, see the [Reset button](./hardware/ccr1072-1g-8s-plus/#reset-button).
 
 ## Extension slots and ports
 
@@ -73,7 +73,7 @@ For recovery purposes, it is possible to boot the device for reinstallation, see
 **Reset button**:
 
 - Hold this button during boot time until the USER LED light starts flashing, release the button to reset RouterOS configuration.
-- Hold the Reset button and power on your device (wait until the "USER" LED is blinking then stable "On", and when the "USER" LED is "Off" - release the Reset button) - the device is booting in BOOTP mode to reinstall RouterOS using [Netinstall](../docs/getting-started/installation-and-upgrade/netinstall.md). **The MGMT/BOOT Ethernet port is used for the Netinstall process.** See RouterOS documentation about using the Netinstall recovery utility.
+- Hold the Reset button and power on your device (wait until the "USER" LED is blinking then stable "On", and when the "USER" LED is "Off" - release the Reset button) - the device is booting in BOOTP mode to reinstall RouterOS using [Netinstall](./docs/getting-started/installation-and-upgrade/netinstall/). **The MGMT/BOOT Ethernet port is used for the Netinstall process.** See RouterOS documentation about using the Netinstall recovery utility.
 
 Regardless of the above option used, the system will load the backup RouterBOOT loader if the button is pressed before power is applied to the device. Release the button before LED begins to flash, to only load backup RouterBOOT without resetting. This is useful for RouterBOOT debugging and recovery.
 
@@ -84,7 +84,7 @@ Package includes the following accessories that come with the device:
 - EU/US AC **⏦** power cord, D03+QT3 H05VV-F 3x0.75 mm 2 1.83 m RoHS.
 - Fastening set for rackmount case K-10 R2.
 - Rackmount Case x72 Side Bracket.
-Please see the [MikroTik SFP module compatibility table](../docs/wired-connections/mikrotik-wired-interface-compatibility.md).
+Please see the [MikroTik SFP module compatibility table](./docs/wired-connections/mikrotik-wired-interface-compatibility/).
 
 ## Specifications
 

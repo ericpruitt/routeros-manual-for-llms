@@ -100,7 +100,7 @@ The package includes the following accessories:
 
 - K-62 screw kit, which includes four screws and dowels for mounting on the wall.
 
-You can check SFP module compatibility in the [MikroTik wired interface compatibility](../docs/wired-connections/mikrotik-wired-interface-compatibility.md) table.
+You can check SFP module compatibility in the [MikroTik wired interface compatibility](./docs/wired-connections/mikrotik-wired-interface-compatibility/) table.
 
 ## Specifications
 

@@ -151,7 +151,7 @@ The default configuration already accepts forwarded traffic that comes out of or
 
 ## GRE tunnel over IPsec for an office without a static address
 
-A GRE tunnel over IPsec gives each router an interface for the other office. You can then use routes, and the traffic of the tunnel needs no IPsec policy for each pair of networks. In this example only the server office needs an address that the other one can find: a static address, or a DNS name such as the one of [IP Cloud](../../network-management/cloud.md).
+A GRE tunnel over IPsec gives each router an interface for the other office. You can then use routes, and the traffic of the tunnel needs no IPsec policy for each pair of networks. In this example only the server office needs an address that the other one can find: a static address, or a DNS name such as the one of [IP Cloud](./docs/network-management/cloud/).
 
 In this example Office 1 is the server and Office 2 the client:
 
@@ -165,7 +165,7 @@ graph LR
 The server gives the client the address 192.168.99.2 with mode config. The GRE tunnel runs between this address and the address 192.168.99.1 of the server, and IPsec protects exactly this pair of addresses.
 
 :::tip
-When both offices have static addresses, `ipsec-secret` of the GRE interface is a shorter way to protect a GRE tunnel with IPsec: see [GRE](../gre.md) and its [reference](../../cli-reference/interface/gre.md).
+When both offices have static addresses, `ipsec-secret` of the GRE interface is a shorter way to protect a GRE tunnel with IPsec: see [GRE](./docs/virtual-private-networks/gre/) and its [reference](./docs/cli-reference/interface/gre/).
 :::
 
 ### Server
@@ -265,8 +265,8 @@ The two offices now reach each other through the GRE tunnel, and IPsec encrypts 
 
 ## Read more
 
-- [IPsec](../../virtual-private-networks.md): how IKE works, the menus, the algorithms
-- [Route-based IPsec with XFRM](route-based-ipsec-xfrm.md)
-- [Firewall and routing for IPsec](firewall-and-routing.md)
-- [Troubleshooting](troubleshooting.md)
-- [GRE](../gre.md)
+- [IPsec](./docs/virtual-private-networks/ipsec/): how IKE works, the menus, the algorithms
+- [Route-based IPsec with XFRM](./docs/virtual-private-networks/ipsec/route-based-ipsec-xfrm/)
+- [Firewall and routing for IPsec](./docs/virtual-private-networks/ipsec/firewall-and-routing/)
+- [Troubleshooting](./docs/virtual-private-networks/ipsec/troubleshooting/)
+- [GRE](./docs/virtual-private-networks/gre/)

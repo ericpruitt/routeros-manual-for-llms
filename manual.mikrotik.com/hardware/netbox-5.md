@@ -24,9 +24,9 @@
 
 Please follow these quick steps to set up your device:
 
-- Remove the upper cover (see [Removing upper cover](#removing-upper-cover));
-- Connect an external antenna to the SMA connector (see [Antenna usage](#antenna-usage));
-- Open the bottom cover (see [Opening bottom cover](#opening-bottom-cover));
+- Remove the upper cover (see [Removing upper cover](./hardware/netbox-5/#removing-upper-cover));
+- Connect an external antenna to the SMA connector (see [Antenna usage](./hardware/netbox-5/#antenna-usage));
+- Open the bottom cover (see [Opening bottom cover](./hardware/netbox-5/#opening-bottom-cover));
 - Connect the device to the included PoE injector with an Ethernet cable to the data+power end;
 - Connect the data end of the PoE injector to the computer;
 - Connect the power adapter to the PoE injector;
@@ -104,7 +104,7 @@ When mounting on the DIN rail, please find a special bracket in the package and 
 
 ## Front status LED behavior
 
-RouterOS allows configuring each LED's activity the way that the user wishes. It is possible to configure the LEDs to display wireless strength, blink the LEDs on interface traffic activity and many other options. For further information please visit the [LEDs](../docs/hardware/leds.md) manual page.
+RouterOS allows configuring each LED's activity the way that the user wishes. It is possible to configure the LEDs to display wireless strength, blink the LEDs on interface traffic activity and many other options. For further information please visit the [LEDs](./docs/hardware/leds/) manual page.
 Default factory configuration for this device:
 
 ![Status LED panel: numbered LEDs 1 to 8 labeled PWR, USR, ETH and four signal strength bars](../img/worddavfc8cb32c664b6251e59a76428f25b4f9.webp)
@@ -144,11 +144,11 @@ The package includes the following accessories that come with the device:
 ![Blue antenna cable with SMA connectors at both ends, coiled in a loop](../img/worddav924941d40b3c71d5ac11b9a901f5f797.badge.webp)
 
 To connect to the external antenna please use, the "Flex-guide" - can be obtained separately. A super low loss 50cm long RPSMA cable for superior connection quality, suited for indoor and outdoor use, this cable provides superior matching and loss values. https://mikrotik.com/product/ACRPSMA
-SMA connectors located under the upper cover (see [Removing upper cover](#removing-upper-cover)) to access them.
+SMA connectors located under the upper cover (see [Removing upper cover](./hardware/netbox-5/#removing-upper-cover)) to access them.
 
 Please connect and disconnect the antenna, when the device is turned off!
 
-See [Wireless Interface](../docs/wireless/abgn/wireless-interface.md) for configuration information.
+See [Wireless Interface](./docs/wireless/abgn/wireless-interface/) for configuration information.
 
 ## Specifications
 

@@ -1,6 +1,6 @@
 # RAW
 
-The firewall RAW table processes packets before [connection tracking](../connection-tracking.md). It has two uses:
+The firewall RAW table processes packets before [connection tracking](./docs/firewall-and-quality-of-service/connection-tracking/). It has two uses:
 
 - Drop unwanted packets before connection tracking and the mangle, NAT and filter rules process them.
 - Exclude traffic from connection tracking with `action=notrack`.
@@ -31,7 +31,7 @@ add chain=prerouting action=drop in-interface-list=WAN \
     src-address-list=bad_src comment="Drop invalid source addresses"
 ```
 
-The rule drops every packet from these addresses that arrives on the WAN, before the router creates a connection tracking entry for it. Because the rule is stateless, it also drops the replies to connections that your own hosts open to these addresses. Put only addresses in the list that must never reach you. For how to maintain a list, see [Address lists](address-lists.md).
+The rule drops every packet from these addresses that arrives on the WAN, before the router creates a connection tracking entry for it. Because the rule is stateless, it also drops the replies to connections that your own hosts open to these addresses. Put only addresses in the list that must never reach you. For how to maintain a list, see [Address lists](./docs/firewall-and-quality-of-service/firewall/address-lists/).
 
 To check that the rule works, look at its counters:
 
@@ -45,7 +45,7 @@ Columns: CHAIN, ACTION, BYTES, PACKETS
 
 To set the counters back to zero, use `/ip/firewall/raw/reset-counters-all`.
 
-To detect and drop a flood towards one destination, see [DDoS protection](../user-guides/ddos-protection.md).
+To detect and drop a flood towards one destination, see [DDoS protection](./docs/firewall-and-quality-of-service/user-guides/ddos-protection/).
 
 ## Exclude traffic from connection tracking
 
@@ -201,7 +201,7 @@ The matchers differ in a few places. IPv6 rules have `headers` and `hop-limit`. 
 
 ### Place in the packet flow
 
-RAW rules are the first rules of the IP firewall that a packet meets. See [Packet Flow in RouterOS](../packet-flow-in-routeros.md) for the full diagram. This position has the following effects:
+RAW rules are the first rules of the IP firewall that a packet meets. See [Packet Flow in RouterOS](./docs/firewall-and-quality-of-service/packet-flow-in-routeros/) for the full diagram. This position has the following effects:
 
 - Connection tracking has not seen the packet yet, so RAW rules have no matchers that depend on it.
 - NAT has not been applied yet. In the prerouting chain, `dst-address` is the destination address of the packet before destination NAT.
@@ -243,9 +243,9 @@ An IPv4 packet that bypasses connection tracking with `action=notrack` is not as
 
 ## Read more
 
-- [Filter](filter.md)
-- [Address lists](address-lists.md)
-- [Connection tracking](../connection-tracking.md)
-- [Building advanced firewall](../user-guides/building-advanced-firewall.md)
+- [Filter](./docs/firewall-and-quality-of-service/firewall/filter/)
+- [Address lists](./docs/firewall-and-quality-of-service/firewall/address-lists/)
+- [Connection tracking](./docs/firewall-and-quality-of-service/connection-tracking/)
+- [Building advanced firewall](./docs/firewall-and-quality-of-service/user-guides/building-advanced-firewall/)
 
-For all rule properties, see the CLI reference for [`/ip/firewall/raw`](../../cli-reference/ip/firewall/raw.md) and [`/ipv6/firewall/raw`](../../cli-reference/ipv6/firewall/raw.md).
+For all rule properties, see the CLI reference for [`/ip/firewall/raw`](./docs/cli-reference/ip/firewall/raw/) and [`/ipv6/firewall/raw`](./docs/cli-reference/ipv6/firewall/raw/).

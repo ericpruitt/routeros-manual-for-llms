@@ -17,18 +17,18 @@ Out of the box, hAP be³ Media has Apps configured, the required packages instal
 Prepare the following:
 
 - A hAP be³ Media with internet access.
-- A USB drive connected to the router for app storage. If the drive is not ready for use in RouterOS, follow the [disk setup instructions](../../storage.md).
+- A USB drive connected to the router for app storage. If the drive is not ready for use in RouterOS, follow the [disk setup instructions](./docs/storage/).
 - A powered Claire or Claire Lite within range of the router.
 - A phone with the Home Assistant Companion app installed, Bluetooth enabled, and access to the router's Wi-Fi network.
 
 Connect your computer and phone to the router's local network for setup and pairing.
 
-If you have reinstalled RouterOS or reset the unit, check that the `container` package is installed and container support is enabled in [device-mode](../../system-information-and-utilities/device-mode.md). Restore these settings if necessary. Physical access to the router is required to confirm a device-mode change. Run the Apps setup wizard if the app configuration is missing.
+If you have reinstalled RouterOS or reset the unit, check that the `container` package is installed and container support is enabled in [device-mode](./docs/system-information-and-utilities/device-mode/). Restore these settings if necessary. Physical access to the router is required to confirm a device-mode change. Run the Apps setup wizard if the app configuration is missing.
 
 ## Install the Home Assistant app
 
 1. Connect to hAP be³ Media with WinBox or WebFig and open the **App** menu.
-2. If you have not configured app storage and networking, select **Setup**. Choose the USB drive, your LAN bridge, and the router's LAN IP address. Follow the [Apps setup wizard](../apps.md#setup-wizard) for details.
+2. If you have not configured app storage and networking, select **Setup**. Choose the USB drive, your LAN bridge, and the router's LAN IP address. Follow the [Apps setup wizard](./docs/containers/apps/#setup-wizard) for details.
 
    ![WinBox App setup wizard with usb1 selected as the Apps Disk.](./img/claire-app-storage.webp)
 
@@ -92,4 +92,4 @@ You can add the readings to a dashboard or create automations, such as a notific
 - If Claire is paired to another home and you want to replace that pairing, use **Unpairing** in Claire's settings menu before repeating these steps. This removes its existing pairing.
 - Allow up to 10 minutes for Claire's sensors to stabilize after power-on. Readings update at different intervals: CO₂ updates every 30 seconds, and particulate matter every 5 minutes. A reading remaining unchanged for a short time does not necessarily indicate a connection problem.
 
-For button controls and unpairing instructions, see the [Claire hardware manual](../../../hardware/iaqm-thc2pv-w-and-iaqm-thc2pv-g.md).
+For button controls and unpairing instructions, see the [Claire hardware manual](https://manual.mikrotik.com/hardware/iaqm-thc2pv-w-and-iaqm-thc2pv-g).

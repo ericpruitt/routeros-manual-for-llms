@@ -1,12 +1,12 @@
 # RAID
 
 :::info
-This feature requires the `rose-storage` package; see [Storage](../storage.md).
+This feature requires the `rose-storage` package; see [Storage](./docs/storage.md).
 :::
 
 RAID (Redundant Array of Independent Disks) stores data on multiple drives and combines them into one logical disk, for better performance, better protection against disk failures, or both.
 
-RouterOS supports software RAID levels 0, 1, 4, 5, 6, linear, and nested RAID (a RAID array made of other RAID arrays). When a member of a redundant array fails, the array keeps working in a degraded state. With a [hot spare](raid/hot-spare.md), the rebuild starts on the spare at once; otherwise, [replace the failed disk](#replace-a-failed-disk).
+RouterOS supports software RAID levels 0, 1, 4, 5, 6, linear, and nested RAID (a RAID array made of other RAID arrays). When a member of a redundant array fails, the array keeps working in a degraded state. With a [hot spare](./docs/storage/raid/hot-spare.md), the rebuild starts on the spare at once; otherwise, [replace the failed disk](./docs/storage/raid/#replace-a-failed-disk).
 
 - [Set a hot spare disk](raid/hot-spare.md): This page explains how to configure a hot spare disk for a RAID array in RouterOS, enabling automatic rebuild on disk failure by assigning a spare disk to the RAID setup.
 - [Moving your RAID array to a different device](raid/moving-array.md): This page explains how to move a RAID 5 array from an old device to a new one by creating the RAID on the new device, ejecting disks from the old device, and transferring them to the new device where RouterOS automatically recognises and mounts the array.

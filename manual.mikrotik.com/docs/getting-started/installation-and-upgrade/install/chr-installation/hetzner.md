@@ -35,7 +35,7 @@ system and write the CHR raw disk image over its system disk.
 
 :::warning
 CHR starts with the user `admin` and no password, on a server with a public IP address. Set a
-strong password at the first login and [secure your router](../../../securing-your-router.md).
+strong password at the first login and [secure your router](./docs/getting-started/securing-your-router/).
 :::
 
-Keep RouterOS up to date (see [Upgrade](../../upgrade.md)).
+Keep RouterOS up to date (see [Upgrade](./docs/getting-started/installation-and-upgrade/upgrade/)).

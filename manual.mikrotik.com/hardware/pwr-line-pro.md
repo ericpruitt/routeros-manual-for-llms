@@ -24,8 +24,8 @@ The PWR-LINE PRO is a power-line adapter for places where your signal or your ca
 1. Plug one PWR-LINE PRO device into a power socket;
 2. Connect one of the LAN ports of your MikroTik router to the PWR-LINE PRO Ethernet port;
 3. Plug another PWR-LINE PRO unit (or any other compatible device) somewhere in the same electrical circuit;
-4. Use the sync button to connect the devices, and your local network is extended automatically, see [PWR connection button](#pwr-connection-button-sync);
-5. PoE-out is available on the Ethernet port, off by default. Turn it on with the PoE switch if you need to power another MikroTik device, see [PoE switch](#poe-switch).
+4. Use the sync button to connect the devices, and your local network is extended automatically, see [PWR connection button](./hardware/pwr-line-pro/#pwr-connection-button-sync);
+5. PoE-out is available on the Ethernet port, off by default. Turn it on with the PoE switch if you need to power another MikroTik device, see [PoE switch](./hardware/pwr-line-pro/#poe-switch).
 
 For the full 600 Mbit/s rate, the electrical sockets must be grounded. Devices on different electrical phases do not connect to each other.
 

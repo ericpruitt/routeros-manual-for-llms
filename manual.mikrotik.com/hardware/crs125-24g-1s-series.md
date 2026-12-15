@@ -13,7 +13,7 @@
 
 ## First use
 
-The device can be accessed through the IP 192.168.88.1, the username is admin and there is no password (or, for some models, check user and wireless passwords on the sticker). Please connect with your web browser to this IP address to configure it. See this page for connection and configuration guides: [RouterOS documentation](../docs/introduction.md)
+The device can be accessed through the IP 192.168.88.1, the username is admin and there is no password (or, for some models, check user and wireless passwords on the sticker). Please connect with your web browser to this IP address to configure it. See this page for connection and configuration guides: [RouterOS documentation](./docs/introduction/)
 The device comes preinstalled with RouterOS and is ready to use. The device is compatible with RouterOS v6 and newer.
 For the wireless model CRS125-24G-1S-2HnD-IN, ports are switched, wireless interface and switch are bridged, and the bridge contains a DHCP server. Eth1 and SFP1 have DHCP client configured. After connected choose your country, to apply country regulation settings.
 

@@ -25,7 +25,7 @@ A weatherproof IP55 Fiber-to-Copper converter that transforms your 10 Gigabit SF
 - Underneath the cover, there are Ethernet and SFP output ports;
 - Set your IP for PC to `192.168.88.2/24`;
 - Connect your devices;
-- Choose your powering solution, see the [Powering](#powering) section;
+- Choose your powering solution, see the [Powering](./hardware/ftc11xg/#powering) section;
 - Open `http://192.168.88.1` in a web browser to start configuration. The username is "**admin**" and there is no password by default;
 - Download the latest SwOS Lite software version from https://mikrotik.com/download;
 - Upload the file in the "**Upgrade**" tab of the web browser, the device reboots after the upgrade;

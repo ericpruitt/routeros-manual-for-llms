@@ -30,8 +30,8 @@ The mANT is a dual-polarization sector antenna with two RP-SMA connectors and a 
 - Unscrew the lid screw by hand and open the cover;
 - Connect the cables to the RP-SMA connectors of the antenna;
 - Make sure the device is powered off, then connect the cables to the device;
-- Mount and secure the assembly, see [Mounting](#mounting);
-- Ground the antenna, see [Grounding](#grounding);
+- Mount and secure the assembly, see [Mounting](./hardware/mant-series/#mounting);
+- Ground the antenna, see [Grounding](./hardware/mant-series/#grounding);
 - Secure the cables to the mast so their weight does not pull on the connectors.
 
 ## Mounting

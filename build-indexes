@@ -40,6 +40,11 @@ def main(argv):
                 if "/llms-full.txt" in line:
                     continue
 
+                # We rewrite all of the links to be relative to the files and
+                # everything is offline, so the Base URL is irrelevant.
+                if "Base URL:" in line:
+                    continue
+
                 line = line.replace("https://manual.mikrotik.com/", "")
 
             if line is None or re.match(r"^\s*##[^#]", line):

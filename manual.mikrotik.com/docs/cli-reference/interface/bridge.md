@@ -9,7 +9,7 @@
 
 :::warning
 
-Changing certain properties restarts the bridge spanning tree, so non-edge ports can be blocked for a while until the topology is recalculated and packets are dropped in the meantime. Take this into account on production networks. Such properties include [`vlan-filtering`](#vlan-filtering), [`protocol-mode`](#protocol-mode), [`igmp-snooping`](#igmp-snooping), [`fast-forward`](#fast-forward) and others.
+Changing certain properties restarts the bridge spanning tree, so non-edge ports can be blocked for a while until the topology is recalculated and packets are dropped in the meantime. Take this into account on production networks. Such properties include [`vlan-filtering`](./docs/cli-reference/interface/bridge/#vlan-filtering), [`protocol-mode`](./docs/cli-reference/interface/bridge/#protocol-mode), [`igmp-snooping`](./docs/cli-reference/interface/bridge/#igmp-snooping), [`fast-forward`](./docs/cli-reference/interface/bridge/#fast-forward) and others.
 
 :::
 
@@ -201,7 +201,7 @@ Default: 1 minute.
 </ArgTableRow>
 <ArgTableRow arg="mlag-lacp-fallback" typ="bool">
 Specify what happens to the LACP system ID of dual-connected (MLAG) bonds when the MLAG peer link is lost. When set to `yes`, the bond reverts to its own LACP system ID. When set to `no`, the bond keeps the MLAG system ID, which prevents the LACP partner from renegotiating the bond when one MLAG node reboots or its peer link fails.  
-Default: yes.
+Default: no.
 </ArgTableRow>
 </ArgTable>
 

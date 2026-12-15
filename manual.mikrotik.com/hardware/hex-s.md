@@ -24,7 +24,7 @@ hEX S is a six-port wired Gigabit router with SFP port and PoE output. See the [
 ## Quickstart
 
 - Connect your Internet cable to one of the two ports labeled "Internet", depending on whether you will use an SFP module or Ethernet;
-- Choose your powering solution, please see the [Powering](#powering) section for possibilities;
+- Choose your powering solution, please see the [Powering](./hardware/hex-s/#powering) section for possibilities;
 - Connect your direct input power jack if not using PoE, to start up the device;
 - Connect your local network computers to ports 2-5;
 - Set your computer IP configuration to automatic (DHCP);
@@ -43,7 +43,7 @@ When mounting on the wall, ensure that the cable feed is pointing downwards. Use
 
 ## Configuration
 
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](#reset-button).
+RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](./hardware/hex-s/#reset-button).
 
 ## Powering
 
@@ -87,7 +87,7 @@ Package includes the following accessories that come with the device:
 
 ![Accessories: 24V 1.2A power adapter](../img/image2020-2-26_11-40-33.webp)
 
-Please see the [MikroTik SFP module compatibility table](../docs/wired-connections/mikrotik-wired-interface-compatibility.md).
+Please see the [MikroTik SFP module compatibility table](./docs/wired-connections/mikrotik-wired-interface-compatibility/).
 
 ## Specifications
 

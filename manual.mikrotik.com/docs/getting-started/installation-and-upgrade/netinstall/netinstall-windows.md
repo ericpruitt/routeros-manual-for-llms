@@ -1,6 +1,6 @@
 # Netinstall for Windows
 
-This guide explains how to install RouterOS on a MikroTik device with [Netinstall](../../installation-and-upgrade.md) on a Windows computer.
+This guide explains how to install RouterOS on a MikroTik device with [Netinstall](./docs/getting-started/installation-and-upgrade/netinstall/) on a Windows computer.
 
 ## Prerequisites
 
@@ -43,7 +43,7 @@ The tool requires the target device to be booted in BOOTP mode to detect and acc
 | **Mode Script** | Specifies a one-time custom script that runs on the device's first boot after installation. Use this script to configure **device‑mode**, **protected‑routerboot**, and other settings during device deployment. The mode script executes before any custom or default configuration scripts. Upon completion, the script is automatically removed from the device. If the script modifies the device-mode, the device reboots immediately after execution. |
 | **IP Address / Gateway / Baudrate** | Netinstall auto-creates a Configure script with the specified parameters for initial device configuration using IPv4 connectivity or serial console. This parameter is available only when installing to an empty configuration, meaning no other configuration options are specified. |
 
-Configure and Mode scripts are [import files](../../configuration-management.md#import-a-configuration): text files with RouterOS commands.
+Configure and Mode scripts are [import files](./docs/getting-started/configuration-management/#import-a-configuration): text files with RouterOS commands.
 
 ## Prepare your computer network
 
@@ -110,7 +110,7 @@ Netinstall can also run on a local network. In such case you could skip setting 
 1. Connect your device to your computer using an Ethernet cable directly (without any other devices in between).
 2. Plug the Ethernet cable into your device's **Ether1** port or the port marked with **BOOT**.
    :::danger
-   Some computers (especially USB Ethernet adapters) may create extra link flaps, causing Netinstall to fail to detect a device in Etherboot mode. If this occurs, use a switch between your device and computer, or use a RouterOS-powered router in bridge mode. If using a router in bridge mode, disable any DHCP client on the bridge interface and disable the [Detect Internet](../../../diagnostics-monitoring-and-troubleshooting/detect-internet.md) feature.
+   Some computers (especially USB Ethernet adapters) may create extra link flaps, causing Netinstall to fail to detect a device in Etherboot mode. If this occurs, use a switch between your device and computer, or use a RouterOS-powered router in bridge mode. If using a router in bridge mode, disable any DHCP client on the bridge interface and disable the [Detect Internet](./docs/diagnostics-monitoring-and-troubleshooting/detect-internet/) feature.
 
    Netinstall uses BOOTP packets, which use the same port numbers as DHCP packets. If using a switch, ensure the bridge port is not blocked by other network devices. If you have DHCP snooping enabled, enable "trusted" on the bridge port facing the Netinstall PC.
    :::
@@ -134,7 +134,7 @@ Netinstall can also run on a local network. In such case you could skip setting 
    ![Netinstall with Keep branding selected for the device](./img/netinstall_64_05.png)
 
    :::tip
-   When using the **Configure script** option, it is recommended to introduce a [delay](../../configuration-management.md#startup-delay) before configuration execution.
+   When using the **Configure script** option, it is recommended to introduce a [delay](./docs/getting-started/configuration-management/#startup-delay) before configuration execution.
    :::
 
 5. Select your desired RouterOS packages and press **Install**.
@@ -152,14 +152,14 @@ Netinstall can also run on a local network. In such case you could skip setting 
 
 ## After the installation
 
-After using Netinstall, the device resets to defaults (unless you specified not to apply the default configuration or Keep old configuration). For security reasons, some devices are not accessible through the **Ether1** port when using the default configuration. See [Default configurations](../../configuration-management/default-configurations.md) for details.
+After using Netinstall, the device resets to defaults (unless you specified not to apply the default configuration or Keep old configuration). For security reasons, some devices are not accessible through the **Ether1** port when using the default configuration. See [Default configurations](./docs/getting-started/configuration-management/default-configurations/) for details.
 
 ## Complete setup
 
 Your device is now ready. Configure your device as needed and reconnect it to your network.
 
-[First Time Configuration](../../first-time-configuration.md)
+[First Time Configuration](./docs/getting-started/first-time-configuration/)
 
 :::tip
-Looking for a different installation method? See [Netinstall for Linux](netinstall-linux.md) or the [Netinstall package](netinstall-package.md).
+Looking for a different installation method? See [Netinstall for Linux](./docs/getting-started/installation-and-upgrade/netinstall/netinstall-linux/) or the [Netinstall package](./docs/getting-started/installation-and-upgrade/netinstall/netinstall-package/).
 :::

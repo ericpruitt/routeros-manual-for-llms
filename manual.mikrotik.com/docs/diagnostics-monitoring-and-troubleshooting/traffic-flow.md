@@ -13,7 +13,7 @@ Supported export formats:
 
 ## Enable Traffic Flow and choose interfaces
 
-Enable the service in [`/ip/traffic-flow`](../cli-reference/ip/traffic-flow.md):
+Enable the service in [`/ip/traffic-flow`](./docs/cli-reference/ip/traffic-flow/):
 
 ```ros
 [admin@MikroTik] > /ip/traffic-flow/set enabled=yes
@@ -28,7 +28,7 @@ Enable the service in [`/ip/traffic-flow`](../cli-reference/ip/traffic-flow.md):
          sampling-space: 0
 ```
 
-The `cache-entries` default depends on the device's memory (256k on larger boards, 4k on the smallest). `active-flow-timeout` and `inactive-flow-timeout` decide when a flow is expired and exported (see the [parameter descriptions](../cli-reference/ip/traffic-flow.md)).
+The `cache-entries` default depends on the device's memory (256k on larger boards, 4k on the smallest). `active-flow-timeout` and `inactive-flow-timeout` decide when a flow is expired and exported (see the [parameter descriptions](./docs/cli-reference/ip/traffic-flow/)).
 
 ### Packet sampling
 
@@ -43,7 +43,7 @@ Packet sampling only accounts for a selection of packets:
 
 ## Add export targets
 
-Add the hosts that receive flow data in [`/ip/traffic-flow/target`](../cli-reference/ip/traffic-flow/target.md):
+Add the hosts that receive flow data in [`/ip/traffic-flow/target`](./docs/cli-reference/ip/traffic-flow/target/):
 
 ```ros
 [admin@MikroTik] > /ip/traffic-flow/target/add dst-address=192.168.0.2 \
@@ -72,7 +72,7 @@ If the collector receives nothing, check that the flows appear here: `active-flo
 
 ## Choose exported fields for IPFIX
 
-The [`/ip/traffic-flow/ipfix`](../cli-reference/ip/traffic-flow/ipfix.md) menu selects which fields appear in IPFIX flow records: addresses, ports, protocols, flags, interfaces, timing (for example `sys-init-time`, `first-forwarded`, `last-forwarded`), NAT addresses and ports and more — all rows listed in the [CLI reference](../cli-reference/ip/traffic-flow/ipfix.md).
+The [`/ip/traffic-flow/ipfix`](./docs/cli-reference/ip/traffic-flow/ipfix/) menu selects which fields appear in IPFIX flow records: addresses, ports, protocols, flags, interfaces, timing (for example `sys-init-time`, `first-forwarded`, `last-forwarded`), NAT addresses and ports and more — all rows listed in the [CLI reference](./docs/cli-reference/ip/traffic-flow/ipfix/).
 
 All fields are on by default; drop the ones you do not want with `set`:
 
@@ -82,7 +82,7 @@ All fields are on by default; drop the ones you do not want with `set`:
 
 ## Notes
 
-Traffic flow records flows at the end of the input, forward and output chain stacks of the [packet flow](../firewall-and-quality-of-service/packet-flow-in-routeros.md) diagram, so only traffic that reaches one of those chains is counted.
+Traffic flow records flows at the end of the input, forward and output chain stacks of the [packet flow](./docs/firewall-and-quality-of-service/packet-flow-in-routeros/) diagram, so only traffic that reaches one of those chains is counted.
 
 Because of that, a mirror port on a switch connected to the router cannot be used to count mirrored packets: mirrored frames are dropped before they reach the input chain.
 

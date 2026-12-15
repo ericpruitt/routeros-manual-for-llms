@@ -53,9 +53,9 @@ Name all the interfaces in `interface` of the client:
 
 `active-links` in the output of `/interface/pppoe-client/monitor` shows how many links the connection uses. If it is 1 with two interfaces, the server does not support MLPPP over multiple links.
 
-The rest of the configuration is the same as for a client on one link: the PPPoE client interface is the WAN interface of the router. See [PPPoE](../../virtual-private-networks.md) and, for the firewall, [Filter](../../firewall-and-quality-of-service/firewall/filter.md).
+The rest of the configuration is the same as for a client on one link: the PPPoE client interface is the WAN interface of the router. See [PPPoE](./docs/virtual-private-networks/pppoe/) and, for the firewall, [Filter](./docs/firewall-and-quality-of-service/firewall/filter/).
 
 ## Read more
 
-- [`/interface/pppoe-client`](../../cli-reference/interface/pppoe-client.md), [`/interface/pppoe-server/server`](../../cli-reference/interface/pppoe-server/server.md)
-- [PPPoE](../../virtual-private-networks.md)
+- [`/interface/pppoe-client`](./docs/cli-reference/interface/pppoe-client/), [`/interface/pppoe-server/server`](./docs/cli-reference/interface/pppoe-server/server/)
+- [PPPoE](./docs/virtual-private-networks/pppoe/)

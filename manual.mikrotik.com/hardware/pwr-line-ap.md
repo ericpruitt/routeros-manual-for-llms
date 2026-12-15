@@ -36,7 +36,7 @@ The device is configured as a bridge to extend your LAN network. By default, it 
 3. Place other PWR-LINE AP devices in any sockets in the same power circuit, up to eight devices;
 4. Use the WinBox "**Neighbors**" tab to discover the addresses of the PWR-LINE units;
 5. There is no password by default, so you are logged in automatically (or, for some models, check user and wireless passwords on the sticker). Set up your WiFi password and your country, to make sure local regulations are observed;
-6. To pair devices over the electrical lines, see [Sync button](#sync-button).
+6. To pair devices over the electrical lines, see [Sync button](./hardware/pwr-line-ap/#sync-button).
 
 ## Powering
 

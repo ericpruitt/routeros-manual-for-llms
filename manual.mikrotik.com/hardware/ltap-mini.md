@@ -127,7 +127,7 @@ To connect a GPS antenna, see "miniPCIe slot usage" step 10.
 
 **Supports - GPS, GLONASS, BeiDou, Galileo).**
 
-Configuration information - [GPS manual, basic examples](../docs/mobile-networking/gps.md#basic-examples)
+Configuration information - [GPS manual, basic examples](./docs/mobile-networking/gps/#basic-examples)
 
 The GPS uses an active antenna, connect only when power is turned off.
 

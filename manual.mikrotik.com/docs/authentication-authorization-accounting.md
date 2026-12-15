@@ -2,13 +2,13 @@
 
 This section is about who can use the router and the network behind it, what each user can do, and how the use is counted.
 
-- [User](authentication-authorization-accounting/user.md) has the accounts that manage the router itself.
-- [Certificates](authentication-authorization-accounting/certificates.md) has the certificates and keys that the secure services of the router use.
-- [RADIUS](authentication-authorization-accounting/radius.md) lets a central server authenticate the users of PPP, DHCP, HotSpot, Dot1X, IPsec, wireless and the router login.
-- [User Manager](authentication-authorization-accounting/user-manager.md) is a RADIUS server that runs on RouterOS.
-- [PPP AAA](authentication-authorization-accounting/ppp-aaa.md) has the users and profiles of the PPP servers: PPPoE, L2TP, SSTP and others.
-- [Dot1X](authentication-authorization-accounting/dot1x.md) authenticates the devices on Ethernet ports with IEEE 802.1X.
-- [HotSpot](authentication-authorization-accounting/hotspot-captive-portal.md) shows a login page to the users of a network before they get access.
+- [User](./docs/authentication-authorization-accounting/user/) has the accounts that manage the router itself.
+- [Certificates](./docs/authentication-authorization-accounting/certificates/) has the certificates and keys that the secure services of the router use.
+- [RADIUS](./docs/authentication-authorization-accounting/radius/) lets a central server authenticate the users of PPP, DHCP, HotSpot, Dot1X, IPsec, wireless and the router login.
+- [User Manager](./docs/authentication-authorization-accounting/user-manager/) is a RADIUS server that runs on RouterOS.
+- [PPP AAA](./docs/authentication-authorization-accounting/ppp-aaa/) has the users and profiles of the PPP servers: PPPoE, L2TP, SSTP and others.
+- [Dot1X](./docs/authentication-authorization-accounting/dot1x/) authenticates the devices on Ethernet ports with IEEE 802.1X.
+- [HotSpot](./docs/authentication-authorization-accounting/hotspot-captive-portal/) shows a login page to the users of a network before they get access.
 
 - [Certificates](authentication-authorization-accounting/certificates.md): Certificates in MikroTik RouterOS: create a certificate authority and sign certificates on the router, use them for services, export and import them, trust other authorities, request certificates, check revocation lists, enrol with SCEP and get public certificates with ACME.
 - [Dot1X](authentication-authorization-accounting/dot1x.md): Dot1X is the IEEE 802.1X implementation of RouterOS: authenticate the devices on Ethernet ports with RADIUS, assign VLANs, use guest, reject and server-fail VLANs, authenticate by MAC address, add dynamic switch rules, and connect a RouterOS port as a supplicant.

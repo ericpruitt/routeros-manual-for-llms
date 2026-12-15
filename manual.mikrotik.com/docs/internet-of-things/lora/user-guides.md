@@ -7,8 +7,8 @@ This section covers LoRa user guides and setup examples. Use it to connect Route
 - [Step by step installation](user-guides/step-by-step-installation.md): This page provides a step-by-step guide for installing and configuring LoRa mini-PCIe cards on MikroTik RouterOS, including hardware installation, GUI setup, package management, and initial network server configuration.
 - [The Things Stack](user-guides/the-things-stack.md): This page guides MikroTik RouterOS users through registering LoRaWAN gateways with The Things Stack, covering UDP and LNS/CUPS protocols. It explains how to find Gateway EUI values, configure server settings, generate authentication keys, and import root certificates for secure communication with TTN servers.
 
-## [Step by step installation](user-guides/step-by-step-installation.md)
+## [Step by step installation](./docs/internet-of-things/lora/user-guides/step-by-step-installation.md)
 
-## [AWS LoRaWAN configuration](user-guides/aws-lorawan-configuration.md)
+## [AWS LoRaWAN configuration](./docs/internet-of-things/lora/user-guides/aws-lorawan-configuration.md)
 
-## [The Things Stack](user-guides/the-things-stack.md)
+## [The Things Stack](./docs/internet-of-things/lora/user-guides/the-things-stack.md)

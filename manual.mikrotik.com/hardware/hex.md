@@ -23,7 +23,7 @@
 
 ## Quickstart
 
-- Choose your powering solution, please see the [Powering](#powering) section for possibilities;
+- Choose your powering solution, please see the [Powering](./hardware/hex/#powering) section for possibilities;
 - Make sure your ISP is accepting hardware changes and will automatically assign an IP address;
 - Connect the ISP cable to the Ethernet1 port;
 - Connect the device to the power source;
@@ -60,7 +60,7 @@ The power consumption of this device under maximum load with attachments is 10 W
 
 ## Configuration
 
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](#reset-button).
+RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](./hardware/hex/#reset-button).
 
 ## Extension slots and ports
 

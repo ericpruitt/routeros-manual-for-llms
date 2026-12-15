@@ -69,9 +69,9 @@ In this example the other side requires SHA1 as the hash algorithm, but MD5 is c
 The two sides cannot exchange IKE packets. Possible causes:
 
 - The address of the peer is wrong.
-- A firewall drops UDP port 500 or 4500: see [Firewall and routing for IPsec](firewall-and-routing.md).
+- A firewall drops UDP port 500 or 4500: see [Firewall and routing for IPsec](./docs/virtual-private-networks/ipsec/firewall-and-routing/).
 - NAT between the two sides does not pass the IKE packets correctly.
-- `local-address` of the peer does not fit the link that the packets leave on: see [Firewall and routing for IPsec](firewall-and-routing.md).
+- `local-address` of the peer does not fit the link that the packets leave on: see [Firewall and routing for IPsec](./docs/virtual-private-networks/ipsec/firewall-and-routing/).
 
 ### How to use IKEv2
 
@@ -85,7 +85,7 @@ RouterOS does not support IKEv2 reauthentication (RFC 4478). Disable reauthentic
 
 ### No traffic at all
 
-Check that NAT does not change the packets before IPsec sees them. With a masquerade rule and no bypass rule, the peer is `established` but the packets do not match the policy: see [Site-to-site tunnel](site-to-site.md).
+Check that NAT does not change the packets before IPsec sees them. With a masquerade rule and no bypass rule, the peer is `established` but the packets do not match the policy: see [Site-to-site tunnel](./docs/virtual-private-networks/ipsec/site-to-site/).
 
 When you test from the router itself, ping from an address of the local network (`src-address`). A ping from the public address of the router does not match a policy between two local networks.
 
@@ -95,11 +95,11 @@ A firewall accepts new connections in one direction only. Check the filter rules
 
 ### Packets are lost or connections are very slow, and the packet sniffer or Torch makes the problem go away
 
-FastTrack or FastPath takes the packets before they are encrypted, so they do not pass the IPsec policies. Leave the traffic of the tunnel out of FastTrack: see [Site-to-site tunnel](site-to-site.md).
+FastTrack or FastPath takes the packets before they are encrypted, so they do not pass the IPsec policies. Leave the traffic of the tunnel out of FastTrack: see [Site-to-site tunnel](./docs/virtual-private-networks/ipsec/site-to-site/).
 
 ### Only encrypted traffic must be accepted
 
-See [Firewall and routing for IPsec](firewall-and-routing.md).
+See [Firewall and routing for IPsec](./docs/virtual-private-networks/ipsec/firewall-and-routing/).
 
 ## XFRM interfaces
 
@@ -117,7 +117,7 @@ The XFRM interfaces of both routers must have the same MTU. Check `actual-mtu` w
 
 ## Read more
 
-- [IPsec](../../virtual-private-networks.md): how IKE works, the menus, the algorithms
-- [Site-to-site tunnel](site-to-site.md)
-- [Firewall and routing for IPsec](firewall-and-routing.md)
-- [Route-based IPsec with XFRM](route-based-ipsec-xfrm.md)
+- [IPsec](./docs/virtual-private-networks/ipsec/): how IKE works, the menus, the algorithms
+- [Site-to-site tunnel](./docs/virtual-private-networks/ipsec/site-to-site/)
+- [Firewall and routing for IPsec](./docs/virtual-private-networks/ipsec/firewall-and-routing/)
+- [Route-based IPsec with XFRM](./docs/virtual-private-networks/ipsec/route-based-ipsec-xfrm/)

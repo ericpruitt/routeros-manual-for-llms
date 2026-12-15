@@ -24,7 +24,7 @@ Gigabit Passive Ethernet Repeater. It extends an Ethernet cable by an additional
 
 - Connect your network cable with power to the PoE-in Ethernet port, and extend it through PoE-out;
 - Connect the cable to the next GPeR unit or the other device;
-- Check the final device on the line for PoE compatibility, and use jumpers to manually disable PoE-out if not needed, see [Jumper usage](#jumper-usage).
+- Check the final device on the line for PoE compatibility, and use jumpers to manually disable PoE-out if not needed, see [Jumper usage](./hardware/gper/#jumper-usage).
 
 ## Powering
 

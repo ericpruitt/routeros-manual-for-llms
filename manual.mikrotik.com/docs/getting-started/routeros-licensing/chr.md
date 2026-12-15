@@ -7,7 +7,7 @@ speed at which each interface sends.
 
 ## Guides
 
-- [CHR licensing](chr/chr-licensing.md): license levels, the free trial, renewal, upgrades and license
+- [CHR licensing](./docs/getting-started/routeros-licensing/chr/chr-licensing/): license levels, the free trial, renewal, upgrades and license
   transfer.
-- [CHR installation](../installation-and-upgrade/install/chr-installation.md): deployment on the
+- [CHR installation](./docs/getting-started/installation-and-upgrade/install/chr-installation/): deployment on the
   supported virtualization and cloud platforms.

@@ -28,7 +28,7 @@ Device mode can turn ZeroTier off. On both routers, check it:
 /system/device-mode/print
 ```
 
-If the output shows `zerotier: no`, run `/system/device-mode/update zerotier=yes` and confirm the change at the router, as described in [Device mode](../system-information-and-utilities/device-mode.md).
+If the output shows `zerotier: no`, run `/system/device-mode/update zerotier=yes` and confirm the change at the router, as described in [Device mode](./docs/system-information-and-utilities/device-mode/).
 
 ## Install the zerotier package
 
@@ -40,7 +40,7 @@ On both routers, load the list of packages, mark `zerotier` for install, and app
 /system/package/apply-changes
 ```
 
-To install the package from a file instead, see [Packages](../getting-started/installation-and-upgrade/packages.md).
+To install the package from a file instead, see [Packages](./docs/getting-started/installation-and-upgrade/packages/).
 
 ## Create the network on the hAP ax³
 
@@ -241,7 +241,7 @@ On the office router, ping the hAP ax³ and open its WebFig page:
     duration: 1s      
 ```
 
-`status: finished` shows that the firewall rule works. Without the rule, the ping works but the fetch ends with `failure: timeout connecting`. `/tool/fetch` needs `fetch` allowed in [Device mode](../system-information-and-utilities/device-mode.md).
+`status: finished` shows that the firewall rule works. Without the rule, the ping works but the fetch ends with `failure: timeout connecting`. `/tool/fetch` needs `fetch` allowed in [Device mode](./docs/system-information-and-utilities/device-mode/).
 
 On the hAP ax³, both members are authorized, and the counter of the new rule grows:
 
@@ -304,5 +304,5 @@ To let the router in again, set `authorized=yes` on the same entry. The office r
 
 ## Related pages
 
-- [ZeroTier](zerotier.md): joining a network that ZeroTier Central or another controller manages, and the network requirements of ZeroTier.
-- CLI reference: [`/zerotier`](../cli-reference/zerotier.md), [`/zerotier/controller`](../cli-reference/zerotier/controller.md), [`/zerotier/controller/member`](../cli-reference/zerotier/controller/member.md), [`/zerotier/interface`](../cli-reference/zerotier/interface.md).
+- [ZeroTier](./docs/virtual-private-networks/zerotier/): joining a network that ZeroTier Central or another controller manages, and the network requirements of ZeroTier.
+- CLI reference: [`/zerotier`](./docs/cli-reference/zerotier/), [`/zerotier/controller`](./docs/cli-reference/zerotier/controller/), [`/zerotier/controller/member`](./docs/cli-reference/zerotier/controller/member/), [`/zerotier/interface`](./docs/cli-reference/zerotier/interface/).

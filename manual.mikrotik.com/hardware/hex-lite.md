@@ -23,7 +23,7 @@
 
 ## Quickstart
 
-- Choose your powering solution, please see the [Powering](#powering) section for possibilities;
+- Choose your powering solution, please see the [Powering](./hardware/hex-lite/#powering) section for possibilities;
 - Connect your Internet cable to port 1 (labeled "Internet"), and local network computers to ports 2-5;
 - Connect your direct input power jack if not using PoE, to start up the device;
 - The device will boot up and after the short beep, the network will be available for connecting;
@@ -55,7 +55,7 @@ Normally the power consumption of this device is 2 W.
 
 Once logged in, we recommend clicking the "Check for updates" button in the QuickSet menu, as updating your RouterOS software to the latest version ensures the best performance and stability. For wireless models, please make sure you have selected the country where the device will be used, to conform with local regulations.
 
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](#reset-button).
+RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](./hardware/hex-lite/#reset-button).
 
 ## Extension slots and ports
 

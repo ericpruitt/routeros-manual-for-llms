@@ -82,11 +82,11 @@ Make sure that the GPS package is installed on your device. Check by following c
 - Enabling - /system gps set enable=yes;
 - Setting antenna to external - /system gps set gps-antenna-select=external;
 - Checking configuration - /system gps print.
-For more details, see the [GPS manual](../docs/mobile-networking/gps.md).
+For more details, see the [GPS manual](./docs/mobile-networking/gps/).
 
 ## LR usage
 
-For interface configuration please visit the [LoRa manual](../docs/internet-of-things/lora.md).
+For interface configuration please visit the [LoRa manual](./docs/internet-of-things/lora/).
 
 We recommend using our antenna kit, https://mikrotik.com/product/lora_antenna_kit
 

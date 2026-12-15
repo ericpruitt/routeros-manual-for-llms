@@ -27,12 +27,12 @@ Extremely powerful dual-band backbone / CPE for long-distance connection without
 
 Please follow these quick steps to set up your device:
 
-- Assemble unit (see [Assembling](#assembling)).
+- Assemble unit (see [Assembling](./hardware/lhg-xl-52-ac/#assembling)).
 - Open the Ethernet door.
-- Connect the device to the PoE (see [Connecting to a PoE Adapter](#connecting-to-a-poe-adapter)).
-- Mount unit (see [Mounting](#mounting)).
+- Connect the device to the PoE (see [Connecting to a PoE Adapter](./hardware/lhg-xl-52-ac/#connecting-to-a-poe-adapter)).
+- Mount unit (see [Mounting](./hardware/lhg-xl-52-ac/#mounting)).
 - Open network connections on your PC, mobile phone or other device and search for MikroTik wireless network and connect to it.
-- The configuration can be done through the wireless network using a web browser or mobile app - (see [Configuration](#configuration)). Alternatively, you can use the **WinBox** configuration tool https://mt.lv/winbox.
+- The configuration can be done through the wireless network using a web browser or mobile app - (see [Configuration](./hardware/lhg-xl-52-ac/#configuration)). Alternatively, you can use the **WinBox** configuration tool https://mt.lv/winbox.
 - Once connected to the wireless network, open http://192.168.88.1 in your web browser to start configuration, user name: **admin** and there is no password by default (or, for some models, check user and wireless passwords on the sticker).
 - When using a mobile application choose Quick setup and it will guide you through all necessary configuration in six easy steps.
 - We recommend clicking the "Check for updates" button and updating your RouterOS software to the latest version to ensure the best performance and stability.
@@ -98,7 +98,7 @@ Please secure all loose Ethernet cables and antenna cables to the pole or mast a
 
 ## Front status LED behavior
 
-RouterOS allows configuring each LED's activity the way that the user wishes. It is possible to configure the LEDs to display wireless strength, blink the LEDs on interface traffic activity and many other options. For further information please visit the [LEDs](../docs/hardware/leds.md) manual page.
+RouterOS allows configuring each LED's activity the way that the user wishes. It is possible to configure the LEDs to display wireless strength, blink the LEDs on interface traffic activity and many other options. For further information please visit the [LEDs](./docs/hardware/leds/) manual page.
 Default factory configuration for this device:
 
 ![LHG XL 52 ac front status LED panel with signal bars, SFP, ETH, user and power LEDs](./img/worddavc09eede38783257951c6108699e12d44.badge.webp)
@@ -121,7 +121,7 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 The device is configured as a wireless client, you will need to select AP to connect and set up a password.
 We recommend clicking the "Check for updates" button in the QuickSet menu, as updating your RouterOS software to the latest version ensures the best performance and stability. Please make sure you have selected the country where the device will be used, to conform with local regulations.
 RouterOS includes many configuration options in addition to what is described in this document. We suggest starting here to get yourself accustomed to the possibilities: https://mt.lv/help In case IP connection is not available, the WinBox tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default).
-For recovery purposes, it is possible to boot the device for reinstallation, see a section [Reset button](#reset-button).
+For recovery purposes, it is possible to boot the device for reinstallation, see a section [Reset button](./hardware/lhg-xl-52-ac/#reset-button).
 
 ## Extension slots and ports
 
@@ -151,7 +151,7 @@ Package includes the following accessories that come with the device:
 - Montage assembly
 - LHG 2 fastening set.
 - LHG 60 fastening set.
-Please see the [MikroTik SFP module compatibility table](../docs/wired-connections/mikrotik-wired-interface-compatibility.md).
+Please see the [MikroTik SFP module compatibility table](./docs/wired-connections/mikrotik-wired-interface-compatibility/).
 
 ## Specifications
 
