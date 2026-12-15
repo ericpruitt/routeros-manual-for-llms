@@ -6,7 +6,8 @@
 
 This section covers MQTT integration examples. Use it to connect RouterOS MQTT publishing and subscription workflows to IoT platforms such as Kaa IoT and ThingsBoard.
 
-<DocCardList />
+- [Kaa IoT setup](mqtt/kaa-iot-setup.md): This page introduces Kaa IoT setup for MikroTik RouterOS, covering MQTT and HTTP protocol support, system resource monitoring via scripting, and Kaa IoT portal configuration steps including application/device creation and endpoint token management. It also outlines RouterOS prerequisites like internet access and optional iot package installation for MQTT use.
+- [MQTT and ThingsBoard configuration](mqtt/mqtt-and-thingsboard-configuration.md): This page guides MikroTik RouterOS users through configuring MQTT data publishing to ThingsBoard, covering device setup, authentication scenarios (access tokens, basic credentials, SSL/TLS), and certificate management for secure communication.
 
 MQTT is an open OASIS and ISO standard lightweight, publish-subscribe network protocol that transports messages between devices. A typical MQTT communication topology consists of:
 

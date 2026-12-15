@@ -393,4 +393,8 @@ For all arguments, see [`/system/reset-configuration`](../cli-reference/system/r
 
 ## Related topics
 
-<DocCardList />
+- [Backup](configuration-management/backup.md): Save the RouterOS configuration to a binary file, encrypt it, and restore it later on the same device.
+- [Default configuration passwords](configuration-management/default-configuration-passwords.md): Find the default login credentials for MikroTik RouterOS devices fresh from the factory or after a full reset.
+- [Default configurations](configuration-management/default-configurations.md): Default configuration types of MikroTik devices (CPE router, AP router, bridge, switch, IP only, CAP), what each sets up, and how to read the default configuration script on your device.
+- [List of menus with sensitive parameters](configuration-management/list-of-menus-with-sensitive-parameters.md): RouterOS menus with sensitive parameters (passwords, keys and secrets), how print and export hide them, and how to show them with show-sensitive.
+- [RouterOS configuration reset](configuration-management/routeros-configuration-reset.md): Reset a MikroTik device to its default configuration with the reset button or from RouterOS, and use the button to load the backup RouterBOOT loader, start CAPs mode or Netinstall.

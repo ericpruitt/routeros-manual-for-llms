@@ -44,4 +44,5 @@ The router pings the gateway of each route. When the first gateway does not answ
 
 ## In this section
 
-<DocCardList />
+- [Failover (WAN Backup)](load-balancing/failover-wan-backup.md): WAN failover in RouterOS: use a second internet link when the first one fails, check the link with check-gateway, detect a failure behind the provider's gateway with recursive routes, and see which link is in use.
+- [Per connection classifier](load-balancing/per-connection-classifier.md): Per connection classifier (PCC) in RouterOS: balance connections over two internet links with mangle rules, routing tables and failover, a complete example, and how the classifier divides connections.

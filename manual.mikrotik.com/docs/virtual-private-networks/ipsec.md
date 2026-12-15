@@ -224,4 +224,11 @@ IPsec throughput results of various encryption and hash algorithm combinations a
 
 ## In this section
 
-<DocCardList />
+- [Site-to-site tunnel](ipsec/site-to-site.md): Site-to-site IPsec in RouterOS: connect the networks of two offices with an IKEv2 tunnel, keep NAT and FastTrack away from the tunnel traffic, open the firewall, and carry a GRE tunnel over IPsec when one office has no static address.
+- [Road warrior with certificates](ipsec/road-warrior-ikev2-certificates.md): IKEv2 road warrior server with certificates in RouterOS: create the certificates, configure the server, give clients addresses and routes with mode config, and connect RouterOS, Windows, macOS, iOS, Android and Linux clients.
+- [Road warrior with EAP and User Manager](ipsec/road-warrior-ikev2-eap.md): IKEv2 road warrior server with EAP-MSCHAPv2 in RouterOS: users log in with a user name and a password that User Manager or another RADIUS server checks, with a Let's Encrypt certificate on the server, static addresses and accounting.
+- [Route-based IPsec with XFRM](ipsec/route-based-ipsec-xfrm.md): Route-based IPsec in RouterOS with XFRM interfaces: bind a policy group to an interface, route traffic into the tunnel, and run OSPF over it.
+- [Firewall and routing for IPsec](ipsec/firewall-and-routing.md): Firewall and routing for IPsec in RouterOS: allow IKE and ESP, accept only traffic that came through IPsec, drop unencrypted traffic with a policy, and make a tunnel use a certain WAN link or public address.
+- [Troubleshooting](ipsec/troubleshooting.md): Troubleshooting IPsec in RouterOS: where to look, what the log messages mean, and how to solve tunnels that do not come up, tunnels without traffic, slow connections and XFRM problems.
+- [IKEv2 EAP between NordVPN and RouterOS](ipsec/ikev2-eap-between-nordvpn-and-routeros.md): This page guides users through configuring an IKEv2 secured tunnel to NordVPN servers using EAP authentication in RouterOS v6.45+, covering root CA installation, server hostname lookup, IPsec tunnel setup with Phase 1/2 profiles and policies, mode configuration for EAP authentication, and peer/identity credential setup.
+- [QKD Integration in RouterOS IPsec (PPK)](ipsec/qkd-integration-in-routeros-ipsec-ppk.md): This page introduces RouterOS IPsec's Post-Quantum Pre-shared Key (PPK) feature, detailing its integration with Quantum Key Distribution (QKD), supported key sources (static, PSK, QKD), security recommendations, and a two-device setup example.

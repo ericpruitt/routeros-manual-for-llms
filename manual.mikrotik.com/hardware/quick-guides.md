@@ -6,4 +6,138 @@
 
 One-page quick guides for MikroTik products. Each guide contains first steps, safety and regulatory information, and the technical specifications, in 30 languages.
 
-<DocCardList />
+- [Quick Guide - 5GHz RouterBOARD ax series](quick-guide-5ghz-routerboard-ax-series.md): Quick guide for the MikroTik 5GHz RouterBOARD ax series: first steps, safety and regulatory information.
+- [Quick Guide - ATL LTE18 kit](quick-guide-atl-lte18-kit.md): Quick guide for the MikroTik ATL LTE18 kit (ATLGM&EG18-EA): first steps, safety and regulatory information.
+- [Quick Guide - Audience series](quick-guide-audience-series.md): Quick guide for the MikroTik Audience series: first steps, safety and regulatory information.
+- [Quick Guide - cAP ax](quick-guide-cap-ax.md): Quick guide for the MikroTik cAP ax: first steps, safety and regulatory information.
+- [Quick Guide - cAP XL ac](quick-guide-cap-xl-ac.md): Quick guide for the MikroTik cAP XL ac: first steps, safety and regulatory information.
+- [Quick Guide - CCR2004-16G-2S+PC](quick-guide-ccr2004-16g-2s-plus-pc.md): Quick guide for the MikroTik CCR2004-16G-2S+PC: first steps, safety and regulatory information.
+- [Quick Guide - CCR2004-16G-2S+](quick-guide-ccr2004-16g-2s-plus.md): Quick guide for the MikroTik CCR2004-16G-2S+: first steps, safety and regulatory information.
+- [Quick Guide - CCR2004-1G-12S+2XS](quick-guide-ccr2004-1g-12s-plus-2xs.md): Quick guide for the MikroTik CCR2004-1G-12S+2XS: first steps, safety and regulatory information.
+- [Quick Guide - CCR2004-1G-2XS-PCIe](quick-guide-ccr2004-1g-2xs-pcie.md): Quick guide for the MikroTik CCR2004-1G-2XS-PCIe: first steps, safety and regulatory information.
+- [Quick Guide - CCR2116-12G-4S+](quick-guide-ccr2116-12g-4s-plus.md): Quick guide for the MikroTik CCR2116-12G-4S+: first steps, safety and regulatory information.
+- [Quick Guide - CCR2216-1G-12XS-2XQ](quick-guide-ccr2216-1g-12xs-2xq.md): Quick guide for the MikroTik CCR2216-1G-12XS-2XQ: first steps, safety and regulatory information.
+- [Quick Guide - Chateau 5G ax](quick-guide-chateau-5g-ax.md): Quick guide for the MikroTik Chateau 5G ax: first steps, safety and regulatory information.
+- [Quick Guide - Chateau 5G R16](quick-guide-chateau-5g-r16.md): Quick guide for the MikroTik Chateau 5G R16: first steps, safety and regulatory information.
+- [Quick Guide - Chateau 5G](quick-guide-chateau-5g.md): Quick guide for the MikroTik Chateau 5G: first steps, safety and regulatory information.
+- [Quick Guide - Chateau LTE18 ax](quick-guide-chateau-lte18-ax.md): Quick guide for the MikroTik Chateau LTE18 ax: first steps, safety and regulatory information.
+- [Quick Guide - Chateau LTE6 ax](quick-guide-chateau-lte6-ax.md): Quick guide for the MikroTik Chateau LTE6 ax: first steps, safety and regulatory information.
+- [Quick Guide - Chateau LTE6-US (US version)](quick-guide-chateau-lte6-us-us-version.md): Quick guide for the MikroTik Chateau LTE6-US (US version): first steps, safety and regulatory information.
+- [Quick Guide - CRS106-1C-5S](quick-guide-crs106-1c-5s.md): Quick guide for the MikroTik CRS106-1C-5S: first steps, safety and regulatory information.
+- [Quick Guide - CRS112-8P-4S-IN](quick-guide-crs112-8p-4s-in.md): Quick guide for the MikroTik CRS112-8P-4S-IN: first steps, safety and regulatory information.
+- [Quick Guide - CRS305-1G-4S+OUT](quick-guide-crs305-1g-4s-plus-out.md): Quick guide for the MikroTik CRS305-1G-4S+OUT: first steps, safety and regulatory information.
+- [Quick Guide - CRS310-1G-5S-4S+IN](quick-guide-crs310-1g-5s-4s-plus-in.md): Quick guide for the MikroTik CRS310-1G-5S-4S+IN: first steps, safety and regulatory information.
+- [Quick Guide - CRS310-8G+2S+IN](quick-guide-crs310-8g-plus-2s-plus-in.md): Quick guide for the MikroTik CRS310-8G+2S+IN: first steps, safety and regulatory information.
+- [Quick Guide - CRS312-4C+8XG-RM](quick-guide-crs312-4c-plus-8xg-rm.md): Quick guide for the MikroTik CRS312-4C+8XG-RM: first steps, safety and regulatory information.
+- [Quick Guide - CRS318-16P-2S+OUT, CRS318-1Fi-15Fr-2S-OUT](quick-guide-crs318-16p-2s-plus-out.md): Quick guide for the MikroTik CRS318-16P-2S+OUT, CRS318-1Fi-15Fr-2S-OUT: first steps, safety and regulatory information.
+- [Quick Guide - CRS320-8P-8B-4S+RM](quick-guide-crs320-8p-8b-4s-plus-rm.md): Quick guide for the MikroTik CRS320-8P-8B-4S+RM: first steps, safety and regulatory information.
+- [Quick Guide - CRS326-24S+2Q+RM](quick-guide-crs326-24s-plus-2q-plus-rm.md): Quick guide for the MikroTik CRS326-24S+2Q+RM: first steps, safety and regulatory information.
+- [Quick Guide - CRS354-48G-4S+2Q+RM](quick-guide-crs354-48g-4s-plus-2q-plus.md): Quick guide for the MikroTik CRS354-48G-4S+2Q+RM: first steps, safety and regulatory information.
+- [Quick Guide - CRS504-4XQ-IN](quick-guide-crs504-4xq-in.md): Quick guide for the MikroTik CRS504-4XQ-IN: first steps, safety and regulatory information.
+- [Quick Guide - CRS504-4XQ-OUT](quick-guide-crs504-4xq-out.md): Quick guide for the MikroTik CRS504-4XQ-OUT: first steps, safety and regulatory information.
+- [Quick Guide - CRS510-8XS-2XQ-IN](quick-guide-crs510-8xs-2xq-in.md): Quick guide for the MikroTik CRS510-8XS-2XQ-IN: first steps, safety and regulatory information.
+- [Quick Guide - CRS518-16XS-2XQ-RM](quick-guide-crs518-16xs-2xq-rm.md): Quick guide for the MikroTik CRS518-16XS-2XQ-RM: first steps, safety and regulatory information.
+- [Quick Guide - CSS610-1Gi-7R-2S+OUT](quick-guide-css610-1gi-7r-2s-plus-out.md): Quick guide for the MikroTik CSS610-1Gi-7R-2S+OUT: first steps, safety and regulatory information.
+- [Quick Guide - CSS610-8G-2S+IN](quick-guide-css610-8g-2s-plus-in.md): Quick guide for the MikroTik CSS610-8G-2S+IN: first steps, safety and regulatory information.
+- [Quick Guide - CSS610-8P-2S+IN](quick-guide-css610-8p-2s-plus-in.md): Quick guide for the MikroTik CSS610-8P-2S+IN: first steps, safety and regulatory information.
+- [Quick Guide - CSS610-8P-2S+OUT](quick-guide-css610-8p-2s-plus-out.md): Quick guide for the MikroTik CSS610-8P-2S+OUT: first steps, safety and regulatory information.
+- [Quick Guide - Cube 60G series](quick-guide-cube-60g-series.md): Quick guide for the MikroTik Cube 60G series: first steps, safety and regulatory information.
+- [Quick Guide - Cube 60Pro Series](quick-guide-cube-60pro-series.md): Quick guide for the MikroTik Cube 60Pro Series: first steps, safety and regulatory information.
+- [Quick Guide - FTC11XG](quick-guide-ftc11xg.md): Quick guide for the MikroTik FTC11XG: first steps, safety and regulatory information.
+- [Quick Guide - FTC21-ups](quick-guide-ftc21-ups.md): Quick guide for the MikroTik FTC21-ups: first steps, safety and regulatory information.
+- [Quick Guide - FTC21](quick-guide-ftc21.md): Quick guide for the MikroTik FTC21: first steps, safety and regulatory information.
+- [Quick Guide G1-b](quick-guide-g1-b.md): Quick guide G1-b with first steps, safety and regulatory information for the MikroTik CCR1009-7G-1C-1S+, CCR1016-12S-1S+, CRS354-48P-4S+2Q+RM, RB1100AHx4, RB1100AHx4 Dude Edition, CCR1016-12G, CCR1036-12G-4S, CCR1036-8G-2S+, CCR1036-12G-4S-EM, CCR1036-8G-2S+EM, CCR1072-1G-8S+ and other models.
+- [Quick Guide G1-c](quick-guide-g1-c.md): Quick guide G1-c with first steps, safety and regulatory information for the MikroTik RB750UPr2 (hEX PoE lite), RB2011iL-IN, RB2011iL-RM, RB2011iLS-IN, RB2011UiAS-IN and RB2011UiAS-RM.
+- [Quick Guide G1 CRS series](quick-guide-g1-crs-series.md): Quick guide G1 with first steps, safety and regulatory information for the MikroTik CRS326-24G-2S+RM, CRS326-24G-2S+IN, CRS309-1G-8S+IN, CRS125-24G-1S-IN, CRS212-1G-10S-1S+IN and CRS305-1G-4S+IN.
+- [Quick Guide - G1 CSS106 series](quick-guide-g1-css106-series.md): Quick guide G1 with first steps, safety and regulatory information for the MikroTik CSS106-1G-4P-1S (RB260GSP) and CSS106-5G-1S (RB260GS).
+- [Quick Guide G1-d](quick-guide-g1-d.md): Quick guide G1-d with first steps, safety and regulatory information for the MikroTik RB750r2 (hEX lite), RB750Gr3 (hEX), RB960PGS (hEX PoE), RB760iGS (hEX S), RB4011iGS+RM, RB3011UiAS-RM and RB450Gx4.
+- [Quick Guide - G1 M series](quick-guide-g1-m-series.md): Quick guide G1 with first steps, safety and regulatory information for the MikroTik RBM33G and RBM11G.
+- [Quick Guide G10a](quick-guide-g10a.md): Quick guide G10a with first steps, safety and regulatory information for the MikroTik RB911G-5HPacD-QRT (QRT 5 ac), RBDynaDishG-5HacD (DynaDish 5), RB911G-5HPnD-QRT (QRT 5), RBSXTG-5HPacD-SA (SXT SA5 ac) and RBSXTG-5HPnD-SA (SXT SA5).
+- [Quick Guide G10b](quick-guide-g10b.md): Quick guide G10b with first steps, safety and regulatory information for the MikroTik RBOmniTikPG-5HacD (OmniTIK 5 PoE ac), RBOmniTikG-5HacD (OmniTIK 5 ac) and RBOmniTikU-5HnD (OmniTIK 5).
+- [Quick Guide G11](quick-guide-g11.md): Quick guide G11 with first steps, safety and regulatory information for the MikroTik RBQRTG-2SHPnD (QRT 2), RBwAP2nD-BE (wAP BE), RBwAP2nD (wAP) and RBSXTG-2HnD (SXT 2).
+- [Quick Guide G12-a](quick-guide-g12-a.md): Quick guide G12-a with first steps, safety and regulatory information for the MikroTik CRS109-8G-1S-2HnD-IN, CRS125-24G-1S-2HnD-IN, RBmAP2nD (mAP), RBcAPL-2nD (cAP lite), RBcAP2nD (cAP), RB951Ui-2nD (hAP), RB951Ui-2HnD, RB951G-2HnD and RB2011UiAS-2HnD-IN.
+- [Quick Guide G12-b](quick-guide-g12-b.md): Quick guide G12-b with first steps, safety and regulatory information for the MikroTik RB941-2nD-TC (hAP lite TC), RB941-2nD (hAP lite) and RB931-2nD (hAP mini).
+- [Quick Guide G14-a-hap-ac-lte6](quick-guide-g14-a-hap-ac-lte6.md): Quick guide G14-a with first steps, safety and regulatory information for the MikroTik RBD53GR-5HacD2HnD&R11e-LTE6 (hAP ac³ LTE6 kit).
+- [Quick Guide G14-b - Chateau LTE12](quick-guide-g14-b-chateau-lte12.md): Quick guide G14-b with first steps, safety and regulatory information for the MikroTik RBD53G-5HacD2HnD-TC&EG12-EA (Chateau LTE12).
+- [Quick Guide G15](quick-guide-g15.md): Quick guide G15 with first steps, safety and regulatory information for the MikroTik RB912R-2nD-LTm (LtAP mini), RB912R-2nD-LTm&R11e-4G (LtAP mini 4G kit), RB912R-2nD-LTm&R11e-LTE (LtAP mini LTE kit), RB912R-2nD-LTm&R11e-LTE-US (LtAP mini LTE kit-US), RBwAPR-2nD (wAP R) and other models.
+- [Quick Guide G16-a - LHGR kit series](quick-guide-g16-a-lhgr-kit-series.md): Quick guide G16-a with first steps, safety and regulatory information for the MikroTik RBLHGR&R11e-LTE6 (LHG LTE6 kit), RBLHGR&R11e-LTE-US (LHG LTE kit), RBLHGR&R11e-LTE (LHG LTE kit) and RBLHGR&R11e-4G (LHG 4G kit).
+- [Quick Guide G16-b - SXTR kit series](quick-guide-g16-b-sxtr-kit-series.md): Quick guide G16-b with first steps, safety and regulatory information for the MikroTik RBSXTR&R11e-LTE6 (SXT LTE6 kit), RBSXTR&R11e-LTE-US (SXT LTE kit), RBSXTR&R11e-LTE (SXT LTE kit) and RBSXTR&R11e-4G (SXT 4G kit).
+- [Quick Guide G17-a - wAP LR8 kit](quick-guide-g17-a-wap-lr8-kit.md): Quick guide G17-a with first steps, safety and regulatory information for the MikroTik RBwAPR-2nD&R11e-LR8 (wAP LR8 kit).
+- [Quick Guide G17-b - wAP LR9 kit](quick-guide-g17-b-wap-lr9-kit.md): Quick guide G17-b with first steps, safety and regulatory information for the MikroTik RBwAPR-2nD&R11e-LR9 (wAP LR9 kit).
+- [Quick Guide G19-b - LR mini PCIe card series](quick-guide-g19-b-lr-mini-pcie-card.md): Quick guide G19-b with first steps, safety and regulatory information for the MikroTik R11e-LR8 and R11e-LR9.
+- [Quick Guide G19-c - 5GHz mini PCIe card series](quick-guide-g19-c-5ghz-mini-pcie-card.md): Quick guide G19-c with first steps, safety and regulatory information for the MikroTik R11e-5HnD and R11e-5HacD.
+- [Quick Guide G19-d - 2.4 GHz mini PCIe card series](quick-guide-g19-d-2-4-ghz-mini-pcie.md): Quick guide G19-d with first steps, safety and regulatory information for the MikroTik R11e-2HnD and R11e-2HPnD.
+- [Quick Guide G19-a - LTE mini PCIe card series](quick-guide-g19-lte-mini-pcie-card.md): Quick guide G19-a with first steps, safety and regulatory information for the MikroTik R11e-LTE6, R11e-4G, R11e-LTE and R11e-LTE-US.
+- [Quick Guide G2](quick-guide-g2.md): Quick guide G2 with first steps, safety and regulatory information for the MikroTik RB750P-PBr2 (PowerBox), RBLHGR (LHG R), RBSXTR (SXTR) and CRS105-5S-FB (FiberBox).
+- [Quick Guide G20 - 5GHz RouterBOARD series](quick-guide-g20-5ghz-routerboard-series.md): Quick guide G20 with first steps, safety and regulatory information for the MikroTik 5GHz RouterBOARD series.
+- [Quick Guide G3](quick-guide-g3.md): Quick guide G3 with first steps, safety and regulatory information for the MikroTik RBLDF-5nD (LDF 5), RBLDFG-5acD (LDF 5 ac), RBSXTsq5HPnD (SXTsq 5), RBSXTsqG-5acD (SXTsq 5 ac), RBSXTsq5nD (SXTsq Lite5), RBDiscG-5acD (DISC Lite5 ac), RBDisc-5nD (DISC Lite5), RBLHG-5nD (LHG 5) and other models.
+- [Quick Guide G4](quick-guide-g4.md): Quick guide G4 with first steps, safety and regulatory information for the MikroTik RBLHG-2nD (LHG 2), RBLDF-2nD (LDF 2), RBSXTsq2nD (SXTsq Lite2) and RBLHG-2nD-XL (LHG XL 2).
+- [Quick Guide G5](quick-guide-g5.md): Quick guide G5 with first steps, safety and regulatory information for the MikroTik RBGroove52HPn (Groove 52), RBGrooveGA-52HPacn (GrooveA 52 ac) and RBMetalG-52SHPacn (Metal 52 ac).
+- [Quick Guide G6](quick-guide-g6.md): Quick guide G6 with first steps, safety and regulatory information for the MikroTik RB912UAG-5HPnD-OUT (BaseBox 5), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple), RB911G-5HPacD-NB (NetBox 5), RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5) and other models.
+- [Quick Guide G7 - BaseBox 2](quick-guide-g7-basebox-2.md): Quick guide G7 with first steps, safety and regulatory information for the MikroTik RB912UAG-2HPnD-OUT (BaseBox 2).
+- [Quick Guide G8-a - Cube Lite60](quick-guide-g8-a-cube-lite60.md): Quick guide G8-a with first steps, safety and regulatory information for the MikroTik RBCube-60ad (Cube Lite60).
+- [Quick Guide G8-b - wAP 60G series](quick-guide-g8-b-wap-60g-series.md): Quick guide G8-b with first steps, safety and regulatory information for the MikroTik RBwAPG-60ad (wAP 60G), RBwAPG-60adkit (Wireless Wire), RBwAPG-60ad-SA (wAP 60Gx3 AP) and RBwAPG-60ad-A (wAP 60G AP).
+- [Quick Guide G8-c - LHG 60G series](quick-guide-g8-c-lhg-60g-series.md): Quick guide G8-c with first steps, safety and regulatory information for the MikroTik RBLHGG-60ad (LHG 60G) and RBLHGG-60adkit (Wireless Wire Dish).
+- [Quick Guide G9-a](quick-guide-g9-a.md): Quick guide G9-a with first steps, safety and regulatory information for the MikroTik RBLHGG-5HPacD2HPnD-XL (LHG XL 52 ac) and RBwsAP-5Hac2nD (wsAP ac lite).
+- [Quick Guide G9-b](quick-guide-g9-b.md): Quick guide G9-b with first steps, safety and regulatory information for the MikroTik RBD52G-5HacD2HnD-TC (hAP ac²), RBcAPGi-5acD2nD (cAP ac), RB952Ui-5ac2nD-TC (hAP ac lite TC) and RB952Ui-5ac2nD (hAP ac lite)..
+- [Quick Guide - GPEN21](quick-guide-gpen21.md): Quick guide for the MikroTik GPEN21: first steps, safety and regulatory information.
+- [Quick Guide GrooveA 52](quick-guide-groovea-52.md): Quick guide for the MikroTik GrooveA 52 (RBGrooveA-52HPn): first steps, safety and regulatory information.
+- [Quick Guide - hAP ac³](quick-guide-hap-ac-3.md): Quick guide for the MikroTik hAP ac³: first steps, safety and regulatory information.
+- [Quick Guide - hAP ac](quick-guide-hap-ac.md): Quick guide for the MikroTik hAP ac: first steps, safety and regulatory information.
+- [Quick Guide - hAP ax³](quick-guide-hap-ax-3.md): Quick guide for the MikroTik hAP ax³ (C53UiG+5HPaxD2HPaxD): first steps, safety and regulatory information.
+- [Quick Guide - hAP ax lite LTE6](quick-guide-hap-ax-lite-lte6.md): Quick guide for the MikroTik hAP ax lite LTE6: first steps, safety and regulatory information.
+- [Quick Guide - hAP ax lite](quick-guide-hap-ax-lite.md): Quick guide for the MikroTik hAP ax lite: first steps, safety and regulatory information.
+- [Quick Guide - hAP ax²](quick-guide-hap-ax.md): Quick guide for the MikroTik hAP ax² (C52iG-5HaxD2HaxD-TC): first steps, safety and regulatory information.
+- [Quick Guide - hEX](quick-guide-hex.md): Quick guide for the MikroTik hEX: first steps, safety and regulatory information.
+- [Quick Guide - KNOT LR8 kit](quick-guide-knot-lr8-kit.md): Quick guide for the MikroTik KNOT LR8 kit: first steps, safety and regulatory information.
+- [Quick Guide - KNOT LR9 kit](quick-guide-knot-lr9-kit.md): Quick guide for the MikroTik KNOT LR9 kit: first steps, safety and regulatory information.
+- [Quick Guide - KNOT (r5)](quick-guide-knot-r5.md): Quick guide for the MikroTik KNOT (r5): first steps, safety and regulatory information.
+- [Quick Guide - L009UiGS-2HaxD-IN](quick-guide-l009uigs-2haxd-in.md): Quick guide for the MikroTik L009UiGS-2HaxD-IN: first steps, safety and regulatory information.
+- [Quick Guide - L009UiGS-RM](quick-guide-l009uigs-rm.md): Quick guide for the MikroTik L009UiGS-RM: first steps, safety and regulatory information.
+- [Quick Guide - L23UGSR-5HaxD2HaxD](quick-guide-l23ugsr-5haxd2haxd.md): Quick guide for the MikroTik L23UGSR-5HaxD2HaxD: first steps, safety and regulatory information.
+- [Quick Guide - LDF LTE6 kit](quick-guide-ldf-lte6-kit.md): Quick guide for the MikroTik LDF LTE6 kit: first steps, safety and regulatory information.
+- [Quick Guide - LHGG LTE6 kit](quick-guide-lhgg-lte6-kit.md): Quick guide for the MikroTik LHGG LTE6 kit: first steps, safety and regulatory information.
+- [Quick Guide - LHGGM&EG18-EA](quick-guide-lhggm-and-eg18-ea.md): Quick guide for the MikroTik LHGGM&EG18-EA: first steps, safety and regulatory information.
+- [Quick Guide - LtAP LR8 LTE kit](quick-guide-ltap-lr8-lte-kit.md): Quick guide for the MikroTik LtAP LR8 LTE kit: first steps, safety and regulatory information.
+- [Quick Guide - LtAP LR8 LTE6 kit](quick-guide-ltap-lr8-lte6-kit.md): Quick guide for the MikroTik LtAP LR8 LTE6 kit: first steps, safety and regulatory information.
+- [Quick Guide - LtAP LR9 LTE kit](quick-guide-ltap-lr9-lte-kit.md): Quick guide for the MikroTik LtAP LR9 LTE kit: first steps, safety and regulatory information.
+- [Quick Guide - LtAP series](quick-guide-ltap-series.md): Quick guide for the MikroTik LtAP series: first steps, safety and regulatory information.
+- [Quick Guide - mANTBox 2 12s](quick-guide-mantbox-2-12s.md): Quick guide for the MikroTik mANTBox 2 12s: first steps, safety and regulatory information.
+- [Quick Guide - mANTBox 5 Series](quick-guide-mantbox-5-series.md): Quick guide for the MikroTik mANTBox 5 Series: first steps, safety and regulatory information.
+- [Quick Guide - mANTBox 52 15s](quick-guide-mantbox-52-15s.md): Quick guide for the MikroTik mANTBox 52 15s: first steps, safety and regulatory information.
+- [Quick Guide - NetBox 5](quick-guide-netbox-5.md): Quick guide for the MikroTik NetBox 5 (RB911G-5HPacD-NB): first steps, safety and regulatory information.
+- [Quick Guide - netFiber 9](quick-guide-netfiber-9.md): Quick guide for the MikroTik netFiber 9: first steps, safety and regulatory information.
+- [Quick Guide - NetMetal 5 series](quick-guide-netmetal-5-series.md): Quick guide for the MikroTik NetMetal 5 series: first steps, safety and regulatory information.
+- [Quick Guide - NetMetal ac²](quick-guide-netmetal-ac.md): Quick guide for the MikroTik NetMetal ac²: first steps, safety and regulatory information.
+- [Quick Guide - nRAY series](quick-guide-nray-series.md): Quick guide for the MikroTik nRAY series: first steps, safety and regulatory information.
+- [Quick Guide - PWR-LINE AP series](quick-guide-pwr-line-ap-series.md): Quick guide for the MikroTik PWR-LINE AP series: first steps, safety and regulatory information.
+- [Quick Guide - R11e-LR2](quick-guide-r11e-lr2.md): Quick guide for the MikroTik R11e-LR2: first steps, safety and regulatory information.
+- [Quick Guide - R11eL-EC200A-EU](quick-guide-r11el-ec200a-eu.md): Quick guide for the MikroTik R11eL-EC200A-EU: first steps, safety and regulatory information.
+- [Quick Guide - R11eL-FG621-EA](quick-guide-r11el-fg621-ea.md): Quick guide for the MikroTik R11eL-FG621-EA: first steps, safety and regulatory information.
+- [Quick Guide - RB4011iGS+5HacQ2HnD-IN](quick-guide-rb4011igs-plus-5hacq2hnd-in.md): Quick guide for the MikroTik RB4011iGS+5HacQ2HnD-IN: first steps, safety and regulatory information.
+- [Quick Guide - RB5009UG+S+IN](quick-guide-rb5009ug-plus-s-plus-in.md): Quick guide for the MikroTik RB5009UG+S+IN: first steps, safety and regulatory information.
+- [Quick Guide - RB5009UPr+S+IN](quick-guide-rb5009upr-plus-s-plus-in.md): Quick guide for the MikroTik RB5009UPr+S+IN: first steps, safety and regulatory information.
+- [Quick Guide - RB5009UPr+S+OUT](quick-guide-rb5009upr-plus-s-plus-out.md): Quick guide for the MikroTik RB5009UPr+S+OUT: first steps, safety and regulatory information.
+- [Quick Guide - RB912UAG-2HPnD](quick-guide-rb912uag-2hpnd.md): Quick guide for the MikroTik RB912UAG-2HPnD: first steps, safety and regulatory information.
+- [Quick Guide - RB960PGS-PB (PowerBox Pro)](quick-guide-rb960pgs-pb-powerbox-pro.md): Quick guide for the MikroTik RB960PGS-PB (PowerBox Pro): first steps, safety and regulatory information.
+- [Quick Guide - RBFTC11](quick-guide-rbftc11.md): Quick guide for the MikroTik RBFTC11: first steps, safety and regulatory information.
+- [Quick Guide RBmAPL-2nD](quick-guide-rbmapl-2nd.md): Quick guide for the MikroTik RBmAPL-2nD: first steps, safety and regulatory information.
+- [Quick Guide - SXT LTE6 kit-US](quick-guide-sxt-lte6-kit-us.md): Quick guide for the MikroTik SXT LTE6 kit-US: first steps, safety and regulatory information.
+- [Quick Guide - TG-BT5-IN](quick-guide-tg-bt5-in.md): Quick guide for the MikroTik TG-BT5-IN: first steps, safety and regulatory information.
+- [Quick Guide - TG-BT5-OUT](quick-guide-tg-bt5-out.md): Quick guide for the MikroTik TG-BT5-OUT: first steps, safety and regulatory information.
+- [Quick Guide - wAP ac series](quick-guide-wap-ac-series.md): Quick guide for the MikroTik wAP ac series: first steps, safety and regulatory information.
+- [Quick Guide - wAP LR2 kit](quick-guide-wap-lr2-kit.md): Quick guide for the MikroTik wAP LR2 kit: first steps, safety and regulatory information.
+- [Quick Guide - wAP R ac series](quick-guide-wap-r-ac-series.md): Quick guide for the MikroTik wAP R ac series: first steps, safety and regulatory information.
+- [Safety and regulatory information - wAP ax](safety-and-regulatory-information-wap-ax.md): Safety and regulatory information for the MikroTik wAP ax.
+- [Safety and regulatory information - Chateau LTE6](safety-regulatory-information-chateau.md): Safety and regulatory information for the MikroTik Chateau LTE6.
+- [Safety and regulatory information - Chateau Pro ax](safety-regulatory-information-chateau-2.md): Safety and regulatory information for the MikroTik Chateau Pro ax.
+- [Safety and regulatory information - CRS326-4C+20G+2Q+RM](safety-regulatory-information-crs326-4c.md): Safety and regulatory information for the MikroTik CRS326-4C+20G+2Q+RM.
+- [Safety and Regulatory information - CSS318-16G-2S+IN](safety-regulatory-information-css318.md): Safety and regulatory information for the MikroTik CSS318-16G-2S+IN.
+- [Safety and Regulatory information - CSS326-24G-2S+RM](safety-regulatory-information-css326.md): Safety and regulatory information for the MikroTik CSS326-24G-2S+RM.
+- [Safety and regulatory information - LHGG LTE6 kit](safety-regulatory-information-lhgg-lte6.md): Safety and regulatory information for the MikroTik LHGG LTE6 kit.
+- [Safety and regulatory information - LtAP LTE6 kit](safety-regulatory-information-ltap-lte6.md): Safety and regulatory information for the MikroTik LtAP LTE6 kit.
+- [Safety and Regulatory information - mANTBox ax 15s Lite](safety-regulatory-information-mantbox.md): Safety and regulatory information for the MikroTik mANTBox ax 15s Lite.
+- [Safety and Regulatory information - NetBox 5 ax Lite](safety-regulatory-information-netbox-5.md): Safety and regulatory information for the MikroTik NetBox 5 ax Lite.
+- [Safety and regulatory information - NetMetal ax](safety-regulatory-information-netmetal.md): Safety and regulatory information for the MikroTik NetMetal ax.
+- [Safety and Regulatory information - SXTR&FG621-EA](safety-regulatory-information-sxtr.md): Safety and regulatory information for the MikroTik SXTR&FG621-EA.
+- [Safety and regulatory information - wAP LTE kit](safety-regulatory-information-wap-lte.md): Safety and regulatory information for the MikroTik wAP LTE kit.

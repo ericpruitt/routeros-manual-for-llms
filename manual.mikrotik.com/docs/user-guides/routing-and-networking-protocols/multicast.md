@@ -15,4 +15,6 @@ RouterOS forwards IP multicast between networks in two ways, and it can act as a
 Inside one Layer 2 network, multicast needs no routing. To limit it to the bridge ports with receivers, see
 [IGMP/MLD snooping](../../bridging-and-switching/user-guides/bridge-igmp-mld-snooping.md).
 
-<DocCardList />
+- [Group Management Protocol](multicast/group-management-protocol.md): Make a RouterOS interface a multicast receiver with /routing/gmp: the router joins IPv4 groups with IGMP and IPv6 groups with MLD, so you can test multicast routing and IGMP or MLD snooping without a separate client.
+- [IGMP Proxy](multicast/igmp-proxy.md): Forward multicast from one upstream interface to the LAN with the RouterOS IGMP proxy: configure the upstream and downstream interfaces, accept streams from sources in other subnets, read the multicast forwarding cache, and understand the IGMP versions it uses.
+- [PIM-SM](multicast/pim-sm.md): Route IP multicast with PIM-SM in RouterOS: multicast routing between two networks on one router, several routers with a static rendezvous point (RP), RP election with a bootstrap router (BSR), IGMP and MLD queriers, and the checks for neighbors and multicast groups.

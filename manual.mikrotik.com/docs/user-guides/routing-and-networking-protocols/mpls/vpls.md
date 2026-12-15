@@ -292,4 +292,4 @@ All VPLS parameters are described in the CLI reference for
 [`/interface/vpls`](../../../cli-reference/interface/vpls.md) and
 [`/routing/bgp/vpls`](../../../cli-reference/routing/bgp/vpls.md).
 
-<DocCardList />
+- [Control word](vpls/control-word.md): The VPLS control word in RouterOS: the 4-byte header that lets a pseudowire fragment and reassemble Ethernet frames that do not fit the MPLS MTU of the path, its fields, the pw-control-word setting and an example with a 1500-byte MPLS MTU.

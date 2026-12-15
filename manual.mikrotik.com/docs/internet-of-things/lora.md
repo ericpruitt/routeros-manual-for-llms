@@ -6,7 +6,8 @@
 
 This section covers LoRa and LoRaWAN features in RouterOS. Use it to configure LoRa gateways, general properties, and integrations with supported LoRaWAN networks.
 
-<DocCardList />
+- [General Properties](lora/general-properties.md): This page documents the configuration settings for setting up a LoRaWAN gateway on MikroTik RouterOS, including antenna gain, channel plans, server connections, and traffic forwarding rules. It explains how to enable the gateway, select frequency bands, configure LBT protocols, and manage channels through sub-menus like `/iot/lora` and `/iot/lora/channels`.
+- [User Guides](lora/user-guides.md): 4 items
 
 Available settings:
 

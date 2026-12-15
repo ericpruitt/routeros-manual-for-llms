@@ -15,4 +15,8 @@ Related pages: [Route selection and filtering](../route-selection-and-filtering.
 [RPKI](rpki.md) (origin and ASPA validation), [EVPN](evpn.md), [VRF](../vrf.md) (L3VPN) and
 [VPLS](../mpls/vpls.md).
 
-<DocCardList />
+- [Understanding BGP](bgp/understanding-bgp.md): How BGP works in RouterOS: terms, sessions and messages, the BGP menus, the ORIGIN attribute, the best-path selection steps and what changes when a router runs several BGP instances.
+- [Peering sessions](bgp/peering-sessions.md): Configure BGP peering in RouterOS: an eBGP session, iBGP with a route reflector that accepts dynamic sessions from a loopback range, BGP unnumbered over IPv6 link-local addresses, how the local address is chosen, and how to check, stop, clear and refresh sessions.
+- [Nexthop selection](bgp/nexthop-selection.md): How RouterOS BGP handles the next hop: what it checks on received routes, how it resolves them, and how it chooses the next hop it sends to each peer with nexthop-choice, route reflection and routing filters.
+- [Route leak prevention](bgp/route-leak-prevention.md): Prevent route leaks with BGP roles (RFC 9234) in RouterOS: the roles of local.role, role negotiation in the OPEN message, the Only to Customer (OTC) attribute, and examples for a transit provider, a customer, a lateral peer and a route server.
+- [FAQ](bgp/faq.md): Answers to common BGP questions in RouterOS: eBGP to a loopback address, network synchronization, hiding or removing AS numbers from the path, best-path selection across instances, routes that are not advertised, and SNMP polling with a full table.

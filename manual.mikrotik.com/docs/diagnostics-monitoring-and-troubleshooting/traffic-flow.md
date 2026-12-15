@@ -114,4 +114,4 @@ To use ntop-ng with MikroTik you need to use Nprobe, which is paid software.
 
 ## Related topics
 
-<DocCardList />
+- [NetFlow analysis with Elasticsearch](traffic-flow/netflow-analysis-with-elasticsearch.md): How to set up NetFlow analysis with Elasticsearch on MikroTik RouterOS by configuring data collection from RouterOS devices to an Elasticsearch server, including Kibana integration and Fleet Server deployment for efficient NetFlow data processing and visualization.

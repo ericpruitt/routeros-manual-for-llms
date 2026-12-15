@@ -238,4 +238,4 @@ RouterOS 7 is used for the management of network (telecommunication) devices.
 
 ## Related topics
 
-<DocCardList />
+- [Feature support based on architecture](software-specifications/feature-support-based-on-architecture.md): Which RouterOS features are not supported, or supported only, on each CPU architecture (ARM, ARM64, MIPSBE, MMIPS, SMIPS, TILE, PPC, x86 and CHR), how to find the architecture of a router, and where to read about hardware-dependent features.

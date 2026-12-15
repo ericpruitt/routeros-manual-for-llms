@@ -22,4 +22,8 @@ SwOS is configured exclusively through a standard web browser (HTTP) over IPv4. 
 
 :::
 
-<DocCardList />
+- [CRS3xx and CSS3xx Series Manual](swos/crs3.md): Summary
+- [CSS106 (RB260) series Manual](swos/css106.md): SwOS configuration manual for the MikroTik CSS106 (RB260) series switch: port and link settings, VLANs, SFP, statistics, and system management.
+- [CSS610 series Manual](swos/css610.md): Summary
+- [GPEN21 series Manual](swos/gpen21.md): SwOS Lite manual for the MikroTik GPEN21 smart PoE power injector and repeater: features, port settings, VLANs, and switch management.
+- [Cannot upgrade SwOS](swos/troubleshooting.md): ---

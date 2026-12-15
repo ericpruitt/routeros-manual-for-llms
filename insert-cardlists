@@ -1,0 +1,135 @@
+#!/usr/bin/env python3
+"""
+Usage: insert-cardlists MARKDOWN_PAGE HTML_FILE
+
+Replace the card list tags in a page with a Markdown list.
+
+The mirrored pages carry "<DocCardList />" and "<SectionCardList />" tags,
+which are components that nothing here renders. The site builds those cards
+from metadata that the Markdown does not carry, so the list has to come from
+the downloaded HTML of the page. Run this from the documentation root, which is
+what the paths in the page's links are relative to, and give it the page and
+the HTML that was fetched for it. The list replaces every tag in the page and
+keeps the order that the site uses.
+
+A card is recognized by its place in the markup and not by its classes, which
+are generated and change between releases: a "<p>" that carries a "title"
+attribute and sits inside an "<article>" and the "<a>" of that article. The
+target comes from the "href" of that anchor, the title from the "title"
+attribute of the heading above the paragraph and the description from the
+"title" attribute of the paragraph itself, which holds the same text.
+
+The modification time of the page is restored, because the download in the
+Makefile compares it against the server's Last-Modified header and a bumped
+time would make wget skip pages that have changed upstream.
+"""
+import html.parser
+import os
+import sys
+
+TAGS = ("<DocCardList />", "<SectionCardList />")
+HEADINGS = ("h1", "h2", "h3", "h4", "h5", "h6")
+
+
+class Cards(html.parser.HTMLParser):
+    """
+    The cards that a page holds.
+
+    Attributes:
+    - items: The target, the title and the description of each card, in the
+      order that the page holds them.
+    """
+
+    def __init__(self):
+        super().__init__()
+        self.items = []
+        self.article = False
+        self.href = None
+        self.title = None
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+
+        if tag == "article":
+            self.article = True
+        elif tag == "a" and attrs.get("href"):
+            self.href = attrs["href"]
+        elif tag in HEADINGS and attrs.get("title"):
+            self.title = attrs["title"]
+        elif tag == "p" and self.article and attrs.get("title") and self.href:
+            self.items.append((self.href, self.title, attrs["title"]))
+            self.title = None
+
+    def handle_endtag(self, tag):
+        if tag == "a":
+            self.href = None
+
+
+def entry(page, card):
+    """
+    Return the list item for one card.
+
+    Arguments:
+    - page: Path of the page that holds the tag.
+    - card: Target, title and description of the card.
+
+    Return: A Markdown list item whose link resolves from the page holding it.
+    """
+    target, title, description = card
+    link = os.path.relpath(target.strip("/") + ".md", os.path.dirname(page))
+
+    return f"- [{title}]({link}): {description}"
+
+
+def main(argv):
+    """
+    Replace the card list tags of a page with a Markdown list.
+
+    Arguments:
+    - argv: Program name, the page to change and the HTML fetched for it.
+
+    Return: 0 when the page was written or held no card list, 1 when the HTML
+    held no card to write or a card had no title, 2 when the arguments were
+    bad.
+    """
+    if len(argv) != 3:
+        print(f"usage: {argv[0]} MARKDOWN_PAGE HTML_FILE", file=sys.stderr)
+        return 2
+
+    with open(argv[1]) as fd:
+        info = os.fstat(fd.fileno())
+        lines = fd.read().split("\n")
+
+    tags = [n for n, line in enumerate(lines) if line in TAGS]
+
+    if tags:
+        cards = Cards()
+
+        with open(argv[2], encoding="utf-8", errors="replace") as fd:
+            cards.feed(fd.read())
+
+        if not cards.items:
+            print(f"{argv[0]}: {argv[2]}: no cards found", file=sys.stderr)
+            return 1
+
+        if any(not card[1] for card in cards.items):
+            print(f"{argv[0]}: {argv[2]}: a card has no title",
+                  file=sys.stderr)
+            return 1
+
+        items = [entry(argv[1], card) for card in cards.items]
+
+        for n in reversed(tags):
+            lines[n:n + 1] = items
+
+        with open(argv[1], "w") as fd:
+            fd.write("\n".join(lines))
+
+        os.utime(argv[1], ns=(info.st_atime_ns, info.st_mtime_ns))
+        print(f"{argv[1]}: {len(items)} entries")
+
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))

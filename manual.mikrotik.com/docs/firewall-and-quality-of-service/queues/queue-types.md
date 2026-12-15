@@ -106,4 +106,9 @@ For the properties of each kind, see the [`/queue/type` CLI reference](../../cli
 
 ## Related topics
 
-<DocCardList />
+- [CAKE](queue-types/cake.md): CAKE (Common Applications Kept Enhanced) is an advanced queue management algorithm for RouterOS that optimizes network traffic handling through bandwidth shaping, flow isolation, and RTT-based congestion control. It supports Diffserv prioritization, ACK filtering, NAT handling, and various overhead compensation schemes for different link technologies.
+- [CoDel and FQ-CoDel](queue-types/codel-fq-codel.md): CoDel and FQ-CoDel are RouterOS queue types that control how long packets wait in a queue. This page shows how to use FQ-CoDel on a rate-limited Internet connection with a simple queue or a queue tree, and CoDel on the rate limit of one device.
+- [PCQ](queue-types/pcq.md): Per Connection Queue (PCQ) is a RouterOS queue type that gives each address or port its own queue and rate limit. This page shows how to share a rate equally between devices and how to limit networks instead of single addresses.
+- [FIFO queue types](queue-types/pfifo-bfifo.md): PFIFO, BFIFO and MQ-PFIFO are the first-in, first-out queue types of RouterOS. This page shows how to set the queue size in packets or in bytes, and describes the default FIFO queue types and only-hardware-queue.
+- [RED](queue-types/red.md): Random Early Drop (RED) is a RouterOS queue type that drops packets at random before the queue is full. This page describes the RED settings and shows how to use a RED queue type in a simple queue.
+- [SFQ](queue-types/sfq.md): Stochastic Fairness Queuing (SFQ) is a RouterOS queue type that gives each flow its own queue and lets the flows take turns. This page describes the SFQ settings and shows how to use an SFQ queue type in a simple queue.

@@ -6,7 +6,9 @@
 
 This section covers RouterOS container support, including container configuration, virtual Ethernet interfaces, storage, and application examples. Use it to run supported containerized services on RouterOS devices.
 
-<DocCardList />
+- [Apps](containers/apps.md): 1 item
+- [VETH](containers/veth.md): A veth connects a container to RouterOS: one end is a router interface, the other the container's network interface. Put a container behind NAT or on the LAN with DHCP, IPv4 and IPv6.
+- [User Guides](containers/user-guides/claire-homeassistant.md): 9 items
 
 **Packages required:** `container`
 

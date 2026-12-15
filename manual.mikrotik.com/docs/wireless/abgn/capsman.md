@@ -23,6 +23,7 @@ Access points with the `wifi-qcom` or `wifi-qcom-ac` package (`/interface/wifi`)
 
 ## In this section
 
-<DocCardList />
+- [How CAPsMAN works (wireless package)](capsman/ap-controller-capsman.md): How CAPsMAN for the wireless package works: how a CAP finds and connects to CAPsMAN (Layer 2 or IP, UDP 5246 and 5247, DTLS), certificates and CAP locking, how provisioning rules give each radio its interfaces, configuration profiles, local and manager forwarding, the access list, RADIUS authentication, CAP upgrades and monitoring.
+- [Wi-Fi for an office with CAPsMAN (wireless package)](capsman/capsman-with-vlans.md): Build the Wi-Fi of an office with the CAPsMAN of the wireless package: a staff SSID and a guest SSID on every access point, each in its own VLAN with DHCP, guests kept out of the office LAN by the default firewall, VLAN filtering on the router, access points pinned to the router, local forwarding with VLAN tags on the access points, manager forwarding through the router, and certificates for the CAP connections.
 
 The settings of all `/caps-man` menus are in the CLI reference: [`/caps-man/manager`](../../cli-reference/caps-man/manager.md) and the other `/caps-man` menus.

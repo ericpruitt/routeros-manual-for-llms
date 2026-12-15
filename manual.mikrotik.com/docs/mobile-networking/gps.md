@@ -6,7 +6,8 @@
 
 This section covers GPS tracking examples. Use it to send RouterOS GPS data to HTTP endpoints, MQTT brokers, and IoT platforms.
 
-<DocCardList />
+- [GPS-tracking using HTTP POST](gps/gps-tracking-using-http-post.md): This page explains how to set up a vehicle tracking system using MikroTik RouterOS GPS functionality and HTTP POST to send coordinates to a web server, which stores them in an SQLite3 database for visualization with Leaflet.js.
+- [GPS-tracking using MQTT and ThingsBoard](gps/gps-tracking-using-mqtt-and-thingsboard.md): This page documents configuring GPS-tracking on MikroTik RouterOS using MQTT and ThingsBoard, detailing setup steps for GPS-enabled devices to send location data to a server. It covers broker configuration, device credential generation, and MQTT publish commands for both SSL and non-SSL setups.
 
 ## Summary
 

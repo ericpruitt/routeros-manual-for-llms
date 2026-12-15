@@ -6,7 +6,8 @@
 
 This section covers Bluetooth-based IoT examples. Use it to configure Bluetooth tag tracking and integrate collected data with MQTT and ThingsBoard.
 
-<DocCardList />
+- [MikroTik Beacon Manager](bluetooth/mikrotik-beacon-manager.md): 4 items
+- [User Guides](bluetooth/user-guides/bluetooth-tag-tracking-mqtt-thingsboard.md): 7 items
 
 Bluetooth is a short-range wireless technology that allows broadcasting the data over specific Bluetooth channels.
 

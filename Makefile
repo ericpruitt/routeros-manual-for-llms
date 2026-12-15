@@ -5,6 +5,10 @@ WGET = wget --max-redirect=0
 
 ROOT = manual.mikrotik.com
 
+# Folder under the repository root that holds the HTML fetched for the pages
+# whose card lists are extracted. It is ignored, so "git add" never takes it.
+CARD_TMP = .cardlists
+
 all: $(ROOT)/AGENTS.md download
 	$(MAKE) trim
 	$(MAKE) links
@@ -14,6 +18,7 @@ ALWAYS_RUN:  # Dummy target
 
 clean:
 	rm -f *.tmp
+	rm -rf $(CARD_TMP)
 
 llms.txt: ALWAYS_RUN
 	$(WGET) --timestamping https://manual.mikrotik.com/llms.txt
@@ -24,8 +29,16 @@ $(ROOT)/AGENTS.md: llms.txt build-indexes
 	./build-indexes llms.txt $(ROOT)
 
 # Downloaded the latest files from Mikrotik.
+#
+# Pages that hold a "<DocCardList />" or "<SectionCardList />" tag get their
+# HTML fetched as well, because the titles and descriptions of those cards come
+# from metadata that the Markdown does not carry; "insert-cardlists" turns them
+# into a Markdown list. The URL of the page is the URL of the Markdown file
+# without the extension, and it needs its trailing slash because wget is not
+# allowed to follow the redirect that the extension-less URL answers with.
 download: llms.txt
 	@set -f -u; \
+	mkdir -p $(CARD_TMP); \
 	cd $(ROOT); \
 	urls="$$( \
 		grep -Eo ']\(https://[^)]+\.md' $(PWD)/llms.txt | cut -b3- \
@@ -49,6 +62,12 @@ download: llms.txt
 		$(WGET) -q --timestamping -P "$$pardir" "$$url" || rc="$$?"; \
 		if [ "$$rc" -eq 0 ]; then \
 			echo "OK"; \
+			if grep -q -E '<(Doc|Section)CardList' "$$path"; then \
+				html="$$(mktemp "$(PWD)/$(CARD_TMP)/cardlists.XXXXXX")"; \
+				$(WGET) -q -O "$$html" "$${url%.md}/"; \
+				"$(PWD)/insert-cardlists" "$$path" "$$html"; \
+				rm -f "$$html"; \
+			fi; \
 		else \
 			trap "exit 1" EXIT; \
 			echo "failed: \$$?=$$rc"; \

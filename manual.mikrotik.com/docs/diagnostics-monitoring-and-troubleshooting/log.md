@@ -181,7 +181,8 @@ Use `src-address` to choose the source address, and `vrf` when the server is rea
 
 The following guides set up Elasticsearch to receive and analyze RouterOS logs:
 
-<DocCardList />
+- [CEF with Elasticsearch](log/cef-with-elasticsearch.md): How to configure CEF log collection and analysis using Elasticsearch, Kibana, and Fleet Server with MikroTik RouterOS devices. It covers prerequisites, setup steps for both Elastic and RouterOS components, including agent policy creation and CEF integration configuration.
+- [Syslog with Elasticsearch](log/syslog-with-elasticsearch.md): How to configure Syslog data collection and analysis using Elasticsearch, Kibana, and Fleet Server with MikroTik RouterOS devices. It covers prerequisites, setup steps for both Elastic and RouterOS components, including agent policy creation and Custom UDP logs integration configuration.
 
 ### Send the log over TLS
 

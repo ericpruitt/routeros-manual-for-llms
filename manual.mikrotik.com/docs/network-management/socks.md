@@ -8,7 +8,7 @@ SOCKS is a proxy protocol for TCP connections. A SOCKS-aware application connect
 
 RouterOS includes a SOCKS server (in `/ip/socks`, this page) and the [Socksify](socks/socksify.md) service for the opposite direction: forwarding traffic chosen by firewall rules through an upstream SOCKS server.
 
-<DocCardList />
+- [Socksify](socks/socksify.md): Socksify forwards traffic chosen by firewall NAT rules through an upstream SOCKS5 server, so applications without SOCKS support can use a SOCKS proxy. Includes a Tor proxy example.
 
 ## Enable the server
 
