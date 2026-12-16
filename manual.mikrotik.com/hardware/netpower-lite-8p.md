@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik netPower Lite 8P (CSS610-8P-2S+OUT): first-time setup, powering, ports, mounting, configuration, buttons, accessories and safety warnings. Compact PoE switch with built-in UPS and smart...
 
-![netPower Lite 8P](./img/api_css610-8p-2s_out.jpg)
+![netPower Lite 8P](../img/api_css610-8p-2s_out.jpg)
 
 Low-cost. Tough. And always ON! Compact PoE switch with built-in UPS and smart battery charger – because your CCTV cameras and access points deserve true off-the-grid resilience. See the [netPower Lite 8P product page](https://mikrotik.com/product/netpower_lite_ups) for full specifications and brochures.
 
@@ -65,7 +65,7 @@ The CSS610-8P-2S+OUT has a PoE-Out output power limit of 120W. At the same time,
 
 The battery charger is configured under the SwOS Lite Health tab. The charger operates in 3 steps- the bulk, absorption and float phases, which are configured by the charger parameters.
 
-![Graph of battery charger voltage and current over time through the bulk, absorption and float phases](./img/netpower_lite_8p_battery.webp)
+![Graph of battery charger voltage and current over time through the bulk, absorption and float phases](../img/netpower_lite_8p_battery.webp)
 
 **Voltage Preset** allows for the selection of pre-defined float and charge voltages for the 4 relevant battery chemistries or, optionally, setting custom thresholds for the Charge and Float voltages.
 
@@ -123,7 +123,7 @@ Afterwards, connect the battery polarity outputs according to the green battery 
 
 Beware of connecting the chosen DC supply into the battery terminal. The battery input is not rated for voltages above 32V!
 
-![Front panel of the netPower Lite 8P with the battery terminals, external temperature sensor and ports](./img/netpower_lite_8p_front.webp)
+![Front panel of the netPower Lite 8P with the battery terminals, external temperature sensor and ports](../img/netpower_lite_8p_front.webp)
 
 The battery negative terminal must not be connected to the board or DC supply ground potential! The negative terminal **must be isolated** from ground potential as it is used for current measurement and charger feedback. Otherwise, the battery status will be measured improperly and the charger will function abnormally.Under full load of 120W Poe-Out output power and a 24V battery, average discharge currents of 6A can be expected.
 
@@ -198,16 +198,16 @@ Use the three-pin connector included in the kit to connect the external temperat
 
 Ensure that the wire colors match the corresponding port colors on the terminal, as indicated by the labels on the device housing.
 
-![External temperature terminal labels: GND blue, DQ yellow and VDD red](./img/image-2025-12-10_13-0-22.webp)
+![External temperature terminal labels: GND blue, DQ yellow and VDD red](../img/image-2025-12-10_13-0-22.webp)
 
 Incorrect wiring can cause the temperature sensor to malfunction.The temperature reading can be found under the "Health" tab in SwOS Lite.
 
-![SwOS Lite Health tab with temperature, PSU and battery readings and charger settings](./img/image-2025-12-10_14-7-9.webp)
+![SwOS Lite Health tab with temperature, PSU and battery readings and charger settings](../img/image-2025-12-10_14-7-9.webp)
 
 ## Configuration
 
 The device can be discovered using WinBox utility, by clicking on the Neighbors list. The default management address is 192.168.88.1.
-See the [CSS610 series SwOS manual](./docs/bridging-and-switching/swos/css610/) to get yourself accustomed to the possibilities.
+See the [CSS610 series SwOS manual](../docs/bridging-and-switching/swos/css610.md) to get yourself accustomed to the possibilities.
 For recovery purposes, it is possible to boot the device for reinstallation, see section .
 
 ## Powering

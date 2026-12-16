@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik SXTsq-5axD: first-time setup, powering, ports, grounding, configuration, reset button, accessories and safety warnings. A compact outdoor Wi-Fi 6 CPE with a powerful 16 dBi antenna, AP...
 
-![SXTsq-5axD](./img/api_sxtsq-5axd.jpg)
+![SXTsq-5axD](../img/api_sxtsq-5axd.jpg)
 
 ## [SXTsq 5 ax](https://mikrotik.com/product/sxtsq_5ax) (SXTsq-5axD)
 

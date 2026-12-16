@@ -14,7 +14,7 @@ RouterOS supports three PPK sources:
 
 Dynamic keys (PSK/QKD) are consumed and invalidated after use. Static keys remain valid across sessions but offer weaker security if reused.
 
-## ![Diagram of key exchange between Site A and Site B using SAE, KME and a QKD link](./img/qkd-integration-in-routeros-ipsec-ppk-01.webp)
+## ![Diagram of key exchange between Site A and Site B using SAE, KME and a QKD link](../../../img/qkd-integration-in-routeros-ipsec-ppk-01.webp)
 
 ## 2. Concepts
 

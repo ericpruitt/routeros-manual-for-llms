@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik LDF 2 (RBLDF-2nD): first-time setup, powering, ports, mounting, configuration, buttons, specifications, safety warnings and regulatory compliance. The LDF (Lite dish feed) is an outdoor...
 
-![LDF 2](./img/api_rbldf-2nd.webp)
+![LDF 2](../img/api_rbldf-2nd.webp)
 
 ## [LDF 2](https://mikrotik.com/product/ldf_2) (RBLDF-2nD)
 

@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CRS510-8XS-2XQ-IN: first-time setup, powering, ports, mounting, configuration, reset button, accessories and safety warnings. A versatile 100 Gigabit switch that offers speed, value, and...
 
-![CRS510-8XS-2XQ-IN](./img/api_crs510-8xs-2xq-in.jpg)
+![CRS510-8XS-2XQ-IN](../img/api_crs510-8xs-2xq-in.jpg)
 
 A versatile 100 Gigabit switch that offers speed, value, and diverse connectivity options. 2x 100 Gigabit QSFP28 ports, 8x 25 Gigabit SFP28 ports, dual hot-swap power supplies. See the [CRS510-8XS-2XQ-IN product page](https://mikrotik.com/product/crs510_8xs_2xq_in) for full specifications and brochures.
 
@@ -91,7 +91,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The package includes the following accessories that come with the device:
 
-![CRS510-8XS-2XQ-IN accessories: two IEC cords, rack ears for CRS510, K10 screw kit and connector plug](./img/image-2026-2-23_16-5-40.webp)
+![CRS510-8XS-2XQ-IN accessories: two IEC cords, rack ears for CRS510, K10 screw kit and connector plug](../img/image-2026-2-23_16-5-40.webp)
 
 Please visit help pages for MikroTik SFP module compatibility and configuration table: MikroTik wired interface compatibility
 

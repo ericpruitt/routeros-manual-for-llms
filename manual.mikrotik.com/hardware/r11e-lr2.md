@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik R11e-LR2: configuration, specifications, safety warnings and regulatory compliance. R11e-LR2 - LR mPCIe Gateway module.
 
-![R11e-LR2](./img/api_r11e-lr2.jpg)
+![R11e-LR2](../img/api_r11e-lr2.jpg)
 
 R11e-LR2 - LR mPCIe Gateway module. It can be integrated into a RouterBOARD product with mPCIe slot. Requires LR package installation to configure in RouterOS.
 
@@ -65,11 +65,11 @@ We recommend using TOF-2400-8V-4 Omni antenna
 
 When using UFL connector, attach the antenna cable to the connector shown below:
 
-![R11e-LR2 module with an arrow at the uFL antenna connector](./img/image-2022-9-29_10-13-16.webp)
+![R11e-LR2 module with an arrow at the uFL antenna connector](../img/image-2022-9-29_10-13-16.webp)
 
 When using MMCX connector, attach the antenna cable to the connector shown below:
 
-![R11e-LR2 module with an arrow at the MMCX antenna connector](./img/image-2022-9-29_10-33-31.webp)
+![R11e-LR2 module with an arrow at the MMCX antenna connector](../img/image-2022-9-29_10-33-31.webp)
 
 After you attach the antenna, you can turn the device on. Make sure that the right connector is used by the module in the software settings.
 

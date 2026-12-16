@@ -1,7 +1,7 @@
 # Netinstall package
 
 The `netinstall` package is an extra RouterOS package that makes a router a
-[Netinstall](./docs/getting-started/installation-and-upgrade/netinstall/) server: the router reinstalls RouterOS on other devices in the same Layer 2
+[Netinstall](../netinstall.md) server: the router reinstalls RouterOS on other devices in the same Layer 2
 network. The package exists for all architectures except SMIPS.
 
 Unlike the Windows and Linux versions, the netinstall package downloads the packages it installs
@@ -9,7 +9,7 @@ from the MikroTik download server, so the router needs Internet access.
 
 ## Prerequisites
 
-- The `netinstall` package is installed on the router (see [Packages](./docs/getting-started/installation-and-upgrade/packages/)).
+- The `netinstall` package is installed on the router (see [Packages](../packages.md)).
 - The router has Internet access and working DNS, to download the packages.
 - The device to install is connected to an interface of the router, directly or through a switch.
 
@@ -26,7 +26,7 @@ from the MikroTik download server, so the router needs Internet access.
        ip-range=192.168.99.10-192.168.99.20 install-once=yes
    ```
 
-2. Start the device in Etherboot mode (see [Netinstall](./docs/getting-started/installation-and-upgrade/netinstall/)).
+2. Start the device in Etherboot mode (see [Netinstall](../netinstall.md)).
 3. Netinstall downloads the packages it needs for the device's architecture into its cache, installs
    them and reboots the device.
 
@@ -64,7 +64,7 @@ configuration instead of keeping the old one:
 | Parameter | Description |
 | :-- | :-- |
 | **allow-etherboot** (yes / no; Default: **yes**) | Answer the BOOTP requests of devices in Etherboot mode on this interface. With `no`, Netinstall ignores them. |
-| **allow-flashfig** (yes / no; Default: **yes**) | Enable the [FlashFig](./docs/management-tools/flashfig/) function on this interface. |
+| **allow-flashfig** (yes / no; Default: **yes**) | Enable the [FlashFig](../../../management-tools/flashfig.md) function on this interface. |
 | **apply-default-configuration** (yes / no; Default: **no**) | Apply the default configuration script after the installation. See `/system/default-configuration/script/print`. |
 | **auto-reboot** (none / reboot / shutdown; Default: **reboot**) | What the device does after a successful installation. |
 | **branding-and-custom-packages** (file) | Files on the Netinstall router, such as a branding package, to install on the device. |
@@ -138,7 +138,7 @@ but the downloaded files stay in the cache directory. Delete them in `/file` if 
 ## Remote recovery with Preboot Etherboot
 
 A router with the netinstall package can serve as a recovery server for other devices with
-[Preboot Etherboot](./docs/hardware/routerboard/#preboot-etherboot). On the device, set
+[Preboot Etherboot](../../../hardware/routerboard.md#preboot-etherboot). On the device, set
 `preboot-etherboot-server` to the IP address of the Netinstall router. When the device has a
 problem, enable a Netinstall entry on the server and reboot the device to reinstall RouterOS
 remotely. Configure an `ip-range` on the Netinstall server for these Etherboot requests.
@@ -150,7 +150,7 @@ done. Otherwise the device is reinstalled on every reboot.
 
 ## FlashFig with the netinstall package
 
-The netinstall package includes the [FlashFig](./docs/management-tools/flashfig/) function,
+The netinstall package includes the [FlashFig](../../../management-tools/flashfig.md) function,
 which makes configuring many devices simpler. A common setup uses a PoE switch with bridged ports:
 
 - Connect the Netinstall router (for example its `ether2`) to a port of the PoE switch.
@@ -172,6 +172,6 @@ Columns: MAC-ADDRESS, INTERFACE, STATE, LAST-STATE-UPDATE, MODEL, AUTO-REBOOT
 ```
 
 :::tip
-For another installation method, see [Netinstall for Windows](./docs/getting-started/installation-and-upgrade/netinstall/netinstall-windows/) or
-[Netinstall for Linux](./docs/getting-started/installation-and-upgrade/netinstall/netinstall-linux/).
+For another installation method, see [Netinstall for Windows](netinstall-windows.md) or
+[Netinstall for Linux](netinstall-linux.md).
 :::

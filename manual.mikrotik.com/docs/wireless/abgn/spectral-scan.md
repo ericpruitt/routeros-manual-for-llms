@@ -14,7 +14,7 @@ The spectral scan does not work on Atheros 802.11ac chips (for example QCA98xx a
 
 ### Spectral history
 
-![Spectral history output with colour-coded signal levels per frequency from 2183 to 2541 MHz](./img/spectral-scan-01.webp)
+![Spectral history output with colour-coded signal levels per frequency from 2183 to 2541 MHz](../../../img/spectral-scan-01.webp)
 
 ```ros
 /interface/wireless/spectral-history wlan1
@@ -39,7 +39,7 @@ Options:
 
 ### Spectral scan
 
-![Terminal with spectral-scan output for wlan2, a dBm value and a text graph per frequency](./img/spectral-scan-02.webp)
+![Terminal with spectral-scan output for wlan2, a dBm value and a text graph per frequency](../../../img/spectral-scan-02.webp)
 
 ```ros
 /interface/wireless/spectral-scan wlan1
@@ -61,10 +61,10 @@ Each line shows one spectrogram bucket: the frequency, the average power, and a 
 
 ## The Dude
 
-[The Dude](./docs/management-tools/dude/) can show a graphical spectral scan of any RouterOS device with a supported wireless card. Select the device on the Dude map, right-click it and choose **Tools** > **Spectral Scan**.
+[The Dude](../../management-tools/dude.md) can show a graphical spectral scan of any RouterOS device with a supported wireless card. Select the device on the Dude map, right-click it and choose **Tools** > **Spectral Scan**.
 
-![The Dude device context menu with Tools > Spectral Scan highlighted](./img/spectral-scan-03.webp)
+![The Dude device context menu with Tools > Spectral Scan highlighted](../../../img/spectral-scan-03.webp)
 
 The Spectral Scan window has several options and view modes:
 
-![The Dude Spectral Scan window for an hAP ac with waterfall, usage and signal graphs for the 2.4 GHz band](./img/spectral-scan-04.webp)
+![The Dude Spectral Scan window for an hAP ac with waterfall, usage and signal graphs for the 2.4 GHz band](../../../img/spectral-scan-04.webp)

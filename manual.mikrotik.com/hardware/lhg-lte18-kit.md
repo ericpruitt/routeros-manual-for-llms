@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik LHG LTE18 kit (LHGGM&EG18-EA): first-time setup, powering, ports, mounting, configuration, reset button, accessories and safety warnings. Great distances, even greater speed – with the...
 
-![LHG LTE18 kit](./img/api_lhggm_eg18-ea.jpg)
+![LHG LTE18 kit](../img/api_lhggm_eg18-ea.jpg)
 
 ## [LHG LTE18 kit](https://mikrotik.com/product/lhg_lte18) (LHGGM&EG18-EA)
 
@@ -41,7 +41,7 @@ Great distances, even greater speed – with the power of the ultra fast LTE Cat
 - Set up your router password in the bottom field "Password" to the right and repeat it in the field "Confirm Password", it will be used to log in next time.
 - Select the "Apply Configuration" to save changes.
 
-![LHG LTE18 kit connection to a PoE injector, computer and power outlet](./img/lhggm.webp)
+![LHG LTE18 kit connection to a PoE injector, computer and power outlet](../img/lhggm.webp)
 
 ## Case assembly
 
@@ -66,7 +66,7 @@ Max power consumption 8 W
 - Connect PoE adapter to the PC or other network device by using the adapter Ethernet cable marked DATA;
 - Connect the power cord to the adapter, and then plug the power cord into a power outlet.
 
-![Gigabit PoE injector with ports marked 1, 2 and 3](./img/powering.webp)
+![Gigabit PoE injector with ports marked 1, 2 and 3](../img/powering.webp)
 
 ## Mounting
 
@@ -92,7 +92,7 @@ For recovery purposes, it is possible to boot the device for reinstallation, see
 
 The package includes the following accessories that come with the device:
 
-![LHG LTE18 kit accessories: 24 V 0.8 A power adapter, K-LHG fastening set, PoE injector, 2x hose clamps](./img/image2022-4-8_8-40-20.webp)
+![LHG LTE18 kit accessories: 24 V 0.8 A power adapter, K-LHG fastening set, PoE injector, 2x hose clamps](../img/image2022-4-8_8-40-20.webp)
 
 ## Extension slots and ports
 

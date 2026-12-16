@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik cAP lite (RBcAPL-2nD): first-time setup, ports, mounting, reset button, accessories, specifications, safety warnings and regulatory compliance.
 
-![cAP lite](./img/api_rbcapl-2nd.jpg)
+![cAP lite](../img/api_rbcapl-2nd.jpg)
 
 ## [cAP lite](https://mikrotik.com/product/RBcAPL-2nD-307) (RBcAPL-2nD)
 
@@ -46,7 +46,7 @@ The reset button has three functions:
 
 - Hold this button during boot time until the green LED light starts flashing, release the button to reset RouterOS configuration.
 - Keep holding the reset button until the LED turns solid, then release it to enable CAP mode. The device will then start searching for a CAPsMAN server.
-- To reinstall RouterOS using the [Netinstall](./docs/getting-started/installation-and-upgrade/netinstall/) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
+- To reinstall RouterOS using the [Netinstall](../docs/getting-started/installation-and-upgrade/netinstall.md) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
   - **Regular Booter:** To enter etherboot mode, press the **Reset** button after powering on the device and waiting 1–2 seconds.
   - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation with **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
 
@@ -123,7 +123,7 @@ The device can be mounted on a wall or on a ceiling. The enclosure has a base th
 
 To remove the cover, follow the same steps in reverse order.
 
-![cAP lite mounting diagrams for wall and ceiling panel with numbered steps and cover installation](./img/worddav1219c607e30fb5d60e267426463f6dde.webp)
+![cAP lite mounting diagrams for wall and ceiling panel with numbered steps and cover installation](../img/worddav1219c607e30fb5d60e267426463f6dde.webp)
 
 ## Notice
 

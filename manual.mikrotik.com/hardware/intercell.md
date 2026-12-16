@@ -2,7 +2,7 @@
 
 > Set up, power, configure, and mount the Intercell 10 B38+B39 LTE base station, with downloadable configuration and maintenance examples.
 
-![Intercell 10 B38+B39 outdoor LTE base station.](./img/api_p02003-b38b39-10w.jpg)
+![Intercell 10 B38+B39 outdoor LTE base station.](../img/api_p02003-b38b39-10w.jpg)
 
 The Intercell 10 B38+B39 is an outdoor dual-carrier time-division duplex LTE (TDD-LTE) base station. Each carrier supports 2×2 MIMO with 10 W output power per radio frequency (RF) channel, for a total output power of 40 W across four RF channels.
 
@@ -30,7 +30,7 @@ Configure the device through its web interface. Installation and configuration m
 
 ### Network architecture
 
-![Small-cell network architecture with an LTE base station, management system, HeNB gateway, and EPC.](./img/image2020-2-26_10-47-59.webp)
+![Small-cell network architecture with an LTE base station, management system, HeNB gateway, and EPC.](../img/image2020-2-26_10-47-59.webp)
 
 The network components have the following roles:
 
@@ -42,7 +42,7 @@ The network components have the following roles:
 
 Configure network access first, followed by the backhaul and radio parameters. Enable RF transmission after completing the configuration.
 
-![Configuration sequence: sign in to the web interface, configure backhaul parameters, then configure radio parameters.](./img/image2020-2-26_10-38-5.webp)
+![Configuration sequence: sign in to the web interface, configure backhaul parameters, then configure radio parameters.](../img/image2020-2-26_10-38-5.webp)
 
 The **WAN** interface is the SFP port, identified as **ID1** in the network configuration. The **LAN** interface is the Ethernet port, identified as **ID2**. If the device receives an IP address through DHCP, use a MAC scan to find it.
 
@@ -52,11 +52,11 @@ For static IP address assignment:
 2. Connect directly to the HeNB WAN interface and open `https://192.168.200.200`. Sign in with username `admin` and password `MikroTik`.
 3. In the network configuration, set **Address Type** to **Static**, then enter the **IPv4 address** and **Mask** for your network.
 
-   ![Network configuration with static IPv4 address and mask fields.](./img/image2020-2-26_10-44-47.webp)
+   ![Network configuration with static IPv4 address and mask fields.](../img/image2020-2-26_10-44-47.webp)
 
 4. Check the configured interfaces and IP addresses.
 
-   ![IP interface list showing DHCP and static address assignments.](./img/image2020-2-26_10-44-28.webp)
+   ![IP interface list showing DHCP and static address assignments.](../img/image2020-2-26_10-44-28.webp)
 
 5. Select **Submit**. The HeNB reboots to apply the configuration.
 6. Reconnect the HeNB WAN interface to your network and sign in through HTTPS at its configured IP address.
@@ -65,7 +65,7 @@ For static IP address assignment:
 
 Open **Management → Cell** and set **S1SigLinkServer** to the IP address of your MME or HeNB gateway.
 
-![Cell configuration with the S1SigLinkServer backhaul address highlighted.](./img/image2020-2-26_10-29-32.webp)
+![Cell configuration with the S1SigLinkServer backhaul address highlighted.](../img/image2020-2-26_10-29-32.webp)
 
 ### Radio parameters 
 
@@ -101,7 +101,7 @@ In **Management → Cell**, configure the common parameters:
 | TAC | `10` |
 | PLMNID | `00666` |
 
-![Common cell configuration with duplex mode, TAC, and PLMNID.](./img/image2020-2-26_10-30-36.webp)
+![Common cell configuration with duplex mode, TAC, and PLMNID.](../img/image2020-2-26_10-30-36.webp)
 
 #### Configure Cell 1 radio parameters
 
@@ -117,7 +117,7 @@ Open the **Cell1** tab and configure the following example values:
 | UL Bandwidth | `100` |
 | ReferenceSignalPower | `-14` |
 
-![Cell1 radio parameters for LTE band 39.](./img/image2020-2-26_10-31-38.webp)
+![Cell1 radio parameters for LTE band 39.](../img/image2020-2-26_10-31-38.webp)
 
 **CandidateARFCNList** specifies the downlink E-UTRA absolute radio frequency channel number (EARFCN); the HeNB configures the uplink EARFCN automatically. The HeNB selects a physical cell identifier (PCI) from **CandidatePCIList**, in the range `0..503`.
 
@@ -137,7 +137,7 @@ Open the **Cell2** tab and configure the following example values. The EARFCN, P
 | UL Bandwidth | `100` |
 | ReferenceSignalPower | `-14` |
 
-![Cell2 radio parameters for LTE band 38.](./img/image2020-2-26_10-35-35.webp)
+![Cell2 radio parameters for LTE band 38.](../img/image2020-2-26_10-35-35.webp)
 
 After configuring both cells and checking the transmit power, enable **AdminState** to turn on RF transmission. Select **Submit**; the HeNB reboots to apply the configuration.
 
@@ -145,7 +145,7 @@ After configuring both cells and checking the transmit power, enable **AdminStat
 
 Open **Management → Cell** and check **OpState** on both the **Cell1** and **Cell2** tabs. A value of **True** indicates the radio cell has been established successfully.
 
-![Cell status showing OpState and the radio parameters in use.](./img/image2020-2-26_10-36-17.webp)
+![Cell status showing OpState and the radio parameters in use.](../img/image2020-2-26_10-36-17.webp)
 
 ## Mounting
 
@@ -157,23 +157,23 @@ The device weighs **25 kg**. Installation must be performed by a qualified perso
 
 1. Unpack the mounting frame and accessories.
 
-   ![Intercell chassis and separate mounting frame.](./img/image2020-2-26_10-53-10.webp "Mounting illustration")
+   ![Intercell chassis and separate mounting frame.](../img/image2020-2-26_10-53-10.webp "Mounting illustration")
 
 2. For pole mounting, attach the frame with the four fixing plates, four M12 bolts, and four M12 nuts. Pass each bolt through the mounting frame, fixing plate, and cradle, then secure it.
 
-   ![Mounting frame attached to a pole with fixing plates and M12 bolts.](./img/image2020-2-26_10-53-39.webp "Mounting illustration")
+   ![Mounting frame attached to a pole with fixing plates and M12 bolts.](../img/image2020-2-26_10-53-39.webp "Mounting illustration")
 
 3. Leave a **3 mm** gap under the four fixing screws near the lower side of the chassis so they can engage the mounting frame.
 
-   ![Chassis fixing screws with a 3 mm gap for the mounting frame.](./img/image2020-2-26_10-55-3.webp "Mounting illustration")
+   ![Chassis fixing screws with a 3 mm gap for the mounting frame.](../img/image2020-2-26_10-55-3.webp "Mounting illustration")
 
 4. Position the chassis on the frame so the screws on both sides engage the fixing holes.
 
-   ![Intercell chassis seated in the mounting frame.](./img/image2020-2-26_10-56-11.webp "Mounting illustration")
+   ![Intercell chassis seated in the mounting frame.](../img/image2020-2-26_10-56-11.webp "Mounting illustration")
 
 5. Tighten and secure all eight screws to complete the installation.
 
-   ![Secured chassis with the mounting screw positions marked.](./img/image2020-2-26_10-56-21.webp "Mounting illustration")
+   ![Secured chassis with the mounting screw positions marked.](../img/image2020-2-26_10-56-21.webp "Mounting illustration")
 
 ## Grounding
 
@@ -185,7 +185,7 @@ Power-interface lightning protection standards: **GB/T 17626.5** and **IEC 61000
 
 The numbers in the diagram identify the connectors and indicators:
 
-![Intercell connector panel with numbered power, antenna, indicator, Ethernet, and SFP positions.](./img/worddav9d68e8b68243e695a7b0ccf08edcd963.webp)
+![Intercell connector panel with numbered power, antenna, indicator, Ethernet, and SFP positions.](../img/worddav9d68e8b68243e695a7b0ccf08edcd963.webp)
 
 1. Power supply connector.
 2. Antenna connectors.
@@ -222,23 +222,23 @@ The package includes:
 - Installation bracket.
 - Large-pole installation accessories.
 
-See the [MikroTik wired interface compatibility table](./docs/wired-connections/mikrotik-wired-interface-compatibility/) for SFP module compatibility.
+See the [MikroTik wired interface compatibility table](../docs/wired-connections/mikrotik-wired-interface-compatibility.md) for SFP module compatibility.
 
 ## Upgrade example
 
-[Download the firmware upgrade example (PDF)](./img/intercell-upgrade-example.pdf), with screenshots for checking the firmware version, selecting an image, and verifying the upgrade.
+[Download the firmware upgrade example (PDF)](../img/intercell-upgrade-example.pdf), with screenshots for checking the firmware version, selecting an image, and verifying the upgrade.
 
 ## B38 configuration example 
 
-[Download the B38 configuration example (PDF)](./img/intercell-b38-cfg-example.pdf), with screenshots for adapting the cell configuration to band 38 and rebooting the device.
+[Download the B38 configuration example (PDF)](../img/intercell-b38-cfg-example.pdf), with screenshots for adapting the cell configuration to band 38 and rebooting the device.
 
 ## Intercell built-in EPC 
 
-[Download the built-in EPC configuration document (PDF)](./img/intercell-built-in-epc.pdf), covering network topology, Evolved Packet Core (EPC) parameters, and subscriber configuration.
+[Download the built-in EPC configuration document (PDF)](../img/intercell-built-in-epc.pdf), covering network topology, Evolved Packet Core (EPC) parameters, and subscriber configuration.
 
 ## Reset configuration through the serial console 
 
-[Download the serial-console reset instructions (PDF)](./img/intercell-reset-serial-console.pdf), including chassis access, serial connection, and configuration-file removal.
+[Download the serial-console reset instructions (PDF)](../img/intercell-reset-serial-console.pdf), including chassis access, serial connection, and configuration-file removal.
 
 :::warning
 The serial-console procedure removes configuration files and restores the default configuration after a reboot.
@@ -246,15 +246,15 @@ The serial-console procedure removes configuration files and restores the defaul
 
 ## Configuration import 
 
-[Download the configuration import example (PDF)](./img/intercell-cfg-import.pdf), covering data-model version matching and import of the Device and Cndata configuration files.
+[Download the configuration import example (PDF)](../img/intercell-cfg-import.pdf), covering data-model version matching and import of the Device and Cndata configuration files.
 
 ## Monitoring 
 
-[Download the protocol-stack log viewer document (PDF)](./img/intercell-monitoring.pdf), covering the monitoring tool and log analysis.
+[Download the protocol-stack log viewer document (PDF)](../img/intercell-monitoring.pdf), covering the monitoring tool and log analysis.
 
 ## Full dual-carrier configuration 
 
-[Download the full dual-carrier configuration document (PDF)](./img/intercell-dual-carrier-configuration.pdf), covering initial setup, network and radio configuration, and maintenance.
+[Download the full dual-carrier configuration document (PDF)](../img/intercell-dual-carrier-configuration.pdf), covering initial setup, network and radio configuration, and maintenance.
 
 ## Operating system support
 

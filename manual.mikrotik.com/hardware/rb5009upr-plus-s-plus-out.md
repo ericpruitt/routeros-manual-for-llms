@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik RB5009UPr+S+OUT: first-time setup, powering, ports, mounting, LEDs, configuration, reset button, accessories, specifications and safety warnings. An outdoor version of our best-selling...
 
-![RB5009UPr+S+OUT](./img/api_rb5009upr_s_out.jpg)
+![RB5009UPr+S+OUT](../img/api_rb5009upr_s_out.jpg)
 
 ## [RB5009UPr+S+OUT](https://mikrotik.com/product/rb5009_out)
 
@@ -50,7 +50,7 @@ An outdoor version of our best-selling heavy-duty PoE router. Extensive power re
 
 ## Configuration
 
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](./hardware/rb5009upr-plus-s-plus-out/#reset-button).
+RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](#reset-button).
 
 ## Mounting
 
@@ -90,9 +90,9 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The package includes the following accessories that come with the device:
 
-![Accessories: two hose clamps, fastening set and screw set](./img/image-2023-4-4_14-9-5.webp)
+![Accessories: two hose clamps, fastening set and screw set](../img/image-2023-4-4_14-9-5.webp)
 
-See the [MikroTik wired interface compatibility](./docs/wired-connections/mikrotik-wired-interface-compatibility/) table for supported SFP modules.
+See the [MikroTik wired interface compatibility](../docs/wired-connections/mikrotik-wired-interface-compatibility.md) table for supported SFP modules.
 
 ## Specifications
 

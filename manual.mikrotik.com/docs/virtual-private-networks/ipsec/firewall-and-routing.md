@@ -58,7 +58,7 @@ add chain=input action=drop in-interface-list=WAN log=yes \
     comment="drop all"
 ```
 
-For an L2TP server, `use-ipsec=required` of the server does this without firewall rules: see [L2TP](./docs/virtual-private-networks/l2tp/). With firewall rules, to accept L2TP only through IPsec:
+For an L2TP server, `use-ipsec=required` of the server does this without firewall rules: see [L2TP](../l2tp.md). With firewall rules, to accept L2TP only through IPsec:
 
 ```ros
 /ip/firewall/filter
@@ -208,7 +208,7 @@ The route and address outputs of this section are in an older print format.
 
 ## Read more
 
-- [IPsec](./docs/virtual-private-networks/ipsec/): how IKE works, the menus, the algorithms
-- [Site-to-site tunnel](./docs/virtual-private-networks/ipsec/site-to-site/): NAT bypass and FastTrack
-- [Filter](./docs/firewall-and-quality-of-service/firewall/filter/)
-- [Troubleshooting](./docs/virtual-private-networks/ipsec/troubleshooting/)
+- [IPsec](../ipsec.md): how IKE works, the menus, the algorithms
+- [Site-to-site tunnel](site-to-site.md): NAT bypass and FastTrack
+- [Filter](../../firewall-and-quality-of-service/firewall/filter.md)
+- [Troubleshooting](troubleshooting.md)

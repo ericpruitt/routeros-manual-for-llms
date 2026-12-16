@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik LDF 5-series: first-time setup, powering, ports, mounting, configuration, buttons, specifications, safety warnings and regulatory compliance. The LDF (Lite dish feed) is an outdoor...
 
-![LDF 5-series](./img/api_ldf-5.webp)
+![LDF 5-series](../img/api_ldf-5.webp)
 
 ## [LDF 5 ac](https://mikrotik.com/product/ldf_5_ac) (RBLDFG-5acD)
 

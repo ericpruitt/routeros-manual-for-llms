@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik Chateau LTE7 (D53G-5HacD2HnD-TC&R11e-LTE7): first-time setup, ports, mounting, LEDs, configuration, buttons, accessories and specifications. Our most versatile home router, featuring the...
 
-![Chateau LTE7](./img/api_d53g-5hacd2hnd-tc_r11e-lte7.jpg)
+![Chateau LTE7](../img/api_d53g-5hacd2hnd-tc_r11e-lte7.jpg)
 
 ## [Chateau LTE7](https://mikrotik.com/product/chateau_lte7) (D53G-5HacD2HnD-TC&R11e-LTE7)
 

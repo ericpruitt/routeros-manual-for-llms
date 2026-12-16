@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik wAP LTE kit (2024) (RBwAPR-2nD&EC200A-EU): first-time setup, powering, ports, mounting, configuration, buttons, accessories and safety warnings.
 
-![wAP LTE kit (2024)](./img/api_wapr-2nd_ec200a-eu.jpg)
+![wAP LTE kit (2024)](../img/api_wapr-2nd_ec200a-eu.jpg)
 
 ## [wAP LTE kit (2024)](https://mikrotik.com/product/wap_lte_kit) (RBwAPR-2nD&EC200A-EU)
 

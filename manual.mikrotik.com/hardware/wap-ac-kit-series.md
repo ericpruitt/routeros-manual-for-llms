@@ -14,7 +14,7 @@ This device needs to be upgraded to RouterOS v6.46. or the latest version to ens
 
 It is the customer's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed.
 
-![wAP ac kit-series](./img/api_wap-ac-lte-kit.webp)
+![wAP ac kit-series](../img/api_wap-ac-lte-kit.webp)
 
 ## Safety Warnings
 
@@ -144,7 +144,7 @@ To install the external antennas:
 
 - Remove the screw using Philips PH2 screwdriver and slide down the bottom lid to remove it;
 - Remove both screws below the power jack and slide out the wAP PCB board;
-![wAP ac kit-series with the bottom lid removed, numbered arrows pointing at screws and other parts](./img/worddav6d077c0feeb2f50e176a415da7346a90.webp)
+![wAP ac kit-series with the bottom lid removed, numbered arrows pointing at screws and other parts](../img/worddav6d077c0feeb2f50e176a415da7346a90.webp)
 - Disconnect the grey uFL connector from the MAIN antenna connector of the modem, disconnect the black cable from the other (or AUX) connector;
 - Remove two plastic doors using a flat screwdriver or similar tool and feed antenna wires through the holes and connect to the LTE6 card installed;
 - After you have reinserted the wAP board into the case and secured it with the screw that was removed earlier;
@@ -153,7 +153,7 @@ To install the external antennas:
 When using external antennas, attach connectors to the case:
 
 - Make openings and use a 6.5 mm drill bit, and drill in any of four pre-designed spots;
-![Bottom edge of the enclosure with four round cable openings, red arrow at the first one](./img/image2020-11-11_11-52-39.webp)
+![Bottom edge of the enclosure with four round cable openings, red arrow at the first one](../img/image2020-11-11_11-52-39.webp)
 - Guide your ACSMAUFL connectors and secure them in place, see the picture below for reference on how to place rubber seals for best water protection:
 ![Antenna connector with red rubber seal and white washer fitted through the case wall](../img/worddavec21901c2798bd037d088efaaed068d8.webp)
 
@@ -182,7 +182,7 @@ It is possible to boot the device from a network, for reinstalling RouterOS for 
 
 The package includes the following accessories that come with the device:
 
-![wAP ac kit accessories: power adapter, screw kits, desktop stand, metal ring, plastic straps, mount base, PoE injector and ceiling mount base](./img/image2020-2-11_14-59-39.webp)
+![wAP ac kit accessories: power adapter, screw kits, desktop stand, metal ring, plastic straps, mount base, PoE injector and ceiling mount base](../img/image2020-2-11_14-59-39.webp)
 
 ## Operating system support
 

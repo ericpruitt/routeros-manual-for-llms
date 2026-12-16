@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik Chateau 5G R17 ax (S53UG+5HaxD2HaxD-TC&RG650E-EU): first-time setup, powering, ports, mounting, LEDs, configuration, buttons, accessories and safety warnings. Get online instantly – even...
 
-![Chateau 5G R17 ax](./img/api_s53ug_5haxd2haxd-tc_rg650e-eu.jpg)
+![Chateau 5G R17 ax](../img/api_s53ug_5haxd2haxd-tc_rg650e-eu.jpg)
 
 ## [Chateau 5G R17 ax](https://mikrotik.com/product/chateau_5g_r17_ax) (S53UG+5HaxD2HaxD-TC&RG650E-EU)
 
@@ -177,7 +177,7 @@ By default the device is configured to use the SIM slot. To use the on-board eSI
 
 A single eSIM chip can store multiple eSIM profiles, the maximum profile count depends on the eSIM chip used.
 
-See the [LTE eSIM](./docs/mobile-networking/lte-5g/#lte-esim) page for details.
+See the [LTE eSIM](../docs/mobile-networking/lte-5g.md#lte-esim) page for details.
 
 ## Reset button
 

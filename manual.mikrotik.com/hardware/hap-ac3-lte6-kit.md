@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik hAP ac3 LTE6 kit (RBD53GR-5HacD2HnD&R11e-LTE6): first-time setup, powering, ports, mounting, LEDs, configuration, buttons, accessories, safety warnings and regulatory compliance. The hAP...
 
-![hAP ac3 LTE6 kit](./img/api_rbd53gr-5hacd2hnd_r11e-lte6.webp)
+![hAP ac3 LTE6 kit](../img/api_rbd53gr-5hacd2hnd_r11e-lte6.webp)
 
 ## [hAP ac3 LTE6 kit](https://mikrotik.com/product/hap_ac3_lte6_kit) (RBD53GR-5HacD2HnD&R11e-LTE6)
 
@@ -126,7 +126,7 @@ blinking red - SIM card not inserted
 
 The package includes the following accessories that come with the device:
 
-![hAP ac³ LTE6 kit accessories: wall mount set, base leg and pads, 24V 1.2A power supply](./img/image2021-3-12_8-53-44.webp)
+![hAP ac³ LTE6 kit accessories: wall mount set, base leg and pads, 24V 1.2A power supply](../img/image2021-3-12_8-53-44.webp)
 
 ## Operating system support
 

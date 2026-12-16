@@ -4,7 +4,7 @@
 
 **Models: RBLHG-2nD (LHG 2), RBLDF-2nD (LDF 2), RBSXTsq2nD (SXTsq Lite2), RBLHG-2nD-XL (LHG XL 2)**
 
-![MikroTik logo](./img/mt_logo_arrow.png)
+![MikroTik logo](../img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -21,7 +21,7 @@ It is the end users' responsibility to follow local country regulations, includi
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/en.badge.png)
+![QR code for the latest online version of the manual](../img/qr/en.badge.png)
 
 Depending on the antenna used, you must set its gain. This is to ensure that EIRP meets the limit set by the local authorities. This is done in the Quickset menu.
 
@@ -69,7 +69,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/bg.badge.png)
+![QR code for the latest online version of the manual](../img/qr/bg.badge.png)
 
 В зависимост от използваната антена, трябва да зададете нейното усилване. Това е за да се гарантира, че EIRP отговаря на ограничението, определено от местните власти. Това се прави в менюто за бърз набор Quickset.
 
@@ -117,7 +117,7 @@ Je odpovědností koncových uživatelů dodržovat místní předpisy, včetně
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/cs.badge.png)
+![QR code for the latest online version of the manual](../img/qr/cs.badge.png)
 
 V závislosti na použité anténě musíte nastavit její zisk. Tím je zajištěno, že EIRP splňuje limit stanovený místními úřady. To se provádí v nabídce Quickset.
 
@@ -165,7 +165,7 @@ Det er slutbrugerens ansvar at følge lokale landes regler, herunder drift inden
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/da.badge.png)
+![QR code for the latest online version of the manual](../img/qr/da.badge.png)
 
 Afhængigt af den anvendte antenne skal du indstille dens forstærkning. Dette er for at sikre, at EIRP overholder den grænse, der er fastsat af de lokale myndigheder. Dette gøres i Quickset-menuen.
 
@@ -213,7 +213,7 @@ Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften zu b
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/de.badge.png)
+![QR code for the latest online version of the manual](../img/qr/de.badge.png)
 
 Abhängig von der verwendeten Antenne müssen Sie die Verstärkung einstellen. Dies soll sicherstellen, dass EIRP die von den lokalen Behörden festgelegten Grenzwerte einhält. Dies erfolgt im Quickset-Menü.
 
@@ -261,7 +261,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/el.badge.png)
+![QR code for the latest online version of the manual](../img/qr/el.badge.png)
 
 Ανάλογα με την κεραία που χρησιμοποιείται, πρέπει να ρυθμίσετε το κέρδος. Με τον τρόπο αυτό διασφαλίζεται ότι το EIRP πληροί το όριο που έχουν οριστεί από τις τοπικές αρχές. Αυτό γίνεται στο μενού Quickset.
 
@@ -309,7 +309,7 @@ Es responsabilidad del usuario final seguir las regulaciones locales del país, 
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/es.badge.png)
+![QR code for the latest online version of the manual](../img/qr/es.badge.png)
 
 Dependiendo de la antena utilizada, debe establecer su ganancia. Esto es para garantizar que el PIRE cumpla con el límite establecido por las autoridades locales. Esto se hace en el menú Quickset.
 
@@ -373,7 +373,7 @@ Lõppkasutajate kohustus on järgida kohaliku riigi seadusi, sealhulgas toimimis
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/et.badge.png)
+![QR code for the latest online version of the manual](../img/qr/et.badge.png)
 
 Sõltuvalt kasutatavast antennist peate määrama selle võimenduse. Selle eesmärk on tagada, et EIRP vastaks kohalike omavalitsuste seatud piirmääradele. Seda tehakse menüüs Quickset.
 
@@ -421,7 +421,7 @@ Loppukäyttäjien vastuulla on noudattaa paikallisia maalakeja, mukaan lukien to
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/fi.badge.png)
+![QR code for the latest online version of the manual](../img/qr/fi.badge.png)
 
 Käytettävän antennin mukaan sinun on asetettava sen vahvistus. Tällä varmistetaan, että EIRP noudattaa paikallisten viranomaisten asettamia rajoituksia. Tämä tehdään Quickset -valikossa.
 
@@ -469,7 +469,7 @@ Il est de la responsabilité des utilisateurs finaux de suivre les réglementati
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/fr.badge.png)
+![QR code for the latest online version of the manual](../img/qr/fr.badge.png)
 
 Selon l'antenne utilisée, vous devez régler son gain. Il s'agit de garantir que l'EIRP respecte la limite fixée par les autorités locales. Cela se fait dans le menu Quickset.
 
@@ -517,7 +517,7 @@ Odgovornost krajnjih korisnika je da slijede lokalne propise, uključujući rad 
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/hr.badge.png)
+![QR code for the latest online version of the manual](../img/qr/hr.badge.png)
 
 Ovisno o anteni koja se koristi, morate postaviti njezino pojačanje. Time se osigurava da EIRP ispunjava ograničenje koje su postavile lokalne vlasti. To se događa u izborniku Quickset.
 
@@ -565,7 +565,7 @@ A végfelhasználók felelőssége a helyi országos előírások betartása, id
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/hu.badge.png)
+![QR code for the latest online version of the manual](../img/qr/hu.badge.png)
 
 A használt antennától függően be kell állítania annak erősítését. Ennek célja annak biztosítása, hogy az EIRP megfeleljen a helyi hatóságok által meghatározott határértéknek. Ez a Quickset menüben történik.
 
@@ -613,7 +613,7 @@ Pengguna akhir bertanggung jawab untuk mengikuti peraturan negara setempat, term
 *Panduan konfigurasi untuk software dalam bahasa Anda dan informasi tambahan dapat ditemukan di [https://mt.lv/help-id](https://mt.lv/help-id)*
 *Perangkat MikroTik ditujukan untuk penggunaan profesional. Jika Anda tidak memiliki kualifikasi silakan mencari konsultan [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/id.badge.png)
+![QR code for the latest online version of the manual](../img/qr/id.badge.png)
 
 Tergantung pada antena yang digunakan, Anda harus mengatur penguatannya. Hal ini untuk memastikan bahwa EIRP memenuhi batas yang ditetapkan oleh otoritas setempat. Ini dilakukan di menu Quickset.
 
@@ -661,7 +661,7 @@ Questo dispositivo deve essere aggiornato a RouterOS v6.49.1 o alla versione pi�
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/it.badge.png)
+![QR code for the latest online version of the manual](../img/qr/it.badge.png)
 
 A seconda dell'antenna utilizzata, è necessario impostare il suo guadagno. Questo per garantire che l'EIRP soddisfi il limite fissato dalle autorità locali. Questo viene fatto nel menu Quickset.
 
@@ -709,7 +709,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/is.badge.png)
+![QR code for the latest online version of the manual](../img/qr/is.badge.png)
 
 Þú verður að stilla ávinning þess eftir því hvaða loftnet er notað. Þetta er til að tryggja að EIRP uppfylli þau mörk sem sveitarfélögin hafa sett. Þetta er gert í Quickset valmyndinni.
 
@@ -757,7 +757,7 @@ Det er sluttbrukernes ansvar å følge lokale lands forskrifter, inkludert drift
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/no.badge.png)
+![QR code for the latest online version of the manual](../img/qr/no.badge.png)
 
 Avhengig av hvilken antenne du bruker, må du stille inn dens forsterkning. Dette for å sikre at EIRP oppfyller grensen satt av lokale myndigheter. Dette gjøres i Quickset-menyen.
 
@@ -805,7 +805,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi,
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/lt.badge.png)
+![QR code for the latest online version of the manual](../img/qr/lt.badge.png)
 
 Priklausomai nuo naudojamos antenos, turite nustatyti jos stiprinimą. Tuo siekiama užtikrinti, kad EIRP atitiktų vietos valdžios nustatytą ribą. Tai atliekama Quickset meniu.
 
@@ -853,7 +853,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/lv.badge.png)
+![QR code for the latest online version of the manual](../img/qr/lv.badge.png)
 
 Atkarībā no izmantotās antenas jums jāiestata tās pastiprinājums. Tas ir paredzēts, lai EIRP atbilstu vietējo iestāžu noteiktajiem ierobežojumiem. Tas tiek veikts Quickset izvēlnē.
 
@@ -902,7 +902,7 @@ Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamenti lokali tal-pajj
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 *L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/mt.badge.png)
+![QR code for the latest online version of the manual](../img/qr/mt.badge.png)
 
 Jiddependi fuq l-antenna użata, trid tissettja l-gwadann tagħha. Dan biex jiżgura li l-EIRP jilħaq il-limitu stabbilit mill-awtoritajiet lokali. Dan isir fil-menu tal-Quickset.
 
@@ -950,7 +950,7 @@ Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voor
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/nl.badge.png)
+![QR code for the latest online version of the manual](../img/qr/nl.badge.png)
 
 Afhankelijk van de gebruikte antenne, moet u de versterking instellen. Dit is om ervoor te zorgen dat EIRP voldoet aan de limiet die door de lokale autoriteiten is vastgesteld. Dit gebeurt in het Quickset-menu.
 
@@ -980,7 +980,7 @@ Dit apparaat accepteert invoer van een 24V DC-voedingsadapter, die wordt gelever
 - We kunnen niet garanderen dat er geen ongelukken of schade zullen optreden als gevolg van oneigenlijk gebruik van het apparaat. Gebruik dit product met zorg en werk op eigen risico!
 - Koppel het apparaat los van de stroom in het geval van een apparaatstoring. De snelste manier om dit te doen, is door de stroomadapter uit het stopcontact te halen.
 
-**Blootstelling aan radiofrequente straling:** deze MikroTik-apparatuur voldoet aan de FCC-, IC- en EU-limieten voor blootstelling aan straling die zijn vastgelegd voor een ongecontroleerde omgeving. Dit MikroTik-apparaat moet worden geïnstalleerd en bediend op niet meer dan 40 centimeter van uw lichaam, beroepsgebruiker of het grote publiek.
+**Blootstelling aan radiofrequente straling:** deze MikroTik-apparatuur voldoet aan de FCC-, IC- en EU-limieten voor blootstelling aan straling die zijn vastgelegd voor een ongecontroleerde omgeving. Dit MikroTik-apparaat moet worden geïnstalleerd en bediend op meer dan 40 centimeter van uw lichaam, beroepsgebruiker of het grote publiek.
 
 Fabrikant: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
 
@@ -998,7 +998,7 @@ Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów kr
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/pl.badge.png)
+![QR code for the latest online version of the manual](../img/qr/pl.badge.png)
 
 W zależności od zastosowanej anteny należy ustawić jej wzmocnienie. Ma to na celu zapewnienie, że EIRP spełnia limit określony przez władze lokalne. Odbywa się to w menu szybkiego zestawu Quickset.
 
@@ -1046,7 +1046,7 @@ Este dispositivo precisa ser atualizado para o RouterOS v6.49.1 ou a versão mai
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/pt.badge.png)
+![QR code for the latest online version of the manual](../img/qr/pt.badge.png)
 
 Dependendo da antena usada, você deve definir seu ganho. Isso é para garantir que o PIRP atenda ao limite estabelecido pelas autoridades locais. Isso é feito no menu Quickset.
 
@@ -1094,7 +1094,7 @@ Este responsabilitatea utilizatorilor finali să urmeze reglementările locale a
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/ro.badge.png)
+![QR code for the latest online version of the manual](../img/qr/ro.badge.png)
 
 În funcție de antena folosită, trebuie să setați câștigul acesteia. Acest lucru se asigură că EIRP respectă limita stabilită de autoritățile locale. Acest lucru se face în meniul Quickset.
 
@@ -1142,7 +1142,7 @@ Je na koncových užívateľoch, aby dodržiavali miestne predpisy krajiny, vrá
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/sk.badge.png)
+![QR code for the latest online version of the manual](../img/qr/sk.badge.png)
 
 V závislosti od použitej antény musíte nastaviť jej zisk. Tým sa zabezpečí, aby EIRP spĺňal limit stanovený miestnymi orgánmi. Toto sa vykonáva v ponuke Quickset.
 
@@ -1190,7 +1190,7 @@ Končni uporabniki so odgovorni za sledenje lokalnim predpisom, vključno z delo
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/sl.badge.png)
+![QR code for the latest online version of the manual](../img/qr/sl.badge.png)
 
 Glede na uporabljeno anteno morate nastaviti njeno ojačanje. Tako bi zagotovili, da bo EIRP izpolnjeval omejitev, ki so jo postavile lokalne oblasti. To se naredi v meniju Quickfset.
 
@@ -1238,7 +1238,7 @@ Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift i
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/sv.badge.png)
+![QR code for the latest online version of the manual](../img/qr/sv.badge.png)
 
 Beroende på vilken antenn som används måste du ställa in förstärkningen. Detta för att säkerställa att EIRP uppfyller gränsen som fastställts av de lokala myndigheterna. Detta görs i Quickset-menyn.
 
@@ -1286,7 +1286,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
 *MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/prc.badge.png)
+![QR code for the latest online version of the manual](../img/qr/prc.badge.png)
 
 根据所使用的天线，必须设置其增益。 这是为了确保EIRP符合地方当局设定的限制。 这是在WebFig Quickset菜单中完成的。
 
@@ -1334,7 +1334,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/ru.badge.png)
+![QR code for the latest online version of the manual](../img/qr/ru.badge.png)
 
 В зависимости от используемой антенны, вы должны установить ее усиление. Это должно гарантировать соответствие EIRP пределу, установленному местными властями. Это делается в меню Quickset.
 
@@ -1423,7 +1423,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
 
-![EAC conformity mark](./img/eac-mark.badge.png)
+![EAC conformity mark](../img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
@@ -1441,7 +1441,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення вашою мовою з додатковою інформацією можна знайти за посиланням [https://mt.lv/help-ua](https://mt.lv/help-ua)*
 *Пристрої MikroTik призначені для професійного використання. Якщо у вас немає кваліфікації, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![QR code for the latest online version of the manual](./img/qr/ua.badge.png)
+![QR code for the latest online version of the manual](../img/qr/ua.badge.png)
 
 Залежно від використовуваної антени, потрібно встановити її посилення. Це потрібно для того, щоб EIRP відповідав межі, встановленій місцевою владою. Це робиться в меню Quickset.
 
@@ -1472,7 +1472,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - У разі несправності пристрою відключіть його від електроживлення. Найшвидший спосіб це зробити — від’єднати адаптер електроживлення від розетки.
 
 **Вплив радіочастотного випромінювання:** Це обладнання MikroTik відповідає нормам радіаційного опромінення FCC, IC та Європейського Союзу, встановленим для неконтрольованого середовища. Цей пристрій MikroTik слід встановлювати та експлуатувати не ближче 40 сантиметрів від вашого тіла, професіонала чи широкого загалу.
-![Ukrainian national conformity mark](./img/ua-conformity-mark.badge.jpg)
+![Ukrainian national conformity mark](../img/ua-conformity-mark.badge.jpg)
 
 Виробник: Mikrotikls SIA, Unijas 2, Рига, Латвія, LV1039.
 
@@ -1484,7 +1484,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 ## Federal Communication Commission Interference Statement
 
-![FCC logo](./img/fcc-logo-ez.badge.jpg)
+![FCC logo](../img/fcc-logo-ez.badge.jpg)
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
 However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
@@ -1533,7 +1533,7 @@ The same type of antenna and lower antenna gain than those listed above may also
 
 ## UKCA marking
 
-![UKCA mark](./img/ukca-mark.badge.png)
+![UKCA mark](../img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 
@@ -1594,6 +1594,6 @@ PoE In Ethernet Port
 IP54
 -40°..+70°C
 
-![Indoor use restriction](./img/picto.png)
+![Indoor use restriction](../img/picto.png)
 
 \#86065

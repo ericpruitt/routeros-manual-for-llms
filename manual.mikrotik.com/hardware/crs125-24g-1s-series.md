@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CRS125-24G-1S-series: powering, ports, configuration, reset button and safety.
 
-![CRS125-24G-1S-IN front panel with 24 Ethernet ports and one SFP port](./img/api_crs125-24g-1s-in.webp) ![CRS125-24G-1S-2HnD-IN front panel with two antennas and 24 Ethernet ports](./img/image2020-2-24_13-57-30.webp)
+![CRS125-24G-1S-IN front panel with 24 Ethernet ports and one SFP port](../img/api_crs125-24g-1s-in.webp) ![CRS125-24G-1S-2HnD-IN front panel with two antennas and 24 Ethernet ports](../img/image2020-2-24_13-57-30.webp)
 
 :::info[This article covers]
 
@@ -13,7 +13,7 @@
 
 ## First use
 
-The device can be accessed through the IP 192.168.88.1, the username is admin and there is no password (or, for some models, check user and wireless passwords on the sticker). Please connect with your web browser to this IP address to configure it. See this page for connection and configuration guides: [RouterOS documentation](./docs/introduction/)
+The device can be accessed through the IP 192.168.88.1, the username is admin and there is no password (or, for some models, check user and wireless passwords on the sticker). Please connect with your web browser to this IP address to configure it. See this page for connection and configuration guides: [RouterOS documentation](../docs/introduction.md)
 The device comes preinstalled with RouterOS and is ready to use. The device is compatible with RouterOS v6 and newer.
 For the wireless model CRS125-24G-1S-2HnD-IN, ports are switched, wireless interface and switch are bridged, and the bridge contains a DHCP server. Eth1 and SFP1 have DHCP client configured. After connected choose your country, to apply country regulation settings.
 
@@ -61,11 +61,11 @@ The device supports RouterOS software with the version number at or above what i
 
 Electric shock hazard. This equipment is to be serviced by trained personnel only. This is a class A device, operating it near residential radio equipment could cause radio interference.
 
-![CRS125-24G-1S-series included parts: 24V 1.2A power adapter and USB OTG cable](./img/image2020-2-24_13-58-18.webp)
+![CRS125-24G-1S-series included parts: 24V 1.2A power adapter and USB OTG cable](../img/image2020-2-24_13-58-18.webp)
 
 CRS125-24G-1S-IN:
 
-![CRS125-24G-1S-series included parts: USB OTG cable and 24V 0.8A power adapter](./img/image2020-2-24_13-59-37.webp)
+![CRS125-24G-1S-series included parts: USB OTG cable and 24V 0.8A power adapter](../img/image2020-2-24_13-59-37.webp)
 
 ![FCC mark](../img/worddav5e0d6068efc4336c8967232b1a34b712.badge.webp)
 

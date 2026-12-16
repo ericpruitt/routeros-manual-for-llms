@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik R11e series: configuration, specifications and regulatory compliance.
 
-![R11e-LTE-US modem, top view](./img/api_r11e-lte-us.webp) ![R11e-LTE-US modem, top and bottom view](./img/image2020-5-21_15-37-13.webp)
+![R11e-LTE-US modem, top view](../img/api_r11e-lte-us.webp) ![R11e-LTE-US modem, top and bottom view](../img/image2020-5-21_15-37-13.webp)
 R11e-LTE-US is a Cat-4 modem. It can be integrated into any MikroTik product that has a miniPCI-e slot.
 
 :::info[This article covers]
@@ -37,14 +37,14 @@ R11e-TE-US for professional use. Each of the cards comes in ESD protective packa
 - Optionally you can use the thermal pad by placing it under the card, the thermal pad is not included in the package;
 - Install the module to the miniPCIe slot and secure it with previously removed screws. Tightening torque 0,3 Nm;
 - Attach antenna cables to the connectors on the module:
-![R11e-LTE-US modem with red arrows at the two antenna connectors](./img/image2020-5-22_7-59-2.webp)
+![R11e-LTE-US modem with red arrows at the two antenna connectors](../img/image2020-5-22_7-59-2.webp)
 
 When installing outdoors ensure that the device case is waterproof and is designed for outdoor use.
 *Mounting and configuration of this device should be done by a qualified person.*
 
 ## Configuration
 
-The device will be automatically recognized when used in a MikroTik RouterOS powered device. Configuration can be set in the “Wireless” menu. More information about the configuration of LTE can be found in our documentation: [LTE/5G manual](./docs/mobile-networking/lte-5g/)
+The device will be automatically recognized when used in a MikroTik RouterOS powered device. Configuration can be set in the “Wireless” menu. More information about the configuration of LTE can be found in our documentation: [LTE/5G manual](../docs/mobile-networking/lte-5g.md)
 
 The device is tested with RouterOS v6 and above. It might be compatible with other operating systems, but drivers are not included with the card.
 

@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik RB2011iL-RM: first-time setup, powering, ports, mounting, configuration, reset button, specifications, safety warnings and regulatory compliance. RB2011iL-RM is a rackmount wired router...
 
-![RB2011iL-RM](./img/api_rb2011il-rm.webp)
+![RB2011iL-RM](../img/api_rb2011il-rm.webp)
 
 ## [RB2011iL-RM](https://mikrotik.com/product/RB2011iL-RM)
 
@@ -24,7 +24,7 @@ RB2011iL-RM is a rackmount wired router with five Gigabit and five Fast Ethernet
 ## Quickstart
 
 - Connect your Internet cable to port 1, and local network computers to ports 2-10;
-- Choose your powering solution, please see [Powering](./hardware/rb2011il-rm/#powering);
+- Choose your powering solution, please see [Powering](#powering);
 - Connect the device to a power source;
 - Configure your network card settings to obtain the IP address automatically using DHCP;
 - Configuration should be made using **WebFig** in a web browser or the **WinBox** configuration tool https://mt.lv/winbox. **Multiple configuration methods are available to ensure accessibility;**
@@ -55,7 +55,7 @@ The PoE-out on Ether10 outputs approximately 2 V below the input voltage and sup
 
 ## Configuration
 
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](./hardware/rb2011il-rm/#reset-button).
+RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](#reset-button).
 
 ## Mounting
 
@@ -93,7 +93,7 @@ Netinstall port for the reinstallation and recovery is on ether1.
 
 For more information about this product, specifications and pictures please visit our web page: https://mikrotik.com/product/RB2011iL-RM
 
-![Included parts: 24V 1.2A power adapter](./img/image2020-2-26_11-54-44.webp)
+![Included parts: 24V 1.2A power adapter](../img/image2020-2-26_11-54-44.webp)
 
 ## Operating system support
 

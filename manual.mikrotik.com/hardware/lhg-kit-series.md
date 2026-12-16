@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik LHG kit-series: first-time setup, powering, ports, mounting, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance.
 
-![LHG kit-series](./img/api_rblhgr_r11e-lte6.webp)
+![LHG kit-series](../img/api_rblhgr_r11e-lte6.webp)
 
 :::info[This article covers]
 

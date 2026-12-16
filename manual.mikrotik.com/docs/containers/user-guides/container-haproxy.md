@@ -6,11 +6,11 @@ This guide first runs HAProxy with a minimal HTTP configuration, then adds HTTPS
 
 ## Summary
 
-Read the [container](./docs/containers/) guide first, especially the [disclaimer](./docs/containers/#disclaimer) and the [requirements](./docs/containers/#requirements): the `container` package must be installed and containers enabled in device-mode.
+Read the [container](../../containers.md) guide first, especially the [disclaimer](../../containers.md#disclaimer) and the [requirements](../../containers.md#requirements): the `container` package must be installed and containers enabled in device-mode.
 
-The examples use the [container network](./docs/containers/#bridge-with-nat) of the container guide: the veth interface `veth1` with the address `172.17.0.2`, and a disk named `disk1`. Containers that use the same veth interface share its address, so HAProxy reaches a backend on `veth1` at `172.17.0.2` and the backend's port.
+The examples use the [container network](../../containers.md#bridge-with-nat) of the container guide: the veth interface `veth1` with the address `172.17.0.2`, and a disk named `disk1`. Containers that use the same veth interface share its address, so HAProxy reaches a backend on `veth1` at `172.17.0.2` and the backend's port.
 
-The examples upload files to the router with SFTP; the SSH [service](./docs/system-information-and-utilities/services.md) must be enabled.
+The examples upload files to the router with SFTP; the SSH [service](../../system-information-and-utilities/services.md) must be enabled.
 
 ## Basic configuration
 
@@ -29,7 +29,7 @@ The examples upload files to the router with SFTP; the SSH [service](./docs/syst
        name=haproxy logging=yes
    ```
 
-3. Create the configuration file `haproxy.cfg` on your computer. This example forwards HTTP requests on port 80 to a backend on port 8008 of the same veth interface, such as the [Matrix Synapse](./docs/containers/user-guides/container-matrix-synapse.md) server:
+3. Create the configuration file `haproxy.cfg` on your computer. This example forwards HTTP requests on port 80 to a backend on port 8008 of the same veth interface, such as the [Matrix Synapse](container-matrix-synapse.md) server:
 
    ```text
    defaults
@@ -62,7 +62,7 @@ The examples upload files to the router with SFTP; the SSH [service](./docs/syst
    /container/start [find where name=haproxy]
    ```
 
-To reach HAProxy from the LAN or the internet, forward ports 80 and 443 to `172.17.0.2`, as the [Bridge with NAT](./docs/containers/#bridge-with-nat) example does for another port.
+To reach HAProxy from the LAN or the internet, forward ports 80 and 443 to `172.17.0.2`, as the [Bridge with NAT](../../containers.md#bridge-with-nat) example does for another port.
 
 ## HTTPS with Certbot
 
@@ -278,4 +278,4 @@ When Certbot renews the certificate, the hook replaces it in the running HAProxy
  2026-11-24 07:00:07 container,info,debug certbot: Successfully received certificate.
 ```
 
-For the commands used in this guide, see [`/container`](./docs/cli-reference/container.md), [`/container/mounts`](./docs/cli-reference/container/mounts/) and [`/system/scheduler`](./docs/cli-reference/system/scheduler/).
+For the commands used in this guide, see [`/container`](../../cli-reference/container.md), [`/container/mounts`](../../cli-reference/container/mounts.md) and [`/system/scheduler`](../../cli-reference/system/scheduler.md).

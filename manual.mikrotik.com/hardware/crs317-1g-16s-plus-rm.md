@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CRS317-1G-16S+RM: first-time setup, powering, mounting, configuration, reset button, accessories, specifications and safety warnings. Smart Switch, 1 x Gigabit LAN, 16 x SFP+ cages, Dual...
 
-![CRS317-1G-16S+RM](./img/api_crs317-1g-16s_rm.jpg)
+![CRS317-1G-16S+RM](../img/api_crs317-1g-16s_rm.jpg)
 
 ## [CRS317-1G-16S+RM](https://mikrotik.com/product/crs317_1g_16s_rm)
 
@@ -59,9 +59,9 @@ Full documentation for both RouterOS and SwOS is available at [https://mt.lv/hel
 
 Open `http://192.168.88.1` in a web browser to start setup. If the IP address is unavailable, use **WinBox** and choose the "**Neighbors**" tab to find the device. Proceed to connect using the MAC address. The username is "**admin**", and there is no password (or, for some models, check user and wireless passwords on the sticker).
 
-The device is equipped with an RJ45 serial port, set by default to 115200 bit/s, 8 data bits, 1 stop bit, no parity. For recovery purposes, it is possible to reinstall the device from the network, see the [Reset button](./hardware/crs317-1g-16s-plus-rm/#reset-button).
+The device is equipped with an RJ45 serial port, set by default to 115200 bit/s, 8 data bits, 1 stop bit, no parity. For recovery purposes, it is possible to reinstall the device from the network, see the [Reset button](#reset-button).
 
-The Marvell Prestera switch chip features are described in the [Marvell Prestera switch chip features](./docs/bridging-and-switching/marvell-prestera-switch-chip-features/) manual.
+The Marvell Prestera switch chip features are described in the [Marvell Prestera switch chip features](../docs/bridging-and-switching/marvell-prestera-switch-chip-features.md) manual.
 
 The device supports booting either RouterOS (for full routing and switching functionality) or SwOS (for switch-only operation). By default, the device boots into RouterOS, but you can switch to the other operating system as follows:
 
@@ -106,7 +106,7 @@ CRS317-1G-16S+ has built-in backup SwOS firmware which can be loaded in case sta
 
 Package includes the following accessories that come with the device:
 
-![CRS317-1G-16S+RM accessories: two IEC cords and rack ears](./img/image2020-2-24_14-33-13.webp)
+![CRS317-1G-16S+RM accessories: two IEC cords and rack ears](../img/image2020-2-24_14-33-13.webp)
 
 Please visit the wiki pages for the MikroTik SFP module compatibility table: MikroTik wired interface compatibility.
 

@@ -2,14 +2,14 @@
 
 ## MikroTik SFP/SFP+/SFP28/QSFP+/QSFP28/QSFP56-DD compatibility
 
-This article shows the compatibility of MikroTik devices with SFP, SFP+, SFP28, QSFP+, QSFP28 and QSFP56-DD transceivers. It features detailed compatibility tables that provide valuable insights into which transceivers are suitable for use with MikroTik devices. Additionally, some practical configuration examples are provided using the RouterOS CLI to set different data transmission rates. For more detailed descriptions of properties, please refer to the [Ethernet](./docs/wired-connections/ethernet.md) user manual.
+This article shows the compatibility of MikroTik devices with SFP, SFP+, SFP28, QSFP+, QSFP28 and QSFP56-DD transceivers. It features detailed compatibility tables that provide valuable insights into which transceivers are suitable for use with MikroTik devices. Additionally, some practical configuration examples are provided using the RouterOS CLI to set different data transmission rates. For more detailed descriptions of properties, please refer to the [Ethernet](ethernet.md) user manual.
 
 :::info
 MikroTik devices and SFP, SFP+, SFP28, QSFP+, QSFP28 and QSFP56-DD modules do not have any restrictions for other vendor equipment.
 
 While MikroTik cannot ensure full compatibility with modules from all manufacturers, as long as the other vendor modules and devices comply with the transceiver multi-source agreement (MSA) they should be compatible with MikroTik.
 
-**Warning:** RouterOS uses a disabled **FEC** mode as the default setting for SFP28 and QSFP28 interfaces. To ensure a successful link with other vendor devices, you may need to enable FEC mode by configuring it to either `fec74` or `fec91`. For more information please refer to the [Ethernet](./docs/wired-connections/ethernet.md) user manual.
+**Warning:** RouterOS uses a disabled **FEC** mode as the default setting for SFP28 and QSFP28 interfaces. To ensure a successful link with other vendor devices, you may need to enable FEC mode by configuring it to either `fec74` or `fec91`. For more information please refer to the [Ethernet](ethernet.md) user manual.
 :::
 
 ### 1G SFP
@@ -292,7 +292,7 @@ Notes
 
 ### S+RJ10
 
-Use these modules **only in 10G SFP+ ports with auto-negotiation enabled**. Forced link speeds and configurable link speed advertisements are not supported. They will negotiate to correct duplex and highest possible rate. For proper S+RJ10 module installation and recommended use case scenarios, see [S+RJ10 general guidance](./docs/hardware/s-plus-rj10-general-guidance.md).
+Use these modules **only in 10G SFP+ ports with auto-negotiation enabled**. Forced link speeds and configurable link speed advertisements are not supported. They will negotiate to correct duplex and highest possible rate. For proper S+RJ10 module installation and recommended use case scenarios, see [S+RJ10 general guidance](../hardware/s-plus-rj10-general-guidance.md).
 
 | Speed | Cable type | S+RJ10 to Ethernet port |
 | :-- | :-- | :-- |

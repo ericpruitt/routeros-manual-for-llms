@@ -6,7 +6,7 @@ The mangle table is also used to change some fields of the IP header, such as th
 
 Mangle rules are in the `/ip/firewall/mangle` menu for IPv4 and in the `/ipv6/firewall/mangle` menu for IPv6. The table has five predefined chains that cannot be deleted:
 
-![Packet flow chains with the mangle stages marked: mangle prerouting, mangle input, mangle forward, mangle output and mangle postrouting](./img/mangle-01.webp)
+![Packet flow chains with the mangle stages marked: mangle prerouting, mangle input, mangle forward, mangle output and mangle postrouting](../../../img/mangle-01.webp)
 
 - **prerouting** - processes packets when they arrive on an interface, before the routing decision.
 - **input** - processes packets for the router itself, before they are given to a local process.
@@ -16,7 +16,7 @@ Mangle rules are in the `/ip/firewall/mangle` menu for IPv4 and in the `/ipv6/fi
 
 The examples on this page use the `WAN` and `LAN` interface lists of the default configuration. Replace the addresses of the examples with the addresses of your hosts.
 
-The default firewall [FastTracks](./docs/firewall-and-quality-of-service/connection-tracking/#fasttrack) established connections, and FastTracked packets bypass the mangle rules. A mangle rule that has to see all packets of a connection works only when the connection is kept out of FastTrack. The section about marking connections shows how.
+The default firewall [FastTracks](../connection-tracking.md#fasttrack) established connections, and FastTracked packets bypass the mangle rules. A mangle rule that has to see all packets of a connection works only when the connection is kept out of FastTrack. The section about marking connections shows how.
 
 ## Change MSS
 
@@ -65,7 +65,7 @@ The first rule has the default `passthrough=yes`, so the packet continues to the
 
 The first rule matches new connections. Connections that are already open when you add the rules stay without a mark.
 
-Use the packet mark in a queue, for example in a [queue tree](./docs/firewall-and-quality-of-service/queues/queue-tree/). A queue with `parent=global` limits the traffic of both directions together:
+Use the packet mark in a queue, for example in a [queue tree](../queues/queue-tree.md). A queue with `parent=global` limits the traffic of both directions together:
 
 ```ros
 /queue/tree
@@ -167,4 +167,4 @@ Columns: CHAIN, ACTION, BYTES, PACKETS
 1 postrouting  change-dscp    255        5
 ```
 
-All actions and properties are described in the CLI reference of [`/ip/firewall/mangle`](./docs/cli-reference/ip/firewall/mangle/) and [`/ipv6/firewall/mangle`](./docs/cli-reference/ipv6/firewall/mangle/).
+All actions and properties are described in the CLI reference of [`/ip/firewall/mangle`](../../cli-reference/ip/firewall/mangle.md) and [`/ipv6/firewall/mangle`](../../cli-reference/ipv6/firewall/mangle.md).

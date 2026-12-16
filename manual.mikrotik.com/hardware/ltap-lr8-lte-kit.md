@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik LtAP LR8 LTE kit (RBLtAP-2HnD&R11e-LTE&LR8): first-time setup, powering, ports, mounting, LEDs, configuration, reset button, accessories, safety warnings and regulatory compliance.
 
-![LtAP LR8 LTE kit](./img/api_ltap-2hnd_r11e-lte7.jpg)
+![LtAP LR8 LTE kit](../img/api_ltap-2hnd_r11e-lte7.jpg)
 
 ## [LtAP LR8 LTE kit](https://mikrotik.com/product/ltap_lr8_lte_kit) (RBLtAP-2HnD&R11e-LTE&LR8)
 
@@ -82,11 +82,11 @@ Make sure that the GPS package is installed on your device. Check by following c
 - Enabling - /system gps set enable=yes;
 - Setting antenna to external - /system gps set gps-antenna-select=external;
 - Checking configuration - /system gps print.
-For more details, see the [GPS manual](./docs/mobile-networking/gps/).
+For more details, see the [GPS manual](../docs/mobile-networking/gps.md).
 
 ## LR usage
 
-For interface configuration please visit the [LoRa manual](./docs/internet-of-things/lora/).
+For interface configuration please visit the [LoRa manual](../docs/internet-of-things/lora.md).
 
 We recommend using our antenna kit, https://mikrotik.com/product/lora_antenna_kit
 
@@ -96,7 +96,7 @@ When using an LR card the USB port power will be switched off by the CPU. It can
 
 ## Automotive connector usage
 
-![LtAP LR8 LTE kit automotive connector pinout: GND black, power in red, AUX OUT orange, AUX IN blue](./img/image2020-11-6_7-32-19.webp)
+![LtAP LR8 LTE kit automotive connector pinout: GND black, power in red, AUX OUT orange, AUX IN blue](../img/image2020-11-6_7-32-19.webp)
 
 ## Powering
 

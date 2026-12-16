@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik RB260-series: powering, configuration, buttons, safety warnings and regulatory compliance. The CSS106 is a network switch with five Ethernet ports and one SFP, it is powered by the SwOS...
 
-![RB260-series switch with five Ethernet ports and one SFP port, angled view](./img/api_css106-1g-4p-1s.jpg) ![RB260-series switch, angled view](./img/image2020-2-20_14-3-0.webp)
+![RB260-series switch with five Ethernet ports and one SFP port, angled view](../img/api_css106-1g-4p-1s.jpg) ![RB260-series switch, angled view](../img/image2020-2-20_14-3-0.webp)
 
 :::info[This article covers]
 
@@ -36,7 +36,7 @@ The power consumption of this device under maximum load is up to 11 W. The devic
 
 ## First use
 
-See [Connecting to the switch](./docs/bridging-and-switching/swos/css106/#connecting-to-the-switch) in the SwOS manual.
+See [Connecting to the switch](../docs/bridging-and-switching/swos/css106.md#connecting-to-the-switch) in the SwOS manual.
 
 - Power the device either from the power jack (11-30 V accepted, a power adapter is bundled with the device) or from the first port over Passive PoE (11-30 V).
 - Download the latest version of SwitchOS software from https://mikrotik.com/download;
@@ -55,7 +55,7 @@ SwOS is an operating system designed specifically for the administration of Mikr
 
 SwOS is configurable from your web browser. It gives you all the basic functionality for a managed switch, plus more: allows you to manage port-to-port forwarding, broadcast storm control, apply MAC filter, configure VLANs, mirror traffic, apply bandwidth limitation and even adjust some MAC and IP header fields.
 
-See the [CSS106 (RB260) series SwOS manual](./docs/bridging-and-switching/swos/css106/) for configuration details.
+See the [CSS106 (RB260) series SwOS manual](../docs/bridging-and-switching/swos/css106.md) for configuration details.
 
 ## Power Output
 
@@ -66,17 +66,17 @@ The CSS106-1G-4P-1S model can supply PoE powering to external devices from its E
 Hold this button during boot time and release after LED light stops flashing to reset SwOS configuration and load primary backup firmware.
 Access to primary firmware allows the reinstallation of the main firmware.
 
-See [Reset](./docs/bridging-and-switching/swos/css106/#reset) in the SwOS manual.
+See [Reset](../docs/bridging-and-switching/swos/css106.md#reset) in the SwOS manual.
 
 ## Operating system support
 
-The CSS runs SwOS, which is the only supported OS for this device. See the [SwOS manual](./docs/bridging-and-switching/swos/) for more information.
+The CSS runs SwOS, which is the only supported OS for this device. See the [SwOS manual](../docs/bridging-and-switching/swos.md) for more information.
 
-![RB260-series included parts: 12V 1A power adapter](./img/image2020-2-20_14-3-40.webp)
+![RB260-series included parts: 12V 1A power adapter](../img/image2020-2-20_14-3-40.webp)
 
 ### GSP Models
 
-![24V 2.5A power adapter shown for the RB260 series GSP models](./img/image2020-2-20_14-4-16.webp)
+![24V 2.5A power adapter shown for the RB260 series GSP models](../img/image2020-2-20_14-4-16.webp)
 
 ## Federal Communication Commission Interference Statement
 

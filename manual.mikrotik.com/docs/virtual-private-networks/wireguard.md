@@ -6,11 +6,11 @@ WireGuard is a simple, fast, and modern VPN that uses state-of-the-art cryptogra
 
 ## Importing and Exporting WireGuard
 
-Configuration can be done in various ways. An example file is available for download: [wireguard1.conf](https://manual.mikrotik.com/assets/wireguard1.conf). Replace its example keys and endpoint before use.
+Configuration can be done in various ways. An example file is available for download: [wireguard1.conf](../../assets/wireguard1.conf). Replace its example keys and endpoint before use.
 
 ### Importing a WireGuard configuration
 
-[`/interface/wireguard/wg-import`](./docs/cli-reference/interface/wireguard/wg-import/) accepts configurations in the standard WireGuard format (`[Interface]` / `[Peer]` sections). A minimal working file:
+[`/interface/wireguard/wg-import`](../cli-reference/interface/wireguard/wg-import.md) accepts configurations in the standard WireGuard format (`[Interface]` / `[Peer]` sections). A minimal working file:
 
 ```ini
 [Interface]  
@@ -43,9 +43,9 @@ PersistentKeepalive = 25"
 
 ### Exporting client configurations
 
-Client-side configurations (for phones, laptops and other peer devices) are generated per peer with [`/interface/wireguard/peers/show-client-config`](./docs/cli-reference/interface/wireguard/peers/show-client-config/) — either as text (`conf` output, or saved to a file with the `file` argument), or as a QR code (`qr` output) that a WireGuard client application can scan.
+Client-side configurations (for phones, laptops and other peer devices) are generated per peer with [`/interface/wireguard/peers/show-client-config`](../cli-reference/interface/wireguard/peers/show-client-config.md) — either as text (`conf` output, or saved to a file with the `file` argument), or as a QR code (`qr` output) that a WireGuard client application can scan.
 
-The generated configuration is built from the peer's `client-*` properties (see [`/interface/wireguard/peers`](./docs/cli-reference/interface/wireguard/peers/)). If the peer's `client-address` is left empty, the default address `192.168.177.2/24` is used in the generated configuration.
+The generated configuration is built from the peer's `client-*` properties (see [`/interface/wireguard/peers`](../cli-reference/interface/wireguard/peers.md)). If the peer's `client-address` is left empty, the default address `192.168.177.2/24` is used in the generated configuration.
 
 :::note
 The "**AllowedIPs**" value in the generated client configuration is `0.0.0.0/0, ::/0`. Since RouterOS 7.21 it can be adjusted with the peer's `client-allowed-address` property; on older versions the value is fixed and can only be changed in the remote peer software.
@@ -53,7 +53,7 @@ The "**AllowedIPs**" value in the generated client configuration is `0.0.0.0/0, 
 
 ### Exporting a WireGuard interface
 
-[`/interface/wireguard/wg-export`](./docs/cli-reference/interface/wireguard/wg-export/) writes the selected interface and its peers in standard WireGuard configuration format:
+[`/interface/wireguard/wg-export`](../cli-reference/interface/wireguard/wg-export.md) writes the selected interface and its peers in standard WireGuard configuration format:
 
 ```ros
 /interface/wireguard/wg-export [find name=wireguard1] \
@@ -74,7 +74,7 @@ When you encounter issues with reply traffic having the wrong source address, tr
 
 Consider the setup illustrated below. Two remote office routers are connected to the internet and office workstations are behind NAT. Each office has its own local subnet, 10.1.202.0/24 for Office1 and 10.1.101.0/24 for Office2. Both remote offices need secure tunnels to local networks behind routers.
 
-![Two office LANs connected through a WireGuard tunnel between their routers](./img/wireguard-01.webp)
+![Two office LANs connected through a WireGuard tunnel between their routers](../../img/wireguard-01.webp)
 
 #### WireGuard interface configuration
 
@@ -256,17 +256,17 @@ add interface=wireguard1 list=LAN
 
 Download the WireGuard application from the App Store. Open it up and create a new configuration from scratch.
 
-![WireGuard on iOS with the Create from scratch option selected](./img/wireguard-02.webp)
+![WireGuard on iOS with the Create from scratch option selected](../../img/wireguard-02.webp)
 
 First, give your connection a `Name` and choose `Generate a keypair`. The generated `Public key` is necessary for the peer configuration on the RouterOS side.
 
-![New iOS WireGuard configuration with keypair, address and DNS fields](./img/wireguard-03.webp)
+![New iOS WireGuard configuration with keypair, address and DNS fields](../../img/wireguard-03.webp)
 
 Specify an IP address in the `Addresses` field that is in the same subnet as configured on the RouterOS side. This address is used for communication. For this example, the RouterOS side uses `192.168.100.1/24`. You can use `192.168.100.2/24` here.
 
 If necessary, configure the `DNS servers`. If `allow-remote-requests` is set to `yes` under `/ip/dns` on the RouterOS side, you can specify the remote WireGuard IP address here.
 
-![iOS WireGuard address 192.168.100.2 and DNS server 192.168.100.1](./img/wireguard-04.webp)
+![iOS WireGuard address 192.168.100.2 and DNS server 192.168.100.1](../../img/wireguard-04.webp)
 
 Select `Add peer` to reveal more parameters.
 
@@ -276,7 +276,7 @@ The `Public key` value is the public key value that is generated on the WireGuar
 
 `Allowed IPs` are set to `0.0.0.0/0` to allow all traffic to be sent over the WireGuard tunnel.
 
-![iOS peer settings with the router endpoint and Allowed IPs set to 0.0.0.0/0](./img/wireguard-05.webp)
+![iOS peer settings with the router endpoint and Allowed IPs set to 0.0.0.0/0](../../img/wireguard-05.webp)
 
 If the RouterOS device is behind another NAT router, configure port forwarding on that upstream router to forward the WireGuard UDP port to the RouterOS device. If the upstream router is running RouterOS:
 
@@ -337,7 +337,7 @@ Below is a configuration example that addresses this behavior and ensures the "s
 
 ### Configuration example
 
-This example does not include WireGuard interface configuration as it is applicable to both [RoadWarrior](./docs/virtual-private-networks/wireguard/#roadwarrior-wireguard-tunnel) and [Site to Site](./docs/virtual-private-networks/wireguard/#site-to-site-wireguard-tunnel) setups with two WAN connections such as [PCC](./docs/high-availability-solutions/load-balancing/per-connection-classifier/) setup.
+This example does not include WireGuard interface configuration as it is applicable to both [RoadWarrior](#roadwarrior-wireguard-tunnel) and [Site to Site](#site-to-site-wireguard-tunnel) setups with two WAN connections such as [PCC](../high-availability-solutions/load-balancing/per-connection-classifier.md) setup.
 The `wan2` and `wan3` routing tables must already exist, each with a route to the peer through its corresponding WAN. Replace the interface and table names to match your configuration. The output rules match the local WireGuard source port, because a remote peer can use a different port.
 
 For these rules to work as intended, you need to enable the "responder" option in WireGuard peer settings, as the "server" could send handshakes via the incorrect interface because routing was not marked.
@@ -388,7 +388,7 @@ This rule set ensures the WireGuard tunnel is established on the interface that 
 
 ## 2FA setup
 
-[HotSpot](./docs/authentication-authorization-accounting/hotspot-captive-portal/) services can be bound to WireGuard interfaces in RouterOS v7. This allows administrators to combine WireGuard's high-performance encryption with the HotSpot's captive portal features, supporting additional user-level authentication through a local database, User Manager, or RADIUS. The OTP feature strengthens security further.
+[HotSpot](../authentication-authorization-accounting/hotspot-captive-portal.md) services can be bound to WireGuard interfaces in RouterOS v7. This allows administrators to combine WireGuard's high-performance encryption with the HotSpot's captive portal features, supporting additional user-level authentication through a local database, User Manager, or RADIUS. The OTP feature strengthens security further.
 
 ### Configuration example
 

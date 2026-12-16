@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik netFiber 9 (CRS310-1G-5S-4S+OUT): first-time setup, powering, ports, mounting, configuration, buttons, accessories, safety warnings and regulatory compliance. A remarkable outdoor switch...
 
-![netFiber 9](./img/api_crs310-1g-5s-4s_out.jpg)
+![netFiber 9](../img/api_crs310-1g-5s-4s_out.jpg)
 
 A remarkable outdoor switch for setting up an optical 10G network that can even perform some light routing. The spiritual successor to the beloved FiberBox. Gigabit Ethernet, SFP/SFP+, PoE. See the [netFiber 9 product page](https://mikrotik.com/product/netfiber_9) for full specifications and brochures.
 
@@ -34,7 +34,7 @@ It is the customer's responsibility to follow local country regulations, includi
 
 ## Extension slots and ports
 
-![netFiber 9 internal plate with power jack and ports](./img/image2021-7-1_12-44-5.webp)
+![netFiber 9 internal plate with power jack and ports](../img/image2021-7-1_12-44-5.webp)
 
 - DC power connector 18 – 57 V.
 - LED indicating a power state of the device.
@@ -79,7 +79,7 @@ The IP rating scale for this device is IP54. When mounting outdoors, please ensu
 
 ![netFiber 9 back with arrows at the mounting points and an UP marking](../img/worddav781d05276d2263b81e8698dae35b0e23.webp)
 
-![netFiber 9 mounted on a pole with two metal straps](./img/image2021-10-29_13-25-50.webp)
+![netFiber 9 mounted on a pole with two metal straps](../img/image2021-10-29_13-25-50.webp)
 
  **Mounting points:**
 

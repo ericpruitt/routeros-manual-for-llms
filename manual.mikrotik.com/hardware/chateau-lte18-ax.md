@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik Chateau LTE18 ax (S53UG+5HaxD2HaxD-TC&EG18-EA): first-time setup, powering, ports, mounting, LEDs, configuration, buttons, accessories, antennas and safety warnings. The best home AP just...
 
-![Chateau LTE18 ax](./img/api_s53ug_5haxd2haxd-tc_eg18-ea.jpg)
+![Chateau LTE18 ax](../img/api_s53ug_5haxd2haxd-tc_eg18-ea.jpg)
 
 ## [Chateau LTE18 ax](https://mikrotik.com/product/chateaulte18_ax) (S53UG+5HaxD2HaxD-TC&EG18-EA)
 

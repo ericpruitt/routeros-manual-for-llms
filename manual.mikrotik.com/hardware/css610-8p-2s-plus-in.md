@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CSS610-8P-2S+IN: first-time setup, powering, ports, mounting, LEDs, configuration, buttons, specifications and safety warnings. Your compact, affordable PoE powerhouse with 8x Gigabit...
 
-![CSS610-8P-2S+IN](./img/api_css610-8p-2s_in.jpg)
+![CSS610-8P-2S+IN](../img/api_css610-8p-2s_in.jpg)
 
 Your compact, affordable PoE powerhouse with 8x Gigabit PoE-out ports and 2x 10 Gigabit SFP+ ports. See the [CSS610-8P-2S+IN product page](https://mikrotik.com/product/css610_8p_2s_in) for full specifications and brochures.
 
@@ -59,13 +59,13 @@ PoE-Out high voltage varies depending on the power supply: if an AC power supply
 
 The power supply will be determined by a device and given the appropriate Voltage if it's low the LED will light Green if the requirement is the high LED will light red, and none when no power is required for the client device.
 
-![CSS610-8P-2S+IN Ethernet ports 1 to 8 with PoE out LEDs for 49-57 V and 28 V](./img/image2022-8-11_11-42-6.webp)
+![CSS610-8P-2S+IN Ethernet ports 1 to 8 with PoE out LEDs for 49-57 V and 28 V](../img/image2022-8-11_11-42-6.webp)
 
 ## Configuration
 
 SwOS includes many configuration options in addition to what is described in this document. We suggest starting here to get yourself accustomed to the possibilities: https://mt.lv/help For recovery purposes, it is possible to boot the device for reinstallation, see section Buttons and Jumpers.
 
-First-time configuration: [CSS610 series SwOS manual](./docs/bridging-and-switching/swos/css610/);
+First-time configuration: [CSS610 series SwOS manual](../docs/bridging-and-switching/swos/css610.md);
 
 The device upgrade https://mt.lv/upgrade;
 
@@ -80,7 +80,7 @@ The device upgrade https://mt.lv/upgrade;
 
 ## Specifications
 
-Please see the [MikroTik SFP module compatibility table](./docs/wired-connections/mikrotik-wired-interface-compatibility/).
+Please see the [MikroTik SFP module compatibility table](../docs/wired-connections/mikrotik-wired-interface-compatibility.md).
 
 ## Mounting
 

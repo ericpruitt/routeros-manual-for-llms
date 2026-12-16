@@ -9,7 +9,7 @@
 
 :::
 
-![mANT series](./img/api_mtas-5g-19d120.webp)
+![mANT series](../img/api_mtas-5g-19d120.webp)
 
 The mANT is a dual-polarization sector antenna with two RP-SMA connectors and a 120° beamwidth. It comes in two sizes, the 15 dBi model and the 19 dBi model, and is a companion for the BaseBox, NetBox, NetMetal, and other outdoor wireless devices. See the [mANT 15s](https://mikrotik.com/product/MTAS-5G-15D120) and [mANT 19S](https://mikrotik.com/product/MTAS-5G-19D120) product pages for full specifications and brochures.
 
@@ -30,8 +30,8 @@ The mANT is a dual-polarization sector antenna with two RP-SMA connectors and a 
 - Unscrew the lid screw by hand and open the cover;
 - Connect the cables to the RP-SMA connectors of the antenna;
 - Make sure the device is powered off, then connect the cables to the device;
-- Mount and secure the assembly, see [Mounting](./hardware/mant-series/#mounting);
-- Ground the antenna, see [Grounding](./hardware/mant-series/#grounding);
+- Mount and secure the assembly, see [Mounting](#mounting);
+- Ground the antenna, see [Grounding](#grounding);
 - Secure the cables to the mast so their weight does not pull on the connectors.
 
 ## Mounting
@@ -40,7 +40,7 @@ The mANT is a dual-polarization sector antenna with two RP-SMA connectors and a 
 
 The mANT 15s comes with a quickMOUNT PRO adapter, which attaches to a wall with the included screws or to a pole with the included metal mounting ring. The QuickMount allows the antenna to be adjusted horizontally and vertically.
 
-![mANT 15s antenna on a pole with the quickMOUNT PRO bracket](./img/api_mtas-5g-15d120.webp)
+![mANT 15s antenna on a pole with the quickMOUNT PRO bracket](../img/api_mtas-5g-15d120.webp)
 
 1. Attach the QuickMount to the back of the antenna;
 2. Attach the antenna to the pole;
@@ -69,7 +69,7 @@ Avoid connecting loose cables to the connectors. Secure the cable to a wall or t
 
 The installation infrastructure (towers and masts), as well as the router itself, must be properly grounded. The antenna has a grounding wire attachment screw behind the case door. Attach your grounding wire to the grounding screw, then attach the other end to the grounded mast. This substantially reduces the risk of ESD and lightning damage.
 
-![Open case door with the cable connectors and a red arrow at the grounding screw](./img/image2021-7-22_13-6-26.webp)
+![Open case door with the cable connectors and a red arrow at the grounding screw](../img/image2021-7-22_13-6-26.webp)
 
 The antenna includes a grounding connection (marked ⏚).
 
@@ -81,7 +81,7 @@ To open the cover, turn the captive screw by hand anti-clockwise and lift it.
 
 ## Included parts
 
-![Included parts: quickMOUNT PRO, K-41 screw kit and metal ring](./img/image2021-7-22_13-5-51.webp)
+![Included parts: quickMOUNT PRO, K-41 screw kit and metal ring](../img/image2021-7-22_13-5-51.webp)
 
 - The mANT 15s comes with quickMOUNT PRO.
 - The mANT 19S comes with metallic U-bolt type mounts.
@@ -90,7 +90,7 @@ To open the cover, turn the captive screw by hand anti-clockwise and lift it.
 
 The flex-guide cable can be purchased separately:
 
-![Blue flex-guide cable with connectors at both ends](./img/image2021-7-22_13-17-10.webp)
+![Blue flex-guide cable with connectors at both ends](../img/image2021-7-22_13-17-10.webp)
 
 ## Specifications
 

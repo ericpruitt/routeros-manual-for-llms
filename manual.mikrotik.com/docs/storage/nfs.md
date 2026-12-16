@@ -1,7 +1,7 @@
 # NFS
 
 :::info
-This feature requires the `rose-storage` package; see [Storage](./docs/storage.md).
+This feature requires the `rose-storage` package; see [Storage](../storage.md).
 :::
 
 NFS shares the router's disks over the network, and mounts NFS shares of other devices as disks. The RouterOS NFS server supports NFS version 4 only; clients that use version 3 cannot mount it.

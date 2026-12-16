@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik LHGG LTE6 kit (RBLHGGR&R11e-LTE6): first-time setup, powering, ports, mounting, configuration, buttons, accessories, safety warnings and regulatory compliance.
 
-![LHGG LTE6 kit](./img/api_lhggr_r11e-lte7.jpg)
+![LHGG LTE6 kit](../img/api_lhggr_r11e-lte7.jpg)
 
 ## [LHGG LTE6 kit](https://mikrotik.com/product/lhgg_lte6_kit) (RBLHGGR&R11e-LTE6)
 
@@ -116,7 +116,7 @@ Package includes the following accessories and parts that come with the device:
 
 ## Extension slots and ports
 
-![LHGG LTE6 kit connector area with Gigabit Ethernet and SIM slot labelled](./img/image2020-11-6_10-1-22.webp)
+![LHGG LTE6 kit connector area with Gigabit Ethernet and SIM slot labelled](../img/image2020-11-6_10-1-22.webp)
 
 - One Gigabit Ethernet port, supporting automatic cross/straight cable correction (Auto MDI/X). Either straight or crossover cable can be used for connecting to other network devices. The Ethernet port accepts 9-30 V DC powering from a passive PoE injector.
 - MiniPCIe slot with LTE6 modem.

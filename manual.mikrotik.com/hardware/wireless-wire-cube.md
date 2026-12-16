@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik Wireless Wire Cube (CubeG-5ac60adpair): first-time setup, powering, ports, mounting and grounding, configuration, reset button, accessories, safety warnings and regulatory compliance.
 
-![Wireless Wire Cube](./img/api_cubeg-5ac60aypair.jpg)
+![Wireless Wire Cube](../img/api_cubeg-5ac60aypair.jpg)
 
 ## [Wireless Wire Cube](https://mikrotik.com/product/wireless_wire_cube) (CubeG-5ac60adpair)
 

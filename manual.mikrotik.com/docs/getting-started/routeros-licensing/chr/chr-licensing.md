@@ -17,7 +17,7 @@ account.
 | 60-day trial of P1, P10 or P-Unlimited | As the level on trial | Free |
 
 - **Free**: CHR runs at this level without time limit. Each interface sends at most 1 Mbit/s; received
-  traffic is not limited. The [cloud services](./docs/network-management/cloud/) need a paid
+  traffic is not limited. The [cloud services](../../../network-management/cloud.md) need a paid
   perpetual license and are not available at the free level or during a trial. To start, download the disk image and deploy
   it as a virtual machine or cloud instance.
 - **P1, P10 and P-Unlimited** are perpetual licenses: you buy one once and use it without time limit.
@@ -47,32 +47,32 @@ On the free level, the cloud services menu says that they are not available:
 ```
 
 The properties of the license menu are described in the
-[`/system/license`](./docs/cli-reference/system/license/) CLI reference.
+[`/system/license`](../../../cli-reference/system/license.md) CLI reference.
 
 ## Start a trial
 
 A new CHR instance runs at the free level. To get a trial of a paid level, register the instance with
 your MikroTik.com account: run
-[`/system/license/renew`](./docs/cli-reference/system/license/renew/) (or **Renew License** in
+[`/system/license/renew`](../../../cli-reference/system/license/renew.md) (or **Renew License** in
 WinBox) on the CHR. This links the CHR System ID to the account and starts a 60-day trial of the
 level you select; it does not start by itself. The command asks for the MikroTik.com account name and password (a
-[sensitive](./docs/getting-started/configuration-management/list-of-menus-with-sensitive-parameters/) parameter).
+[sensitive](../../configuration-management/list-of-menus-with-sensitive-parameters.md) parameter).
 
 ### Start a trial in WinBox
 
 1. Open WinBox and connect to your CHR instance.
 2. Open **System > License** and select **Renew License**.
 
-   ![WinBox License window of a free CHR with the Renew License button](./img/chr_free_to_trial_01.png)
-   ![WinBox Renew License dialog](./img/chr_free_to_trial_02.png)
+   ![WinBox License window of a free CHR with the Renew License button](../../../../img/chr_free_to_trial_01.png)
+   ![WinBox Renew License dialog](../../../../img/chr_free_to_trial_02.png)
 
 3. Enter your MikroTik.com account name and password, and select the license level.
 
-   ![WinBox Renew License dialog with the account, password and level fields](./img/chr_free_to_trial_03.png)
+   ![WinBox Renew License dialog with the account, password and level fields](../../../../img/chr_free_to_trial_03.png)
 
 4. Confirm the upgrade.
 
-   ![WinBox License window after the trial started](./img/chr_free_to_trial_04_1.png)
+   ![WinBox License window after the trial started](../../../../img/chr_free_to_trial_04_1.png)
 
 ### Start a trial from the command line
 
@@ -84,7 +84,7 @@ level you select; it does not start by itself. The command asks for the MikroTik
          level: free
    ```
 
-2. Run [`renew`](./docs/cli-reference/system/license/renew/) and enter your account name,
+2. Run [`renew`](../../../cli-reference/system/license/renew.md) and enter your account name,
    password and the level:
 
    ```text
@@ -133,7 +133,7 @@ level you select; it does not start by itself. The command asks for the MikroTik
 ## License renewal
 
 A CHR with a trial or paid license contacts the MikroTik license server, `licence.mikrotik.com`, to
-renew its license. The [`/system/license`](./docs/cli-reference/system/license/) menu shows two
+renew its license. The [`/system/license`](../../../cli-reference/system/license.md) menu shows two
 times:
 
 - **next-renewal-at**: the next time the router contacts the license server.
@@ -160,25 +160,25 @@ server for a certain time are removed from your MikroTik.com account.
 1. Go to the [MikroTik account server](https://www.mikrotik.com/client).
 2. In the **CHR LICENCES** section, select **All CHR keys**.
 
-   ![CHR LICENCES section of the MikroTik account with the All CHR keys link](./img/payment01.png)
+   ![CHR LICENCES section of the MikroTik account with the All CHR keys link](../../../../img/payment01.png)
 
 3. The list shows your CHR instances and their license levels.
 
-   ![List of CHR instances in the MikroTik account](./img/license_trial_to_paid_02.png)
+   ![List of CHR instances in the MikroTik account](../../../../img/license_trial_to_paid_02.png)
 
 4. Select **Upgrade** next to the instance.
 5. Select the license level. It can differ from the level of the trial.
 
-   ![License level selection for a CHR upgrade](./img/payment02.png)
+   ![License level selection for a CHR upgrade](../../../../img/payment02.png)
 
 6. Select **Upgrade** to confirm.
 7. If you have prepaid keys, select **Pay using Prepaid key**. Otherwise, select
    **Proceed to checkout** and pay by credit card or PayPal.
 
-   ![Pay using Prepaid key option](./img/payment03.png)
-   ![Checkout with the credit card and PayPal options](./img/payment04.png)
+   ![Pay using Prepaid key option](../../../../img/payment03.png)
+   ![Checkout with the credit card and PayPal options](../../../../img/payment04.png)
 
-8. On the CHR, run [`renew`](./docs/cli-reference/system/license/renew/) (**Renew License** in
+8. On the CHR, run [`renew`](../../../cli-reference/system/license/renew.md) (**Renew License** in
    WinBox) with your account. The router applies the paid license only when it renews: a reboot does
    not apply it.
 
@@ -216,24 +216,24 @@ level at full price: two P1 prepaid keys and an extra payment do not make one P1
 2. Select the CHR instance you want to upgrade.
 3. Select **Upgrade**.
 
-   ![All CHR keys list with the Upgrade button](./img/license_upgade_level_01.png)
+   ![All CHR keys list with the Upgrade button](../../../../img/license_upgade_level_01.png)
 
 4. Choose the level (P10 or P-Unlimited) and select **Upgrade**.
 
-   ![Target license level selection](./img/license_upgrade02.png)
+   ![Target license level selection](../../../../img/license_upgrade02.png)
 
 5. Select a payment option:
    - **Pay using Prepaid key**, if you have prepaid keys.
 
-     ![Pay using Prepaid key option for a level upgrade](./img/license_upgade_level_03.png)
+     ![Pay using Prepaid key option for a level upgrade](../../../../img/license_upgade_level_03.png)
 
    - **Proceed to checkout**, to pay another way.
 
-     ![Proceed to checkout option for a level upgrade](./img/license_upgade_level_04.png)
+     ![Proceed to checkout option for a level upgrade](../../../../img/license_upgade_level_04.png)
 
 6. Choose the payment method: credit card or PayPal.
 
-   ![Payment method selection](./img/license_upgade_level_05.png)
+   ![Payment method selection](../../../../img/license_upgade_level_05.png)
 
 7. Complete the payment.
 
@@ -268,7 +268,7 @@ Before the transfer, you need:
 To transfer the license:
 
 1. Register the new CHR instance under the account of the old one with
-   [`renew`](./docs/cli-reference/system/license/renew/):
+   [`renew`](../../../cli-reference/system/license/renew.md):
 
    ```text
    /system/license/renew
@@ -277,15 +277,15 @@ To transfer the license:
 2. Check that both instances are listed in the **All CHR keys** section of your account.
 3. In **All CHR keys**, select **Transfer** for the System ID that has the license.
 
-   ![Transfer button in the All CHR keys list](./img/chr_transfer01.png)
+   ![Transfer button in the All CHR keys list](../../../../img/chr_transfer01.png)
 
 4. Choose the System ID that receives the license.
 
-   ![Selection of the target CHR instance](./img/chr_transfer02.png)
+   ![Selection of the target CHR instance](../../../../img/chr_transfer02.png)
 
 5. Select **Transfer subscription**.
 
-   ![Transfer subscription confirmation](./img/chr_transfer03.png)
+   ![Transfer subscription confirmation](../../../../img/chr_transfer03.png)
 
 6. Run `/system/license/renew` (**Renew License** in WinBox) on both instances. Each router applies
    the change only when it renews.
@@ -310,15 +310,15 @@ system.
 7. Select **Place key in the cart**.
 8. Select **Proceed to checkout**.
 
-   ![Purchase a RouterOS License Key form with the Prepaid key type](./img/purchase-prepaid_01.png)
+   ![Purchase a RouterOS License Key form with the Prepaid key type](../../../../img/purchase-prepaid_01.png)
 
 9. Review the order and pay by credit card or PayPal.
 
-   ![Order review and payment](./img/purchase-prepaid_02.png)
+   ![Order review and payment](../../../../img/purchase-prepaid_02.png)
 
 The prepaid key is now in your account.
 
-![Prepaid key in the MikroTik account](./img/prepaid_key_01.png)
+![Prepaid key in the MikroTik account](../../../../img/prepaid_key_01.png)
 
 ## Deploy several CHR instances
 
@@ -332,7 +332,7 @@ Make the copies **before** you boot or register the image.
 
 Some cloud providers (for example, Linode) can give the same System ID to several machines deployed
 from one disk image. To prevent this, run
-[`/system/license/generate-new-id`](./docs/cli-reference/system/license/generate-new-id/) after
+[`/system/license/generate-new-id`](../../../cli-reference/system/license/generate-new-id.md) after
 the first boot and before you request a trial license.
 
 :::warning

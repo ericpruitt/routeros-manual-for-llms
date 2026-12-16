@@ -14,9 +14,9 @@ WebFig supports three primary functions:
 
 ## Connecting to a Router
 
-As described in the [First Time Configuration](./docs/getting-started/first-time-configuration/) section, the device is accessible by default using the username **admin** and either no password or a default password provided on the device label (depending on the model). Open a web browser and enter the device IP address in the address bar; by default this is `192.168.88.1`. Ensure the management device is configured with an IP address in the same subnet (for example, `192.168.88.2`), otherwise Layer 3 connectivity does not work.
+As described in the [First Time Configuration](../getting-started/first-time-configuration.md) section, the device is accessible by default using the username **admin** and either no password or a default password provided on the device label (depending on the model). Open a web browser and enter the device IP address in the address bar; by default this is `192.168.88.1`. Ensure the management device is configured with an IP address in the same subnet (for example, `192.168.88.2`), otherwise Layer 3 connectivity does not work.
 
-![WebFig login page with Login and Password fields and links to Apps, Graphs, License and Help](./img/webfig_01.png)
+![WebFig login page with Login and Password fields and links to Apps, Graphs, License and Help](../../img/webfig_01.png)
 
 ## Enable HTTPS
 
@@ -88,13 +88,13 @@ browser trust store. Browsers keep their own trust stores, which may differ from
 
 ### Use a publicly trusted certificate (Let's Encrypt)
 
-If you reach the router by a real, public domain name rather than its LAN IP, you can use a browser-trusted certificate from [Let's Encrypt](https://letsencrypt.org/) and skip distributing a root CA. RouterOS includes a built-in [ACME client](./docs/authentication-authorization-accounting/certificates/#acme-client) for this.
+If you reach the router by a real, public domain name rather than its LAN IP, you can use a browser-trusted certificate from [Let's Encrypt](https://letsencrypt.org/) and skip distributing a root CA. RouterOS includes a built-in [ACME client](../authentication-authorization-accounting/certificates.md#acme-client) for this.
 
 Before choosing this option, note how it interacts with a LAN-only setup:
 
 - Public CAs do not issue certificates for private IP addresses, so this does **not** remove the warning when you open WebFig at `https://192.168.88.1`.
 - The certificate is valid only for its domain name, so you must browse to WebFig by that name. For the name to resolve to the router inside the LAN, you generally need a local (split-horizon) DNS entry pointing it at the LAN address.
-- The DNS-01 challenge — used for [IP Cloud](./docs/network-management/cloud/#ddns) `<id>.sn.mynetname.net` names — needs no inbound WAN port, so it still works even though the firewall blocks WebFig from the WAN.
+- The DNS-01 challenge — used for [IP Cloud](../network-management/cloud.md#ddns) `<id>.sn.mynetname.net` names — needs no inbound WAN port, so it still works even though the firewall blocks WebFig from the WAN.
 
 Request a certificate for the router's IP Cloud DDNS name:
 
@@ -121,7 +121,7 @@ The certificate is renewed automatically once 80% of its validity period has ela
 
 The **Terminal** (Command Line Interface, CLI) in WebFig is available in the top-right corner. It provides the same functionality as the New Terminal in the WinBox interface.
 
-![WebFig Terminal with the RouterOS banner and the output of /system/resource/print](./img/webfig-terminal_01.png)
+![WebFig Terminal with the RouterOS banner and the output of /system/resource/print](../../img/webfig-terminal_01.png)
 
 ## Skins
 
@@ -133,7 +133,7 @@ If the user has sufficient permissions (the user group has the `policy` and `sen
 
 To remove **Design Skin** from the menu, disable the `policy` and `sensitive` permissions in the user group configuration.
 
-![WebFig menu at the top right with Design Skin, Show Passwords, Help Center, Get Apps, About, Reboot and Logout](./img/webfig-design-skin_01.png)
+![WebFig menu at the top right with Design Skin, Show Passwords, Help Center, Get Apps, About, Reboot and Logout](../../img/webfig-design-skin_01.png)
 
 **Available operations:**
 
@@ -145,13 +145,13 @@ To remove **Design Skin** from the menu, disable the `policy` and `sensitive` pe
 - **Make item read-only** - prevents editing of selected fields for safety.
 - **Hide flags** - hides flags in both list and detailed views.
 
-![Skin Designer list of menus with check boxes and the Type, Title, Read-only, Note and Limit columns](./img/webfig-design-skin_02.png)
+![Skin Designer list of menus with check boxes and the Type, Title, Read-only, Note and Limit columns](../../img/webfig-design-skin_02.png)
 
 - **Add field limits** - restricts allowed values in the detailed view:
   - **Numeric intervals (..)** - defines allowed ranges, for example `1280..1500` for the **MTU** field of an Ethernet interface.
   - **Field prefix limits** - restricts allowed prefixes for text-based fields. A trailing `$` enforces exact prefix matching. For example, `station$` limits values to **station** only.
 
-  ![Skin Designer rows of the Ethernet interface, General tab, with the limit 1280..1500 on the MTU field](./img/webfig-design-skin_03.png)
+  ![Skin Designer rows of the Ethernet interface, General tab, with the limit 1280..1500 on the MTU field](../../img/webfig-design-skin_03.png)
 
 - **Add tab** - inserts a labeled section divider before a field.
 - **Add separator** - inserts a horizontal separator before a field.
@@ -172,19 +172,19 @@ Restrictions applied to combo-box fields also limit the available dropdown optio
 
 To restrict a user to specific services, add a limit to the RADIUS Service field. Without a skin, the **New RADIUS Server** window offers all services:
 
-![New RADIUS Server window with all Service check boxes available](./img/webfig-01.webp)
+![New RADIUS Server window with all Service check boxes available](../../img/webfig-01.webp)
 
 In the Skin Designer, open **RADIUS**, **RADIUS Server**, **General**, and enter the allowed services in the **Limit** column of the **Service** row, here `ppp,dhcp,login,wireless`:
 
-![Skin Designer rows of RADIUS Server, General tab, with the limit ppp,dhcp,login,wireless on the Service field](./img/webfig-02.webp)
+![Skin Designer rows of RADIUS Server, General tab, with the limit ppp,dhcp,login,wireless on the Service field](../../img/webfig-02.webp)
 
 A user with this skin sees only the services in the limit:
 
-![New RADIUS Server window that offers only ppp, login, wireless and dhcp](./img/webfig-03.webp)
+![New RADIUS Server window that offers only ppp, login, wireless and dhcp](../../img/webfig-03.webp)
 
 ### Customizing skins
 
-An example of a **Status page** structure that can be used in a skin `*.json` file is available here: [status_main_example.json](https://manual.mikrotik.com/assets/297795616_status_main_example.json)
+An example of a **Status page** structure that can be used in a skin `*.json` file is available here: [status_main_example.json](../../assets/297795616_status_main_example.json)
 
 The status content follows this structure:
 `{"Status": {"Status": {}}}`
@@ -212,7 +212,7 @@ The alias path (for example: **`"IP:Firewall:Filter Rules:*17:Statistics:Packet 
 - **Tab name** (if applicable) → `Statistics`
 - **Field name** → `Packet Rate Graph`
 
-![Customized WebFig Status page with IP Cloud, system information, health and traffic graph sections](./img/webfig-design-skin_04.png)
+![Customized WebFig Status page with IP Cloud, system information, health and traffic graph sections](../../img/webfig-design-skin_04.png)
 
 ### Using skins
 

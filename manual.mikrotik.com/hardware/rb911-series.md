@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik RB911-series: powering, ports, reset button, safety warnings and regulatory compliance.
 
-![RB911-series](./img/api_rb911g-5hpnd.jpg)
+![RB911-series](../img/api_rb911g-5hpnd.jpg)
 
 :::info[This article covers]
 

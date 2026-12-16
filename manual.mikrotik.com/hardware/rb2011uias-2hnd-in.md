@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik RB2011UiAS-2HnD-IN: first-time setup, powering, ports, mounting, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. The RouterBOARD...
 
-![RB2011UiAS-2HnD-IN](./img/api_rb2011uias-2hnd-in.webp)
+![RB2011UiAS-2HnD-IN](../img/api_rb2011uias-2hnd-in.webp)
 
 ## [RB2011UiAS-2HnD-IN](https://mikrotik.com/product/RB2011UiAS-2HnD-IN) (RB2011UiAS-2HnD-IN)
 
@@ -78,7 +78,7 @@ For wireless models, make sure you have selected the country where the device wi
 
 RouterOS includes many configuration options in addition to what is described in this document. See the [RouterOS documentation](https://mt.lv/help) for an overview. If an IP connection is not available, use the **WinBox** tool (https://mt.lv/winbox) to connect to the MAC address of the device from the LAN side. All access from the Internet port is blocked by default.
 
-For recovery, boot the device from the network, see [Buttons and jumpers](./hardware/rb2011uias-2hnd-in/#buttons-and-jumpers).
+For recovery, boot the device from the network, see [Buttons and jumpers](#buttons-and-jumpers).
 
 ## Extension slots and ports
 
@@ -96,7 +96,7 @@ The reset button is located on the back of the device, you will need at least 6m
 
 - Hold this button during boot time until the green LED light starts flashing, release the button to reset RouterOS configuration.
 - Keep holding the reset button until the LED turns solid, then release it to enable CAP mode. The device will then start searching for a CAPsMAN server.
-- To reinstall RouterOS using the [Netinstall](./docs/getting-started/installation-and-upgrade/netinstall/) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
+- To reinstall RouterOS using the [Netinstall](../docs/getting-started/installation-and-upgrade/netinstall.md) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
   - **Regular Booter:** To enter etherboot mode, press the **Reset** button after powering on the device and waiting 1–2 seconds.
   - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation with **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
 

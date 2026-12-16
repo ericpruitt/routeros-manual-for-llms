@@ -1,12 +1,12 @@
 # Email
 
-The router sends email through an SMTP server: the server of your email provider or your own mail server. Scripts and the [scheduler](./docs/system-information-and-utilities/scheduler/) use it to send alerts, backups and configuration exports, and the [watchdog](./docs/diagnostics-monitoring-and-troubleshooting/watchdog/) uses it to send support output files.
+The router sends email through an SMTP server: the server of your email provider or your own mail server. Scripts and the [scheduler](scheduler.md) use it to send alerts, backups and configuration exports, and the [watchdog](../diagnostics-monitoring-and-troubleshooting/watchdog.md) uses it to send support output files.
 
 The router logs in to the server with AUTH PLAIN. For encryption, it uses TLS from the start of the connection (`tls=yes`) or upgrades a plain connection with STARTTLS (`tls=starttls`). Without TLS, the user name and password cross the network unencrypted, so use TLS with every server that is not on your own network.
 
 ## Configure the SMTP server
 
-The server settings are in [`/tool/e-mail`](./docs/cli-reference/tool/e-mail/). Choose `tls` to match the port of the server:
+The server settings are in [`/tool/e-mail`](../cli-reference/tool/e-mail.md). Choose `tls` to match the port of the server:
 
 | Port | `tls` | Use |
 | :-- | :-- | :-- |
@@ -36,11 +36,11 @@ In WinBox, open **Tools > Email** to configure the SMTP connection:
 2. Enter the sender address in **From**. Use the **+** controls to set **User** and **Password** if the server requires authentication.
 3. Review **Certificate Verification** for a TLS connection and select **OK** to save the configuration. Use the server settings in the CLI reference for the verification options and certificate requirements.
 
-![WinBox Email Settings dialog with the default values: Server 0.0.0.0, Port 25, TLS no, VRF main, empty From, User and Password not set](./img/email-settings-winbox.webp)
+![WinBox Email Settings dialog with the default values: Server 0.0.0.0, Port 25, TLS no, VRF main, empty From, User and Password not set](../../img/email-settings-winbox.webp)
 
 ## Send a message
 
-Send a message with [`/tool/e-mail/send`](./docs/cli-reference/tool/e-mail/send/):
+Send a message with [`/tool/e-mail/send`](../cli-reference/tool/e-mail/send.md):
 
 ```ros
 /tool/e-mail/send to=admin@example.com subject="Router alert" \
@@ -61,7 +61,7 @@ To send a message in WinBox, open **Tools > Email** and select **Send Email** in
 1. Set **To** and **Subject**. Use **Cc** for additional recipients and **From** to override the configured sender when required.
 2. Enter the message in **Body**. Use the **+** control beside **Files** to attach a file already stored on the router.
 
-![WinBox Send Email dialog before it is filled in: Server, TLS and Certificate Verification fields, empty To, CC, From, Subject and Body, and the Files control](./img/email-send-winbox.webp)
+![WinBox Send Email dialog before it is filled in: Server, TLS and Certificate Verification fields, empty To, CC, From, Subject and Body, and the Files control](../../img/email-send-winbox.webp)
 
 Review the SMTP settings and recipients, then select **Send Email** to transmit the message. **Cancel** closes the dialog without sending it. Check **Last Status** in Email Settings if delivery fails.
 
@@ -75,7 +75,7 @@ Send the router's configuration export to an administrator every night.
    /tool/e-mail/set server=192.0.2.25 port=25 from=router@example.com
    ```
 
-2. Add a [script](./docs/developer-guides/scripting/) named `export-email` that writes the export and sends it:
+2. Add a [script](../developer-guides/scripting.md) named `export-email` that writes the export and sends it:
 
    ```ros
    /export file=export
@@ -84,14 +84,14 @@ Send the router's configuration export to an administrator every night.
        body="$[/system/clock/get date] configuration file"
    ```
 
-3. Add a [scheduler](./docs/system-information-and-utilities/scheduler/) entry that runs the script every 24 hours:
+3. Add a [scheduler](scheduler.md) entry that runs the script every 24 hours:
 
    ```ros
    /system/scheduler/add name=export-email on-event=export-email \
        start-time=00:00:00 interval=24h
    ```
 
-The export hides passwords and other sensitive values by default, see [Configuration export](./docs/getting-started/configuration-management/#export-the-configuration).
+The export hides passwords and other sensitive values by default, see [Configuration export](../getting-started/configuration-management.md#export-the-configuration).
 
 ## Troubleshoot
 
@@ -123,4 +123,4 @@ A message without attachments has no MIME headers: the router sends the subject 
 
 `vrf` in `/tool/e-mail` selects the VRF in which the router opens the connection to the server.
 
-For all parameters, see the CLI reference for [`/tool/e-mail`](./docs/cli-reference/tool/e-mail/) and [`/tool/e-mail/send`](./docs/cli-reference/tool/e-mail/send/).
+For all parameters, see the CLI reference for [`/tool/e-mail`](../cli-reference/tool/e-mail.md) and [`/tool/e-mail/send`](../cli-reference/tool/e-mail/send.md).

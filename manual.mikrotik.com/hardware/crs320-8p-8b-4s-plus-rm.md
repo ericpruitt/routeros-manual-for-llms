@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CRS320-8P-8B-4S+RM: first-time setup, powering, ports, mounting, LEDs, configuration, reset button, accessories, specifications and safety warnings. The first MikroTik high-power PoE++...
 
-![CRS320-8P-8B-4S+RM](./img/api_crs320-8p-8b-4s_rm.jpg)
+![CRS320-8P-8B-4S+RM](../img/api_crs320-8p-8b-4s_rm.jpg)
 
 ## [CRS320-8P-8B-4S+RM](https://mikrotik.com/product/crs320_8p_8b_4s_rm)
 
@@ -63,9 +63,9 @@ The initial connection has to be done via an Ethernet cable, using **WebFig** in
 
 In case the IP connection is not available, the **WinBox** utility can also be used to connect to the MAC address of the device. This applies only when the device has booted RouterOS.
 
-For recovery purposes, it is possible to boot the device from the network, see the [Reset button](./hardware/crs320-8p-8b-4s-plus-rm/#reset-button).
+For recovery purposes, it is possible to boot the device from the network, see the [Reset button](#reset-button).
 
-The device is equipped with an RJ45 serial port, set by default to 115200 bit/s, 8 data bits, 1 stop bit, no parity. A standard RJ45 to COM cable can be used; the pinout can be found in the [RouterOS documentation](https://mt.lv/help). The Marvell Prestera switch chip features are described in the [Marvell Prestera switch chip features](./docs/bridging-and-switching/marvell-prestera-switch-chip-features/) manual.
+The device is equipped with an RJ45 serial port, set by default to 115200 bit/s, 8 data bits, 1 stop bit, no parity. A standard RJ45 to COM cable can be used; the pinout can be found in the [RouterOS documentation](https://mt.lv/help). The Marvell Prestera switch chip features are described in the [Marvell Prestera switch chip features](../docs/bridging-and-switching/marvell-prestera-switch-chip-features.md) manual.
 
 ## Power output
 
@@ -98,13 +98,13 @@ Unlike our previous 802.3 af/at Power Sourcing Equipment, this is our first PoE 
 
 An **802.3 af/at/bt** device, such as the CRS504-4XQ-OUT, CRS510-8XS-2XQ-IN, or CRS504-4XQ-IN , can be connected to one of the **8B** ports, but it shouldn't be additionally connected with a grounded **PSU**.
 
-![Use case 1: CRS320-8P-8B-4S+RM 8B ports power CRS504 and CRS510 devices, link to a grounded PSU crossed out](./img/case1.webp)
+![Use case 1: CRS320-8P-8B-4S+RM 8B ports power CRS504 and CRS510 devices, link to a grounded PSU crossed out](../img/case1.webp)
 
 #### Use case 2
 
 To power a Passive PoE device, the RBGPOE-CON-HP should be used. Grounded or floating **PSU** can be used for redundancy.
 
-![Use case 2: CRS320-8P-8B-4S+RM feeding a NetMetal ax through RBGPOE-CON-HP, with a grounded or floating PSU](./img/case2.webp)
+![Use case 2: CRS320-8P-8B-4S+RM feeding a NetMetal ax through RBGPOE-CON-HP, with a grounded or floating PSU](../img/case2.webp)
 
 #### Use case 3 - Special cases for 802.3 af/at Powered Device with non-isolated PoE
 
@@ -113,7 +113,7 @@ To power a Passive PoE device, the RBGPOE-CON-HP should be used. Grounded or flo
 - Grounded PSU can't be used for Powered Devices at the same time.
 - An SFP cage, USB and RS232 ports should not have a connection to the ground.
 
-![Case 3 diagram: CRS320-8P-8B-4S+RM with non-isolated PDs, grounded PSU and RBGPOE-CON-HP](./img/case3.webp)
+![Case 3 diagram: CRS320-8P-8B-4S+RM with non-isolated PDs, grounded PSU and RBGPOE-CON-HP](../img/case3.webp)
 
 ## Reset button
 
@@ -178,7 +178,7 @@ Package includes the following accessories that come with the device:
 
 ![CRS320-8P-8B-4S+RM accessories: IEC cord and rackmount ears](../img/image2020-2-24_14-29-25.webp)
 
-See the [MikroTik wired interface compatibility](./docs/wired-connections/mikrotik-wired-interface-compatibility/) table for supported SFP modules.
+See the [MikroTik wired interface compatibility](../docs/wired-connections/mikrotik-wired-interface-compatibility.md) table for supported SFP modules.
 
 ## Operating system support
 

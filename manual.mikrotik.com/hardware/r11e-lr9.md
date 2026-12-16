@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik R11e-LR9: configuration, specifications, safety warnings and regulatory compliance. R11e-LR9 - LR mPCIe Gateway module.
 
-![R11e-LR9](./img/api_r11e-lr9.webp)
+![R11e-LR9](../img/api_r11e-lr9.webp)
 
 R11e-LR9 - LR mPCIe Gateway module. It can be integrated into a RouterBOARD product with mPCIe slot. Requires Lora package installation to configure in RouterOS.
 
@@ -55,7 +55,7 @@ R11e-LR9 for professional use. Each of the cards comes in ESD protective packagi
 
 If your device does not have internal antennas, it is possible to connect to the external antennas by adding cable connectors, product code — [ACSMAUFL](https://mikrotik.com/product/acsmaufl). Please connect and disconnect the antenna, when the device is turned off!
 
-![R11e-LR9 module with an arrow at the antenna connector](./img/worddav85027cfdafde63daba8ed361a5d5b66c.webp)
+![R11e-LR9 module with an arrow at the antenna connector](../img/worddav85027cfdafde63daba8ed361a5d5b66c.webp)
 
 - Attach antenna cable to the connector on the module:
 

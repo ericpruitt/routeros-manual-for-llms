@@ -5,7 +5,7 @@ A router with two internet links can use the second link when the first one fail
 - Check the gateway of each provider. This is simple, but it does not see a failure inside the network of the provider.
 - Check hosts on the internet through each link, with recursive routes. This also sees a failure behind the gateway.
 
-![A router with a LAN and two links to two internet providers](./img/failover-wan-backup-01.webp)
+![A router with a LAN and two links to two internet providers](../../../img/failover-wan-backup-01.webp)
 
 In the examples, the first provider (ISP1) is on `ether1` with the gateway 10.111.0.1, and the second (ISP2) is on `ether2` with the gateway 10.112.0.1. ISP1 is the main link.
 
@@ -38,9 +38,21 @@ add distance=1 gateway=10.111.0.1 check-gateway=ping
 add distance=2 gateway=10.112.0.1 check-gateway=ping
 ```
 
-With `check-gateway=ping`, the router pings the gateway of the route. When the gateway does not answer, the route becomes inactive, and the route with the next distance takes over. When the gateway answers again, the first route becomes active again. [Routing decision](./docs/user-guides/routing-and-networking-protocols/routing-decision/) describes the timing of the check.
+With `check-gateway=ping`, the router pings the gateway of the route. When the gateway does not answer, the route becomes inactive, and the route with the next distance takes over. When the gateway answers again, the first route becomes active again. [Routing decision](../../user-guides/routing-and-networking-protocols/routing-decision.md) describes the timing of the check.
 
 In `/ip/route/print`, the route of ISP1 has the flag `A` (active). After the gateway of ISP1 stops answering, this route gets the flag `I` (inactive) and the route of ISP2 becomes active. The router pings the gateway every 10 seconds and needs three failed checks in a row, so this takes about 20 seconds with the default timing.
+
+### Change the gateway check timing
+
+To detect a failed link faster, for example to keep payment terminals and remote desktop sessions from timing out, shorten the gateway check in `/routing/settings`:
+
+```ros
+/routing/settings
+set check-gateway-ping-interval=1s check-gateway-ping-timeout=500ms \
+    check-gateway-ping-count=1
+```
+
+The router then checks the gateway every second, waits up to 500 ms for a reply, and marks the gateway unreachable after two missed checks, so failover takes about 2 seconds. The settings apply to all routes with `check-gateway=ping` on the router. A shorter interval sends more probes and marks a route inactive on a short loss of replies, so choose values that fit the quality of the links.
 
 An answer from the gateway shows only that the link between the router and the gateway works. The gateway can answer while the provider has no connection to the internet, and then the router keeps using a link that does not work.
 
@@ -60,7 +72,7 @@ add distance=2 gateway=8.8.4.4 target-scope=11 check-gateway=ping
 
 These are recursive routes: the gateway of a default route is not directly connected, and the router finds the way to it through another route. `scope` and `target-scope` decide which routes may be used for this: a route resolves its gateway through routes whose `scope` is not greater than its `target-scope`. The host routes have `scope=10`, and the default routes have `target-scope=11`.
 
-The `scope=10` counts. A static route has the default scope of 30, and a host route that kept the default could not resolve the gateway of the route with `target-scope=11`: the default route would then have no valid next hop and stays inactive. [Routing decision](./docs/user-guides/routing-and-networking-protocols/routing-decision/) lists the default `scope` and `target-scope` of connected, IGP, static and BGP routes.
+The `scope=10` counts. A static route has the default scope of 30, and a host route that kept the default could not resolve the gateway of the route with `target-scope=11`: the default route would then have no valid next hop and stays inactive. [Routing decision](../../user-guides/routing-and-networking-protocols/routing-decision.md) lists the default `scope` and `target-scope` of connected, IGP, static and BGP routes.
 
 The detail output shows the real next hop of each default route in `immediate-gw`:
 
@@ -108,11 +120,11 @@ The two routes with the distance 1 are one ECMP route (flag `+`) while both host
 
 A connection that is open when the route changes can break. The devices open it again. New connections use the link of the active route.
 
-To use both links at the same time, see [Per connection classifier](./docs/high-availability-solutions/load-balancing/per-connection-classifier/).
+To use both links at the same time, see [Per connection classifier](per-connection-classifier.md).
 
 ## Read more
 
-- [`/ip/route`](./docs/cli-reference/ip/route/)
-- [Routing decision](./docs/user-guides/routing-and-networking-protocols/routing-decision/)
-- [Load Balancing](./docs/high-availability-solutions/load-balancing/)
-- [Per connection classifier](./docs/high-availability-solutions/load-balancing/per-connection-classifier/)
+- [`/ip/route`](../../cli-reference/ip/route.md)
+- [Routing decision](../../user-guides/routing-and-networking-protocols/routing-decision.md)
+- [Load Balancing](../load-balancing.md)
+- [Per connection classifier](per-connection-classifier.md)

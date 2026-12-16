@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CRS304-4XG-IN: first-time setup, powering, ports, mounting, configuration, reset button, accessories, specifications and safety warnings. This is a compact and powerful device designed to...
 
-![CRS304-4XG-IN](./img/api_crs304-4xg-in.jpg)
+![CRS304-4XG-IN](../img/api_crs304-4xg-in.jpg)
 
 ## [CRS304-4XG-IN](https://mikrotik.com/product/crs304_4xg_in)
 
@@ -36,9 +36,9 @@ This is a compact and powerful device designed to simplify your 10 Gigabit netwo
 
 This indoor switch offers multiple mounting options, including a side DIN rail mount and standard screw points on the back for easy integration. The DIN rail mount can also be repositioned to the back.
 
-![CRS304-4XG-IN dimensioned side view with the DIN rail mount](./img/image-2024-9-27_13-50-47.webp)
+![CRS304-4XG-IN dimensioned side view with the DIN rail mount](../img/image-2024-9-27_13-50-47.webp)
 
-![CRS304-4XG-IN dimensioned drawing with DIN rail and wall mounting options](./img/image-2024-9-27_13-50-5.webp)
+![CRS304-4XG-IN dimensioned drawing with DIN rail and wall mounting options](../img/image-2024-9-27_13-50-5.webp)
 
 ## Powering
 
@@ -62,9 +62,9 @@ Full documentation for RouterOS is available at [https://mt.lv/help](https://mt.
 
 Open `http://192.168.88.1` in a web browser to start setup. If the IP address is unavailable, use **WinBox** and choose the "**Neighbors**" tab to find the device. Proceed to connect using the MAC address. The username is "**admin**", and there is no password (or, for some models, check user and wireless passwords on the sticker).
 
-The device is equipped with an RS-232 serial port, set by default to 115200 bit/s, 8 data bits, 1 stop bit, no parity. For recovery purposes, it is possible to reinstall the device from the network, see the [Reset button](./hardware/crs304-4xg-in/#reset-button).
+The device is equipped with an RS-232 serial port, set by default to 115200 bit/s, 8 data bits, 1 stop bit, no parity. For recovery purposes, it is possible to reinstall the device from the network, see the [Reset button](#reset-button).
 
-The Marvell Prestera switch chip features are described in the [Marvell Prestera switch chip features](./docs/bridging-and-switching/marvell-prestera-switch-chip-features/) manual.
+The Marvell Prestera switch chip features are described in the [Marvell Prestera switch chip features](../docs/bridging-and-switching/marvell-prestera-switch-chip-features.md) manual.
 
 ## Extension slots and ports
 
@@ -106,7 +106,7 @@ For more information about this product, specification and pictures please visit
 
 Package includes the following accessories that come with the device:
 
-![CRS304-4XG-IN accessories: 48 V 0.95 A power adapter and fastening set with DIN rail mount](./img/image-2024-9-27_13-25-52.webp)
+![CRS304-4XG-IN accessories: 48 V 0.95 A power adapter and fastening set with DIN rail mount](../img/image-2024-9-27_13-25-52.webp)
 
 ## Operating system support
 

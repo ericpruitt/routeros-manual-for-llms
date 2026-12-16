@@ -10,7 +10,7 @@ WinBox connects to the router's `winbox` service on TCP port 8291. To move WinBo
 /ip/service/set winbox port=9999
 ```
 
-To limit which addresses can connect, see [Services](./docs/system-information-and-utilities/services/#limit-who-can-use-a-service).
+To limit which addresses can connect, see [Services](../system-information-and-utilities/services.md#limit-who-can-use-a-service).
 
 The following security features are used:
 
@@ -20,7 +20,7 @@ The following security features are used:
 - WinBox uses AES128-CBC-SHA as an encryption algorithm.
 
 :::info
-WinBox v4 replaces the legacy Windows-based WinBox v3. If you are still using the older version, see the [WinBox v3 (Legacy)](./docs/management-tools/winbox-legacy.md) page.
+WinBox v4 replaces the legacy Windows-based WinBox v3. If you are still using the older version, see the [WinBox v3 (Legacy)](winbox-legacy.md) page.
 
 :::
 
@@ -113,25 +113,25 @@ The Login interface can be divided into two sections:
 
 Elements that are not covered by the above sections are described in General WinBox settings and more.
 
-![WinBox login interface](./img/new_winbox_1_login_interface.webp)
+![WinBox login interface](../../img/new_winbox_1_login_interface.webp)
 
 ### Login section
 
 Login section is used for entering device credentials and connecting to the devices. Its elements:
 
-![WinBox login section](./img/new_winbox_2_login_section.webp)
+![WinBox login section](../../img/new_winbox_2_login_section.webp)
 
 **Login section elements:**
 
 | Element | Description |
 | :-- | :-- |
-| ![Connect to](./img/new_winbox_table_2_1.webp) | **Connect to** - Address field. Supported address formats are: MAC, IPv4, [IPv6], domain name. (IPv6 should specifically be used in square brackets) You can also enter a custom port after the IP address, separated by a colon (e.g., `192.168.88.1:9999`). The port can be changed in the RouterOS [Services](./docs/system-information-and-utilities/services/) menu.|
-| ![Login](./img/new_winbox_table_2_2.webp) | **Login** - Username field. |
-| ![Password](./img/new_winbox_table_2_3.webp) | **Password** - Password field. The Remember password check mark can be used to save passwords between sessions.|
-| ![Workspace](./img/new_winbox_table_2_4.webp) | **Workspace** - Workspace selection dropdown menu. (see Workspaces section)|
-| ![RoMON Agent](./img/new_winbox_table_2_5.webp) | **RoMON Agent** - RoMON Agent selection dropdown menu. Allows to connect to the device using MAC address through RoMON "proxy". For more information see [RoMON documentation](./docs/management-tools/romon.md). |
-| ![Connect](./img/new_winbox_table_2_6.webp) | **Connect** - connect button cluster:  - **Connect** - initiates connection to the router  - **Connect to RoMON** - initiates connection to the RoMON "proxy". For more information see [RoMON documentation](./docs/management-tools/romon.md).  - **Open in new** - when enabled, opens the router's configuration interface in a new window. (works only with the **Connect** button, not with **Connect to RoMON** button)|
-| ![Save to list](./img/new_winbox_table_2_7.webp) | **Save to list** - Allows to save router credentials to the Saved list. Additional parameters:  - **Group** - the group the entry will belong to, which allows for easier sorting of saved entries  - **Comment** - allows to add device description or other useful information  - **with password** - when enabled, the password is saved along with other credentials. If disabled, the password must be entered manually each time a saved entry is used.|
+| ![Connect to](../../img/new_winbox_table_2_1.webp) | **Connect to** - Address field. Supported address formats are: MAC, IPv4, [IPv6], domain name. (IPv6 should specifically be used in square brackets) You can also enter a custom port after the IP address, separated by a colon (e.g., `192.168.88.1:9999`). The port can be changed in the RouterOS [Services](../system-information-and-utilities/services.md) menu.|
+| ![Login](../../img/new_winbox_table_2_2.webp) | **Login** - Username field. |
+| ![Password](../../img/new_winbox_table_2_3.webp) | **Password** - Password field. The Remember password check mark can be used to save passwords between sessions.|
+| ![Workspace](../../img/new_winbox_table_2_4.webp) | **Workspace** - Workspace selection dropdown menu. (see Workspaces section)|
+| ![RoMON Agent](../../img/new_winbox_table_2_5.webp) | **RoMON Agent** - RoMON Agent selection dropdown menu. Allows to connect to the device using MAC address through RoMON "proxy". For more information see [RoMON documentation](romon.md). |
+| ![Connect](../../img/new_winbox_table_2_6.webp) | **Connect** - connect button cluster:  - **Connect** - initiates connection to the router  - **Connect to RoMON** - initiates connection to the RoMON "proxy". For more information see [RoMON documentation](romon.md).  - **Open in new** - when enabled, opens the router's configuration interface in a new window. (works only with the **Connect** button, not with **Connect to RoMON** button)|
+| ![Save to list](../../img/new_winbox_table_2_7.webp) | **Save to list** - Allows to save router credentials to the Saved list. Additional parameters:  - **Group** - the group the entry will belong to, which allows for easier sorting of saved entries  - **Comment** - allows to add device description or other useful information  - **with password** - when enabled, the password is saved along with other credentials. If disabled, the password must be entered manually each time a saved entry is used.|
 
 :::warning
 To connect to the device, use an IP address whenever possible. A MAC session uses network broadcasts and is not 100% reliable.
@@ -141,11 +141,11 @@ To connect to the device, use an IP address whenever possible. A MAC session use
 
 Device list section is used for navigating lists of saved and discovered devices.
 
-![WinBox saved device list](./img/new_winbox_4_saved_device_list.webp)
+![WinBox saved device list](../../img/new_winbox_4_saved_device_list.webp)
 
 Save frequently accessed routers in the **Saved** tab. Each entry can include:
 
-- **Address** - Address field. Supported address formats are: MAC, IPv4, [IPv6], domain name. (IPv6 should specifically be used in square brackets) You can also enter a custom port after the IP address, separated by a colon (e.g., `192.168.88.1:9999`). The port can be changed in the RouterOS [Services](./docs/system-information-and-utilities/services/) menu.
+- **Address** - Address field. Supported address formats are: MAC, IPv4, [IPv6], domain name. (IPv6 should specifically be used in square brackets) You can also enter a custom port after the IP address, separated by a colon (e.g., `192.168.88.1:9999`). The port can be changed in the RouterOS [Services](../system-information-and-utilities/services.md) menu.
 - **User** - username for authentication.
 - **Password** - password for authentication. (not shown in the table for security reasons)
 - **Group** - group the entry belongs to.
@@ -167,7 +167,7 @@ WinBox provides the **Set file password** action, which encrypts all saved passw
 
 For additional protection, use your operating system's built-in tools, for example BitLocker or EFS on Windows and FileVault on macOS, to encrypt the WinBox folder and protect it from unauthorized access.
 
-![WinBox neighbors device list](./img/new_winbox_5_neighbor_device_list.webp)
+![WinBox neighbors device list](../../img/new_winbox_5_neighbor_device_list.webp)
 
 Use the **Neighbors** tab to discover available routers on the network. From the list, select a router and then select **Connect**. Click the IP or MAC address column to choose which address to use for the connection.
 
@@ -179,9 +179,9 @@ Use the **Neighbors** tab to discover available routers on the network. From the
 Neighbor discovery also shows devices that are not compatible with WinBox, such as Cisco routers using CDP (Cisco Discovery Protocol). Connecting to a SwOS device opens a web browser instead.
 :::
 
-![WinBox RoMON Neighbor device list](./img/new_winbox_6_romon_device_list.webp)
+![WinBox RoMON Neighbor device list](../../img/new_winbox_6_romon_device_list.webp)
 
-Use the **RoMON Neighbors** tab to discover routers reachable through the RoMON overlay network. From the list, select a router and then select **Connect** to open a RoMON session through the selected agent via MAC address. For agent selection, see the **RoMON Agent** field in the Login section. For more information see dedicated [RoMON documentation](./docs/management-tools/romon.md).
+Use the **RoMON Neighbors** tab to discover routers reachable through the RoMON overlay network. From the list, select a router and then select **Connect** to open a RoMON session through the selected agent via MAC address. For agent selection, see the **RoMON Agent** field in the Login section. For more information see dedicated [RoMON documentation](romon.md).
 
 ## Configuration interface
 
@@ -192,28 +192,28 @@ After entering router credentials or using saved ones and connecting through the
 - **Work area section** in the middle - area where all internal windows are opened.
 - **Resources section** at the bottom - contains general device information.
 
-![WinBox configuration interface](./img/new_winbox_7_configuration_interface.webp)
+![WinBox configuration interface](../../img/new_winbox_7_configuration_interface.webp)
 
 ### Toolbar section
 
-![WinBox toolbar section](./img/new_winbox_8_toolbar.webp)
+![WinBox toolbar section](../../img/new_winbox_8_toolbar.webp)
 
 **Toolbar section elements:**
 
 | Element | Description |
 | :-- | :-- |
-| ![Workspace](./img/new_winbox_table_4_1.webp) | **Workspace** - Workspace selection dropdown menu. (see Workspaces section) |
-| ![Opened windows list](./img/new_winbox_table_4_2.webp) | **Opened windows list** - list of all currently opened internal WinBox windows. This list allows to easily select the necessary window or close the unnecessary ones.  **Sub-menu:**  ![Opened windows list with the open windows](./img/new_winbox_table_4_2_example1.webp) |
-| ![Menu search](./img/new_winbox_table_4_3.webp) | **Menu search** - Allows to search for the menu using its name. For search to work you need to enter **at least three symbols**.  **Sub-menu:**  ![Menu search with results](./img/new_winbox_table_4_3_example1.webp) |
-| ![Undo](./img/new_winbox_table_4_4.webp) | **Undo** and **Redo** - **Undo** (left button) reverts the last change, **Redo** (right button) adds this change back. Maximum possible amount of the commands that can be undone is 100. For more information you can see [**Configuration Management** documentation](./docs/getting-started/configuration-management/#undo-and-redo-changes). |
-| ![Safe Mode toggle](./img/new_winbox_table_4_5.webp) | **Safe Mode toggle** - allows to enable **Safe Mode** to prevent accidental session disconnects. For more information please see [**Safe Mode** documentation](./docs/management-tools/console/#safe-mode). |
-| ![Disconnect](./img/new_winbox_table_4_6.webp) | **Disconnect** - end current session and return to **Login interface**. |
+| ![Workspace](../../img/new_winbox_table_4_1.webp) | **Workspace** - Workspace selection dropdown menu. (see Workspaces section) |
+| ![Opened windows list](../../img/new_winbox_table_4_2.webp) | **Opened windows list** - list of all currently opened internal WinBox windows. This list allows to easily select the necessary window or close the unnecessary ones.  **Sub-menu:**  ![Opened windows list with the open windows](../../img/new_winbox_table_4_2_example1.webp) |
+| ![Menu search](../../img/new_winbox_table_4_3.webp) | **Menu search** - Allows to search for the menu using its name. For search to work you need to enter **at least three symbols**.  **Sub-menu:**  ![Menu search with results](../../img/new_winbox_table_4_3_example1.webp) |
+| ![Undo](../../img/new_winbox_table_4_4.webp) | **Undo** and **Redo** - **Undo** (left button) reverts the last change, **Redo** (right button) adds this change back. Maximum possible amount of the commands that can be undone is 100. For more information you can see [**Configuration Management** documentation](../getting-started/configuration-management.md#undo-and-redo-changes). |
+| ![Safe Mode toggle](../../img/new_winbox_table_4_5.webp) | **Safe Mode toggle** - allows to enable **Safe Mode** to prevent accidental session disconnects. For more information please see [**Safe Mode** documentation](console.md#safe-mode). |
+| ![Disconnect](../../img/new_winbox_table_4_6.webp) | **Disconnect** - end current session and return to **Login interface**. |
 
 ### Sidebar section
 
 Sidebar contains a list of all available menus and sub-menus. This list changes depending on what packages are installed.
 
-![WinBox sidebar section](./img/new_winbox_9_sidebar.webp)
+![WinBox sidebar section](../../img/new_winbox_9_sidebar.webp)
 
 ### Work area section
 
@@ -259,7 +259,7 @@ Changes are saved and persist between sessions.
 
 Shows general router information and resources. Some fields are interactive - clicking a field opens the relevant section in the configuration interface.
 
-![WinBox resources section](./img/new_winbox_11_resources.webp)
+![WinBox resources section](../../img/new_winbox_11_resources.webp)
 
 From left to right fields as follows:
 
@@ -281,33 +281,33 @@ This section covers WinBox GUI settings and miscellaneous elements that are not 
 
 | Element | Description |
 | :-- | :-- |
-| ![Create new session](./img/new_winbox_table_1_1.webp) | **Create new session** - Located on the top right. This button opens new WinBox window. |
-| ![Settings/App information](./img/new_winbox_table_1_2.webp) | **Settings/App information** - Located on the top right. Opens dropdown menu with the following elements:   - **Settings** - GUI Settings menu   - **Shortcuts** - information about available shortcut combinations   - **About** - application information such as version, useful links, licenses information   - **Quit** - close WinBox application |
-| ![WinBox update notification](./img/new_winbox_table_1_3.webp) | **WinBox update notification** - Located on the top right. **Appears only when WinBox update is available**, allows to download latest version of WinBox without accessing [MikroTik website](https://mikrotik.com/winbox). |
-| ![RouterOS update notification](./img/new_winbox_table_1_4.webp) | **RouterOS update notification** - Located on the top right. **Appears only in configuration interface when RouterOS update is available**, allows to download latest version of RouterOS without accessing [package menu](./docs/getting-started/installation-and-upgrade/packages/#install-a-package-from-the-router) or manually uploading packages. |
+| ![Create new session](../../img/new_winbox_table_1_1.webp) | **Create new session** - Located on the top right. This button opens new WinBox window. |
+| ![Settings/App information](../../img/new_winbox_table_1_2.webp) | **Settings/App information** - Located on the top right. Opens dropdown menu with the following elements:   - **Settings** - GUI Settings menu   - **Shortcuts** - information about available shortcut combinations   - **About** - application information such as version, useful links, licenses information   - **Quit** - close WinBox application |
+| ![WinBox update notification](../../img/new_winbox_table_1_3.webp) | **WinBox update notification** - Located on the top right. **Appears only when WinBox update is available**, allows to download latest version of WinBox without accessing [MikroTik website](https://mikrotik.com/winbox). |
+| ![RouterOS update notification](../../img/new_winbox_table_1_4.webp) | **RouterOS update notification** - Located on the top right. **Appears only in configuration interface when RouterOS update is available**, allows to download latest version of RouterOS without accessing [package menu](../getting-started/installation-and-upgrade/packages.md#install-a-package-from-the-router) or manually uploading packages. |
 
 ### GUI Settings menu
 
 WinBox v4 features an advanced GUI customization menu that allows to change multiple attributes of how WinBox displays information. Its settings:
 
-![WinBox GUI Settings menu](./img/new_winbox_3_settings_menu.webp)
+![WinBox GUI Settings menu](../../img/new_winbox_3_settings_menu.webp)
 
 **GUI Settings elements:**
 
 | Element | Description |
 | :-- | :-- |
-| ![Hide password](./img/new_winbox_table_3_1.webp) | **Hide password** - replaces contents of RouterOS sensitive fields with asterisks. ([list of sensitive parameters](./docs/getting-started/configuration-management/list-of-menus-with-sensitive-parameters/)) |
-| ![Comment Type](./img/new_winbox_table_3_2.webp) | **Comment Type** - selects whether comments are displayed as a header for the entry or as a separate column. |
-| ![Comment column in front](./img/new_winbox_table_3_3.webp) | **Comment column in front** - when column Comment type is selected ensures that comment is placed before all other columns. |
-| ![Table tools position](./img/new_winbox_table_3_4.webp) | **Table tools position** - selects whether tools for the specific table are displayed on the right side of the internal WinBox window or as a single button with dropdown menu in the toolbar of the internal WinBox window. |
-| ![Table column separator](./img/new_winbox_table_3_5.webp) | **Table column separator** - selects if vertical lines separating columns should be displayed or not.|
+| ![Hide password](../../img/new_winbox_table_3_1.webp) | **Hide password** - replaces contents of RouterOS sensitive fields with asterisks. ([list of sensitive parameters](../getting-started/configuration-management/list-of-menus-with-sensitive-parameters.md)) |
+| ![Comment Type](../../img/new_winbox_table_3_2.webp) | **Comment Type** - selects whether comments are displayed as a header for the entry or as a separate column. |
+| ![Comment column in front](../../img/new_winbox_table_3_3.webp) | **Comment column in front** - when column Comment type is selected ensures that comment is placed before all other columns. |
+| ![Table tools position](../../img/new_winbox_table_3_4.webp) | **Table tools position** - selects whether tools for the specific table are displayed on the right side of the internal WinBox window or as a single button with dropdown menu in the toolbar of the internal WinBox window. |
+| ![Table column separator](../../img/new_winbox_table_3_5.webp) | **Table column separator** - selects if vertical lines separating columns should be displayed or not.|
 |  | **Confirm item removal** - asks for confirmation before items are removed from tables. |
-| ![Table row height](./img/new_winbox_table_3_6.webp) | **Table row height** - value from 0 to 20, changes row's vertical padding, higher values provide more padding improving distinction between rows.|
+| ![Table row height](../../img/new_winbox_table_3_6.webp) | **Table row height** - value from 0 to 20, changes row's vertical padding, higher values provide more padding improving distinction between rows.|
 |  | **Theme** - **Auto**, **Dark** or **Light** color scheme for the application. |
-| ![Resource panel](./img/new_winbox_table_3_8.webp) | **Resource panel** - selects whether to display router resource/identity information at the bottom of the WinBox window in the configuration interface.|
-| ![GUI font](./img/new_winbox_table_3_9.webp) | **GUI font** - allows to select which font will be used all across the WinBox application. Additional parameters:  - **Regular** - value from 300 to 600, allows to change thickness of regular text all across the WinBox application  - **Bold** - value from -100 to 300, allows to change thickness of bold text all across the WinBox application  - **Spacing** - value from -1 to 1, allows to change spacing between characters. |
-| ![GUI scaling](./img/new_winbox_table_3_10.webp) | **GUI scaling** - values from 67% to 250%, allows to change size of the UI. Opens sub-menu in the bottom right corner.  **Sub-menu:**  ![GUI scaling sub-menu with Global zoom, UI size and Spacing](./img/new_winbox_table_3_10_example1.webp)  - **Global zoom** - Changes both **UI size** and **Spacing**  - **UI size** - changes size of the UI elements  - **Spacing** - changes spacing between UI elements |
-| ![Buffer size](./img/new_winbox_terminal_scrollback.png) | **Buffer size** - maximum number of lines kept in terminal scrollback (100 to 100000). Applies to newly opened terminals. |
+| ![Resource panel](../../img/new_winbox_table_3_8.webp) | **Resource panel** - selects whether to display router resource/identity information at the bottom of the WinBox window in the configuration interface.|
+| ![GUI font](../../img/new_winbox_table_3_9.webp) | **GUI font** - allows to select which font will be used all across the WinBox application. Additional parameters:  - **Regular** - value from 300 to 600, allows to change thickness of regular text all across the WinBox application  - **Bold** - value from -100 to 300, allows to change thickness of bold text all across the WinBox application  - **Spacing** - value from -1 to 1, allows to change spacing between characters. |
+| ![GUI scaling](../../img/new_winbox_table_3_10.webp) | **GUI scaling** - values from 67% to 250%, allows to change size of the UI. Opens sub-menu in the bottom right corner.  **Sub-menu:**  ![GUI scaling sub-menu with Global zoom, UI size and Spacing](../../img/new_winbox_table_3_10_example1.webp)  - **Global zoom** - Changes both **UI size** and **Spacing**  - **UI size** - changes size of the UI elements  - **Spacing** - changes spacing between UI elements |
+| ![Buffer size](../../img/new_winbox_terminal_scrollback.png) | **Buffer size** - maximum number of lines kept in terminal scrollback (100 to 100000). Applies to newly opened terminals. |
 |  | **GUI file cache** - WinBox caches the GUI files downloaded from routers locally and cleans them automatically; **Clear cache** removes them. |
 
 ### Workspaces

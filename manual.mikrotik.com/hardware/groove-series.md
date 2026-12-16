@@ -10,7 +10,7 @@
 
 :::
 
-![Groove-series](./img/api_rbgroovea-52hpn.jpg)
+![Groove-series](../img/api_rbgroovea-52hpn.jpg)
 
 The RouterBOARD Groove comes preinstalled in an outdoor case, with a built-in wireless interface, an
 N-Male antenna connector, and one 10/100 Ethernet connector which supports MDI-X auto-detection.

@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik Wireless Wire Dish (RBLHGG-60adkit): first-time setup, powering, ports, mounting, LEDs, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. The...
 
-![Wireless Wire Dish](./img/api_rblhgg-60adkit.jpg)
+![Wireless Wire Dish](../img/api_rblhgg-60adkit.jpg)
 
 ## [Wireless Wire Dish](https://mikrotik.com/product/wireless_wire_dish) (RBLHGG-60adkit)
 
@@ -45,20 +45,20 @@ The Wireless Wire Dish is a set of two LHG 60G devices that work in the 60 GHz w
 - Snap the assembled LHG unit to the grid in the appropriate locations.
 - Fix the legs in place with two self thread screws (Use Phillips screwdriver PH2).
 
-![LHG dish antenna front view with honeycomb grid](./img/worddavc893c24e5100f2845980f2d3e5241b28.webp)
+![LHG dish antenna front view with honeycomb grid](../img/worddavc893c24e5100f2845980f2d3e5241b28.webp)
 
 ## Mounting
 
-![Pole mounting bracket with U bolt, screws, washers and nuts](./img/worddav40164c36a87ed55c59220370705742ba.webp)
+![Pole mounting bracket with U bolt, screws, washers and nuts](../img/worddav40164c36a87ed55c59220370705742ba.webp)
 
 - Attach the mounting assembly to the back of the device with four provided screws.
 - Mount the assembled unit to the pole using the provided U bolt clamp. The clamping diameter with the provided steel clamp is 35 – 70 mm.
 
-![Dish device mounted on a pole, side view](./img/worddavceb76a886f913df623cb750087a845c7.webp)
+![Dish device mounted on a pole, side view](../img/worddavceb76a886f913df623cb750087a845c7.webp)
 
 - Use the Aim tool to adjust your device. See the [Wireless Wire Dish product page](https://mikrotik.com/product/wireless_wire_dish) for mounting instructions.
 
-![Rear of the dish device with the mounting assembly and a grounding screw](./img/worddav5e6fe1d4900e51d20aa24c5099f03b9a.webp)
+![Rear of the dish device with the mounting assembly and a grounding screw](../img/worddav5e6fe1d4900e51d20aa24c5099f03b9a.webp)
 
 The device includes a grounding connection (marked ⏚) which you should connect to the grounding installation of the tower or building where the device will be used. This is to substantially reduce the risk of ESD and lightning damage. Grounding connector included in the package.
 
@@ -85,7 +85,7 @@ Maximum power consumption 5 W.
 
 Full RouterOS documentation is located here: https://mt.lv/help Devices included in the Wireless Wire dish kit have been preconfigured with 60GHz and Ethernet interfaces in bridge mode. Another configuration has to be applied according to the documentation manual linked above.
 Connect each of the Wireless Wire dish devices to your network using an Ethernet cable. To be able to communicate between these networks, devices have to be pointed at each other and be in direct line of sight. Once connected the devices will automatically bridge both networks.
-Please get yourself familiar with additional information on the [W60G interface](./docs/wireless/w60g/).
+Please get yourself familiar with additional information on the [W60G interface](../docs/wireless/w60g.md).
 Access devices by Ethernet cable, using the MikroTik WinBox utility. WinBox should be used to connect to the default IP address of 192.168.88.2 for the master device and 192.168.88.3 for the slave device. Username for login is admin and password is printed on the label that can be found inside the device cover.
 For recovery purposes, it is possible to boot the device for reinstallation, see section .
 

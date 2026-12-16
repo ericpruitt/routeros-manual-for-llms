@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CRS812-8DS-2DQ-2DDQ-RM: first-time setup, powering, ports, mounting, LEDs, configuration, accessories and safety warnings. This switch is your next leap forward – a powerful, efficient,...
 
-![CRS812-8DS-2DQ-2DDQ-RM](./img/api_crs812-8ds-2dq-2ddq-rm.jpg)
+![CRS812-8DS-2DQ-2DDQ-RM](../img/api_crs812-8ds-2dq-2ddq-rm.jpg)
 
 This switch is your next leap forward – a powerful, efficient, and cost-effective way to bring 50G, 200G, and 400G into your rack. Quad-core 2 GHz ARM CPU, dual-redundant power supplies and 4x hot-swap cooling fans, 2x 10G Ethernet, 8x 50G SFP56, 2x 200G QSFP56, and 2x 400G QSFP56-DD ports. See the [CRS812 DDQ product page](https://mikrotik.com/product/crs812_ddq) for full specifications and brochures.
 
@@ -39,13 +39,13 @@ The device is designed for indoor use and can be either mounted in a rack enclos
 
 - Attach the Rackmount ears to the front sides of the device.
 
-![Drawing of the rackmount ear and its screws about to be attached to the CRS812 front side](./img/image-2025-9-25_15-0-43.webp)
+![Drawing of the rackmount ear and its screws about to be attached to the CRS812 front side](../img/image-2025-9-25_15-0-43.webp)
 
-![Drawing of the rackmount ear attached to the front of the CRS812](./img/image-2025-9-25_15-1-1.webp)
+![Drawing of the rackmount ear attached to the front of the CRS812](../img/image-2025-9-25_15-1-1.webp)
 
-![Drawing of a small rear rackmount support ear with screws at the rear side of the CRS812](./img/image-2025-9-25_15-2-13.webp)
+![Drawing of a small rear rackmount support ear with screws at the rear side of the CRS812](../img/image-2025-9-25_15-2-13.webp)
 
-![Drawing of the rear rackmount support ear attached to the CRS812](./img/image-2025-9-25_15-2-33.webp)
+![Drawing of the rear rackmount support ear attached to the CRS812](../img/image-2025-9-25_15-2-33.webp)
 
 1. Attach the small rear Rackmount support ears to both sides of the device.
 
@@ -103,7 +103,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 - Hot-swap cooling fans: Four.
 - Operating temperature: -10°C to +50°C.
 - IP: 20.
-See the [MikroTik wired interface compatibility](./docs/wired-connections/mikrotik-wired-interface-compatibility/) table for supported SFP modules.
+See the [MikroTik wired interface compatibility](../docs/wired-connections/mikrotik-wired-interface-compatibility.md) table for supported SFP modules.
 
 ## LED indicators
 
@@ -118,7 +118,7 @@ See the [MikroTik wired interface compatibility](./docs/wired-connections/mikrot
 
 Package includes the following accessories that come with the device:
 
-![CRS812-8DS-2DQ-2DDQ-RM accessories: two IEC cords, rackmount rear support ears, rackmount ears and K-82 fastening set](./img/image-2025-9-30_14-53-22.webp)
+![CRS812-8DS-2DQ-2DDQ-RM accessories: two IEC cords, rackmount rear support ears, rackmount ears and K-82 fastening set](../img/image-2025-9-30_14-53-22.webp)
 
 ## Operating system support
 

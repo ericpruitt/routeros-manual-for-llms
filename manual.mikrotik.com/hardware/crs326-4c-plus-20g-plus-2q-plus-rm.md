@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CRS326-4C+20G+2Q+RM: first-time setup, powering, ports, mounting, configuration, reset button, accessories and safety warnings. The CRS326-4C+20G+2Q+RM is a network switch with twenty...
 
-![CRS326-4C+20G+2Q+RM](./img/api_crs326-4c_20g_2q_rm.jpg)
+![CRS326-4C+20G+2Q+RM](../img/api_crs326-4c_20g_2q_rm.jpg)
 
 The CRS326-4C+20G+2Q+RM is a network switch with twenty 2.5G Ethernet ports, four 2.5/10G SFP+ ports and one 100M and two 40G QSFP+ ports. The device is ready to use as a switch. See the [CRS326-4C+20G+2Q+RM product page](https://mikrotik.com/product/crs326_4c_20g_2q_rm) for full specifications and brochures.
 

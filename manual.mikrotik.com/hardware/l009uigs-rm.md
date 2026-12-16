@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik L009UiGS-RM: first-time setup, powering, ports, mounting, LEDs, configuration, reset button, accessories, specifications and safety warnings. L009 is more than just a router.
 
-![L009UiGS-RM](./img/api_l009uigs-rm.jpg)
+![L009UiGS-RM](../img/api_l009uigs-rm.jpg)
 
 ## [L009UiGS-RM](https://mikrotik.com/product/l009uigs_rm)
 
@@ -52,13 +52,13 @@ The power consumption under maximum load can reach 40 W. The device accepts powe
 
 ## Configuration
 
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](./hardware/l009uigs-rm/#reset-button).
+RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](#reset-button).
 
 ## Mounting
 
 The device is designed to use indoors and it can be mounted on the wall, or it can be placed on the desktop.
 
-![L009UiGS-RM with the red case and Ethernet ports](./img/2270_hi_res.webp)
+![L009UiGS-RM with the red case and Ethernet ports](../img/2270_hi_res.webp)
 
 - Find the designed mounting holes on both sides of the device, as shown in the picture;
 - Use provided screws to secure the device to the wall;
@@ -111,7 +111,7 @@ The package includes the following accessories that come with the device:
 - SET1_ K-55 fastening set
 - PAD1_ 4 pcs Pad D=7; H=1.5 mm, one side adhesive 3M988T
 
-Please see the [MikroTik SFP module compatibility table](./docs/wired-connections/mikrotik-wired-interface-compatibility/).
+Please see the [MikroTik SFP module compatibility table](../docs/wired-connections/mikrotik-wired-interface-compatibility.md).
 
 ## Specifications
 

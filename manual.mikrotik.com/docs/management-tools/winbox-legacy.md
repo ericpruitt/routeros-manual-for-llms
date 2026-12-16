@@ -1,7 +1,7 @@
 # WinBox v3 (Legacy)
 
 :::warning
-This page documents the legacy WinBox v3 application, a Windows program that runs on Linux and macOS only with Wine. MikroTik now provides **WinBox v4**, a native cross-platform application for Windows, Linux, and macOS. See the [WinBox v4 documentation](./docs/management-tools/winbox.md) for the current version.
+This page documents the legacy WinBox v3 application, a Windows program that runs on Linux and macOS only with Wine. MikroTik now provides **WinBox v4**, a native cross-platform application for Windows, Linux, and macOS. See the [WinBox v4 documentation](winbox.md) for the current version.
 
 :::
 
@@ -23,7 +23,7 @@ WinBox loader can be downloaded from the [MikroTik download page](https://www.mi
 
 When you open the WinBox loader for the first time, the simple mode layout is used:
 
-![WinBox loader in simple mode with Connect To, Login and Password fields and the Neighbors list](./img/winbox-01.webp)
+![WinBox loader in simple mode with Connect To, Login and Password fields and the Neighbors list](../../img/winbox-01.webp)
 
 To connect to the router, enter the IP or MAC address of the router, specify the username and password (if any) and select the **Connect** button. You can also enter the port number after the IP address, separating them with a colon, like this 192.168.88.1:9999. The port can be changed in the RouterOS **services** menu.
 
@@ -34,7 +34,7 @@ It is recommended to use an IP address whenever possible. A MAC session uses net
 
 You can also use neighbor discovery to list available routers. Use the **Neighbors** tab:
 
-![WinBox loader Neighbors tab with the Refresh button and a list of discovered routers](./img/winbox-02.webp)
+![WinBox loader Neighbors tab with the Refresh button and a list of discovered routers](../../img/winbox-02.webp)
 
 From the list of discovered routers, you can select the IP or MAC address column to connect to that router. If you select the IP address then the IP is used to connect, but if you select the MAC Address then the MAC address is used to connect to the router.
 
@@ -46,7 +46,7 @@ Neighbor discovery shows also devices that are not compatible with WinBox, like 
 #### Buttons/check-boxes and Other Fields
 
 - **Connect** - Connect to the router.
-- **Connect To RoMON** - Connect to  [RoMON](./docs/management-tools/romon.md) Agent.
+- **Connect To RoMON** - Connect to  [RoMON](romon.md) Agent.
 - **Add/set** - Save/Edit any of the saved router entries in the **Managed** tab.
 - **Open In New Window** - Leaves the loader open in the background and opens new windows for each device to which connection is made.
 - **Connect To:** - Destination IP or MAC address of the router.
@@ -74,7 +74,7 @@ Neighbor discovery shows also devices that are not compatible with WinBox, like 
 
 Additional WinBox loader parameters are revealed when an **advanced mode** is enabled with *Tools → Advanced Mode:*
 
-![WinBox loader in advanced mode with extra Session, Note, Group and RoMON Agent fields](./img/winbox-03.webp)
+![WinBox loader in advanced mode with extra Session, Note, Group and RoMON Agent fields](../../img/winbox-03.webp)
 
 #### Buttons/check-boxes and Other Fields
 
@@ -162,7 +162,7 @@ The WinBox interface has been designed to be intuitive for most of the users. Th
 - The menu bar on the left - list of all available menus and sub-menus. This list changes depending on what packages are installed. For example, if the IPv6 package is disabled, then the **IPv6** menu and all its sub-menus are not displayed.
 - Work area - an area where all menu windows are opened.
 
-![WinBox main window with labelled title bar, undo/redo, menu bar, work area and secure mode indicator](./img/winbox-04.webp)
+![WinBox main window with labelled title bar, undo/redo, menu bar, work area and secure mode indicator](../../img/winbox-04.webp)
 
 The title bar shows information to identify with which router the WinBox session is opened. Information is displayed in the following format:
 
@@ -179,7 +179,7 @@ On the Main toolbar's left side is located:
 - **Safe Mode**
 - Currently loaded session
 
-More about Safe mode and undoing performed actions can be read [in this article](./docs/getting-started/configuration-management.md).
+More about Safe mode and undoing performed actions can be read [in this article](../getting-started/configuration-management.md).
 
 On the right side is located:
 
@@ -191,7 +191,7 @@ On the right side is located:
 
 WinBox has an MDI interface meaning that all menu configuration (child) windows are attached to the main (parent) WinBox window and are shown in the work area.
 
-![WinBox work area with Route List and Interface List child windows open](./img/winbox-05.webp)
+![WinBox work area with Route List and Interface List child windows open](../../img/winbox-05.webp)
 
 Child windows can not be dragged out of the working area. In the screenshot, the **Interface** window is dragged out of the visible working area and a horizontal scroll bar appeared at the bottom. If any window is outside the visible work area boundaries the vertical and/or horizontal scrollbars appear.
 
@@ -199,16 +199,16 @@ Child windows can not be dragged out of the working area. In the screenshot, the
 
 Each child window has its own toolbar. Most of the windows have the same set of toolbar buttons:
 
-- ![Add button (red plus sign)](./img/winbox-06.webp) **Add** - add a new item to the list.
-- ![Remove button (minus sign)](./img/winbox-07.webp) **Remove** - remove the selected item from the list.
-- ![Enable button (blue check mark)](./img/winbox-enable.png) **Enable** - enable the selected item (the same as **enable** command from console).
-- ![Disable button (red cross)](./img/winbox-disable.png) **Disable** - disable the selected item (the same as **disable** command from console).
-- ![Comment button (yellow note)](./img/winbox-comment.png) **Comment** - add or edit a comment.
-- ![Sort button (funnel)](./img/winbox-sort.png)  **Sort** - allows you to sort out items depending on various parameters.  [Sorting out displayed items](./docs/management-tools/winbox-legacy/#sorting-out-displayed-items)
+- ![Add button (red plus sign)](../../img/winbox-06.webp) **Add** - add a new item to the list.
+- ![Remove button (minus sign)](../../img/winbox-07.webp) **Remove** - remove the selected item from the list.
+- ![Enable button (blue check mark)](../../img/winbox-enable.png) **Enable** - enable the selected item (the same as **enable** command from console).
+- ![Disable button (red cross)](../../img/winbox-disable.png) **Disable** - disable the selected item (the same as **disable** command from console).
+- ![Comment button (yellow note)](../../img/winbox-comment.png) **Comment** - add or edit a comment.
+- ![Sort button (funnel)](../../img/winbox-sort.png)  **Sort** - allows you to sort out items depending on various parameters.  [Sorting out displayed items](#sorting-out-displayed-items)
 
 Almost all windows have a quick search input field on the right side of the toolbar. Any text entered in this field is searched through all the items and highlighted as illustrated in the following screenshot.
 
-![WinBox Route List with quick search text highlighted in matching routes and the routing table drop-down open](./img/winbox-08.webp)
+![WinBox Route List with quick search text highlighted in matching routes and the routing table drop-down open](../../img/winbox-08.webp)
 
 Notice that on the right side next to the quick find input field there is a drop-down box. For the currently opened (IP Route) window, this drop-down box allows to quickly sort out items by routing tables. For example, if the **main** is selected, then only routes from the main routing table are listed.
 A similar drop-down box is also in all firewall windows to quickly sort out rules by chains.
@@ -217,7 +217,7 @@ A similar drop-down box is also in all firewall windows to quickly sort out rule
 
 Almost every window has a **Sort** button. When selecting this button, several options appear as illustrated in the following screenshot.
 
-![WinBox Route List filter bar with numbered callouts filtering Dst. Address in 10.0.0.0/8](./img/winbox-09.webp)
+![WinBox Route List filter bar with numbered callouts filtering Dst. Address in 10.0.0.0/8](../../img/winbox-09.webp)
 
 The example shows how to quickly filter out routes that are in the 10.0.0.0/8 range:
 
@@ -250,7 +250,7 @@ WinBox allows you to customize displayed columns for each individual window. For
 - Select the little arrow button on the right side of the column titles or right-click on the route list.
 - From the pop-up menu move to **Show Columns** and from the sub-menu pick the desired column, in our case **BGP AS Path**. Columns with a check mark are already shown.
 
-![WinBox Route List context menu with Show Columns submenu listing available columns](./img/winbox-10.webp)
+![WinBox Route List context menu with Show Columns submenu listing available columns](../../img/winbox-10.webp)
 
 Changes made to the window layout are saved and the next time WinBox is opened the same column order and size are applied.
 
@@ -260,7 +260,7 @@ It is also possible to enable **Detail mode**. In this mode all parameters are d
 
 To enable detail mode, right-click on the item list and from the popup menu pick **Detail mode**
 
-![WinBox OSPF Neighbors list in detail mode with Detail Mode selected in the context menu](./img/winbox-11.webp)
+![WinBox OSPF Neighbors list in detail mode with Detail Mode selected in the context menu](../../img/winbox-11.webp)
 
 #### Category view
 
@@ -268,7 +268,7 @@ It is possible to list items by categories. In this mode, all items are grouped 
 
 To enable Category view, right-click on the item list and from the popup menu pick **Show Categories**.
 
-![WinBox OSPF LSA list grouped by type with Show Categories selected in the context menu](./img/winbox-12.webp)
+![WinBox OSPF LSA list grouped by type with Show Categories selected in the context menu](../../img/winbox-12.webp)
 
 ### Drag & Drop
 
@@ -283,7 +283,7 @@ Drag & Drop works if WinBox is running on Linux using wine4. Drag and drop betwe
 
 WinBox can be used as a tool to monitor the traffic of every interface, queue, or firewall rule in real-time. The following screenshot shows Ethernet traffic monitoring graphs.
 
-![WinBox interface Traffic tab with Tx/Rx rate counters and live traffic graphs](./img/winbox-13.webp)
+![WinBox interface Traffic tab with Tx/Rx rate counters and live traffic graphs](../../img/winbox-13.webp)
 
 ### Item copy
 
@@ -291,19 +291,19 @@ This shows how easy it is to copy an item in WinBox. In this example, use the CO
 
 This image shows us the initial state. As you see, DR indicates "D" which means Dynamic:
 
-![WinBox PPP Interface list with a dynamic PPPoE server binding marked DR](./img/winbox-14.webp)
+![WinBox PPP Interface list with a dynamic PPPoE server binding marked DR](../../img/winbox-14.webp)
 
 Double-click on the interface and select COPY:
 
-![WinBox PPPoE server binding interface window with the Copy button highlighted](./img/winbox-15.webp)
+![WinBox PPPoE server binding interface window with the Copy button highlighted](../../img/winbox-15.webp)
 
 A new interface window appears, and a new name is created automatically (in this case pppoe-in1).
 
-![WinBox New Interface window with the auto-generated name pppoe-in1 and the OK button highlighted](./img/winbox-16.webp)
+![WinBox New Interface window with the auto-generated name pppoe-in1 and the OK button highlighted](../../img/winbox-16.webp)
 
 After this Down/Up event this interface is Static:
 
-![WinBox PPP Interface list showing the copied pppoe-in1 interface as static and running (R)](./img/winbox-17.webp)
+![WinBox PPP Interface list showing the copied pppoe-in1 interface as static and running (R)](../../img/winbox-17.webp)
 
 ## Transferring Settings
 
@@ -334,7 +334,7 @@ After this Down/Up event this interface is Static:
 
 ## WinBox v4 Keyboard Shortcuts
 
-See [Keyboard Shortcuts](./docs/management-tools/winbox.md#keyboard-shortcuts) on the WinBox v4 page.
+See [Keyboard Shortcuts](winbox.md#keyboard-shortcuts) on the WinBox v4 page.
 
 ## Troubleshooting
 

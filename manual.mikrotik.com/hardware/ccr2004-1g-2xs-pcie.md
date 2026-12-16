@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CCR2004-1G-2XS-PCIe: first-time setup, powering, configuration, specifications, safety warnings and regulatory compliance. A smart PCIe network interface card that adds full-fledged...
 
-![CCR2004-1G-2XS-PCIe](./img/api_ccr2004-1g-2xs-pcie.jpg)
+![CCR2004-1G-2XS-PCIe](../img/api_ccr2004-1g-2xs-pcie.jpg)
 
 ## [CCR2004-1G-2XS-PCIe](https://mikrotik.com/product/ccr2004_1g_2xs_pcie)
 
@@ -59,7 +59,7 @@ By default, the PCIe interface will show up as four virtual Ethernet interfaces.
 
 ## Reset
 
-![CCR2004-1G-2XS-PCIe card with a red arrow at the reset contact](./img/ccr2004_pcie.badge.webp)
+![CCR2004-1G-2XS-PCIe card with a red arrow at the reset contact](../img/ccr2004_pcie.badge.webp)
 
 To reset this device to factory settings you must turn off your PC.
 
@@ -69,7 +69,7 @@ To reset this device to factory settings you must turn off your PC.
 
 ## Included Parts
 
-![High bracket for the PCIe card](./img/image2022-4-4_13-51-27.webp)
+![High bracket for the PCIe card](../img/image2022-4-4_13-51-27.webp)
 
 ## Operating system support
 

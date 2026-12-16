@@ -49,7 +49,7 @@ The LtAP mini LTE kit is a wireless access point with two SIM card slots. The Lt
 
 ## Mounting
 
-![LtAP mini kit black case with mounting ear and connectors on the side](./img/api_rb912r-2nd-ltm.jpg)
+![LtAP mini kit black case with mounting ear and connectors on the side](../img/api_rb912r-2nd-ltm.jpg)
 
 - It is possible to attach the device to a wall, using the provided screw holes on the sides of the unit. The device should be mounted in a way that the cable openings are pointing downward as shown in the picture.
 - The ports are protected with a small door, that is held in place with one screw. Use the Philips PH2 screwdriver to access the ports.
@@ -125,7 +125,7 @@ https://mikrotik.com/product/acsmaufl
 To connect a GPS antenna, see "miniPCIe slot usage" step 10.
 **Supports - GPS, GLONASS, BeiDou, Galileo).**
 
-Configuration information: [GPS basic examples](./docs/mobile-networking/gps/#basic-examples).
+Configuration information: [GPS basic examples](../docs/mobile-networking/gps.md#basic-examples).
 
 The GPS uses an active antenna, connect only when power is turned off.
 

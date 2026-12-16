@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CRS328-4C-20S-4S+RM: first-time setup, powering, ports, mounting, configuration, buttons and safety warnings. Smart Switch, 20 x SFP cages, 4 x SFP+ cages, 4 x Combo ports (Gigabit...
 
-![CRS328-4C-20S-4S+RM](./img/api_crs328-4c-20s-4s_rm.jpg)
+![CRS328-4C-20S-4S+RM](../img/api_crs328-4c-20s-4s_rm.jpg)
 
 Smart Switch, 20 x SFP cages, 4 x SFP+ cages, 4 x Combo ports (Gigabit Ethernet or SFP), 800MHz CPU, 512MB RAM, 1U rackmount case, Dual Power Supplies, RouterOS L5 or SwitchOS (Dual Boot). See the [CRS328-4C-20S-4S+RM product page](https://mikrotik.com/product/crs328_4c_20s_4s_rm) for full specifications and brochures.
 
@@ -97,7 +97,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The action of the mode button can be configured from RouterOS software to execute any user-supplied RouterOS script. For configuration, use the menu /system routerboard mode-button
 
-![CRS328-4C-20S-4S+RM included parts: two IEC cords and rackmount ears](./img/image2020-2-24_14-22-49.webp)
+![CRS328-4C-20S-4S+RM included parts: two IEC cords and rackmount ears](../img/image2020-2-24_14-22-49.webp)
 
 ## Operating system support
 

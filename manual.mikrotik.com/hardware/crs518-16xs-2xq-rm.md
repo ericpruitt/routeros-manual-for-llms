@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CRS518-16XS-2XQ-RM: first-time setup, powering, ports, mounting, configuration, reset button, accessories and safety warnings. A 100 Gigabit switch for enterprise networks and data centers.
 
-![CRS518-16XS-2XQ-RM](./img/api_crs518-16xs-2xq-rm.jpg)
+![CRS518-16XS-2XQ-RM](../img/api_crs518-16xs-2xq-rm.jpg)
 
 A 100 Gigabit switch for enterprise networks and data centers. Hot-swappable parts and insane port density with 1.2 Tbps switching capacity! See the [CRS518-16XS-2XQ-RM product page](https://mikrotik.com/product/crs518_16xs_2xq) for full specifications and brochures.
 
@@ -94,7 +94,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 Package includes the following accessories that come with the device:
 
-![CRS518-16XS-2XQ-RM accessories: rack ears for CRS518-16XS-2XQ, two IEC cords and K-54 kit](./img/image-2026-2-23_16-8-26.webp)
+![CRS518-16XS-2XQ-RM accessories: rack ears for CRS518-16XS-2XQ, two IEC cords and K-54 kit](../img/image-2026-2-23_16-8-26.webp)
 
 Please visit help pages for MikroTik SFP module compatibility and configuration table: MikroTik wired interface compatibility
 

@@ -1,7 +1,6 @@
 
 > Official MikroTik RouterOS documentation: configuration reference, CLI reference, and user guides.
 
-Base URL: 
 
 Index of the RouterOS 7.26 manual, in documentation menu order. Links open Markdown copies of the pages. CLI entries include their complete menu or command path. Reference labels identify pages without an authored explanation. Hardware Guides product manuals follow in their own section.
 

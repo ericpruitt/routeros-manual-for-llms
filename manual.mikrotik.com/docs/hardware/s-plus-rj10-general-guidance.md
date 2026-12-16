@@ -12,19 +12,19 @@ The average power consumption of the transceiver is 2.7 W (10GBASE-T, 30 m link)
 
 ### S+RJ10 Positioning in devices
 
-Due to high operating temperatures, it is recommended to use S+RJ10 transceivers while an optical transceiver or an unused SFP+ interface is in between them. Take a look at the transceivers' capable distance [comparison table](./docs/wired-connections/mikrotik-wired-interface-compatibility.md#srj10).
+Due to high operating temperatures, it is recommended to use S+RJ10 transceivers while an optical transceiver or an unused SFP+ interface is in between them. Take a look at the transceivers' capable distance [comparison table](../wired-connections/mikrotik-wired-interface-compatibility.md#srj10).
 
 As mentioned, S+RJ10 heat up more than regular transceivers, and keeping them side by side can result in overheating, especially in devices with 4 linear SFP cages. It is recommended to place S+RJ10 in every second interface while keeping an optical transceiver or an empty port in between them.
 
-![Front of a switch with 16 SFP+ ports, S+RJ10 modules in every second port of the first eight](./img/s-plus-rj10-general-guidance-01.webp)
+![Front of a switch with 16 SFP+ ports, S+RJ10 modules in every second port of the first eight](../../img/s-plus-rj10-general-guidance-01.webp)
 
 Even when using devices that come with separated SFP+ cages, for example, CRS309-1G-8S+, it is still not recommended to deploy the S+RJ10 transceivers beside each other. Use S+RJ10 in every second interface to avoid transceiver overheating, which may cause unpredictable behavior.
 
-![Recommended placement: S+RJ10 modules in every second SFP+ port of a CRS309-1G-8S+](./img/s-plus-rj10-general-guidance-02.webp)Recommended S+RJ10 placement![Placement to avoid: four S+RJ10 modules side by side in adjacent SFP+ cages](./img/s-plus-rj10-general-guidance-03.webp)It is not recommended to place transceivers side by side
+![Recommended placement: S+RJ10 modules in every second SFP+ port of a CRS309-1G-8S+](../../img/s-plus-rj10-general-guidance-02.webp)Recommended S+RJ10 placement![Placement to avoid: four S+RJ10 modules side by side in adjacent SFP+ cages](../../img/s-plus-rj10-general-guidance-03.webp)It is not recommended to place transceivers side by side
 
 Devices that come with 4 or 8-block SFP+ cages are not exceptions. It is recommended to use one S+RJ10 transceiver per 4xSFP+ cage block and avoid placing them side by side. Keep at least one vertical row empty (without S+RJ10) after plugging the S+RJ10 transceiver.
 
-![Switch front with blocks of SFP cages and a few modules spread apart, not side by side](./img/s-plus-rj10-general-guidance-04.webp)Recommended S+RJ10 placement![Switch front with SFP cages and a few S+RJ10 modules, leaving neighbouring ports empty](./img/s-plus-rj10-general-guidance-05.webp)We do not recommend placing transceivers side by side
+![Switch front with blocks of SFP cages and a few modules spread apart, not side by side](../../img/s-plus-rj10-general-guidance-04.webp)Recommended S+RJ10 placement![Switch front with SFP cages and a few S+RJ10 modules, leaving neighbouring ports empty](../../img/s-plus-rj10-general-guidance-05.webp)We do not recommend placing transceivers side by side
 
 ## Using the S+RJ10 Side by Side or with passive cooling devices
 

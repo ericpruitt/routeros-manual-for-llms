@@ -15,12 +15,12 @@ Hotspot 2.0 is a specification of the Wi-Fi Alliance. It makes connecting to Wi-
 Interworking profiles follow the IEEE 802.11u and Hotspot 2.0 Release 1 specifications.
 
 :::info
-This page describes interworking for the `wireless` package (`/interface/wireless`). For the `wifi` package (`/interface/wifi`), see [Interworking for WiFi6](./docs/wireless/wifi/interworking-for-wifi6/).
+This page describes interworking for the `wireless` package (`/interface/wireless`). For the `wifi` package (`/interface/wifi`), see [Interworking for WiFi6](../wifi/interworking-for-wifi6.md).
 :::
 
 ## Profile settings
 
-An interworking profile is assigned to a wireless interface with its `interworking-profile` setting. The profile settings and their defaults are in the [`interworking-profiles` CLI reference](./docs/cli-reference/interface/wireless/interworking-profiles/). They form three groups:
+An interworking profile is assigned to a wireless interface with its `interworking-profile` setting. The profile settings and their defaults are in the [`interworking-profiles` CLI reference](../../cli-reference/interface/wireless/interworking-profiles.md). They form three groups:
 
 - The interworking element in beacons and probe responses: `network-type`, `internet`, `asra`, `esr`, `uesa`, `venue` and `hessid`.
 - ANQP elements. Beacons and probe responses do not carry all the information a client needs. The access network query protocol (ANQP) lets a client query the access point only for the information it needs before it associates, which keeps the beacons and probe responses small. These elements are `3gpp-raw`, `3gpp-info`, `authentication-types`, `connection-capabilities`, `domain-names`, `ipv4-availability`, `ipv6-availability`, `realms`, `realms-raw`, `roaming-ois` and `venue-names`.
@@ -68,19 +68,19 @@ Import the RadSec certificates you downloaded from Orion. In WinBox, drag and dr
 
 ```
 
-![WinBox File List with bw.radsec.cacert.pem, the System > Certificates menu and the certificate Import dialog](./img/interworking-profiles-01.webp)
+![WinBox File List with bw.radsec.cacert.pem, the System > Certificates menu and the certificate Import dialog](../../../img/interworking-profiles-01.webp)
 
-![Certificate Import dialog with cert.pem selected](./img/interworking-profiles-02.webp)
+![Certificate Import dialog with cert.pem selected](../../../img/interworking-profiles-02.webp)
 
-![Certificate Import dialog with key.pem selected](./img/interworking-profiles-03.webp)
+![Certificate Import dialog with key.pem selected](../../../img/interworking-profiles-03.webp)
 
 The imported certificates:
 
-![Certificates list with the trusted bw.radsec CA certificate and cert.pem_0 with its private key](./img/interworking-profiles-04.webp)
+![Certificates list with the trusted bw.radsec CA certificate and cert.pem_0 with its private key](../../../img/interworking-profiles-04.webp)
 
 Add the RADIUS client with the `radsec` protocol:
 
-![New RADIUS Server for the wireless service with address 216.239.32.91, protocol radsec, timeout 1500 ms and certificate cert.pem_0](./img/interworking-profiles-05.webp)
+![New RADIUS Server for the wireless service with address 216.239.32.91, protocol radsec, timeout 1500 ms and certificate cert.pem_0](../../../img/interworking-profiles-05.webp)
 
 ```ros
 /radius
@@ -92,7 +92,7 @@ add address=216.239.32.91 certificate=cert.pem_0 protocol=radsec \
 
 With a RadSec proxy that is already configured with the Orion Wifi credentials, the access point sends plain RADIUS to the proxy. Use the secret configured on the proxy. Here the proxy runs on `192.168.88.233`:
 
-![New RADIUS Server for the wireless service with address 192.168.88.233, protocol udp and timeout 1500 ms](./img/interworking-profiles-14.webp)
+![New RADIUS Server for the wireless service with address 192.168.88.233, protocol udp and timeout 1500 ms](../../../img/interworking-profiles-14.webp)
 
 ```ros
 /radius
@@ -104,11 +104,11 @@ add address=192.168.88.233 secret=yourSecret service=wireless \
 
 Create a security profile for 802.1X authentication:
 
-![New Security Profile dot1x_profile with dynamic keys, WPA2 EAP, aes ccm ciphers and management protection allowed](./img/interworking-profiles-06.webp)
+![New Security Profile dot1x_profile with dynamic keys, WPA2 EAP, aes ccm ciphers and management protection allowed](../../../img/interworking-profiles-06.webp)
 
-![RADIUS tab of the dot1x_profile security profile with EAP Accounting selected](./img/interworking-profiles-07.webp)
+![RADIUS tab of the dot1x_profile security profile with EAP Accounting selected](../../../img/interworking-profiles-07.webp)
 
-![EAP tab of the dot1x_profile security profile with EAP method passthrough](./img/interworking-profiles-08.webp)
+![EAP tab of the dot1x_profile security profile with EAP method passthrough](../../../img/interworking-profiles-08.webp)
 
 ```ros
 /interface/wireless/security-profiles
@@ -120,7 +120,7 @@ add name=dot1x_profile mode=dynamic-keys \
 
 Assign the security profile to the wireless interface. In WinBox, click **Advanced Mode** to see all settings:
 
-![wlan1 Wireless tab in AP bridge mode with SSID MikroTik and security profile dot1x_profile](./img/interworking-profiles-09.webp)
+![wlan1 Wireless tab in AP bridge mode with SSID MikroTik and security profile dot1x_profile](../../../img/interworking-profiles-09.webp)
 
 ```ros
 /interface/wireless
@@ -134,11 +134,11 @@ Make sure the interface has the right `country`. The example uses `wlan1`; the s
 
 Create the interworking profile (Hotspot 2.0):
 
-![New Interworking Profile Orion_MikroTik with network type public chargeable, venue business unspecified and Internet selected](./img/interworking-profiles-10.webp)
+![New Interworking Profile Orion_MikroTik with network type public chargeable, venue business unspecified and Internet selected](../../../img/interworking-profiles-10.webp)
 
-![ANQP tab with domain and realm orion.area120.com, IPv4 public, three roaming OIs and venue name Orion:eng](./img/interworking-profiles-11.webp)
+![ANQP tab with domain and realm orion.area120.com, IPv4 public, three roaming OIs and venue name Orion:eng](../../../img/interworking-profiles-11.webp)
 
-![Hotspot 2.0 tab with Hotspot 2.0 and DGAF selected, operator name Orion:eng, WAN downlink and uplink 50 and WAN status up](./img/interworking-profiles-12.webp)
+![Hotspot 2.0 tab with Hotspot 2.0 and DGAF selected, operator name Orion:eng, WAN downlink and uplink 50 and WAN status up](../../../img/interworking-profiles-12.webp)
 
 ```ros
 /interface/wireless/interworking-profiles
@@ -156,7 +156,7 @@ The value `50` of `wan-downlink` and `wan-uplink` is a placeholder: set the valu
 
 Assign the interworking profile to the interface. In WinBox, the field shows in **Advanced Mode**:
 
-![wlan1 Wireless tab with the interworking profile Orion_MikroTik](./img/interworking-profiles-13.webp)
+![wlan1 Wireless tab with the interworking profile Orion_MikroTik](../../../img/interworking-profiles-13.webp)
 
 ```ros
 /interface/wireless/set wlan1 interworking-profile=Orion_MikroTik
@@ -185,10 +185,10 @@ When the RADIUS connection works, clients with the right Hotspot 2.0 profile ins
 
 The RADIUS menu shows the RADIUS message counters:
 
-![RADIUS server 216.239.32.91 Status tab with request, accept, reject and timeout counters](./img/interworking-profiles-15.webp)
+![RADIUS server 216.239.32.91 Status tab with request, accept, reject and timeout counters](../../../img/interworking-profiles-15.webp)
 
-In the console, run `/radius/monitor 0`, where `0` is the number of the RADIUS client in `/radius/print`. For more detail, add a logging rule with `/system/logging/add topics=radius,debug,packet` and check the [log](./docs/diagnostics-monitoring-and-troubleshooting/log/).
+In the console, run `/radius/monitor 0`, where `0` is the number of the RADIUS client in `/radius/print`. For more detail, add a logging rule with `/system/logging/add topics=radius,debug,packet` and check the [log](../../diagnostics-monitoring-and-troubleshooting/log.md).
 
 The registration table shows the connected clients, `/interface/wireless/registration-table/print`:
 
-![Wireless Registration table with one client connected to wlan1](./img/interworking-profiles-16.webp)
+![Wireless Registration table with one client connected to wlan1](../../../img/interworking-profiles-16.webp)

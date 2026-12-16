@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CCR1036-12G-4S-series: first-time setup, powering, ports, mounting, LEDs, buttons, specifications, safety warnings and regulatory compliance. The CCR1036-12G-4S is an industrial-grade...
 
-![CCR1036-12G-4S front panel](./img/api_ccr1036-12g-4s-em.webp) ![Front of the CCR1036-12G-4S rackmount router with SFP and Ethernet ports](./img/image2020-3-2_15-22-57.webp)
+![CCR1036-12G-4S front panel](../img/api_ccr1036-12g-4s-em.webp) ![Front of the CCR1036-12G-4S rackmount router with SFP and Ethernet ports](../img/image2020-3-2_15-22-57.webp)
 
 :::info[This article covers]
 
@@ -70,7 +70,7 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 **Reset button**:
 
 - Hold this button during boot time until the USER LED light starts flashing, release the button to reset RouterOS configuration.
-- Hold the Reset button and power on your device (wait until the "USER" LED is blinking then stable "On", and when the "USER" LED is "Off" - release the Reset button) - the device is booting in BOOTP mode to reinstall RouterOS using [Netinstall](./docs/getting-started/installation-and-upgrade/netinstall/). **The MGMT/BOOT Ethernet port is used for the Netinstall process.** See RouterOS documentation about using the Netinstall recovery utility.
+- Hold the Reset button and power on your device (wait until the "USER" LED is blinking then stable "On", and when the "USER" LED is "Off" - release the Reset button) - the device is booting in BOOTP mode to reinstall RouterOS using [Netinstall](../docs/getting-started/installation-and-upgrade/netinstall.md). **The MGMT/BOOT Ethernet port is used for the Netinstall process.** See RouterOS documentation about using the Netinstall recovery utility.
 
 Regardless of the above option used, the system will load the backup RouterBOOT loader if the button is pressed before power is applied to the device. Release the button before LED begins to flash, to only load backup RouterBOOT without resetting. This is useful for RouterBOOT debugging and recovery.
 

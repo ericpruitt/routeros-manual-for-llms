@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik RBM11G: powering, ports, mounting, reset button, specifications, safety warnings and regulatory compliance. OEM board with a Gigabit Ethernet port and a miniPCIe slot for an 802.11...
 
-![RBM11G](./img/api_rbm11g.webp)
+![RBM11G](../img/api_rbm11g.webp)
 
 ## [RBM11G](https://mikrotik.com/product/m11g)
 

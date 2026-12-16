@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik Chateau LTE7 ax (S53UG+5HaxD2HaxD-TC&R11e-LTE7): first-time setup, mounting, LEDs, configuration, buttons, accessories and specifications. Your favorite high-performance home and office...
 
-![Chateau LTE7 ax](./img/api_s53ug_5haxd2haxd-tc_r11e-lte7.jpg)
+![Chateau LTE7 ax](../img/api_s53ug_5haxd2haxd-tc_r11e-lte7.jpg)
 
 ## [Chateau LTE7 ax](https://mikrotik.com/product/chateau_lte7_ax) (S53UG+5HaxD2HaxD-TC&R11e-LTE7)
 

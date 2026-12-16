@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik Chateau 5G (D53G-5HacD2HnD-TC&RG502Q-EA): first-time setup, powering, ports, mounting, LEDs, configuration, buttons, accessories, antennas, safety warnings and regulatory compliance.
 
-![Chateau 5G](./img/api_s53ug_5haxd2haxd-tc_rg650e-eu.jpg)
+![Chateau 5G](../img/api_s53ug_5haxd2haxd-tc_rg650e-eu.jpg)
 
 ## [Chateau 5G](https://mikrotik.com/product/chateau_5g) (D53G-5HacD2HnD-TC&RG502Q-EA)
 
@@ -170,7 +170,7 @@ External antenna sockets are located on the back of the device.
 
 - Screw both antennas to the SMA sockets (Follow the instructions in the illustrations).
 
-![Chateau 5G tightening an antenna onto an SMA connector, and the device with two antennas](./img/image2021-4-30_13-26-9.webp)
+![Chateau 5G tightening an antenna onto an SMA connector, and the device with two antennas](../img/image2021-4-30_13-26-9.webp)
 
 ## Removing back cover to access PCB
 

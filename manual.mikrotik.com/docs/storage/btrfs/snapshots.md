@@ -1,7 +1,7 @@
 # Btrfs subvolumes and snapshots
 
 :::info
-This feature requires the `rose-storage` package; see [Storage](./docs/storage/).
+This feature requires the `rose-storage` package; see [Storage](../../storage.md).
 :::
 
 ## Create subvolumes
@@ -144,7 +144,7 @@ While you can create snapshots of a root subvolume, it is recommended to create 
 
 ## Transfer your snapshots
 
-[`/disk/btrfs/transfer`](./docs/cli-reference/disk/btrfs/transfer/) sends a read-only snapshot as a stream and receives it on another Btrfs file system. In this example, `RouterA` (10.99.0.1) has the snapshots, and `RouterB` (10.99.0.2) keeps the backups on a Btrfs file system labelled `BackupBtrfsDisk`.
+[`/disk/btrfs/transfer`](../../cli-reference/disk/btrfs/transfer.md) sends a read-only snapshot as a stream and receives it on another Btrfs file system. In this example, `RouterA` (10.99.0.1) has the snapshots, and `RouterB` (10.99.0.2) keeps the backups on a Btrfs file system labelled `BackupBtrfsDisk`.
 
 ### Between RouterOS devices
 
@@ -159,7 +159,7 @@ Send the snapshot to a file, copy the file to the other router, and receive it t
 
    When the stream is written, the entry in `/disk/btrfs/transfer/print detail` has `status="done"` and the size in `bytes`.
 
-2. Copy the file to `RouterB`, for example with [`/file/sync`](./docs/storage/rsync.md), and remove the sync entry afterwards:  
+2. Copy the file to `RouterB`, for example with [`/file/sync`](../rsync.md), and remove the sync entry afterwards:  
 
    ```routeros
    /file/sync/add local-path=BtrfsDisk/doc.send remote-address=10.99.0.2 \
@@ -177,4 +177,4 @@ Send the snapshot to a file, copy the file to the other router, and receive it t
 
 ### Send over SSH to a Linux host
 
-With `ssh-address`, `ssh-user` and `ssh-receive-mount` instead of `file`, the router connects to a remote host over SSH and runs a `btrfs` command there to receive the stream. The receiver must therefore be a host with the Btrfs tools, such as a Linux server; a RouterOS router cannot receive over SSH. The router authenticates with the private key imported for its user in [`/user/ssh-keys/private`](./docs/cli-reference/user/ssh-keys/private.md), and the remote host key must be trusted in [`/ip/ssh/known-hosts`](./docs/management-tools/ssh.md#verify-remote-host-keys); check the result on the receiving host.
+With `ssh-address`, `ssh-user` and `ssh-receive-mount` instead of `file`, the router connects to a remote host over SSH and runs a `btrfs` command there to receive the stream. The receiver must therefore be a host with the Btrfs tools, such as a Linux server; a RouterOS router cannot receive over SSH. The router authenticates with the private key imported for its user in [`/user/ssh-keys/private`](../../cli-reference/user/ssh-keys/private.md), and the remote host key must be trusted in [`/ip/ssh/known-hosts`](../../management-tools/ssh.md#verify-remote-host-keys); check the result on the receiving host.

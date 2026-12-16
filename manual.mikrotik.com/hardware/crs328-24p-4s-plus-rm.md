@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CRS328-24P-4S+RM: first-time setup, powering, ports, mounting, LEDs, configuration, buttons, accessories and safety warnings. 24 port Gigabit Ethernet router/switch with four 10Gbps SFP+...
 
-![CRS328-24P-4S+RM](./img/api_crs328-24p-4s_rm.jpg)
+![CRS328-24P-4S+RM](../img/api_crs328-24p-4s_rm.jpg)
 
 24 port Gigabit Ethernet router/switch with four 10Gbps SFP+ ports in 1U rackmount case, Dual Boot and PoE output, 500W. See the [CRS328-24P-4S+RM product page](https://mikrotik.com/product/crs328_24p_4s_rm) for full specifications and brochures.
 

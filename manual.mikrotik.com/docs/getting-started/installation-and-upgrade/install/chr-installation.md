@@ -3,7 +3,7 @@
 Cloud Hosted Router (CHR) is the edition of RouterOS that runs as a virtual machine or a cloud
 instance. It has the same routing, firewall, VPN and management features as RouterOS on MikroTik
 devices. A new CHR runs on the free license level, which limits the upload speed of each interface
-to 1 Mbit/s. See [CHR licensing](./docs/getting-started/routeros-licensing/chr/chr-licensing/) for the paid levels
+to 1 Mbit/s. See [CHR licensing](../../routeros-licensing/chr/chr-licensing.md) for the paid levels
 and the 60-day trial.
 
 To install CHR, download a disk image, attach it to a new virtual machine as its system disk and
@@ -13,10 +13,10 @@ start the virtual machine. There is no installer: the disk image already contain
 
 The following pages describe the steps for one platform:
 
-- Virtual machines: [VMware ESXi](./docs/getting-started/installation-and-upgrade/install/chr-installation/esxi/), [Proxmox VE (KVM/QEMU)](./docs/getting-started/installation-and-upgrade/install/chr-installation/proxmox/), [Hyper-V](./docs/getting-started/installation-and-upgrade/install/chr-installation/hyperv/)
-  and [VirtualBox](./docs/getting-started/installation-and-upgrade/install/chr-installation/virtualbox/).
-- Cloud: [Amazon Web Services (AWS)](./docs/getting-started/installation-and-upgrade/install/chr-installation/aws/), [Hetzner Cloud](./docs/getting-started/installation-and-upgrade/install/chr-installation/hetzner/) and [Vultr](./docs/getting-started/installation-and-upgrade/install/chr-installation/vultr/).
-- [CHR: Troubleshooting](./docs/getting-started/installation-and-upgrade/install/chr-installation/troubleshooting/) covers traffic that does not leave the virtual machine,
+- Virtual machines: [VMware ESXi](chr-installation/esxi.md), [Proxmox VE (KVM/QEMU)](chr-installation/proxmox.md), [Hyper-V](chr-installation/hyperv.md)
+  and [VirtualBox](chr-installation/virtualbox.md).
+- Cloud: [Amazon Web Services (AWS)](chr-installation/aws.md), [Hetzner Cloud](chr-installation/hetzner.md) and [Vultr](chr-installation/vultr.md).
+- [CHR: Troubleshooting](chr-installation/troubleshooting.md) covers traffic that does not leave the virtual machine,
   VLANs, jumbo frames and the hypervisor tools.
 
 CHR also runs on VMware Fusion and Xen Server, and on Google Cloud Platform, Linode and Microsoft
@@ -47,7 +47,7 @@ RouterOS v6 CHR has its own limits: the formula is
 
 Download the image from the Cloud Hosted Router section of the
 [MikroTik download page](https://mikrotik.com/download/chr). Choose the release channel (see
-[Upgrade](./docs/getting-started/installation-and-upgrade/upgrade/) for the channels), then the format that your hypervisor uses:
+[Upgrade](../upgrade.md) for the channels), then the format that your hypervisor uses:
 
 | Image | File | Format for |
 | :-- | :-- | :-- |
@@ -83,7 +83,7 @@ hypervisor. Avoid the emulated E1000 adapter when the hypervisor offers a paravi
 one (virtio-net on KVM, vmxnet3 on VMware, the synthetic adapter on Hyper-V): those adapters
 perform better.
 
-In RouterOS v7, [Fast Path](./docs/firewall-and-quality-of-service/packet-flow-in-routeros/)
+In RouterOS v7, [Fast Path](../../../firewall-and-quality-of-service/packet-flow-in-routeros.md)
 is supported with the vmxnet3 and virtio-net adapters. RouterOS v6 CHR does not support Fast Path.
 
 ## First login
@@ -96,9 +96,9 @@ Connect to the console of the virtual machine, or by SSH, WinBox or WebFig to th
 
 At the first interactive login, RouterOS asks you to set a new password for `admin`
 (`Change your password (Ctrl-C to skip)`). On the console, it first asks whether to show the
-software license. Set a strong password, then follow [Securing your router](./docs/getting-started/securing-your-router/). A cloud image can differ:
+software license. Set a strong password, then follow [Securing your router](../../securing-your-router.md). A cloud image can differ:
 on the AWS Marketplace image, for example, you log in with the instance key pair (see
-[CHR: AWS Installation](./docs/getting-started/installation-and-upgrade/install/chr-installation/aws/)).
+[CHR: AWS Installation](chr-installation/aws.md)).
 
 Check the license level with `/system/license/print`. A new CHR shows `level: free`:
 
@@ -112,5 +112,5 @@ Check the license level with `/system/license/print`. A new CHR shows `level: fr
 ```
 
 To start a 60-day trial of a paid level or to activate a purchased license, run
-[`/system/license/renew`](./docs/cli-reference/system/license/renew/) with your MikroTik
-account (see [CHR licensing](./docs/getting-started/routeros-licensing/chr/chr-licensing/)).
+[`/system/license/renew`](../../../cli-reference/system/license/renew.md) with your MikroTik
+account (see [CHR licensing](../../routeros-licensing/chr/chr-licensing.md)).

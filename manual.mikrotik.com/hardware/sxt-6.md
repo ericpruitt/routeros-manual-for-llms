@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik SXT 6 (RBSXTG-6HPnD): first-time setup, powering, ports, mounting and grounding, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance. The...
 
-![SXT 6](./img/api_rbsxtg-6hpnd.webp)
+![SXT 6](../img/api_rbsxtg-6hpnd.webp)
 
 ## [SXT 6](https://mikrotik.com/product/rbsxtg_6hpnd) (RBSXTG-6HPnD)
 

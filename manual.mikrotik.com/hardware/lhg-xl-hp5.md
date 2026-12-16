@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik LHG XL HP5 (RBLHG-5HPnD-XL): first-time setup, powering, ports, buttons, safety warnings and regulatory compliance. Dual chain eXtra Large High Power 27dBi 5GHz CPE/Point-to-Point...
 
-![LHG XL HP5](./img/api_rblhg-5hpnd-xl.jpg)
+![LHG XL HP5](../img/api_rblhg-5hpnd-xl.jpg)
 
 ## [LHG XL HP5](https://mikrotik.com/product/RBLHG-5HPnD-XL) (RBLHG-5HPnD-XL)
 

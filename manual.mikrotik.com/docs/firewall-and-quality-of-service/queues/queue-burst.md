@@ -10,7 +10,7 @@ The burst mechanism is simple - if a burst is allowed, the **max-limit** value i
 - `burst-time`: period of time, in seconds, over which the average data rate is calculated. This is not the time of the actual burst.
 - `burst-threshold`: the value of the burst on/off switch.
 
-[Simple queues](./docs/firewall-and-quality-of-service/queues/simple-queue/) and [queue trees](./docs/firewall-and-quality-of-service/queues/queue-tree/) have these properties. The [bucket size](./docs/firewall-and-quality-of-service/queues/htb-hierarchical-token-bucket/#bucket-size-in-action) of a queue also lets traffic pass above `max-limit` for a short time. The examples on this page also use two values that are not properties of a queue:
+[Simple queues](simple-queue.md) and [queue trees](queue-tree.md) have these properties. The [bucket size](htb-hierarchical-token-bucket.md#bucket-size-in-action) of a queue also lets traffic pass above `max-limit` for a short time. The examples on this page also use two values that are not properties of a queue:
 
 - average rate - every 1/16 part of the **burst-time**, the router calculates the average data rate of each class over the last **burst-time** seconds. The queue statistics do not show this value.
 - actual rate - the actual traffic transfer rate of the queue. The queue statistics show it as `rate`.
@@ -28,7 +28,7 @@ add name=burst target=192.168.88.101/32 limit-at=1M/1M \
     burst-threshold=1500k/1500k burst-time=16s/16s
 ```
 
-Simple queues do not limit FastTracked connections, and a queue matches only the traffic that no earlier queue has matched. See [Simple queue](./docs/firewall-and-quality-of-service/queues/simple-queue/) for both.
+Simple queues do not limit FastTracked connections, and a queue matches only the traffic that no earlier queue has matched. See [Simple queue](simple-queue.md) for both.
 
 The client will try to download two 4MB (32Mb) blocks of data, the first download will start at zero seconds, and the second download will start at the 17th second. There was no traffic during the last minute.
 
@@ -36,7 +36,7 @@ The client will try to download two 4MB (32Mb) blocks of data, the first downloa
 
 The chart is drawn from the values in the table below.
 
-![Actual rate and average rate of both downloads with burst-time=16s: 4 Mbit/s until second 6 and 2 Mbit/s until second 10, then 2 Mbit/s from second 17, 4 Mbit/s from second 19 to 22 and 2 Mbit/s until second 28. The average rate rises to 2 Mbit/s and falls below the 1500 kbit/s threshold at second 19.](./img/queue-burst-16s.svg)
+![Actual rate and average rate of both downloads with burst-time=16s: 4 Mbit/s until second 6 and 2 Mbit/s until second 10, then 2 Mbit/s from second 17, 4 Mbit/s from second 19 to 22 and 2 Mbit/s until second 28. The average rate rises to 2 Mbit/s and falls below the 1500 kbit/s threshold at second 19.](../../../img/queue-burst-16s.svg)
 
 As we can see as soon as the client requested bandwidth it was able to get 4Mbps burst for 6 seconds. This is the longest possible burst with given values *(longest-burst-time = burst-threshold \* burst-time / burst-limit)*. As soon as the burst runs out, the rest of the data will be downloaded with 2Mbps. This way, a block of data was downloaded in 10 seconds - without burst, it would take 16 seconds. Burst has 7 seconds to recharge before the next download will start.
 
@@ -83,7 +83,7 @@ The average rate is calculated every 1/16 of burst time so in this case 1s.
 
 The chart is drawn from the values in the table below.
 
-![Actual rate and average rate of both downloads with burst-time=8s: 4 Mbit/s for the first 3 seconds of the first download and from second 17.5 to 19 of the second download, 2 Mbit/s for the rest of each download](./img/queue-burst-8s.svg)
+![Actual rate and average rate of both downloads with burst-time=8s: 4 Mbit/s for the first 3 seconds of the first download and from second 17.5 to 19 of the second download, 2 Mbit/s for the rest of each download](../../../img/queue-burst-8s.svg)
 
 If we decrease burst-time to 8 seconds - we are able to see that in this case, bursts are only at the beginning of downloads. The average rate is calculated every 1/16th of burst time, so in this case every 0.5 seconds.
 

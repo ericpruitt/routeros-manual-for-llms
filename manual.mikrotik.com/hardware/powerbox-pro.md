@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik PowerBox Pro (RB960PGS-PB): first-time setup, powering, ports, mounting, configuration, reset button, specifications, safety warnings and regulatory compliance. The PowerBox Pro is an...
 
-![PowerBox Pro](./img/api_rb960pgs-pb.jpg)
+![PowerBox Pro](../img/api_rb960pgs-pb.jpg)
 
 ## [PowerBox Pro](https://mikrotik.com/product/RB960PGS-PB) (RB960PGS-PB)
 
@@ -43,13 +43,13 @@ The power consumption of this device without attachments is 6 W, Max power consu
 
 It is possible to attach the device to a DIN rail, using provided DIN rail bracket and screws. Since the device has a weatherproof outdoor case, you can mount it on a pole, with provided two zip ties or a steel clamp. The ground cable needs to be attached to a specially designed screw on the backside of the unit.
 
-![PowerBox Pro mounted on a pole with Ethernet ports facing down](./img/image2020-3-17_15-51-2.webp)
+![PowerBox Pro mounted on a pole with Ethernet ports facing down](../img/image2020-3-17_15-51-2.webp)
 
 Please make sure to mount the device with the Ethernet ports facing down.
 
 ## Configuration
 
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](./hardware/powerbox-pro/#reset-button).
+RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](#reset-button).
 
 ## Extension slots and ports
 
@@ -86,7 +86,7 @@ For more information about this product, specification and pictures please visit
 
 The device supports RouterOS v7 and above. The specific factory-installed version is listed in `/system resource`. Other operating systems have not been tested.
 
-![Included parts: 24V 2.5A power adapter, DIN mount K-27, IEC cord, Gigabit PoE injector and two metal rings](./img/image2020-2-26_11-36-24.webp)
+![Included parts: 24V 2.5A power adapter, DIN mount K-27, IEC cord, Gigabit PoE injector and two metal rings](../img/image2020-2-26_11-36-24.webp)
 
 ## Safety notice
 

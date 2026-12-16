@@ -40,7 +40,7 @@ Gigabit Ethernet port, passive PoE on Ethernet port.
 
 To access the Ethernet port and reset button, please open latch:
 
-![QRT 5 ac rear with U-bolt mounting clamps, next to the front panel](./img/api_rb911g-5hpacd-qrt.webp)
+![QRT 5 ac rear with U-bolt mounting clamps, next to the front panel](../img/api_rb911g-5hpacd-qrt.webp)
 
 ## [QRT 5 ac](https://mikrotik.com/product/RB911G-5HPacD-QRT) (RB911G-5HPacD-QRT)
 
@@ -51,7 +51,7 @@ To access the Ethernet port and reset button, please open latch:
 
 ## Front status LED behavior
 
-RouterOS allows configuring each LED's activity the way that the user wishes. It is possible to configure the LEDs to display wireless strength, blink the LEDs on interface traffic activity and many other options. For further information please visit the [LEDs](./docs/hardware/leds/) manual page.
+RouterOS allows configuring each LED's activity the way that the user wishes. It is possible to configure the LEDs to display wireless strength, blink the LEDs on interface traffic activity and many other options. For further information please visit the [LEDs](../docs/hardware/leds.md) manual page.
 Default factory configuration for this device:
 
 ![QRT 2 LED panel with numbered LEDs 1 to 4 labeled PWR, ETH, USR and signal strength](../img/worddav8166c6239ffec9eae13bd85db72a8eb4.webp)

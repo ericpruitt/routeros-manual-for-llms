@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CRS112-8P-4S-IN: first-time setup, powering, mounting and grounding, LEDs, configuration, reset button, specifications and safety warnings. The CRS112 is a network switch with...
 
-![CRS112-8P-4S-IN](./img/api_crs112-8p-4s-in.jpg)
+![CRS112-8P-4S-IN](../img/api_crs112-8p-4s-in.jpg)
 
 ## [CRS112-8P-4S-IN](https://mikrotik.com/product/crs112_8p_4s_in)
 
@@ -117,7 +117,7 @@ The device has a grounding wing nut attached to the back of its case. You can at
 
 The device supports RouterOS v7 and above. The specific factory-installed version is listed in `/system resource`. Other operating systems have not been tested.
 
-![CRS112-8P-4S-IN accessories: IEC cord, 28V 3.4A power adapter, ears and K-48 fastening set](./img/image-2026-3-30_15-32-30.webp)
+![CRS112-8P-4S-IN accessories: IEC cord, 28V 3.4A power adapter, ears and K-48 fastening set](../img/image-2026-3-30_15-32-30.webp)
 
 ## Safety notice
 

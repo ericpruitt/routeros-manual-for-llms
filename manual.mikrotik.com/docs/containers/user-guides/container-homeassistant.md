@@ -10,9 +10,9 @@ The image is [homeassistant/home-assistant on Docker Hub](https://hub.docker.com
 
 ## Summary
 
-Read the [container](./docs/containers/) guide first, especially the [disclaimer](./docs/containers/#disclaimer) and the [requirements](./docs/containers/#requirements): the `container` package must be installed and containers enabled in device-mode.
+Read the [container](../../containers.md) guide first, especially the [disclaimer](../../containers.md#disclaimer) and the [requirements](../../containers.md#requirements): the `container` package must be installed and containers enabled in device-mode.
 
-Home Assistant needs more resources than most containers. The image takes about 650 MiB to download and about 2.3 GiB after extraction; keep about 3 GB free on the disk for the installation. This example extracts it to an external disk, `disk1`. When it runs without integrations, it uses about 500 MB of RAM (see [Resources](./docs/containers/user-guides/container-homeassistant/#resources)).
+Home Assistant needs more resources than most containers. The image takes about 650 MiB to download and about 2.3 GiB after extraction; keep about 3 GB free on the disk for the installation. This example extracts it to an external disk, `disk1`. When it runs without integrations, it uses about 500 MB of RAM (see [Resources](#resources)).
 
 ## Container configuration
 
@@ -56,7 +56,7 @@ Set the time zone with the `TZ` environment variable; use your own [time zone na
 
 ### Image
 
-This example downloads the image from Docker Hub (see [Registry](./docs/containers/#registry)); you can also import it from a [.tar](./docs/containers/#option-b-import-image-from-pc) file. Set the directory where the downloaded image is extracted:
+This example downloads the image from Docker Hub (see [Registry](../../containers.md#registry)); you can also import it from a [.tar](../../containers.md#option-b-import-image-from-pc) file. Set the directory where the downloaded image is extracted:
 
 ```routeros
 /container/config/set tmpdir=disk1/pull
@@ -95,7 +95,7 @@ Then open `http://192.168.88.1:8123`.
 
 The first page starts the onboarding:
 
-![Home Assistant onboarding page](./img/container-homeassistant-01.webp)
+![Home Assistant onboarding page](../../../img/container-homeassistant-01.webp)
 
 Create the owner account and continue as described in the [Home Assistant onboarding guide](https://www.home-assistant.io/getting-started/onboarding/).
 
@@ -114,6 +114,6 @@ Columns: NAME, MEMORY-CURRENT, CONTAINER-SIZE
 0 R homeassistant  478.2MiB        2318.3MiB     
 ```
 
-To limit the container's memory, set `memory-high` or `memory-max` (see [Memory](./docs/containers/#memory)).
+To limit the container's memory, set `memory-high` or `memory-max` (see [Memory](../../containers.md#memory)).
 
-For the commands used in this guide, see [`/container`](./docs/cli-reference/container.md), [`/container/config`](./docs/cli-reference/container/config/), [`/container/mounts`](./docs/cli-reference/container/mounts/) and [`/container/envs`](./docs/cli-reference/container/envs/).
+For the commands used in this guide, see [`/container`](../../cli-reference/container.md), [`/container/config`](../../cli-reference/container/config.md), [`/container/mounts`](../../cli-reference/container/mounts.md) and [`/container/envs`](../../cli-reference/container/envs.md).

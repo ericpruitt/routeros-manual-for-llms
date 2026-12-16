@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik FTC11XG: first-time setup, powering, ports, mounting, LEDs, configuration, reset button, accessories, specifications and safety warnings. A weatherproof IP55 Fiber-to-Copper converter...
 
-![FTC11XG](./img/api_ftc11xg.jpg)
+![FTC11XG](../img/api_ftc11xg.jpg)
 
 ## [FTC11XG](https://mikrotik.com/product/ftc11xg)
 
@@ -25,7 +25,7 @@ A weatherproof IP55 Fiber-to-Copper converter that transforms your 10 Gigabit SF
 - Underneath the cover, there are Ethernet and SFP output ports;
 - Set your IP for PC to `192.168.88.2/24`;
 - Connect your devices;
-- Choose your powering solution, see the [Powering](./hardware/ftc11xg/#powering) section;
+- Choose your powering solution, see the [Powering](#powering) section;
 - Open `http://192.168.88.1` in a web browser to start configuration. The username is "**admin**" and there is no password by default;
 - Download the latest SwOS Lite software version from https://mikrotik.com/download;
 - Upload the file in the "**Upgrade**" tab of the web browser, the device reboots after the upgrade;

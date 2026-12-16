@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik wAP R (RBwAPR-2nD): first-time setup, powering, ports, mounting, configuration, buttons, accessories and safety warnings. Small weatherproof wireless access point with LTE antennas and...
 
-![wAP R](./img/api_rbwapr-2nd.jpg)
+![wAP R](../img/api_rbwapr-2nd.jpg)
 
 ## [wAP R](https://mikrotik.com/product/RBwAPR-2nD) (RBwAPR-2nD)
 

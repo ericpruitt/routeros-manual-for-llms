@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik netPower Lite 7R (CSS610-1Gi-7R-2S+OUT): first-time setup, powering, ports, mounting, configuration, buttons, accessories, safety warnings and regulatory compliance. An outdoor reverse...
 
-![netPower Lite 7R](./img/api_css610-1gi-7r-2s_out.jpg)
+![netPower Lite 7R](../img/api_css610-1gi-7r-2s_out.jpg)
 
 An outdoor reverse PoE switch with Gigabit Ethernet and 10G SFP+ ports. See the [netPower Lite 7R product page](https://mikrotik.com/product/netpower_lite_7r) for full specifications and brochures.
 
@@ -98,7 +98,7 @@ Mounting and configuration of this device should be performed by a qualified per
 - Use included a template to mark spots for drilling holes. Align accordingly, it will depend on how the device will be mounted finally.
 ![netFiber 9 wall mounting with numbered callouts for drill holes, dowels, screws and the open cover](../img/worddav3763ee5bb6a9fea332248fa396547e3a.webp)
 
-![netPower Lite 7R dimensioned drawings: front, rear and side views](./img/image-2026-4-16_12-20-30.webp)
+![netPower Lite 7R dimensioned drawings: front, rear and side views](../img/image-2026-4-16_12-20-30.webp)
 
 - Insert dowels if needed, depends on wall structure and material.
 - Insert screws and screw them by leaving approximately 1 cm out.

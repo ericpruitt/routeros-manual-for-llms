@@ -6,9 +6,9 @@ Back To Home works on devices with an ARM, ARM64 or TILE CPU, in RouterOS 7.12 a
 
 Back To Home turns the router into a WireGuard VPN server that you can reach from anywhere, even when the router has no public IP address or is behind NAT. You set it up with the Back To Home app ([Android](https://play.google.com/store/apps/details?id=com.mikrotik.android.freevpn), [iPhone](https://apps.apple.com/lv/app/mikrotik-back-to-home/id6450679198)), and the app can also share access with other people and computers.
 
-When the router has a public IP address, the phone connects to it directly. Otherwise, the connection goes through a MikroTik relay server. The connection is end-to-end encrypted in both cases, and the relay cannot read the traffic (see [How the router reaches the cloud](./docs/network-management/cloud/#how-the-router-reaches-the-cloud)). Through the relay, the speed can be lower. Your traffic leaves to the internet from your router, so websites see your home address.
+When the router has a public IP address, the phone connects to it directly. Otherwise, the connection goes through a MikroTik relay server. The connection is end-to-end encrypted in both cases, and the relay cannot read the traffic (see [How the router reaches the cloud](../cloud.md#how-the-router-reaches-the-cloud)). Through the relay, the speed can be lower. Your traffic leaves to the internet from your router, so websites see your home address.
 
-Back To Home is meant for simple access to your home network, not for anonymity. For finer control over VPN access, configure [WireGuard](./docs/virtual-private-networks/wireguard/) yourself.
+Back To Home is meant for simple access to your home network, not for anonymity. For finer control over VPN access, configure [WireGuard](../../virtual-private-networks/wireguard.md) yourself.
 
 ## Set up Back To Home with the app
 
@@ -23,7 +23,7 @@ You need a phone with the Back To Home app, connected to the router's local netw
 
 The tunnel is ready. Disconnect from the router's Wi-Fi, and select **Connect** in the app to open the tunnel from any other network, for example mobile data.
 
-| ![Back To Home app start screen with the Create new button](./img/back-to-home-01.webp) | ![Create tunnel screen with the router address, user name and password fields](./img/back-to-home-02.webp) | ![App connected to the router and asking for a tunnel name](./img/back-to-home-03.webp) | ![Phone asking for permission to add the VPN configuration](./img/back-to-home-04.webp) | ![Error message saying Back To Home is not supported on this device](./img/back-to-home-05.webp) |
+| ![Back To Home app start screen with the Create new button](../../../img/back-to-home-01.webp) | ![Create tunnel screen with the router address, user name and password fields](../../../img/back-to-home-02.webp) | ![App connected to the router and asking for a tunnel name](../../../img/back-to-home-03.webp) | ![Phone asking for permission to add the VPN configuration](../../../img/back-to-home-04.webp) | ![Error message saying Back To Home is not supported on this device](../../../img/back-to-home-05.webp) |
 | :-- | :-- | :-- | :-- | :-- |
 | Select **Create new** | Enter the router address and credentials | Name the tunnel | Allow the VPN configuration | Error on a device without Back To Home support |
 
@@ -49,7 +49,7 @@ You can create guest tunnels for friends and family, with an expiration date. Fo
 
 When the person opens the link, the Back To Home app opens and adds the tunnel, or asks them to install the app first. To invite someone in person, select **...** next to the share and **View QR invite**.
 
-| ![Tunnel menu with the Edit and Manage shares items](./img/back-to-home-06.webp) | ![Manage shares asking for the router user name and password](./img/back-to-home-07.webp) | ![Shares manager with no shared tunnels](./img/back-to-home-08.webp) | ![Share form with a tunnel name, an expiration date and home network access](./img/back-to-home-09.webp) | ![Phone share sheet for the Back To Home invite link](./img/back-to-home-10.webp) | ![Invite link pasted into a chat app](./img/back-to-home-11.webp) |
+| ![Tunnel menu with the Edit and Manage shares items](../../../img/back-to-home-06.webp) | ![Manage shares asking for the router user name and password](../../../img/back-to-home-07.webp) | ![Shares manager with no shared tunnels](../../../img/back-to-home-08.webp) | ![Share form with a tunnel name, an expiration date and home network access](../../../img/back-to-home-09.webp) | ![Phone share sheet for the Back To Home invite link](../../../img/back-to-home-10.webp) | ![Invite link pasted into a chat app](../../../img/back-to-home-11.webp) |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | Select **Manage shares** | Enter the router credentials | Select **Create** | Name the share and set its access | The share sheet opens | Send the invite link |
 
@@ -62,7 +62,7 @@ The Back To Home app is only for phones. On a computer, use the [WireGuard app](
 3. Send the file to the computer, for example with AirDrop or as an email attachment.
 4. In the WireGuard app on the computer, select **Import Tunnel(s) from File** and choose the file.
 
-| ![Shares manager with one share and the Create button](./img/back-to-home-12.webp) | ![Share form for a computer with no expiration date and home network access](./img/back-to-home-13.webp) | ![Shares manager with two shares](./img/back-to-home-14.webp) | ![Share menu with the Share URL invite, View QR invite and Share WireGuard config file items](./img/back-to-home-15.webp) | ![Phone share sheet for the WireGuard configuration file](./img/back-to-home-16.webp) | ![WireGuard app for macOS with the Import Tunnel(s) from File menu item](./img/back-to-home-17.webp) |
+| ![Shares manager with one share and the Create button](../../../img/back-to-home-12.webp) | ![Share form for a computer with no expiration date and home network access](../../../img/back-to-home-13.webp) | ![Shares manager with two shares](../../../img/back-to-home-14.webp) | ![Share menu with the Share URL invite, View QR invite and Share WireGuard config file items](../../../img/back-to-home-15.webp) | ![Phone share sheet for the WireGuard configuration file](../../../img/back-to-home-16.webp) | ![WireGuard app for macOS with the Import Tunnel(s) from File menu item](../../../img/back-to-home-17.webp) |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | Select **Create** | Name the share and set its access | The new share in the list | Select **Share WireGuard config file** | Send the file to the computer | Import the file in the WireGuard app |
 
@@ -142,7 +142,7 @@ Revoking removes the `back-to-home-vpn` interface with its peers, addresses and 
 
 ### Direct and relayed connections
 
-`vpn-relay-ipv4-status` and `vpn-relay-ipv6-status` in `/ip/cloud` show how clients reach the router. With `reachable directly`, the `vpn.mynetname.net` name resolves to the router's public address, and clients connect to the router itself. With `reachable via relay`, the name resolves to the relay, and the relay forwards the encrypted traffic. File Share decides separately: it can use the relay while Back To Home connects directly, for example when `www-ssl` uses TCP port 443 (see [File Share](./docs/network-management/cloud/file-share/)).
+`vpn-relay-ipv4-status` and `vpn-relay-ipv6-status` in `/ip/cloud` show how clients reach the router. With `reachable directly`, the `vpn.mynetname.net` name resolves to the router's public address, and clients connect to the router itself. With `reachable via relay`, the name resolves to the relay, and the relay forwards the encrypted traffic. File Share decides separately: it can use the relay while Back To Home connects directly, for example when `www-ssl` uses TCP port 443 (see [File Share](file-share.md)).
 
 Tunnels that the Back To Home app creates are users in `/ip/cloud/back-to-home-user`. The app sets `name` to the model identifier of the phone, for example `iPhone18,1`, and the comment to the tunnel name shown in the app.
 
@@ -160,4 +160,4 @@ Enabling Back To Home takes a few seconds while the router contacts the cloud se
 
 Revoking removes everything on the router right away, also when the cloud server does not answer (`status` in `/ip/cloud` shows `failed to connect`). The `vpn.mynetname.net` and `sn.mynetname.net` names then stay registered until the cloud server receives a delete request. To delete them, enable Back To Home and revoke it again while the router can reach the cloud server.
 
-For all properties, see [`/ip/cloud`](./docs/cli-reference/ip/cloud/) and [`/ip/cloud/back-to-home-user`](./docs/cli-reference/ip/cloud/back-to-home-user/) in the CLI reference.
+For all properties, see [`/ip/cloud`](../../cli-reference/ip/cloud.md) and [`/ip/cloud/back-to-home-user`](../../cli-reference/ip/cloud/back-to-home-user.md) in the CLI reference.

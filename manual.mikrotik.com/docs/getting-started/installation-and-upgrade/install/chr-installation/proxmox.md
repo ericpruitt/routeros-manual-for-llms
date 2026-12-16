@@ -10,7 +10,7 @@ script does all the steps in one run.
 
 - Create a new virtual machine in the Proxmox VE web interface.
 - Assign the CPUs, the memory and the network interfaces it needs (see the system requirements in
-  [CHR: Installation](./docs/getting-started/installation-and-upgrade/install/chr-installation/)).
+  [CHR: Installation](../chr-installation.md)).
 - Do not install an operating system. You attach the CHR disk manually.
 
 ### Step 2: Download and extract the CHR image
@@ -127,4 +127,4 @@ Disk controllers:
 Prefer the VirtIO network adapter.
 
 If IPv6 does not work through a Linux bridge of the host, see
-[CHR: Troubleshooting](./docs/getting-started/installation-and-upgrade/install/chr-installation/troubleshooting/).
+[CHR: Troubleshooting](troubleshooting.md).

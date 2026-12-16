@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik LHG Lite60 (RBLHG-60ad): powering, ports, buttons, safety warnings and regulatory compliance. The LHG Lite 60 is an outdoor wireless router with a built-in directional antenna that works...
 
-![LHG Lite60](./img/api_rblhg-60ad.webp)
+![LHG Lite60](../img/api_rblhg-60ad.webp)
 
 ## [LHG Lite60](https://mikrotik.com/product/lhg_lite60) (RBLHG-60ad)
 

@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik ROSE Data Server (RDS2216-2XG-4S+4XS-2XQ): first-time setup, powering, ports, mounting, LEDs, configuration, buttons, accessories, specifications and safety warnings. RDS is a...
 
-![ROSE Data Server](./img/api_rds2216-2xg-4s_4xs-2xq.jpg)
+![ROSE Data Server](../img/api_rds2216-2xg-4s_4xs-2xq.jpg)
 
 ## [ROSE Data Server](https://mikrotik.com/product/rds2216) (RDS2216-2XG-4S+4XS-2XQ)
 
@@ -44,13 +44,13 @@ To install disks:
 
    
 
-   ![Drive tray in a ROSE Data Server slot, red arrow at the tray release](./img/tray_disasembly_arrow.webp)
+   ![Drive tray in a ROSE Data Server slot, red arrow at the tray release](../img/tray_disasembly_arrow.webp)
 
-   ![Disk tray release button pressed and the tray handle swinging open, red arrows](./img/tray_disasembly_2_arrow.webp)
+   ![Disk tray release button pressed and the tray handle swinging open, red arrows](../img/tray_disasembly_2_arrow.webp)
 
-   ![Disk tray with a red arrow pointing at the latch](./img/tray_close1_arrow.webp)
+   ![Disk tray with a red arrow pointing at the latch](../img/tray_close1_arrow.webp)
 
-   ![Disk tray with the release latch swung open, red arrows at the latch and the release button](./img/tray_open3_arrow.webp)
+   ![Disk tray with the release latch swung open, red arrows at the latch and the release button](../img/tray_open3_arrow.webp)
 
    
 
@@ -58,9 +58,9 @@ To install disks:
 
    
 
-   ![Exploded view of a disk above the tray bracket with four screws](./img/disc_assey4.webp)
+   ![Exploded view of a disk above the tray bracket with four screws](../img/disc_assey4.webp)
 
-   ![Exploded view of a 2.5 inch disk above the tray bracket with four fixing screws below](./img/disc_assey_bottom1.webp)
+   ![Exploded view of a 2.5 inch disk above the tray bracket with four fixing screws below](../img/disc_assey_bottom1.webp)
 
    
 
@@ -68,13 +68,13 @@ To install disks:
 
    
 
-   ![Disk in its tray partly pulled out of the slot, double red arrow showing the sliding direction](./img/disk_assey1_arrow.webp)
+   ![Disk in its tray partly pulled out of the slot, double red arrow showing the sliding direction](../img/disk_assey1_arrow.webp)
 
-   ![Disk tray in the slot with red arrows at the handle latch](./img/disk_assey2_arrow.webp)
+   ![Disk tray in the slot with red arrows at the handle latch](../img/disk_assey2_arrow.webp)
 
-   ![Disk tray being inserted into the chassis, outline view with a double arrow](./img/disk_assey3_outlines_arrows.webp)
+   ![Disk tray being inserted into the chassis, outline view with a double arrow](../img/disk_assey3_outlines_arrows.webp)
 
-   ![Disk tray inserted in the chassis, outline view, red arrow at the tray handle](./img/disk_assey1_outlines_arrows.webp)
+   ![Disk tray inserted in the chassis, outline view, red arrow at the tray handle](../img/disk_assey1_outlines_arrows.webp)
 
    
 
@@ -82,11 +82,11 @@ To install disks:
 
    
 
-   ![ROSE Data Server front with disk trays in five columns](./img/rds_3_stickers.webp)
+   ![ROSE Data Server front with disk trays in five columns](../img/rds_3_stickers.webp)
 
    
 
-[Download the tray sticker set (PDF)](./img/rds-tray-sticker-set.pdf) to label the disk trays.
+[Download the tray sticker set (PDF)](../img/rds-tray-sticker-set.pdf) to label the disk trays.
 
 :::warning
 Forced removal is possible on the RDS2216-2XG-4S+4XS-2XQ, but use `/disk/eject` before physically removing any drives. The U.2 drive trays are hot-swappable.
@@ -98,13 +98,13 @@ The device is designed for indoor use and can be either mounted in a rack using 
 
 1. Attach the rackmount ears to the front sides of the device.
 
-   ![Attaching the rackmount ear to the left front of the device, exploded view with screws](./img/04_r1_left_1.webp)
+   ![Attaching the rackmount ear to the left front of the device, exploded view with screws](../img/04_r1_left_1.webp)
 
-   ![Rackmount ear screwed to the front side of the device, outline view](./img/05_r1_left_1_assey.webp)
+   ![Rackmount ear screwed to the front side of the device, outline view](../img/05_r1_left_1_assey.webp)
 
-   ![Rackmount ear screwed to the front corner of the device, outline drawing](./img/06_r1_right_1_assey.webp)
+   ![Rackmount ear screwed to the front corner of the device, outline drawing](../img/06_r1_right_1_assey.webp)
 
-   ![Attaching the rackmount ear to the right front of the device, exploded view with screws](./img/04_r1_right_1.webp)
+   ![Attaching the rackmount ear to the right front of the device, exploded view with screws](../img/04_r1_right_1.webp)
 
 2. Attach the small rear rackmount support ears to both sides of the device.
 
@@ -112,9 +112,9 @@ The device is designed for indoor use and can be either mounted in a rack using 
 
    ![Small rear support ear screwed to the device side near the power supplies, outline drawing](../img/03_r1_left_2_assey.webp)
 
-   ![Attaching the small rear support ear to the side of the device with two screws, exploded view](./img/03_r1_right_2.webp)
+   ![Attaching the small rear support ear to the side of the device with two screws, exploded view](../img/03_r1_right_2.webp)
 
-   ![Small rear support ear fixed to the side of the device near the front ports](./img/05_r1_right_2_assey.webp)
+   ![Small rear support ear fixed to the side of the device near the front ports](../img/05_r1_right_2_assey.webp)
 
 3. Attach the long rear rackmount support ears to the rack's rear side.
 
@@ -122,29 +122,29 @@ The device is designed for indoor use and can be either mounted in a rack using 
 
 4. Install the device in the rack, ensuring that the case support ears are securely fixed to the long support ears.
 
-   ![Device installed in a rack with the support ears engaged, rear panel with power supplies and ports visible](./img/06_r1_in_rack_4.webp)
+   ![Device installed in a rack with the support ears engaged, rear panel with power supplies and ports visible](../img/06_r1_in_rack_4.webp)
 
-   ![Device installed in the rack with support ears fixed to the rack posts, perspective view](./img/07_r1_in_rack_3.webp)
+   ![Device installed in the rack with support ears fixed to the rack posts, perspective view](../img/07_r1_in_rack_3.webp)
 
-   ![Device in the rack seen from the front, with rows of disk trays](./img/08_r1_in_rack_2.webp)
+   ![Device in the rack seen from the front, with rows of disk trays](../img/08_r1_in_rack_2.webp)
 
-   ![ROSE Data Server installed in a rack, front view with the drive bays](./img/09_r1_in_rack_1.webp)
+   ![ROSE Data Server installed in a rack, front view with the drive bays](../img/09_r1_in_rack_1.webp)
 
-   ![Outline view of the device in the rack with support ears on both sides](./img/gdss_assey_r1_2.webp)
+   ![Outline view of the device in the rack with support ears on both sides](../img/gdss_assey_r1_2.webp)
 
-   ![Device in the rack, outline view of the rear with power supplies and ports](./img/gdss_assey_r1.webp)
+   ![Device in the rack, outline view of the rear with power supplies and ports](../img/gdss_assey_r1.webp)
 
 Place the device in a dry and ventilated environment. The device has an IP20 rating.
 
 ## Configuration
 
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side. For recovery purposes, it is possible to boot the device from the network, see the [Reset button](./hardware/rose-data-server/#buttons-and-jumpers).
+RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side. For recovery purposes, it is possible to boot the device from the network, see the [Reset button](#buttons-and-jumpers).
 
 The device is equipped with an RJ45 serial console port, set by default to 115200 bit/s, 8 data bits, 1 stop bit, no parity.
 
-The device comes with a selection of [Containerized apps](./docs/containers/apps/) pre-installed on the internal drive, allowing them to be run out of the box in fully offline setups.
+The device comes with a selection of [Containerized apps](../docs/containers/apps.md) pre-installed on the internal drive, allowing them to be run out of the box in fully offline setups.
 
-To use these apps, they must first be enabled. We suggest referring to the [Apps documentation](./docs/containers/apps/).
+To use these apps, they must first be enabled. We suggest referring to the [Apps documentation](../docs/containers/apps.md).
 
 ## Pre-installed apps
 
@@ -171,7 +171,7 @@ The SFP ports support the following speeds:
 - 100G QSFP28 supported speeds: 1x 100G; 1x 40G; 4x 25G; 4x 10G; 4x 1G. Not supported: 2x 50G; 1x 50G; 2x 40G.
 - 25G SFP28 supported speeds: 1x 25G; 1x 10G; 1x 2.5G; 1x 1G. Not supported: 1x 5G.
 
-See the [MikroTik wired interface compatibility](./docs/wired-connections/mikrotik-wired-interface-compatibility/) table for supported SFP modules.
+See the [MikroTik wired interface compatibility](../docs/wired-connections/mikrotik-wired-interface-compatibility.md) table for supported SFP modules.
 
 ## Specifications
 
@@ -222,7 +222,7 @@ For more information about this product, specification and pictures please visit
 **Reset button**:
 
 - Hold this button during boot time until the USER LED light starts flashing, release the button to reset RouterOS configuration.
-- Hold the Reset button and power on your device (wait until the "USER" LED is blinking then stable "On", and when the "USER" LED is "Off" - release the Reset button) - the device is booting in BOOTP mode to reinstall RouterOS using [Netinstall](./docs/getting-started/installation-and-upgrade/netinstall/). **The MGMT/BOOT Ethernet port is used for the Netinstall process.** See RouterOS documentation about using the Netinstall recovery utility.
+- Hold the Reset button and power on your device (wait until the "USER" LED is blinking then stable "On", and when the "USER" LED is "Off" - release the Reset button) - the device is booting in BOOTP mode to reinstall RouterOS using [Netinstall](../docs/getting-started/installation-and-upgrade/netinstall.md). **The MGMT/BOOT Ethernet port is used for the Netinstall process.** See RouterOS documentation about using the Netinstall recovery utility.
 
 Regardless of the above option used, the system will load the backup RouterBOOT loader if the button is pressed before power is applied to the device. Release the button before LED begins to flash, to only load backup RouterBOOT without resetting. This is useful for RouterBOOT debugging and recovery.
 
@@ -256,7 +256,7 @@ The package includes the following accessories that come with the device:
 - Long rear rackmount support ears (ROSE).
 - K-90 fastening set.
 
-![Included parts: two IEC cords, K-90 fastening set, rackmount ears, small rear support ears and long rear support ears](./img/rds-included-parts.png)
+![Included parts: two IEC cords, K-90 fastening set, rackmount ears, small rear support ears and long rear support ears](../img/rds-included-parts.png)
 
 :::warning
 The included rack mount ear set is recommended for racks up to 600 mm deep.

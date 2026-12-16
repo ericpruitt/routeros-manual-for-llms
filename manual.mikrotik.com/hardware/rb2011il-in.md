@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik RB2011iL-IN: first-time setup, powering, ports, mounting, configuration, reset button, specifications, safety warnings and regulatory compliance. RB2011iL-IN is an indoor wired router...
 
-![RB2011iL-IN](./img/api_rb2011il-in.webp)
+![RB2011iL-IN](../img/api_rb2011il-in.webp)
 
 ## [RB2011iL-IN](https://mikrotik.com/product/RB2011iL-IN)
 
@@ -24,7 +24,7 @@ RB2011iL-IN is an indoor wired router with five Gigabit and five Fast Ethernet p
 ## Quickstart
 
 - Connect your Internet cable to port 1, and local network computers to ports 2-10;
-- Choose your powering solution, please see [Powering](./hardware/rb2011il-in/#powering);
+- Choose your powering solution, please see [Powering](#powering);
 - Connect the device to a power source;
 - Configure your network card settings to obtain the IP address automatically using DHCP;
 - Configuration should be made using **WebFig** in a web browser or the **WinBox** configuration tool https://mt.lv/winbox. **Multiple configuration methods are available to ensure accessibility;**
@@ -55,7 +55,7 @@ The PoE-out on Ether10 outputs approximately 2 V below the input voltage and sup
 
 ## Configuration
 
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](./hardware/rb2011il-in/#reset-button).
+RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](#reset-button).
 
 ## Mounting
 
@@ -92,7 +92,7 @@ For more information about this product, specification and pictures please visit
 
 The device supports RouterOS v7 and above. The specific factory-installed version is listed in `/system resource`. Other operating systems have not been tested.
 
-![Included parts: 24V 1.2A power adapter](./img/image2020-2-26_11-47-53.webp)
+![Included parts: 24V 1.2A power adapter](../img/image2020-2-26_11-47-53.webp)
 
 ## Safety notice
 

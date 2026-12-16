@@ -62,7 +62,7 @@ Sometimes it is possible to restructure a network topology to use VLANs, which i
 
 ---
 
-Consider the following scenario: you set up a bridge and have enabled hardware offloading in order to maximize the throughput for your device; as a result, your device is working as a switch, but you want to use [Sniffer](./docs/diagnostics-monitoring-and-troubleshooting/packet-sniffer.md) or [Torch](./docs/diagnostics-monitoring-and-troubleshooting/torch.md) tools for debugging purposes, or maybe you want to implement packet logging.
+Consider the following scenario: you set up a bridge and have enabled hardware offloading in order to maximize the throughput for your device; as a result, your device is working as a switch, but you want to use [Sniffer](../../diagnostics-monitoring-and-troubleshooting/packet-sniffer.md) or [Torch](../../diagnostics-monitoring-and-troubleshooting/torch.md) tools for debugging purposes, or maybe you want to implement packet logging.
 
 ### Configuration
 
@@ -76,9 +76,9 @@ add bridge=bridge1 hw=yes interface=ether2 learn=yes
 
 ### Problem
 
-When running [Sniffer](./docs/diagnostics-monitoring-and-troubleshooting/packet-sniffer.md) or [Torch](./docs/diagnostics-monitoring-and-troubleshooting/torch.md) tools to capture packets, you might notice that barely any packets are visible, only some unicast packets, but mostly broadcast/multicast packets are captured, while the interfaces report that much larger traffic is flowing through certain interfaces than the traffic that was captured. If you add two or more Ethernet interfaces to a bridge and enable [Hardware Offloading](./docs/bridging-and-switching/#bridge-hardware-offloading), then the switch chip will be used to forward packets between ports. To understand why only some packets are captured, we must first examine how the switch chip is interconnected with the CPU. In this example, we can use a block diagram from a generic 5-Port Ethernet router:
+When running [Sniffer](../../diagnostics-monitoring-and-troubleshooting/packet-sniffer.md) or [Torch](../../diagnostics-monitoring-and-troubleshooting/torch.md) tools to capture packets, you might notice that barely any packets are visible, only some unicast packets, but mostly broadcast/multicast packets are captured, while the interfaces report that much larger traffic is flowing through certain interfaces than the traffic that was captured. If you add two or more Ethernet interfaces to a bridge and enable [Hardware Offloading](../../bridging-and-switching.md#bridge-hardware-offloading), then the switch chip will be used to forward packets between ports. To understand why only some packets are captured, we must first examine how the switch chip is interconnected with the CPU. In this example, we can use a block diagram from a generic 5-Port Ethernet router:
 
-![Switch Chip Block Diagram](./img/layer2-misconfiguration-01.webp)
+![Switch Chip Block Diagram](../../../img/layer2-misconfiguration-01.webp)
 
 For this device, each Ethernet port is connected to the switch chip and the switch chip is connected to the CPU using the CPU port (sometimes called the **switch-cpu** port). For packets to be visible in Sniffer or Torch tools, the packet must be sent from an Ethernet port to the CPU port, this means that the packet must be destined to the CPU port (destination MAC address of the packet matches the bridge's MAC address) or the packet's MAC address has not been learnt (packet is flooded to all ports), this behavior is because of **MAC learning**.
 
@@ -110,7 +110,7 @@ If the packet is sent to the CPU, then the packet must be processed by the CPU; 
 
 Consider the following scenario: you have created a LAG interface to increase total bandwidth between 2 network nodes; usually, these are switches. For testing purposes to make sure that the LAG interface is working properly, you have attached two servers that transfer data, most commonly the well-known network performance measurement tool [Iperf](https://en.wikipedia.org/wiki/Iperf) is used to test such setups. For example, you might have made a LAG interface out of two Gigabit Ethernet ports, which gives you a virtual interface that can load balance traffic over both interfaces and theoretically reach 2Gbps throughput, while the servers are connected using a 10Gbps interface, for example, SFP+.
 
-![LACP Setup](./img/layer2-misconfiguration-02.webp)
+![LACP Setup](../../../img/layer2-misconfiguration-02.webp)
 
 ### Configuration
 
@@ -138,7 +138,7 @@ Below is a list of possible symptoms that might be a result of this kind of misc
 
 ### Solution
 
-Choose the proper transmit hash policy and test your network's throughput properly. The simplest way to test such setups is to use multiple destinations, for example, instead of sending data to just one server, send data to multiple servers. This will generate a different transmit hash for each packet and will make load balancing across LAG members possible. For some setups, you might want to change the bonding interface mode to increase the total throughput. For UDP traffic `balance-rr` mode might be sufficient, but can cause issues for TCP traffic. To choose the right mode for your setup, see [Bonding](./docs/high-availability-solutions/bonding.md).
+Choose the proper transmit hash policy and test your network's throughput properly. The simplest way to test such setups is to use multiple destinations, for example, instead of sending data to just one server, send data to multiple servers. This will generate a different transmit hash for each packet and will make load balancing across LAG members possible. For some setups, you might want to change the bonding interface mode to increase the total throughput. For UDP traffic `balance-rr` mode might be sufficient, but can cause issues for TCP traffic. To choose the right mode for your setup, see [Bonding](../../high-availability-solutions/bonding.md).
 
 ## VLAN interface on a slave interface
 
@@ -200,7 +200,7 @@ Change the interface on which the VLAN interface will be listening for traffic, 
 
 Consider the following scenario: you have a set of interfaces (don't have to be physical interfaces) and you want all of them to be in the same Layer2 segment. The solution is to add them to a single bridge, but you require that traffic from one port tags all traffic into a certain VLAN. This can be done by creating a VLAN interface on top of the bridge interface and by creating a separate bridge that contains this newly created VLAN interface and an interface that is supposed to add a VLAN tag to all received traffic. A network diagram can be found below:
 
-![VLAN on Bridge in Bridge](./img/layer2-misconfiguration-03.webp)
+![VLAN on Bridge in Bridge](../../../img/layer2-misconfiguration-03.webp)
 
 ### Configuration
 
@@ -263,14 +263,14 @@ add bridge=bridge1 tagged=ether1,ether2 untagged=ether3 vlan-ids=99
 ```
 
 :::danger
-By enabling `vlan-filtering` you will be filtering out traffic destined for the CPU, before enabling VLAN filtering you should make sure that you set up a [Management port](./docs/bridging-and-switching/#management-access-configuration).
+By enabling `vlan-filtering` you will be filtering out traffic destined for the CPU, before enabling VLAN filtering you should make sure that you set up a [Management port](../../bridging-and-switching.md#management-access-configuration).
 :::
 
 ## VLAN in a bridge with a physical interface
 
 ---
 
-Very similar case to [VLAN on a bridge in a bridge](./docs/bridging-and-switching/user-guides/layer2-misconfiguration.md#vlan-on-a-bridge-in-a-bridge). The most popular use case is when you want to bridge a physical interface with a VLAN (simplified trunk/access port setup). In such a setup you might want to send out tagged traffic on one side and untagged on the other side. To accomplish this, you create a VLAN interface on the trunk port (the tagged side), then create a bridge and add both the VLAN interface and the physical interface (the untagged side) as bridge ports.
+Very similar case to [VLAN on a bridge in a bridge](#vlan-on-a-bridge-in-a-bridge). The most popular use case is when you want to bridge a physical interface with a VLAN (simplified trunk/access port setup). In such a setup you might want to send out tagged traffic on one side and untagged on the other side. To accomplish this, you create a VLAN interface on the trunk port (the tagged side), then create a bridge and add both the VLAN interface and the physical interface (the untagged side) as bridge ports.
 
 ### Configuration
 
@@ -313,16 +313,16 @@ add bridge=bridge1 tagged=ether1 untagged=ether2 vlan-ids=99
 ```
 
 :::danger
-By enabling `vlan-filtering` you will be filtering out traffic destined to the CPU. Before enabling VLAN filtering you should make sure that you set up a [Management port](./docs/bridging-and-switching/#management-access-configuration).
+By enabling `vlan-filtering` you will be filtering out traffic destined to the CPU. Before enabling VLAN filtering you should make sure that you set up a [Management port](../../bridging-and-switching.md#management-access-configuration).
 :::
 
 ## Bridged VLAN on physical interfaces
 
 ---
 
-A very similar case to [VLAN on a bridge in a bridge](./docs/bridging-and-switching/user-guides/layer2-misconfiguration.md#vlan-on-a-bridge-in-a-bridge): consider the following scenario. You have a couple of switches in your network and you are using VLANs to isolate certain Layer2 domains and connect these switches to a router that assigns addresses and routes the traffic to the world. For redundancy, you connect all switches directly to the router and have enabled RSTP, but to be able to set up DHCP Server you decide that you can create a VLAN interface for each VLAN on each physical interface that is connected to a switch and add these VLAN interfaces in a bridge. A network diagram can be found below:
+A very similar case to [VLAN on a bridge in a bridge](#vlan-on-a-bridge-in-a-bridge): consider the following scenario. You have a couple of switches in your network and you are using VLANs to isolate certain Layer2 domains and connect these switches to a router that assigns addresses and routes the traffic to the world. For redundancy, you connect all switches directly to the router and have enabled RSTP, but to be able to set up DHCP Server you decide that you can create a VLAN interface for each VLAN on each physical interface that is connected to a switch and add these VLAN interfaces in a bridge. A network diagram can be found below:
 
-![Bridged VLANs](./img/layer2-misconfiguration-04.webp)
+![Bridged VLANs](../../../img/layer2-misconfiguration-04.webp)
 
 ### Configuration
 
@@ -346,7 +346,7 @@ add bridge=bridge20 interface=ether2_v20
 
 ### Problem
 
-You might notice that the network is having some weird delays or even the network is unresponsive. You might notice that there is a loop detected (packet received with own MAC address) and some traffic is being generated out of nowhere. The problem occurs because a broadcast packet that is coming from either one of the VLAN interfaces created on the **Router** will be sent out the physical interface, the packet will be forwarded through the physical interface, through a switch and will be received back on a different physical interface, in this case, broadcast packets sent out **ether1\_v10** will be received on **ether2**, the packet will be captured by **ether2\_v10**, which is bridged with **ether1\_v10** and will get forwarded again via the same path (loop). (R)STP might not always detect this loop since (R)STP is not aware of any VLANs. A loop does not exist with untagged traffic, but exists with tagged traffic. In this scenario, it is quite obvious to spot the loop, but in more complex setups it is not always easy to detect the network design flaw. Sometimes this network design flaw might go unnoticed for a very long time if your network does not use broadcast traffic, usually, [Neighbor Discovery Protocol](./docs/system-information-and-utilities/neighbor-discovery.md) is broadcasting packets from the VLAN interface and will usually trigger a loop detection in such a setup. Sometimes it is useful to capture the packet that triggered a loop detection, this can be done by using a sniffer and analyzing the packet capture file:
+You might notice that the network is having some weird delays or even the network is unresponsive. You might notice that there is a loop detected (packet received with own MAC address) and some traffic is being generated out of nowhere. The problem occurs because a broadcast packet that is coming from either one of the VLAN interfaces created on the **Router** will be sent out the physical interface, the packet will be forwarded through the physical interface, through a switch and will be received back on a different physical interface, in this case, broadcast packets sent out **ether1\_v10** will be received on **ether2**, the packet will be captured by **ether2\_v10**, which is bridged with **ether1\_v10** and will get forwarded again via the same path (loop). (R)STP might not always detect this loop since (R)STP is not aware of any VLANs. A loop does not exist with untagged traffic, but exists with tagged traffic. In this scenario, it is quite obvious to spot the loop, but in more complex setups it is not always easy to detect the network design flaw. Sometimes this network design flaw might go unnoticed for a very long time if your network does not use broadcast traffic, usually, [Neighbor Discovery Protocol](../../system-information-and-utilities/neighbor-discovery.md) is broadcasting packets from the VLAN interface and will usually trigger a loop detection in such a setup. Sometimes it is useful to capture the packet that triggered a loop detection, this can be done by using a sniffer and analyzing the packet capture file:
 
 ```ros
 /tool/sniffer
@@ -391,14 +391,14 @@ add name=vlan20 interface=bridge vlan-id=20
 ```
 
 :::danger
-By enabling `vlan-filtering` you will be filtering out traffic destined to the CPU. Before enabling VLAN filtering you should make sure that you set up a [Management port](./docs/bridging-and-switching/#management-access-configuration).
+By enabling `vlan-filtering` you will be filtering out traffic destined to the CPU. Before enabling VLAN filtering you should make sure that you set up a [Management port](../../bridging-and-switching.md#management-access-configuration).
 :::
 
 ## Bridged VLAN
 
 ---
 
-A more simplified scenario of [Bridged VLAN on physical interfaces](./docs/bridging-and-switching/user-guides/layer2-misconfiguration.md#bridged-vlan-on-physical-interfaces), but in this case, you simply want to bridge two or more VLANs together that are created on different physical interfaces. This is a very common type of setup that deserves a separate article since misconfiguring this type of setup has caused multiple network failures. This type of setup is also used for VLAN translation.
+A more simplified scenario of [Bridged VLAN on physical interfaces](#bridged-vlan-on-physical-interfaces), but in this case, you simply want to bridge two or more VLANs together that are created on different physical interfaces. This is a very common type of setup that deserves a separate article since misconfiguring this type of setup has caused multiple network failures. This type of setup is also used for VLAN translation.
 
 ### Configuration
 
@@ -447,7 +447,7 @@ add bridge=bridge1 tagged=ether1,ether2 vlan-ids=10
 ```
 
 :::danger
-By enabling `vlan-filtering` you will be filtering out traffic destined to the CPU. Before enabling VLAN filtering you should make sure that you set up a [Management port](./docs/bridging-and-switching/#management-access-configuration).
+By enabling `vlan-filtering` you will be filtering out traffic destined to the CPU. Before enabling VLAN filtering you should make sure that you set up a [Management port](../../bridging-and-switching.md#management-access-configuration).
 :::
 
 ## Bridge VLAN filtering without hardware offloading
@@ -486,11 +486,11 @@ Below is a list of possible symptoms that might be a result of this kind of misc
 
 ### Solution
 
-Before using bridge VLAN filtering, check if your device supports it at the hardware level. A table with compatibility can be found at the [Bridge Hardware Offloading](./docs/bridging-and-switching/#bridge-hardware-offloading) section. Each type of device currently requires a different configuration method. Below is a list of which configuration should be used on a device in order to use the benefits of hardware offloading:
+Before using bridge VLAN filtering, check if your device supports it at the hardware level. A table with compatibility can be found at the [Bridge Hardware Offloading](../../bridging-and-switching.md#bridge-hardware-offloading) section. Each type of device currently requires a different configuration method. Below is a list of which configuration should be used on a device in order to use the benefits of hardware offloading:
 
-- [MikroTik devices with Marvell Prestera switch](./docs/bridging-and-switching.md#bridge-vlan-filtering)
-- [CRS1xx/CRS2xx series devices](./docs/bridging-and-switching/user-guides/crs1xx-2xx-series-switches-examples.md#vlan)
-- [Other devices with a switch chip](./docs/bridging-and-switching/switch-chip-features.md#setup-examples)
+- [MikroTik devices with Marvell Prestera switch](../../bridging-and-switching.md#bridge-vlan-filtering)
+- [CRS1xx/CRS2xx series devices](crs1xx-2xx-series-switches-examples.md#vlan)
+- [Other devices with a switch chip](../switch-chip-features.md#setup-examples)
 
 ## Switch chip VLANs on devices with several switch chips 
 
@@ -577,7 +577,7 @@ This issue has been resolved since **RouterOS v7.15**. Dynamic VLANs are now alw
 
 You need to create a network setup where multiple clients are connected to separate access ports and isolated by different VLANs. This traffic should be tagged and sent to the appropriate trunk port. Access ports are configured using a pvid property. As the trunk port is used on both VLANs, you decide to simplify configuration by adding a single bridge VLAN table entry and separating VLANs by a comma. This is especially useful when tagged trunk ports are used across large numbers of VLANs or even certain VLAN ranges (e.g. vlan-id=100-200). See the network diagram and configuration below.
 
-![Switch Multiple Untagged](./img/layer2-misconfiguration-05.webp)
+![Switch Multiple Untagged](../../../img/layer2-misconfiguration-05.webp)
 
 ### Configuration
 
@@ -665,7 +665,7 @@ set VLAN99 mtu=9000
 
 Consider the following scenario: you have multiple devices in your network. Most of them are used as a switch/bridge in your network, and there are certain endpoints that are supposed to receive and process traffic. To decrease the overhead in your network, you have decided to increase the MTU size, so you set a larger MTU size on both endpoints, but you start to notice that some packets are being dropped.
 
-![MTU Issues](./img/layer2-misconfiguration-06.webp)
+![MTU Issues](../../../img/layer2-misconfiguration-06.webp)
 
 ### Configuration
 
@@ -762,7 +762,7 @@ The IEEE 802.1x standard is meant to be used between a switch and a client direc
 
 Consider the following scenario: you have set up multiple Wireless links and to achieve maximum throughput and yet to achieve redundancy you have decided to place Ethernet interfaces into a bond and depending on the traffic that is being forwarded you have chosen a certain bonding mode. This scenario can be applied to any case where a bonding interface is created between links that are not directly connected to each other.
 
-![LACP over WLAN](./img/layer2-misconfiguration-07.webp)
+![LACP over WLAN](../../../img/layer2-misconfiguration-07.webp)
 
 ### Configuration
 
@@ -840,11 +840,11 @@ LACP (802.3ad) is not meant to be used in setups, where devices' bonding slaves 
 
 Consider the following scenario: you set up a link between two devices. This can be any link, an Ethernet cable, a wireless link, a tunnel or any other connection. You decide that you want to test the link's bandwidth, but for convenience reasons, you decide to start testing the link with the same devices that are running the link.
 
-![Bad Bandwidth Setup](./img/layer2-misconfiguration-08.webp)
+![Bad Bandwidth Setup](../../../img/layer2-misconfiguration-08.webp)
 
 ### Problem
 
-As soon as you start [Bandwidth test](./docs/diagnostics-monitoring-and-troubleshooting/bandwidth-test.md) or [Traffic generator](./docs/diagnostics-monitoring-and-troubleshooting/traffic-generator.md) you notice that the throughput is much smaller than expected. For very powerful routers, which should be able to forward many Gigabits per second (Gbps), you notice that only a few Gigabits per second get forwarded. The reason why this is happening is because of the testing method you are using. You should never test throughput on a router while using the same router for generating traffic because you are adding an additional load on the CPU that reduces the total throughput.
+As soon as you start [Bandwidth test](../../diagnostics-monitoring-and-troubleshooting/bandwidth-test.md) or [Traffic generator](../../diagnostics-monitoring-and-troubleshooting/traffic-generator.md) you notice that the throughput is much smaller than expected. For very powerful routers, which should be able to forward many Gigabits per second (Gbps), you notice that only a few Gigabits per second get forwarded. The reason why this is happening is because of the testing method you are using. You should never test throughput on a router while using the same router for generating traffic because you are adding an additional load on the CPU that reduces the total throughput.
 
 ### Symptoms
 
@@ -857,7 +857,7 @@ Below is a list of possible symptoms that might be a result of this kind of misc
 
 Use a proper testing method. Don't use Bandwidth-test to test large capacity links and don't run any tool that generates traffic on the same device you are testing. Design your network properly so you can attach devices that will generate and receive traffic on both ends. If you are familiar with **Iperf**, then this concept should be clear. Remember that in the real world, a router or a switch does not generate large amounts of traffic (at least it shouldn't, otherwise, it might indicate an existing security issue), a server/client generates the traffic while a router/switch forwards the traffic (and does some manipulations to the traffic in appropriate cases).
 
-![Good Bandwidth Setup](./img/layer2-misconfiguration-09.webp)
+![Good Bandwidth Setup](../../../img/layer2-misconfiguration-09.webp)
 
 ## Bridge split-horizon usage
 
@@ -923,4 +923,4 @@ Below is a list of possible symptoms that might be a result of this kind of misc
 
 ### Solution
 
-You should only use supported SFP modules. Always check the [SFP compatibility table](./docs/wired-connections/mikrotik-wired-interface-compatibility.md) if you are intending to use SFP modules manufactured by MikroTik. There are other SFP modules that do work with MikroTik devices as well. Check the [Supported peripherals table](./docs/hardware/peripherals.md#sfp-modules) to find other SFP modules that have been confirmed to work with MikroTik devices. Some unsupported modules might not be working properly at certain speeds and with auto-negotiation. You might want to try to disable it and manually set a link speed.
+You should only use supported SFP modules. Always check the [SFP compatibility table](../../wired-connections/mikrotik-wired-interface-compatibility.md) if you are intending to use SFP modules manufactured by MikroTik. There are other SFP modules that do work with MikroTik devices as well. Check the [Supported peripherals table](../../hardware/peripherals.md#sfp-modules) to find other SFP modules that have been confirmed to work with MikroTik devices. Some unsupported modules might not be working properly at certain speeds and with auto-negotiation. You might want to try to disable it and manually set a link speed.

@@ -14,7 +14,7 @@ This device needs to be upgraded to RouterOS v6.44.6 or the latest version to en
 
 It is the customer's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed.
 
-![wAP kit-series](./img/api_wap-lte-kit.webp)
+![wAP kit-series](../img/api_wap-lte-kit.webp)
 
 ## Safety Warnings
 

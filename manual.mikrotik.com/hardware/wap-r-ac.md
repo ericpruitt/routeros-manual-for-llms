@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik wAP R ac (RBwAPGR-5HacD2HnD): first-time setup, configuration, buttons, accessories, safety warnings and regulatory compliance. The wAP R ac is a small weatherproof device with integrated...
 
-![wAP R ac](./img/api_rbwapgr-5hacd2hnd.webp)
+![wAP R ac](../img/api_rbwapgr-5hacd2hnd.webp)
 
 ## [wAP R ac](https://mikrotik.com/product/wap_r_ac) (RBwAPGR-5HacD2HnD)
 
@@ -54,7 +54,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 Package includes the following accessories that come with the device:
 
-![wAP R ac accessories: power adapter, plastic zip tie, screw kit, desktop stand, metal ring, PoE injector, mount bracket and thermal pad](./img/image2020-7-6_10-23-35.webp)
+![wAP R ac accessories: power adapter, plastic zip tie, screw kit, desktop stand, metal ring, PoE injector, mount bracket and thermal pad](../img/image2020-7-6_10-23-35.webp)
 
 ## Operating system support
 

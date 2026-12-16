@@ -8,7 +8,7 @@ The application is available for both Android and iOS operating systems. It is a
 
 The MikroTik app is available on the App Store and Google Play. See the [MikroTik mobile app page](https://mikrotik.com/mobile_app) for direct download links, or scan the QR code.
 
-![QR code with the download link for the MikroTik mobile app](./img/mikrotik-mobile-app-01.webp)
+![QR code with the download link for the MikroTik mobile app](../../img/mikrotik-mobile-app-01.webp)
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 

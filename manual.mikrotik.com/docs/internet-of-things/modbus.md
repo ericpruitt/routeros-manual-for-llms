@@ -9,13 +9,13 @@ Currently, only the [KNOT](https://mikrotik.com/product/knot), [KNOT LR8G kit](h
 :::
 One of the protocols that is widely used in IoT architectures is called Modbus.
 
-![Diagram of a Modbus TCP client linked over TCP/IP to RS485 gateways connected to an energy meter, PLC and sensors](./img/image2021-3-30_10-57-11.webp)
+![Diagram of a Modbus TCP client linked over TCP/IP to RS485 gateways connected to an energy meter, PLC and sensors](../../img/image2021-3-30_10-57-11.webp)
 
 You can find more information about this protocol by following this link.
 
 The Modbus-supported device should be connected to the RS485 port. A two-wire connection (A+/B-) is supported by the device (a 2-pin terminal block).
 
-![Device with the two-pin A+ and B- terminal block, the Reset button and the Modbus label](./img/image2021-3-22_15-40-37.webp)
+![Device with the two-pin A+ and B- terminal block, the Reset button and the Modbus label](../../img/image2021-3-22_15-40-37.webp)
 
 It is important to note that both pins should not be mixed up. Inverting the "A" and "B" connections (incorrect polarisation) will result in communication failure.
 

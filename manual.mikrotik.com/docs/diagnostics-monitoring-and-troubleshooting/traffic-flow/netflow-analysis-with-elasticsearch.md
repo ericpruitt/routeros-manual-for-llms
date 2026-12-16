@@ -69,7 +69,7 @@ Some steps might change over time, refer to Elastic's manual to find the most up
 
 ### RouterOS
 
-1. (Optional) Create an [interface list](./docs/cli-reference/interface/list/) (for example, "NetFlow\_interfaces") and add interfaces that need NetFlow data analysis.  
+1. (Optional) Create an [interface list](../../cli-reference/interface/list.md) (for example, "NetFlow\_interfaces") and add interfaces that need NetFlow data analysis.  
 
    ```routeros
    /interface/list
@@ -78,7 +78,7 @@ Some steps might change over time, refer to Elastic's manual to find the most up
    add interface=VLAN3000 list=NetFlow_interfaces
    ```
 
-2. Configure [Traffic-flow](./docs/diagnostics-monitoring-and-troubleshooting/traffic-flow/) to send NetFlow data to your Elastic Agent (10.0.0.2).
+2. Configure [Traffic-flow](../traffic-flow.md) to send NetFlow data to your Elastic Agent (10.0.0.2).
 
    ```routeros
    /ip/traffic-flow
@@ -104,11 +104,11 @@ The NetFlow Records integration provides some useful assets that can be used to 
 
 You should now see multiple NetFlow Dashboards. For example, try opening the "[Logs Netflow] Overview". If your NetFlow data is properly ingested, then you should now see graphs that summarize your traffic.
 
-![Kibana [Logs Netflow] dashboard with pie charts of IP versions, autonomous systems and top countries by bytes](./img/netflow-analysis-with-elasticsearch-01.webp)
+![Kibana [Logs Netflow] dashboard with pie charts of IP versions, autonomous systems and top countries by bytes](../../../img/netflow-analysis-with-elasticsearch-01.webp)
 
 Another useful Dashboard is the "[Logs Netflow] Flow records", which shows you exact NetFlow records. A very useful feature is the filtering option (the + button on top), that allows you to add filters to NetFlow data, for example, you can filter the records to show only a single IP address:
 
-![Kibana NetFlow records view with a filter applied](./img/netflow-analysis-with-elasticsearch-02.webp)
+![Kibana NetFlow records view with a filter applied](../../../img/netflow-analysis-with-elasticsearch-02.webp)
 
 There are other options such as searching for a specific time range. You should read more about [Discover](https://www.elastic.co/guide/en/kibana/current/discover-get-started.html#find-the-data-you-want-to-use) to understand the possibilities better.
 

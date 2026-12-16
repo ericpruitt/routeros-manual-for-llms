@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CRS310-1G-5S-4S+IN: first-time setup, powering, mounting, LEDs, configuration, reset button, accessories, specifications and safety warnings. 10 Gigabit fibre connectivity way over a 100...
 
-![CRS310-1G-5S-4S+IN](./img/api_crs310-1g-5s-4s_in.jpg)
+![CRS310-1G-5S-4S+IN](../img/api_crs310-1g-5s-4s_in.jpg)
 
 ## [CRS310-1G-5S-4S+IN](https://mikrotik.com/product/crs310_1g_5s_4s_in)
 
@@ -74,9 +74,9 @@ Full documentation for RouterOS is available at [https://mt.lv/help](https://mt.
 
 Open `http://192.168.88.1` in a web browser to start setup. If the IP address is unavailable, use **WinBox** and choose the "**Neighbors**" tab to find the device. Proceed to connect using the MAC address. The username is "**admin**", and there is no password (or, for some models, check user and wireless passwords on the sticker).
 
-The device is equipped with an RJ45 serial port, set by default to 115200 bit/s, 8 data bits, 1 stop bit, no parity. For recovery purposes, it is possible to reinstall the device from the network, see the [Reset button](./hardware/crs310-1g-5s-4s-plus-in/#reset-button).
+The device is equipped with an RJ45 serial port, set by default to 115200 bit/s, 8 data bits, 1 stop bit, no parity. For recovery purposes, it is possible to reinstall the device from the network, see the [Reset button](#reset-button).
 
-The Marvell Prestera switch chip features are described in the [Marvell Prestera switch chip features](./docs/bridging-and-switching/marvell-prestera-switch-chip-features/) manual.
+The Marvell Prestera switch chip features are described in the [Marvell Prestera switch chip features](../docs/bridging-and-switching/marvell-prestera-switch-chip-features.md) manual.
 
 ## Reset button
 

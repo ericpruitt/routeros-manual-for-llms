@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik RB2011UiAS-RM: first-time setup, powering, ports, mounting, configuration, reset button, specifications, safety warnings and regulatory compliance. RB2011UiAS-RM is a rackmount wired...
 
-![RB2011UiAS-RM](./img/api_rb2011uias-rm.webp)
+![RB2011UiAS-RM](../img/api_rb2011uias-rm.webp)
 
 ## [RB2011UiAS-RM](https://mikrotik.com/product/RB2011UiAS-RM)
 
@@ -24,7 +24,7 @@ RB2011UiAS-RM is a rackmount wired router with five Gigabit and five Fast Ethern
 ## Quickstart
 
 - Connect your Internet cable to port 1, and local network computers to ports 2-10;
-- Choose your powering solution, please see [Powering](./hardware/rb2011uias-rm/#powering);
+- Choose your powering solution, please see [Powering](#powering);
 - Connect the device to a power source;
 - Configure your network card settings to obtain the IP address automatically using DHCP;
 - Configuration should be made using **WebFig** in a web browser or the **WinBox** configuration tool https://mt.lv/winbox. **Multiple configuration methods are available to ensure accessibility;**
@@ -55,7 +55,7 @@ The PoE-out on Ether10 outputs approximately 2 V below the input voltage and sup
 
 ## Configuration
 
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](./hardware/rb2011uias-rm/#reset-button).
+RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](#reset-button).
 
 ## Mounting
 
@@ -84,7 +84,7 @@ The IP rating of this device is IPX0. Use Cat6 shielded cables.
 - Serial port.
 - LCD for configuration.
 
-Please see the [MikroTik SFP module compatibility table](./docs/wired-connections/mikrotik-wired-interface-compatibility/).
+Please see the [MikroTik SFP module compatibility table](../docs/wired-connections/mikrotik-wired-interface-compatibility.md).
 
 ## Reset button
 
@@ -100,7 +100,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 For more information about this product, specification and pictures please visit our web page: https://mikrotik.com/product/RB2011UiAS-RM
 
-![Included parts: 24V 1.2A power adapter](./img/image2020-2-26_12-9-21.webp)
+![Included parts: 24V 1.2A power adapter](../img/image2020-2-26_12-9-21.webp)
 
 ## Operating system support
 

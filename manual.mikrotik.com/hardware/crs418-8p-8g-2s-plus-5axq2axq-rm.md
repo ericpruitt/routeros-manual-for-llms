@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CRS418-8P-8G-2S+5axQ2axQ-RM: first-time setup, powering, ports, mounting, LEDs, configuration, accessories and safety warnings. The Wi-Fi version of CRS418... with our strongest 4x4 MIMO...
 
-![CRS418-8P-8G-2S+5axQ2axQ-RM](./img/api_crs418-8p-8g-2s_5axq2axq-rm.jpg)
+![CRS418-8P-8G-2S+5axQ2axQ-RM](../img/api_crs418-8p-8g-2s_5axq2axq-rm.jpg)
 
 The Wi-Fi version of CRS418... with our strongest 4x4 MIMO Wi-Fi 6! L3 HW offloading, quad-core 2.2 GHz ARM CPU, 16x Gigabit Ethernet ports + a Gigabit management port with a direct CPU line, 2x 10G SFP+ ports, PoE-out. See the [CRS418-8P-8G-2S+5axQ2axQ-RM product page](https://mikrotik.com/product/crs418_8p_8g_2s_wifi) for full specifications and brochures.
 
@@ -109,7 +109,7 @@ Please visit help pages for MikroTik SFP module compatibility and configuration 
 
 Package includes the following accessories that come with the device:
 
-![CRS418-8P-8G-2S+5axQ2axQ-RM accessories: two IEC cords and K-100 fastening set](./img/image-2025-11-17_16-19-9.webp)
+![CRS418-8P-8G-2S+5axQ2axQ-RM accessories: two IEC cords and K-100 fastening set](../img/image-2025-11-17_16-19-9.webp)
 
 ## Operating system support
 

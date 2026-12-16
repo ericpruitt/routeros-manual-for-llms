@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik netPower 16P (CRS318-16P-2S+OUT): first-time setup, powering, ports, mounting, configuration, buttons, accessories, safety warnings and regulatory compliance. The netPower is a...
 
-![netPower 16P](./img/api_crs318-16p-2s_out.jpg)
+![netPower 16P](../img/api_crs318-16p-2s_out.jpg)
 
 ## netPower 16P (CRS318-16P-2S+OUT)
 
@@ -34,7 +34,7 @@ It is the customer's responsibility to follow local country regulations, includi
 
 ## Extension slots and ports
 
-![Front panel of the netPower 16P with numbered callouts at the ports and LEDs](./img/worddav158230ba80223c20f0fbc6e91631ee5d.webp)
+![Front panel of the netPower 16P with numbered callouts at the ports and LEDs](../img/worddav158230ba80223c20f0fbc6e91631ee5d.webp)
 
 - DC power connector 48 – 57 V.
 - DC power connector 18 – 30 V.
@@ -68,7 +68,7 @@ The device accepts power in the two ways following ways:
 - Direct-input power jack 2, 48-57 V DC ⎓.
 Use included DC plug to connect with your power source:
 
-![netPower 16P DC plug with numbered callouts, and the two terminal block pins for DC power](./img/worddavad63d423800bf0910af086bfe88dc615.webp)
+![netPower 16P DC plug with numbered callouts, and the two terminal block pins for DC power](../img/worddavad63d423800bf0910af086bfe88dc615.webp)
 
 - DC plug 2.1x5.5x12 mm to Screw Terminal 2pin.
 - Connect your power source cables to the two pins and secure them in place by tightening screws.

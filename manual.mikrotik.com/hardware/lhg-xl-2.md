@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik LHG XL 2 (RBLHG-2nD-XL): first-time setup, ports, mounting, buttons, safety warnings and regulatory compliance. Dual chain 21dBi 2.4GHz CPE/Point-to-Point Integrated Antenna for longer...
 
-![LHG XL 2](./img/api_rblhg-2nd-xl.webp)
+![LHG XL 2](../img/api_rblhg-2nd-xl.webp)
 
 ## [LHG XL 2](https://mikrotik.com/product/lhg_xl_2) (RBLHG-2nD-XL)
 

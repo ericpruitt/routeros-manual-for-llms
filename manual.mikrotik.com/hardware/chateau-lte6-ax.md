@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik Chateau LTE6 ax (S53UG+5HaxD2HaxD-TC&FG621-EA): first-time setup, powering, mounting, LEDs, configuration, buttons, accessories, antennas, specifications and safety warnings. The Chateau...
 
-![Chateau LTE6 ax](./img/api_s53ug_5haxd2haxd-tc_fg621-ea.webp)
+![Chateau LTE6 ax](../img/api_s53ug_5haxd2haxd-tc_fg621-ea.webp)
 
 ## [Chateau LTE6 ax](https://mikrotik.com/product/chateau_lte6_ax) (S53UG+5HaxD2HaxD-TC&FG621-EA)
 

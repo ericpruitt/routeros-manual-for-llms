@@ -24,7 +24,7 @@ To create the same rules in WinBox:
 2. Select **New**, set **Interface** to `ether1`, and enter `192.168.88.10/32` in **Allow Address**. Leave **Enabled** and **Store on Disk** selected, then select **OK**.
 3. Select **Resource Rules** and **New**. Enter the same **Allow Address**, leave **Enabled** and **Store on Disk** selected, and select **OK**. This rule collects CPU, memory and disk usage together.
 
-![WinBox Interface Graphing Rule dialog with ether1 selected, Allow Address set to 192.168.88.10/32, and Enabled and Store on Disk selected](./img/graphing-winbox-interface.webp)
+![WinBox Interface Graphing Rule dialog with ether1 selected, Allow Address set to 192.168.88.10/32, and Enabled and Store on Disk selected](../../img/graphing-winbox-interface.webp)
 
 Open `http://192.168.88.1/graphs/` in a web browser on that computer. The page lists the graphs your address can see: CPU usage, Memory usage, Disk usage and `ether1`. Each graph page has four graphs:
 
@@ -35,13 +35,13 @@ Open `http://192.168.88.1/graphs/` in a web browser on that computer. The page l
 
 The first values appear within a few minutes, when the first 5-minute average is complete. Under each graph, the page shows the maximum, average and current value. Traffic graphs are in bits per second, with separate values for incoming (`In`, received on the interface) and outgoing (`Out`, sent) traffic. Every value is an average over the graph's interval, so a short burst shows lower than its peak.
 
-![Memory usage graphs in a web browser: daily, weekly, monthly and yearly graphs of the used memory, each with its maximum, average and current value](./img/graphing-01.webp)
+![Memory usage graphs in a web browser: daily, weekly, monthly and yearly graphs of the used memory, each with its maximum, average and current value](../../img/graphing-01.webp)
 
 To graph every interface, add a rule with `interface=all`.
 
 ## Graph simple queues
 
-If you limit each customer with a [simple queue](./docs/firewall-and-quality-of-service/queues/simple-queue/), you can graph every queue and let each customer see the graph of their own queue. For example, with these customer queues:
+If you limit each customer with a [simple queue](../firewall-and-quality-of-service/queues/simple-queue.md), you can graph every queue and let each customer see the graph of their own queue. For example, with these customer queues:
 
 ```ros
 /queue/simple/add name=customer-12 target=192.168.88.12/32 \
@@ -58,7 +58,7 @@ Graph all simple queues and let the operator's computer, 192.168.88.10, see ever
 
 In WinBox, open **Tools > Graphing > Queue Rules** and select **New**. Set **Simple Queue** to `all` and **Allow Address** to `192.168.88.10/32`. Leave **Enabled**, **Store on Disk**, and **Allow Target** selected, then select **OK**. To graph one queue, select its name in **Simple Queue** instead.
 
-![WinBox Queue Graphing Rule dialog with all simple queues selected, Allow Address set to 192.168.88.10/32, and Allow Target selected](./img/graphing-winbox-queue.webp)
+![WinBox Queue Graphing Rule dialog with all simple queues selected, Allow Address set to 192.168.88.10/32, and Allow Target selected](../../img/graphing-winbox-queue.webp)
 
 `simple-queue=all` also graphs the queues you add later and the dynamic queues of PPP users. With `allow-target=yes` (default), every address in a queue's `target` also sees that queue's graph. The customer at 192.168.88.12 opens `http://192.168.88.1/graphs/` and finds the `customer-12` graph there, but not the graphs of the other customers. In a queue graph, `In` is the traffic to the target (the customer's download) and `Out` the traffic from it (upload), each also as a share of the queue's `max-limit`.
 
@@ -91,9 +91,9 @@ The graph pages need no login. A client sees a graph when its address is in the 
 - A disabled rule does not show its graphs.
 - The `interface` or `simple-queue` of a rule cannot be changed: remove the rule and add a new one.
 
-The graphs are served by the router's web server, on HTTP by the `www` service and on HTTPS by `www-ssl`, which needs a certificate. The firewall of the default configuration drops connections to the router from the internet, so the graphs are reachable only from the LAN. To limit which addresses can reach the web server at all (WebFig and the REST API included), set `available-from` of these services in [Services](./docs/system-information-and-utilities/services/).
+The graphs are served by the router's web server, on HTTP by the `www` service and on HTTPS by `www-ssl`, which needs a certificate. The firewall of the default configuration drops connections to the router from the internet, so the graphs are reachable only from the LAN. To limit which addresses can reach the web server at all (WebFig and the REST API included), set `available-from` of these services in [Services](../system-information-and-utilities/services.md).
 
-To show the graphs to customers without the WebFig login page, turn off WebFig in [`/ip/service/webserver`](./docs/cli-reference/ip/service/webserver/) and manage the router with WinBox or SSH:
+To show the graphs to customers without the WebFig login page, turn off WebFig in [`/ip/service/webserver`](../cli-reference/ip/service/webserver.md) and manage the router with WinBox or SSH:
 
 ```ros
 /ip/service/webserver/set webfig-plain=no webfig-secure=no
@@ -117,7 +117,7 @@ With `store-on-disk=yes` (default), the router writes the collected data to its 
 
 In WinBox, open **Tools > Graphing**, select **Interface Rules**, and select **Graphing Settings** in the right panel. Choose the write interval in **Store Every** and select **OK**. **Page Refresh** controls how often the browser reloads the web graph pages; it does not change the data collection interval. The screenshot shows the default values.
 
-![WinBox Graphing Settings dialog showing Store Every set to 5 min and Page Refresh set to 00:05:00](./img/graphing-winbox-settings.webp)
+![WinBox Graphing Settings dialog showing Store Every set to 5 min and Page Refresh set to 00:05:00](../../img/graphing-winbox-settings.webp)
 
 To change whether a rule keeps its data across reboots, open the rule in **Interface Rules**, **Queue Rules**, or **Resource Rules**, change **Store on Disk**, and select **OK**.
 
@@ -129,7 +129,7 @@ On a device with a small flash storage, every rule with `store-on-disk=yes` adds
 
 WinBox shows the same graphs. Open **Tools > Graphing**, select the **Interface Graphs**, **Queue Graphs** or **Resource Graphs** tab, and open an entry. Select **Daily**, **Weekly**, **Monthly**, or **Yearly** in the graph window to change the time range. Drag the window edge to enlarge the graph.
 
-![WinBox Interface Graph window for ether1, Daily tab, with the Rx and Tx traffic of the last hours and the current values](./img/graphing-02.webp)
+![WinBox Interface Graph window for ether1, Daily tab, with the Rx and Tx traffic of the last hours and the current values](../../img/graphing-02.webp)
 
 ## Troubleshoot the graphs
 
@@ -159,4 +159,4 @@ The index links the names URL-encoded, for example `/graphs/queue/customer%2D12/
 - `interface=all` graphs every interface, also disabled ones and the loopback interface `lo`.
 - Graphing rules have no comment: a `comment` given to `add` is not kept.
 
-For all settings, see [`/tool/graphing`](./docs/cli-reference/tool/graphing/) in the CLI reference.
+For all settings, see [`/tool/graphing`](../cli-reference/tool/graphing.md) in the CLI reference.

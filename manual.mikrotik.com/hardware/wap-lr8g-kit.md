@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik wAP LR8G kit (RBwAPR-2nD&R11e-LR8G): first-time setup, powering, ports, mounting, configuration, buttons, accessories, antennas and safety warnings. The wAP is a small weatherproof device...
 
-![wAP LR8G kit](./img/api_rbwapr-2nd_r11e-lr8g.jpg)
+![wAP LR8G kit](../img/api_rbwapr-2nd_r11e-lr8g.jpg)
 
 ## [wAP LR8G kit](https://mikrotik.com/product/wap_lr8g_kit) (RBwAPR-2nD&R11e-LR8G)
 

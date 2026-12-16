@@ -10,14 +10,14 @@ transit router does not match a packet that the router receives and sends with a
 does not count it. Apply IP-based actions, such as filtering and NAT, at the edges of the MPLS network,
 where packets enter or leave it. The ingress is the better place: traffic you drop there does not cross the
 MPLS backbone. MPLS packets can be marked by their EXP bits and queued with a queue tree, see
-[EXP bit and MPLS queuing](./docs/user-guides/routing-and-networking-protocols/mpls/exp-bit-and-mpls-queuing/).
+[EXP bit and MPLS queuing](mpls/exp-bit-and-mpls-queuing.md).
 
 ## Label switched paths
 
 A label switched path (LSP) carries packets from one edge of the MPLS network to the other. RouterOS builds
 LSPs in two ways:
 
-- [LDP](./docs/user-guides/routing-and-networking-protocols/mpls/ldp/) distributes labels for active routes. A labeled packet takes the same path that an unlabeled
+- [LDP](mpls/ldp.md) distributes labels for active routes. A labeled packet takes the same path that an unlabeled
   packet takes along the routing table. When a router routes an unlabeled packet along a route for which it
   has a label from the next hop, it adds that label and sends the packet to the next hop. When a router
   receives a packet with a label it assigned to a route, it replaces the label with the label of the next
@@ -25,11 +25,11 @@ LSPs in two ways:
   label, and the last router before the egress removes the label (penultimate hop popping). With
   `use-explicit-null=yes` on the egress router, and on TE tunnels, the packet keeps a label (explicit null,
   label 0) up to the egress router.
-- [Traffic engineering tunnels](./docs/user-guides/routing-and-networking-protocols/mpls/traffic-eng/) (RSVP-TE) set up an LSP along an explicit path or along a
+- [Traffic engineering tunnels](mpls/traffic-eng.md) (RSVP-TE) set up an LSP along an explicit path or along a
   path that the head-end router calculates from link constraints, such as available bandwidth (CSPF).
 
-Services run on top of the LSPs: [VPLS](./docs/user-guides/routing-and-networking-protocols/mpls/vpls/) carries Ethernet segments between sites, and MPLS IP VPNs
-carry the routes of customer VRFs, see [VRF](./docs/user-guides/routing-and-networking-protocols/vrf/).
+Services run on top of the LSPs: [VPLS](mpls/vpls.md) carries Ethernet segments between sites, and MPLS IP VPNs
+carry the routes of customer VRFs, see [VRF](vrf.md).
 
 MPLS adds protocols and concepts to routed and bridged networks. Learn the MPLS concepts before you use
 MPLS in a production network, for example from these sources:
@@ -46,14 +46,14 @@ MPLS is not supported on SMIPS devices (hAP lite, hAP lite TC and hAP mini).
 
 | Menu | Purpose |
 | :-- | :-- |
-| [`/mpls/settings`](./docs/cli-reference/mpls/settings/) | Dynamic label range and TTL propagation. |
-| [`/mpls/interface`](./docs/cli-reference/mpls/interface/) | MPLS MTU of an interface. |
-| [`/mpls/forwarding-table`](./docs/cli-reference/mpls/forwarding-table/) | Label switching entries of LDP, VPLS, VPN and TE. |
-| [`/mpls/ldp`](./docs/cli-reference/mpls/ldp/) | LDP instances, interfaces, neighbors, label mappings and filters, see [LDP](./docs/user-guides/routing-and-networking-protocols/mpls/ldp/). |
-| [`/mpls/traffic-eng`](./docs/cli-reference/mpls/traffic-eng/) | RSVP-TE interfaces, paths, tunnels and flows, see [Traffic engineering](./docs/user-guides/routing-and-networking-protocols/mpls/traffic-eng/). |
-| [`/mpls/mangle`](./docs/cli-reference/mpls/mangle/) | Packet marks and EXP rewrite, see [EXP bit and MPLS queuing](./docs/user-guides/routing-and-networking-protocols/mpls/exp-bit-and-mpls-queuing/). |
-| [`/interface/vpls`](./docs/cli-reference/interface/vpls/) | LDP-signalled and dynamic VPLS interfaces, see [VPLS](./docs/user-guides/routing-and-networking-protocols/mpls/vpls/). |
-| [`/routing/bgp/vpls`](./docs/cli-reference/routing/bgp/vpls/) | BGP-signalled VPLS, see [VPLS](./docs/user-guides/routing-and-networking-protocols/mpls/vpls/). |
+| [`/mpls/settings`](../../cli-reference/mpls/settings.md) | Dynamic label range and TTL propagation. |
+| [`/mpls/interface`](../../cli-reference/mpls/interface.md) | MPLS MTU of an interface. |
+| [`/mpls/forwarding-table`](../../cli-reference/mpls/forwarding-table.md) | Label switching entries of LDP, VPLS, VPN and TE. |
+| [`/mpls/ldp`](../../cli-reference/mpls/ldp.md) | LDP instances, interfaces, neighbors, label mappings and filters, see [LDP](mpls/ldp.md). |
+| [`/mpls/traffic-eng`](../../cli-reference/mpls/traffic-eng.md) | RSVP-TE interfaces, paths, tunnels and flows, see [Traffic engineering](mpls/traffic-eng.md). |
+| [`/mpls/mangle`](../../cli-reference/mpls/mangle.md) | Packet marks and EXP rewrite, see [EXP bit and MPLS queuing](mpls/exp-bit-and-mpls-queuing.md). |
+| [`/interface/vpls`](../../cli-reference/interface/vpls.md) | LDP-signalled and dynamic VPLS interfaces, see [VPLS](mpls/vpls.md). |
+| [`/routing/bgp/vpls`](../../cli-reference/routing/bgp/vpls.md) | BGP-signalled VPLS, see [VPLS](mpls/vpls.md). |
 
 ## Label and TTL settings
 
@@ -77,6 +77,7 @@ RouterOS supports the following MPLS features:
   - Independent label distribution control.
   - Liberal label retention.
   - Targeted sessions.
+  - TCP MD5 authentication of LDP sessions ([RFC 2385](https://www.rfc-editor.org/rfc/rfc2385)).
   - Optional loop detection.
   - ECMP.
 - Virtual Private LAN Service (VPLS):
@@ -112,6 +113,6 @@ RouterOS does not support these MPLS features:
 - BGP as a label distribution protocol (labeled unicast).
 
 - [EXP bit and MPLS queuing](mpls/exp-bit-and-mpls-queuing.md): The EXP bits of an MPLS label and how RouterOS handles them: priority and ingress priority on label push, swap, penultimate hop popping and local delivery, and MPLS mangle rules that mark packets by EXP and rewrite EXP for queuing with a queue tree.
-- [LDP](mpls/ldp.md): Configure LDP in RouterOS: loopback addresses and IGP prerequisites, a four-router example with label mappings and the forwarding table, traceroute in MPLS networks, label binding filters, and LDP on IPv6 and dual-stack links.
+- [LDP](mpls/ldp.md): Configure LDP in RouterOS: loopback addresses and IGP prerequisites, a four-router example with label mappings and the forwarding table, session authentication, traceroute in MPLS networks, label binding filters, and LDP on IPv6 and dual-stack links.
 - [Traffic engineering](mpls/traffic-eng.md): Configure RSVP-TE traffic engineering tunnels in RouterOS: OSPF TE extensions, TE interfaces, CSPF and explicit paths, a tunnel with a primary and a secondary path, VPLS over the tunnel, how to check the tunnel and the RSVP flows, and reoptimization.
 - [VPLS](mpls/vpls.md): 1 item

@@ -9,7 +9,7 @@
 
 :::
 
-![RB1100AHx4 front panel with Ethernet ports](./img/api_rb1100dx4.jpg) ![RB1100 series 1U rack unit with a row of Ethernet ports](./img/image2020-3-2_14-2-29.webp)
+![RB1100AHx4 front panel with Ethernet ports](../img/api_rb1100dx4.jpg) ![RB1100 series 1U rack unit with a row of Ethernet ports](../img/image2020-3-2_14-2-29.webp)
 
 The RB1100 is a rack-mountable Ethernet router with 13 Gigabit Ethernet ports. Two of the ports provide bypass functionality. Both the [RB1100AHx4](https://mikrotik.com/product/rb1100ahx4) and the [RB1100AHx4 Dude Edition](https://mikrotik.com/product/RB1100Dx4) use this platform.
 
@@ -43,7 +43,7 @@ The device accepts powering from the dual/failover IEC power connectors on the b
 
 ## Configuration
 
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](./hardware/rb1100-series/#reset-button).
+RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](#reset-button).
 
 ## Booting process
 

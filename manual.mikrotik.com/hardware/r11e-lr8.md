@@ -40,7 +40,7 @@ R11e-LR8 for professional use. Each of the cards comes in ESD protective packagi
 - Locate miniPCIe slot on your device;
 - Unscrew two factory attached screws;
 
-![R11e-LR8 module, top view](./img/api_r11e-lr8.webp)
+![R11e-LR8 module, top view](../img/api_r11e-lr8.webp)
 
 ![Thermal pad placed over the module on the board](../img/worddav20cbdaef825269f3f18d531047ca6ce5.webp)
 
@@ -55,7 +55,7 @@ If your device does not have internal antennas, it is possible to connect to the
 
 - Attach antenna cable to the connector on the module:
 
-![R11e-LR8 module with an arrow at the antenna connector](./img/worddavfcc1b0763a7284c8fe1df74ccad220aa.webp)
+![R11e-LR8 module with an arrow at the antenna connector](../img/worddavfcc1b0763a7284c8fe1df74ccad220aa.webp)
 
 When installing outdoors please ensure that the device case is waterproof and is designed for outdoor use. The IP rating scale for this device is IP0.
 *Mounting and configuration of this device should be done by a qualified person.*

@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik RBM33G: powering, ports, mounting, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance. Powerful OEM board with three Gigabit LAN and two...
 
-![RBM33G](./img/api_rbm33g.jpg)
+![RBM33G](../img/api_rbm33g.jpg)
 
 ## [RBM33G](https://mikrotik.com/product/rbm33g)
 
@@ -106,13 +106,13 @@ For more information about this product, specification and pictures please visit
 
 Located right next to the USB 3.0 port. When loaded, the jumper enables the USB 3.0 port. Remove the jumper to switch the USB 2.0 lines to the J10 (central) miniPCIe slot (USB 3.0 lines remain enabled to the USB port). This is required if you need to use two cellular modems in the device. Normally you can use the LTE modem in the J8 (left-hand side) slot and use an 802.11 wireless card in the J10 slot. In this case, you can leave the jumper on, as most wireless cards operate on a PCI express. Removing the jumper enables the use of a secondary cellular modem in the central J10 slot, but disables the USB 2.0 functionality of the USB port, while USB 3.0 can still be used on the USB port. Refer to the diagram below:
 
-![Block diagram of the RBM33G USB lines: CPU to miniPCIe0 and, through a jumper, to miniPCIe1 and the USB Type A connector](./img/worddav7580c65454a975a1bd142059249d5dff.webp)
+![Block diagram of the RBM33G USB lines: CPU to miniPCIe0 and, through a jumper, to miniPCIe1 and the USB Type A connector](../img/worddav7580c65454a975a1bd142059249d5dff.webp)
 
 ## Boot configuration jumpers
 
 Default jumper configuration for MikroTik RouterOS boot:
 
-![RBM33G board with a red arrow at the default boot jumper position and a jumper layout diagram](./img/image2020-6-9_10-47-47.webp)
+![RBM33G board with a red arrow at the default boot jumper position and a jumper layout diagram](../img/image2020-6-9_10-47-47.webp)
 
 ## MiniPCIe, SIM slot usage
 
@@ -130,7 +130,7 @@ Slide in the SIM cards from your mobile operator into the SIM slots. Each miniPC
 
 M33 pinout is shown below:
 
-![RBM33G board photo next to the GPIO pinout table](./img/image2021-5-28_11-39-20.webp)
+![RBM33G board photo next to the GPIO pinout table](../img/image2021-5-28_11-39-20.webp)
 
 All output pins are open drain.
 

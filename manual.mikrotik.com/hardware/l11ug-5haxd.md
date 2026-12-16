@@ -2,9 +2,9 @@
 
 > User manual for the MikroTik L11UG-5HaxD: first-time setup, powering, ports, mounting, configuration, reset button, accessories, antennas, specifications and safety warnings. MMCX connectors allow creating versatile...
 
-![L11UG-5HaxD](./img/api_l11ug-5haxd.jpg)
+![L11UG-5HaxD](../img/api_l11ug-5haxd.jpg)
 
-![L11UG-5HaxD in its black ribbed enclosure](./img/2314_hi_res.webp)
+![L11UG-5HaxD in its black ribbed enclosure](../img/2314_hi_res.webp)
 
 ## [L11UG-5HaxD](https://mikrotik.com/product/l11ug_5haxd)
 
@@ -122,7 +122,7 @@ The package includes the following accessories that come with the device:
 
 Connect and disconnect the antenna only when the device is turned off.
 
-See [Wireless Interface](./docs/wireless/abgn/wireless-interface/) for configuration information.
+See [Wireless Interface](../docs/wireless/abgn/wireless-interface.md) for configuration information.
 
 ## Compatible Enclosures
 

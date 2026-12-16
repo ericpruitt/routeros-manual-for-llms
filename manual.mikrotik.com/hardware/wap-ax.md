@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik wAP ax (wAPG-5HaxD2HaxD): first-time setup, powering, ports, mounting, configuration, buttons, accessories, specifications and safety warnings. wAP ax brings fast and reliable Wi-Fi 6 to...
 
-![wAP ax](./img/api_wapg-5haxd2haxd.jpg)
+![wAP ax](../img/api_wapg-5haxd2haxd.jpg)
 
 ## [wAP ax](https://mikrotik.com/product/wap_ax) (wAPG-5HaxD2HaxD)
 
@@ -137,7 +137,7 @@ The reset button has three functions:
 
 - Hold this button during boot time until the green LED light starts flashing, release the button to reset RouterOS configuration.
 - Keep holding the reset button until the LED turns solid, then release it to enable CAP mode. The device will then start searching for a CAPsMAN server.
-- To reinstall RouterOS using the [Netinstall](./docs/tags/netinstall/) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
+- To reinstall RouterOS using the [Netinstall](../docs/getting-started/installation-and-upgrade/netinstall.md) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
   - **Regular Booter:** To enter etherboot mode, press the **Reset** button after powering on the device and waiting 1–2 seconds.
   - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation with **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
 
@@ -199,4 +199,4 @@ Use the MikroTik smartphone app to configure your router in the field, or to app
 
 The package includes the following accessories that come with the device:
 
-![wAP ax accessories: power adapter, Gigabit PoE injector, desktop stand, K-52 fastening set, ceiling mount bracket, wAP mount, hose clamp](./img/image-2024-11-1_14-34-20.webp)
+![wAP ax accessories: power adapter, Gigabit PoE injector, desktop stand, K-52 fastening set, ceiling mount bracket, wAP mount, hose clamp](../img/image-2024-11-1_14-34-20.webp)

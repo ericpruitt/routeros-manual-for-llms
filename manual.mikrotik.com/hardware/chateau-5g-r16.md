@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik Chateau 5G R16 (D53G-5HacD2HnD-TC&RG520F-EU): first-time setup, powering, ports, mounting, LEDs, configuration, buttons, accessories, specifications and safety warnings.
 
-![Chateau 5G R16](./img/api_d53g-5hacd2hnd-tc_rg520f-eu.webp)
+![Chateau 5G R16](../img/api_d53g-5hacd2hnd-tc_rg520f-eu.webp)
 
 ## [Chateau 5G R16](https://mikrotik.com/product/chateau5gr16) (D53G-5HacD2HnD-TC&RG520F-EU)
 

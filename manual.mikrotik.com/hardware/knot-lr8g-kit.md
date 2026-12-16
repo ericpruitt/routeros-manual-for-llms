@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik KNOT LR8G kit (RB924iR-2nD-BT5&BG770A&R11e-LR8G): first-time setup, powering, ports, mounting, configuration, buttons, accessories, specifications and safety warnings. IoT Gateway for the...
 
-![KNOT LR8G kit connector side with SMA connectors and Ethernet ports](./img/knot-lr8g-kit.webp)
+![KNOT LR8G kit connector side with SMA connectors and Ethernet ports](../img/knot-lr8g-kit.webp)
 
 ## [KNOT LR8G kit](https://mikrotik.com/product/knot_lr8g_kit) (RB924iR-2nD-BT5&BG770A&R11e-LR8G)
 
@@ -44,13 +44,13 @@ IoT Gateway for the most versatile and cost-effective setups. See the [KNOT LR8G
 
 ## Key features
 
-![Illustration of KNOT gateways in a building sending sensor data to the cloud](./img/knot_lr9g_kit_grid_A.webp)
+![Illustration of KNOT gateways in a building sending sensor data to the cloud](../img/knot_lr9g_kit_grid_A.webp)
 
-![KNOT LR8G kit with labels for the SMA for LoRa, NB/CAT-M and GNSS connectors](./img/knot_lr9g_kit_grid_B.webp)
+![KNOT LR8G kit with labels for the SMA for LoRa, NB/CAT-M and GNSS connectors](../img/knot_lr9g_kit_grid_B.webp)
 
-![KNOT LR8G kit connector side with labels for Ethernet, PoE-in, PoE-out, NanoSIM slot, Modbus, MicroUSB and DC jack](./img/knot_lr9g_kit_grid_C.webp)
+![KNOT LR8G kit connector side with labels for Ethernet, PoE-in, PoE-out, NanoSIM slot, Modbus, MicroUSB and DC jack](../img/knot_lr9g_kit_grid_C.webp)
 
-![KNOT LR8G kit mounted on a DIN rail](./img/knot_lr9g_kit_grid_D.webp)
+![KNOT LR8G kit mounted on a DIN rail](../img/knot_lr9g_kit_grid_D.webp)
 
 ## Specifications
 
@@ -81,7 +81,7 @@ IoT Gateway for the most versatile and cost-effective setups. See the [KNOT LR8G
 
 ## Mounting
 
-![KNOT LR8 kit mounted on a DIN rail](./img/image2021-3-12_11-9-35.webp)
+![KNOT LR8 kit mounted on a DIN rail](../img/image2021-3-12_11-9-35.webp)
 
 - The device can be mounted using provided DIN rail mount set. Designed to fit standard 35 mm x 7.5 mm DIN rails. Attach it with two provided screws to the device and attach the device to the DIN rail. The DIN rail is not provided in the package.
 - Alternatively, it is possible to attach the device to a wall, using the provided screw holes on the back of the unit. The device should be mounted in a way that the cable openings are pointing downward as shown in the picture.
@@ -101,7 +101,7 @@ Mounting and configuration of this device should be done by a qualified person.
 
 ## Extension slots and ports
 
-![KNOT LR8 kit connector side with terminal block, Ethernet ports and power jack](./img/image2021-3-12_10-19-12.webp)
+![KNOT LR8 kit connector side with terminal block, Ethernet ports and power jack](../img/image2021-3-12_10-19-12.webp)
 
 - 2.4 GHz, 802.11b/g/n, antenna gain 1.5 dBi.
 - KNOT LR8G/9G has a GPS module inside the LR card (which does not support GLONASS, BeiDou, Galileo).
@@ -116,7 +116,7 @@ Mounting and configuration of this device should be done by a qualified person.
 
 ## Modbus
 
-KNOT's Modbus [configuration guide](./docs/internet-of-things/modbus/).
+KNOT's Modbus [configuration guide](../docs/internet-of-things/modbus.md).
 
 ## Bluetooth antenna
 
@@ -126,7 +126,7 @@ For the KNOT LR8 kit, KNOT LR8G kit, KNOT LR9 kit and KNOT LR9G kit, Bluetooth e
 
 To use an external antenna, you will need a U.FL (female) to SMA connector (pigtail) and a Bluetooth antenna (that can be attached to the SMA).
 
-![KNOT LR8 kit with a Bluetooth antenna attached to the SMA connector, case shown transparent](./img/image2022-2-9_10-57-52.webp)
+![KNOT LR8 kit with a Bluetooth antenna attached to the SMA connector, case shown transparent](../img/image2022-2-9_10-57-52.webp)
 
 - Unscrew the screw between two SMA slots for CAT-M/NB and GNSS and remove the case.
 - Connect U.FL (female) pigtail to the BT slot on the board (as shown in the picture above).
@@ -134,7 +134,7 @@ To use an external antenna, you will need a U.FL (female) to SMA connector (pigt
 - Connect Bluetooth antenna to the SMA slot.
 You will need to change the antenna that you wish to use (newly connected "external" or the build-in "internal") in the RouterOS settings (under IoT→ Bluetooth→Devices→double-click on the Bluetooth interface→ in the `Antenna` field):
 
-![WinBox Bluetooth device bt1 dialog with the Antenna set to external](./img/image2022-2-9_11-59-24.webp)
+![WinBox Bluetooth device bt1 dialog with the Antenna set to external](../img/image2022-2-9_11-59-24.webp)
 
 U.FL to SMA pigtail and the external Bluetooth antenna are not provided with the package.
 
@@ -142,7 +142,7 @@ U.FL to SMA pigtail and the external Bluetooth antenna are not provided with the
 
 Attach your antennas to the SMA connectors:
 
-![KNOT LR8 kit SMA connectors labelled NB/CAT-M and GNSS](./img/image2021-3-12_11-15-3.webp)
+![KNOT LR8 kit SMA connectors labelled NB/CAT-M and GNSS](../img/image2021-3-12_11-15-3.webp)
 
 For the KNOT LR8G kit and KNOT LR9G kit, both GPS+NB can work at the same time (the GPS module is on the LoRa card).
 
@@ -186,11 +186,11 @@ Flags: X - disabled; R - running
 
 For more details on modem port configuration please see the KNOT port configuration/map above.
 
-For more details on serial/PPP connection please check the [PPP Client](./docs/mobile-networking/ppp/) documentation.
+For more details on serial/PPP connection please check the [PPP Client](../docs/mobile-networking/ppp.md) documentation.
 
 ### GPS configuration
 
-You can find more information by checking the [GPS configuration](./docs/mobile-networking/gps/) guide.
+You can find more information by checking the [GPS configuration](../docs/mobile-networking/gps.md) guide.
 
 If you experience GPS reception issues:
 
@@ -223,7 +223,7 @@ The reset button has three functions:
 
 - Hold this button during boot time until the green LED light starts flashing, release the button to reset RouterOS configuration.
 - Keep holding the reset button until the LED turns solid, then release it to enable CAP mode. The device will then start searching for a CAPsMAN server.
-- To reinstall RouterOS using the [Netinstall](./docs/getting-started/installation-and-upgrade/netinstall/) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
+- To reinstall RouterOS using the [Netinstall](../docs/getting-started/installation-and-upgrade/netinstall.md) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
   - **Regular Booter:** To enter etherboot mode, press the **Reset** button after powering on the device and waiting 1–2 seconds.
   - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation via Netinstall. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
 
@@ -233,17 +233,17 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 GPIO pins are located on the board under the case as shown in the picture:
 
-![KNOT LR8 kit GPIO header on the board with pins 2 to 6 labelled, and the SMA connector detail](./img/image2021-5-28_8-10-49.webp)
+![KNOT LR8 kit GPIO header on the board with pins 2 to 6 labelled, and the SMA connector detail](../img/image2021-5-28_8-10-49.webp)
 
 ADC input/analog input (pin2 or pin3):
 
-![Wiring diagram of the analog input on pin2 or pin3 connected to an accumulator battery](./img/image2021-5-28_8-9-54.webp)
+![Wiring diagram of the analog input on pin2 or pin3 connected to an accumulator battery](../img/image2021-5-28_8-9-54.webp)
 
 **Note:** *Analog input voltage is 0-60 V. Theoretical resolution is 4 mV (14bit ADC). Analog input impedance is approximately 72K Ohm.*
 
 Connected relays (pin4 or pin6):
 
-![Wiring diagram of the open drain output on pin6 or pin4 switching a relay from a DC source](./img/image2021-7-19_9-38-11.webp)
+![Wiring diagram of the open drain output on pin6 or pin4 switching a relay from a DC source](../img/image2021-7-19_9-38-11.webp)
 
 *note: The maximum power dissipation (for digital output open drain transistor) is 0.48 W.It is recommended not to exceed 24V or 0.5A during continuous operation. Absolute maximum drain-source voltage is 30V , and the maximum amperage is 2.8A .*
 
@@ -253,7 +253,7 @@ Connected relays (pin4 or pin6):
 
 Tamper switch (pin5):
 
-![Wiring diagram of the tamper switch connected to digital input Pin5 and GND](./img/image2021-7-19_9-38-36.webp)
+![Wiring diagram of the tamper switch connected to digital input Pin5 and GND](../img/image2021-7-19_9-38-36.webp)
 
 **Note:** *Digital input voltage is 0-2.5 V max.*
 
@@ -279,7 +279,7 @@ The package includes the following accessories that come with the device:
 
 HGO-LTE-W antenna can be purchased separately.
 
-![HGO-LTE-W white LTE antenna](./img/image2021-9-9_10-35-2.webp)
+![HGO-LTE-W white LTE antenna](../img/image2021-9-9_10-35-2.webp)
 
 ## Operating system support
 
@@ -288,7 +288,7 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 ## Configuration
 
 RouterOS includes many configuration options in addition to what is described in this document. We suggest starting here to get yourself accustomed to the possibilities: https://mt.lv/help. In case an IP connection is not available, the WinBox tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the internet port by default).
-For recovery purposes, it is possible to boot the device from the network, see [Netinstall](./docs/getting-started/installation-and-upgrade/netinstall/) documentation.
+For recovery purposes, it is possible to boot the device from the network, see [Netinstall](../docs/getting-started/installation-and-upgrade/netinstall.md) documentation.
 
 **Note:** Make sure that the **iot** package is installed beforehand.
 
@@ -314,11 +314,11 @@ Navigate to `IoT` > `Bluetooth`.
 
 You can find all broadcasting devices in the `Advertising reports` tab.
 
-![WinBox Bluetooth Advertising reports tab listing received advertisements](./img/image2021-2-25_10-3-42.webp)
+![WinBox Bluetooth Advertising reports tab listing received advertisements](../img/image2021-2-25_10-3-42.webp)
 
 In this menu, you can set up a filter by pressing the `Filter` icon. For example, knowing the MAC address of the device, you can set up a filter to only show specific reports.
 
-![WinBox Bluetooth Advertising reports tab with a filter applied](./img/image2021-2-25_10-8-7.webp)
+![WinBox Bluetooth Advertising reports tab with a filter applied](../img/image2021-2-25_10-8-7.webp)
 
 You can add more filter options using `+` icon.
 
@@ -330,7 +330,7 @@ Navigate to `IoT` > `MQTT`.
 
 You can add a new broker via `+` button.
 
-![WinBox MQTT window with the New Broker dialog open and empty fields](./img/image2021-2-25_10-42-38.webp)
+![WinBox MQTT window with the New Broker dialog open and empty fields](../img/image2021-2-25_10-42-38.webp)
 
 | Properties | Description |
 | --- | --- |
@@ -351,7 +351,7 @@ You can add a new broker via `+` button.
 
 After you create a broker, click the `Publish` button. This box allows you to choose a broker and specify message information.
 
-![WinBox MQTT window listing brokers, with the Publish dialog open](./img/image2021-2-25_12-16-58.webp)
+![WinBox MQTT window listing brokers, with the Publish dialog open](../img/image2021-2-25_12-16-58.webp)
 
 Select an already configured broker in the `Broker` field (scroll-down menu).
 
@@ -512,7 +512,7 @@ Script example:
 
 To run this script, the Broker should be pre-configured:
 
-![WinBox Broker Demo Device dialog with the address demo.thingsboard.io, port 1883](./img/image2021-3-3_12-50-55.webp)
+![WinBox Broker Demo Device dialog with the address demo.thingsboard.io, port 1883](../img/image2021-3-3_12-50-55.webp)
 
 For example, thingsboard only requires settings that are shown in the screenshot above. When you successfully configure the broker, the only thing that needs to be changed in the script is:
 

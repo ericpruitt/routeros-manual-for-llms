@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CRS520-4XS-16XQ-RM: first-time setup, powering, ports, mounting, LEDs, configuration, accessories and safety warnings. An ultra-fast enterprise switch with extra processing power due to...
 
-![CRS520-4XS-16XQ-RM](./img/api_crs520-4xs-16xq-rm.jpg)
+![CRS520-4XS-16XQ-RM](../img/api_crs520-4xs-16xq-rm.jpg)
 
 An ultra-fast enterprise switch with extra processing power due to the CCR series CPU & the best price per 100 Gigabit port on the market! See the [CRS520-4XS-16XQ-RM product page](https://mikrotik.com/product/crs520_4xs_16xq_rm) for full specifications and brochures.
 
@@ -94,7 +94,7 @@ Please visit help pages for MikroTik SFP module compatibility and configuration 
 
 Package includes the following accessories that come with the device:
 
-![CRS520-4XS-16XQ-RM accessories: two IEC cords, rackmount rear support ears, cable management brackets, K-82 fastening set and rackmount ears](./img/image-2026-2-23_16-17-10.webp)
+![CRS520-4XS-16XQ-RM accessories: two IEC cords, rackmount rear support ears, cable management brackets, K-82 fastening set and rackmount ears](../img/image-2026-2-23_16-17-10.webp)
 
 ## Operating system support
 

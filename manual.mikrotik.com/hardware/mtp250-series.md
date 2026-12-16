@@ -9,7 +9,7 @@
 
 :::
 
-![MTP250 series](./img/api_mtp250-26v94-od.jpg)
+![MTP250 series](../img/api_mtp250-26v94-od.jpg)
 
 Outdoor 250 W AC/DC power supplies for the MikroTik netPower product line, for outdoor switches and access points that need more power. Both models come in a weatherproof IP67 enclosure and can be mounted on a pole or a wall.
 
@@ -23,7 +23,7 @@ Outdoor 250 W AC/DC power supplies for the MikroTik netPower product line, for o
 
 ## Powering
 
-![MTP250 wire color table: output red V+, black V-; input green-yellow ground, brown phase, blue neutral](./img/image2021-2-16_10-55-15.badge.webp)
+![MTP250 wire color table: output red V+, black V-; input green-yellow ground, brown phase, blue neutral](../img/image2021-2-16_10-55-15.badge.webp)
 
 The device accepts power from an AC source:
 
@@ -46,13 +46,13 @@ Choose the model that matches the DC input voltage range of the device you power
 - Use a copper wire of at least 1.2 mm² for the DC output;
 - On the input side, connect the MTP250 series PSU to an RCD (residual current device).
 
-![MTP250 power supply connected to 230 VAC input and an electronic load on the DC output](./img/image2021-7-29_9-32-32.webp)
+![MTP250 power supply connected to 230 VAC input and an electronic load on the DC output](../img/image2021-7-29_9-32-32.webp)
 
 ## Mounting
 
 - Use the provided steel clamp, guide it through the holes, and secure the device to the mast;
 
-![MTP250 mounting bracket with a red arrow at the steel clamp slot](./img/image2021-7-29_9-22-3.webp)
+![MTP250 mounting bracket with a red arrow at the steel clamp slot](../img/image2021-7-29_9-22-3.webp)
 
 - Or use the provided screws to secure the device to the wall, with dowels depending on the wall material.
 

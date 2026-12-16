@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik RB3011UiAS-RM: first-time setup, powering, ports, mounting, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance. RB3011UiAS-RM is a...
 
-![RB3011UiAS-RM](./img/api_rb3011uias-rm.webp)
+![RB3011UiAS-RM](../img/api_rb3011uias-rm.webp)
 
 ## [RB3011UiAS-RM](https://mikrotik.com/product/RB3011UiAS-RM)
 
@@ -24,7 +24,7 @@ RB3011UiAS-RM is a rackmount wired router with ten Gigabit Ethernet ports, an SF
 ## Quickstart
 
 - Connect your Internet cable to port 1, and local network computers to ports 2-10;
-- Choose your powering solution, please see [Powering](./hardware/rb3011uias-rm/#powering);
+- Choose your powering solution, please see [Powering](#powering);
 - Connect the device to a power source;
 - Configure your network card settings to obtain the IP address automatically using DHCP;
 - Configuration should be made using **WebFig** in a web browser or the **WinBox** configuration tool https://mt.lv/winbox. **Multiple configuration methods are available to ensure accessibility;**
@@ -75,7 +75,7 @@ Operating humidity can be from 5% to 95% non-condensing.
 
 ## Configuration
 
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](./hardware/rb3011uias-rm/#reset-button).
+RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](#reset-button).
 
 ## Reset button
 
@@ -94,9 +94,9 @@ The package includes the following accessories that come with the device:
 - 1U rackmount bracket black.
 - Fastening set for RB2011 rackmount case K-19 v3.
 
-![Included parts: 24V 1.2A power adapter](./img/image2020-3-2_13-53-56.webp)
+![Included parts: 24V 1.2A power adapter](../img/image2020-3-2_13-53-56.webp)
 
-Please see the [MikroTik SFP module compatibility table](./docs/wired-connections/mikrotik-wired-interface-compatibility/).
+Please see the [MikroTik SFP module compatibility table](../docs/wired-connections/mikrotik-wired-interface-compatibility.md).
 
 ## Specifications
 

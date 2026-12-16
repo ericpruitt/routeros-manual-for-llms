@@ -4,10 +4,10 @@ Network address translation (NAT) lets the hosts of a local network use one set 
 
 NAT rules are in the `/ip/firewall/nat` menu for IPv4 and in the `/ipv6/firewall/nat` menu for IPv6. RouterOS does not support NAT64.
 
-A NAT rule matches only the first packet of a connection. [Connection tracking](./docs/firewall-and-quality-of-service/connection-tracking/) remembers the translation and applies it to all other packets of the connection.
+A NAT rule matches only the first packet of a connection. [Connection tracking](../connection-tracking.md) remembers the translation and applies it to all other packets of the connection.
 
 :::note
-A NAT rule that you add, change or remove does not affect connections that are already open: they keep their translation until they end. To apply the new rules to them at once, remove the connections from the connection list, see [Connection tracking](./docs/firewall-and-quality-of-service/connection-tracking/).
+A NAT rule that you add, change or remove does not affect connections that are already open: they keep their translation until they end. To apply the new rules to them at once, remove the connections from the connection list, see [Connection tracking](../connection-tracking.md).
 :::
 
 The examples on this page use the network of the diagrams: the local network 10.0.0.0/24 behind the gateway 10.0.0.1, and the public address 172.16.16.1 on the interface to the internet. The interface lists `WAN` and `LAN` hold the interface to the internet and the local bridge, as in the default configuration. In your own rules, replace the local network 10.0.0.0/24, the server 10.0.0.3 and the public address 172.16.16.1 with your values.
@@ -16,7 +16,7 @@ When several NAT rules of a chain match a connection, the first one in the list 
 
 ## Types of NAT and chains
 
-![Packet flow chains with the NAT stages marked: dst-nat in prerouting, NAT input, NAT output, and src-nat in postrouting](./img/nat-01.webp)
+![Packet flow chains with the NAT stages marked: dst-nat in prerouting, NAT input, NAT output, and src-nat in postrouting](../../../img/nat-01.webp)
 
 There are two types of NAT:
 
@@ -99,7 +99,7 @@ add chain=dstnat action=dst-nat protocol=tcp \
     comment="SSH to the server"
 ```
 
-The default firewall accepts forwarded connections that are destination NATed, so no filter rule is needed. In a firewall that you built yourself, accept these connections in the forward chain, see [Filter](./docs/firewall-and-quality-of-service/firewall/filter/).
+The default firewall accepts forwarded connections that are destination NATed, so no filter rule is needed. In a firewall that you built yourself, accept these connections in the forward chain, see [Filter](filter.md).
 
 A forwarded port no longer reaches the router itself: with this rule, SSH to the public address opens the server and not the router.
 
@@ -164,7 +164,7 @@ When the home PC connects to the web server, destination NAT works as expected:
 4. The router finds the connection of the reply and undoes the destination NAT: the source address of the reply becomes 172.16.16.1.
 5. The client receives the reply that it expects, and the connection is established.
 
-![The office PC 10.0.0.2 sends a request to the public address 172.16.16.1 (1), the gateway forwards it to the server 10.0.0.3 (2), and the server replies directly to the PC (3)](./img/nat-04.webp)
+![The office PC 10.0.0.2 sends a request to the public address 172.16.16.1 (1), the gateway forwards it to the server 10.0.0.3 (2), and the server replies directly to the PC (3)](../../../img/nat-04.webp)
 
 A client in the same network as the web server has a problem when it connects to the public address:
 
@@ -260,7 +260,7 @@ add chain=srcnat action=netmap src-address=10.0.0.8/29 \
 The first rule translates connections from the internet to the public addresses. The second rule translates the connections that the local hosts open, so that they leave with their own public address. It has to be before the masquerade rule, which would otherwise match first.
 
 :::warning
-The first rule makes every port of the mapped hosts reachable from the internet, because the default firewall accepts destination NATed connections. Add filter rules in the forward chain that accept only the services that you want to offer, see [Filter](./docs/firewall-and-quality-of-service/firewall/filter/).
+The first rule makes every port of the mapped hosts reachable from the internet, because the default firewall accepts destination NATed connections. Add filter rules in the forward chain that accept only the services that you want to offer, see [Filter](filter.md).
 :::
 
 ```ros
@@ -278,7 +278,7 @@ Columns: CHAIN, ACTION, BYTES, PACKETS
 
 ## CGNAT (NAT444)
 
-![A customer network with RFC 1918 addresses behind a CE router, the carrier network 100.64.0.0/10 (RFC 6598) between the CE router and the CGN router, and the internet behind the CGN router](./img/nat-03.webp)
+![A customer network with RFC 1918 addresses behind a CE router, the carrier network 100.64.0.0/10 (RFC 6598) between the CE router and the CGN router, and the internet behind the CGN router](../../../img/nat-03.webp)
 
 Carrier-grade NAT saves public IPv4 addresses. The provider uses the shared address space 100.64.0.0/10 (RFC 6598) inside its network and translates it to one public address, or to a range of them, on its edge router. The setup is also called NAT444, because three IPv4 address spaces are involved, as opposed to NAT44 for NAT in one place.
 
@@ -461,4 +461,4 @@ Columns: NAME, PORTS
 
 When connection tracking is not active, all service ports are shown as invalid, with the `I` flag.
 
-The settings are described in the CLI reference of [`/ip/firewall/service-port`](./docs/cli-reference/ip/firewall/service-port/). All NAT properties are in the CLI reference of [`/ip/firewall/nat`](./docs/cli-reference/ip/firewall/nat/) and [`/ipv6/firewall/nat`](./docs/cli-reference/ipv6/firewall/nat/).
+The settings are described in the CLI reference of [`/ip/firewall/service-port`](../../cli-reference/ip/firewall/service-port.md). All NAT properties are in the CLI reference of [`/ip/firewall/nat`](../../cli-reference/ip/firewall/nat.md) and [`/ipv6/firewall/nat`](../../cli-reference/ipv6/firewall/nat.md).

@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik Disc Lite5 ac (RBDiscG-5acD): first-time setup, powering, ports, mounting, reset button, accessories, specifications, safety warnings and regulatory compliance. The DISC is an outdoor...
 
-![Disc Lite5 ac](./img/api_rbdiscg-5acd.webp)
+![Disc Lite5 ac](../img/api_rbdiscg-5acd.webp)
 
 ## [DISC Lite5 ac](https://mikrotik.com/product/disc_lite5_ac) (RBDiscG-5acD)
 

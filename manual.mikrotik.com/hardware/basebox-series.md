@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik BaseBox-series: ports, reset button, safety warnings and regulatory compliance. The Basebox is a solid and weatherproof outdoor device based on the RB912 wireless router model.
 
-![BaseBox-series](./img/api_rb912uag-5hpnd-out.jpg)
+![BaseBox-series](../img/api_rb912uag-5hpnd-out.jpg)
 
 ## [BaseBox 5](https://mikrotik.com/product/RB912UAG-5HPnD-OUT) (RB912UAG-5HPnD-OUT)
 
@@ -49,13 +49,13 @@ BaseBox 2 model - 2.4 GHz, 802.11b/g/n.
 
 - Remove top cover;
 - Unscrew two screws on the back of the device;
-![BaseBox underside with two screws marked in red](./img/image2020-6-9_10-13-17.webp)
+![BaseBox underside with two screws marked in red](../img/image2020-6-9_10-13-17.webp)
 - Open Ethernet port cover and withdraw it from the base of the device;
-![BaseBox with the Ethernet port cover withdrawn from the base, red arrow](./img/image2020-6-9_10-14-42.webp)
+![BaseBox with the Ethernet port cover withdrawn from the base, red arrow](../img/image2020-6-9_10-14-42.webp)
 - Unscrew the antenna connector;
-![BaseBox antenna connector with nuts and washers, numbered steps 1 and 2](./img/image2020-6-9_10-16-7.webp)
+![BaseBox antenna connector with nuts and washers, numbered steps 1 and 2](../img/image2020-6-9_10-16-7.webp)
 - Withdraw the PCB plate from the base cover;
-![BaseBox PCB plate being withdrawn from the base cover, red arrow](./img/image2020-6-9_10-17-33.webp)
+![BaseBox PCB plate being withdrawn from the base cover, red arrow](../img/image2020-6-9_10-17-33.webp)
 - Install your modem and reassemble.
 
 ## Reset button
@@ -73,7 +73,7 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 ## Included parts
 
-![BaseBox included parts: 24V 0.8A power adapter, Gigabit PoE injector, DIN mount K-27 and metal ring](./img/image2020-6-9_10-25-33.webp)
+![BaseBox included parts: 24V 0.8A power adapter, Gigabit PoE injector, DIN mount K-27 and metal ring](../img/image2020-6-9_10-25-33.webp)
 
 *DIN mount includes four screws to attach it to the back of the device.
 

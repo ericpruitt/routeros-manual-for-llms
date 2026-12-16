@@ -57,7 +57,7 @@ We recommend clicking the "Check for updates" button and updating your RouterOS 
 The mANTbox 12s and 15s come with a QuickMount adapter that can be attached to a wall using the included screws, or attached to a pole, using the included metal mounting ring. The QuickMount allows the device to be adjusted horizontally and vertically.
 
 - Attach the quick mount to the back of the device.
-![mANTBox on a pole with the quickMOUNT bracket](./img/api_rb911g-2hpnd-12s.jpg)
+![mANTBox on a pole with the quickMOUNT bracket](../img/api_rb911g-2hpnd-12s.jpg)
 
 ## [mANTBox 2 12s](https://mikrotik.com/product/mantbox_2_12s) (RB911G-2HPnD-12S)
 

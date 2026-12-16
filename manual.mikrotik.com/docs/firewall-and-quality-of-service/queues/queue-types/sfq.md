@@ -4,7 +4,7 @@ Stochastic Fairness Queuing (SFQ) sorts packets into flows and lets the flows ta
 
 ![SFQ operation: a classifier with a hash algorithm sorts the incoming data flows into separate FIFO queues, and a round-robin algorithm takes packets from the queues in turn for the output.](../img/queues-03.webp)
 
-SFQ identifies a flow by the source address, the destination address and the ports. It has no rate limit of its own and no setting for the rate of a flow. To give each device its own rate limit, use [PCQ](./docs/firewall-and-quality-of-service/queues/queue-types/pcq/).
+SFQ identifies a flow by the source address, the destination address and the ports. It has no rate limit of its own and no setting for the rate of a flow. To give each device its own rate limit, use [PCQ](pcq.md).
 
 SFQ has two settings:
 
@@ -19,7 +19,7 @@ The default queue types `wireless-default` and `hotspot-default` are SFQ types.
 
 This example creates an SFQ queue type and uses it for a rate limit on the whole LAN.
 
-Simple queues do not limit FastTracked connections, and the default configuration has a FastTrack rule for established connections. The first two lines of the example disable this rule. See [Simple queue](./docs/firewall-and-quality-of-service/queues/simple-queue/) for other ways to take traffic off FastTrack.
+Simple queues do not limit FastTracked connections, and the default configuration has a FastTrack rule for established connections. The first two lines of the example disable this rule. See [Simple queue](../simple-queue.md) for other ways to take traffic off FastTrack.
 
 ```ros
 /ip/firewall/filter
@@ -42,5 +42,5 @@ Columns: NAME, TARGET, BYTES, TOTAL-BYTES
 
 ## Read more
 
-- [Queue types](./docs/firewall-and-quality-of-service/queues/queue-types/) - all kinds and the default queue types.
-- [`/queue/type` CLI reference](./docs/cli-reference/queue/type/) - all properties.
+- [Queue types](../queue-types.md) - all kinds and the default queue types.
+- [`/queue/type` CLI reference](../../../cli-reference/queue/type.md) - all properties.

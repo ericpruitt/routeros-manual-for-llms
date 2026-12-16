@@ -4,7 +4,7 @@
 
 ## DynaDish 5 (RBDynaDishG-5HacDr3)
 
-![DynaDish 5 front, round white dish with the MikroTik logo](./img/api_rbdynadishg-5hacd.webp)
+![DynaDish 5 front, round white dish with the MikroTik logo](../img/api_rbdynadishg-5hacd.webp)
 
 ## [DynaDish 5](https://mikrotik.com/product/RBDynaDishG-5HacDr3) (RBDynaDishG-5HacD)
 
@@ -60,11 +60,11 @@ When mounting, please ensure that the cable feed is pointing downwards.
 The IP rating scale of this device is IP54. We recommend using Cat6 shielded cables.The mounting and configuration of this device should be done by a qualified person.
 
 - Attach provided mounting bracket with four screws to the device;
-![DynaDish 5 rear with numbered arrows at the mounting bracket screws and the cable gland](./img/image2021-7-22_10-20-25.webp)
+![DynaDish 5 rear with numbered arrows at the mounting bracket screws and the cable gland](../img/image2021-7-22_10-20-25.webp)
 - Attach to the pole or mast;
 - Secure position with two screws;
 - Align as needed and secure screws in step 3.
-![DynaDish 5 side view on the mounting bracket, numbered arrows at the bracket slot and cable gland](./img/image2021-7-22_10-29-12.webp)
+![DynaDish 5 side view on the mounting bracket, numbered arrows at the bracket slot and cable gland](../img/image2021-7-22_10-29-12.webp)
 - Note, the position of the ethernet cable must face down.Please secure all loose Ethernet cables and antenna cables to the pole or mast approximately 30cm from the device, so that the cable weight is not pulling the ports and connectors.
 
 ## Buttons and jumpers
@@ -78,7 +78,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 ## Included parts
 
-![DynaDish 5 included parts: 24V 0.8A power adapter, Gigabit PoE injector, Dynadish mount and U bolt kit](./img/image2021-7-22_10-18-37.webp)
+![DynaDish 5 included parts: 24V 0.8A power adapter, Gigabit PoE injector, Dynadish mount and U bolt kit](../img/image2021-7-22_10-18-37.webp)
 
 ## Operating system support
 

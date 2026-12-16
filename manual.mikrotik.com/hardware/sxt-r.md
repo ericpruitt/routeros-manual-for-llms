@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik SXT R (RBSXTR): powering, ports, mounting and grounding, LEDs, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. The SXT R comes without...
 
-![SXT R](./img/api_rbsxtr.webp)
+![SXT R](../img/api_rbsxtr.webp)
 
 ## [SXT R](https://mikrotik.com/product/sxt_r) (RBSXTR)
 
@@ -66,7 +66,7 @@ For recovery purposes, it is possible to boot the device from the network, see a
 
 This SXT version is without a factory modem installed. In order to install the module, you will need to remove the plastic top and withdraw the PCB plate from the bottom case. Installing a miniPCIe module should be done by a qualified person, follow safety precautions when handling electrical equipment:
 
-![SXT R with numbered arrows on the case, plus inset photos of the latch and a miniPCIe module](./img/worddavcbc3c6dd4684ea947c4b288d0a0e38ba.webp)
+![SXT R with numbered arrows on the case, plus inset photos of the latch and a miniPCIe module](../img/worddavcbc3c6dd4684ea947c4b288d0a0e38ba.webp)
 
 - Use a wrist grounding strap when unpacking and working with electrical components to avoid electrical discharge (ESD) damage.
 - Removing the top cover, insert plastic tool in one of the six holes, turn slightly to the side and twitch carefully to slightly release the cover from holding into the place.
@@ -129,7 +129,7 @@ The action of the mode buttons can be configured from RouterOS software to execu
 
 Package includes the following accessories that come with the device:
 
-![SXT R accessories: two metal rings, PoE injector, K-LHG kit and 24V 1.2A power adapter](./img/image2020-4-20_11-43-21.webp)
+![SXT R accessories: two metal rings, PoE injector, K-LHG kit and 24V 1.2A power adapter](../img/image2020-4-20_11-43-21.webp)
 
 ## Specifications
 

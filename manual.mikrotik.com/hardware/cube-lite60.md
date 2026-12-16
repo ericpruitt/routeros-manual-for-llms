@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik Cube Lite60 (RBCube-60ad): first-time setup, powering, ports, mounting and grounding, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance....
 
-![Cube Lite60](./img/api_rbcube-60ad.webp)
+![Cube Lite60](../img/api_rbcube-60ad.webp)
 
 ## [Cube Lite60](https://mikrotik.com/product/cube_lite60) (RBCube-60ad)
 

@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik Chateau LTE6 (D53G-5HacD2HnD-TC&FG621-EA): first-time setup, powering, mounting, LEDs, configuration, buttons, accessories, antennas and safety warnings. The Chateau is a home router to...
 
-![Chateau LTE6](./img/api_d53g-5hacd2hnd-tc_eg06-a.jpg)
+![Chateau LTE6](../img/api_d53g-5hacd2hnd-tc_eg06-a.jpg)
 
 ## [Chateau LTE6](https://mikrotik.com/product/chateau_lte6) (D53G-5HacD2HnD-TC&FG621-EA)
 

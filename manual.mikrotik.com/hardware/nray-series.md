@@ -4,7 +4,7 @@
 
 ## [Wireless Wire nRAY](https://mikrotik.com/product/wireless_wire_nray) (nRAYG-60adpair)
 
-![Wireless Wire nRAY pair mounted on two poles, one dish with cable](./img/api_nrayg-60adpair.jpg)
+![Wireless Wire nRAY pair mounted on two poles, one dish with cable](../img/api_nrayg-60adpair.jpg)
 
 ## Safety Warnings
 
@@ -57,22 +57,22 @@ Warning! This equipment should be installed and operated with a minimum distance
 *The mounting and configuration of this device should be done by a qualified person.*
 
 - Assemble the device with a mounting bracket.
-![nRAY mounting steps 1 and 2: attaching the bracket with M5 screws](./img/worddav0bced5b94a8c226c8708374323f99ae6.webp)
+![nRAY mounting steps 1 and 2: attaching the bracket with M5 screws](../img/worddav0bced5b94a8c226c8708374323f99ae6.webp)
 - Use M5 screws to fix the mounting bracket, tighten it with the HEX3 tool - not provided in the package.
 - Insert U bolt. In the sequence as it is shown in the picture.
-![nRAY mounting step 3: inserting the U bolt, numbered arrows 1 and 2 show the sequence](./img/worddav72faf9471df86d7338805bbe2177425f.webp)
+![nRAY mounting step 3: inserting the U bolt, numbered arrows 1 and 2 show the sequence](../img/worddav72faf9471df86d7338805bbe2177425f.webp)
 - Attach the assembly to the pole.
-![nRAY mounting step 4: attaching the assembly to the pole](./img/worddavc0bdd6586a2bb6fd5dbf7198ef514d4e.webp)
+![nRAY mounting step 4: attaching the assembly to the pole](../img/worddavc0bdd6586a2bb6fd5dbf7198ef514d4e.webp)
 - Add mount bracket and use two 13 mm nuts to secure the device.
-![nRAY mounting step 5: bracket and two nuts on the pole, numbered arrows 1 and 2](./img/worddav16aebe3e2633e50fda536023f542a4cf.webp)
+![nRAY mounting step 5: bracket and two nuts on the pole, numbered arrows 1 and 2](../img/worddav16aebe3e2633e50fda536023f542a4cf.webp)
 
 ## Aim tool usage
 
-![Three-step drawing of attaching the aim tool to the device](./img/image2020-5-29_13-56-17.webp)
+![Three-step drawing of attaching the aim tool to the device](../img/image2020-5-29_13-56-17.webp)
 
 The device has led arrows on the back of the unit. Use the arrows to reach precise alignment.
 
-![Rear of the nRAY with PoE in port and aim arrow indicators, red arrow pointing at the indicators](./img/image2021-3-12_13-19-25.webp)
+![Rear of the nRAY with PoE in port and aim arrow indicators, red arrow pointing at the indicators](../img/image2021-3-12_13-19-25.webp)
 
 The arrows will light up and show the direction where to turn the unit. The goal is to reach the 0.4 - 0.8 degree range, where the signal is at its peak.
 

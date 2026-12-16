@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CRS418-8P-8G-2S+RM: first-time setup, powering, ports, mounting, LEDs, configuration, accessories and safety warnings. You wanted a switch that could do more.
 
-![CRS418-8P-8G-2S+RM](./img/api_crs418-8p-8g-2s_rm.jpg)
+![CRS418-8P-8G-2S+RM](../img/api_crs418-8p-8g-2s_rm.jpg)
 
 You wanted a switch that could do more. So we built one that does everything! 16x (+1) Gigabit Ethernet ports (8x with PoE-out), dual 10G uplinks, and a powerful quad-core 2.2 GHz ARM CPU. Powerful enough to replace most small/medium office routers, ~3x faster than a CRS320 or a CRS328… and for a better price! See the [CRS418-8P-8G-2S+RM product page](https://mikrotik.com/product/crs418_8p_8g_2s_rm) for full specifications and brochures.
 
@@ -99,7 +99,7 @@ Please visit help pages for MikroTik SFP module compatibility and configuration 
 
 Package includes the following accessories that come with the device:
 
-![CRS418-8P-8G-2S+RM accessories: two IEC cords, K-54 kit and rack ears](./img/image-2026-2-23_15-13-23.webp)
+![CRS418-8P-8G-2S+RM accessories: two IEC cords, K-54 kit and rack ears](../img/image-2026-2-23_15-13-23.webp)
 
 ## Operating system support
 

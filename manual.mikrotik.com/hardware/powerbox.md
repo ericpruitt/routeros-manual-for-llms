@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik PowerBox (RB750P-PBr2): first-time setup, powering, ports, mounting, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance. The PowerBox is...
 
-![PowerBox](./img/api_rb750p-pbr2.webp)
+![PowerBox](../img/api_rb750p-pbr2.webp)
 
 ## [PowerBox](https://mikrotik.com/product/RB750P-PBr2) (RB750P-PBr2)
 
@@ -36,7 +36,7 @@ The PowerBox is an outdoor device with five Ethernet ports. Package includes IEC
 
 It is possible to attach the device to a DIN rail, using provided DIN rail bracket and screws. Since the device has a weatherproof outdoor case, you can mount it on a pole, with a provided steel clamp.
 
-![PowerBox mounted on a pole with a steel clamp](./img/image2020-3-17_15-55-16.webp)
+![PowerBox mounted on a pole with a steel clamp](../img/image2020-3-17_15-55-16.webp)
 
 Please make sure to mount the device with the Ethernet ports facing down.
 
@@ -55,7 +55,7 @@ This device can supply PoE powering to external devices from its Ethernet ports.
 
 ## Configuration
 
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](./hardware/powerbox/#reset-button).
+RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](#reset-button).
 
 ## Extension slots and ports
 
@@ -88,7 +88,7 @@ For more information about this product, specification and pictures please visit
 
 The device supports RouterOS v7 and above. The specific factory-installed version is listed in `/system resource`. Other operating systems have not been tested.
 
-![Included parts: IEC cord, metal ring, PoE injector, 24V 2.5A power adapter and DIN mount K-27](./img/image2020-2-26_11-35-51.webp)
+![Included parts: IEC cord, metal ring, PoE injector, 24V 2.5A power adapter and DIN mount K-27](../img/image2020-2-26_11-35-51.webp)
 
 ## Safety notice
 

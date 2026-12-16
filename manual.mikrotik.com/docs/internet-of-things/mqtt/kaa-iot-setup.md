@@ -1,8 +1,8 @@
 # Kaa IoT setup
 
-[MQTT](./docs/internet-of-things/mqtt.md) and [HTTP](./docs/system-information-and-utilities/fetch.md) are among the most popular protocols that are used for transferring all kinds of data. Both protocols are heavily utilized in different IoT setups, and they both are supported by [RouterOS](./docs/getting-started/software-specifications.md).
+[MQTT](../mqtt.md) and [HTTP](../../system-information-and-utilities/fetch.md) are among the most popular protocols that are used for transferring all kinds of data. Both protocols are heavily utilized in different IoT setups, and they both are supported by [RouterOS](../../getting-started/software-specifications.md).
 
-What kind of data, you might ask? Pretty much anything... RouterOS [scripting](./docs/developer-guides/scripting.md) is a very powerful tool that can help you automate your devices with the help of [scheduling](./docs/system-information-and-utilities/scheduler.md).
+What kind of data, you might ask? Pretty much anything... RouterOS [scripting](../../developer-guides/scripting.md) is a very powerful tool that can help you automate your devices with the help of [scheduling](../../system-information-and-utilities/scheduler.md).
 
 For example, you can check your system's resource information with the help of the command `/system/resource/print` :
 
@@ -28,9 +28,9 @@ For example, you can check your system's resource information with the help of t
                  platform: MikroTik
 ```
 
-This command shows you useful information, like CPU usage, RAM-memory usage, device's uptime and its firmware version. Another command will print out [GPS](./docs/mobile-networking/gps.md) coordinates (if the device has a GPS chip built-in) and so on...
+This command shows you useful information, like CPU usage, RAM-memory usage, device's uptime and its firmware version. Another command will print out [GPS](../../mobile-networking/gps.md) coordinates (if the device has a GPS chip built-in) and so on...
 
-What this means, essentially, is that anything that can be "printed out" into the RouterOS [terminal](./docs/management-tools/console.md), can be scripted to be structured into JSON format messages and sent out with a configured interval. We will showcase a more detailed example later on in the guide.
+What this means, essentially, is that anything that can be "printed out" into the RouterOS [terminal](../../management-tools/console.md), can be scripted to be structured into JSON format messages and sent out with a configured interval. We will showcase a more detailed example later on in the guide.
 
 In other words, you are able to send the data from your MikroTik to any MQTT or HTTP server of your choice. [Kaa IoT](https://www.kaaiot.com/) is one such server.
 
@@ -44,11 +44,11 @@ After you log into the portal, to start, follow the steps from the [playbook](ht
 
 a) Create an application, under "**Home>Device management>Applications**", by clicking on the "**Add application**" button, name it, and "**Create**" it:
 
-![Kaa IoT Applications page with the Add application button highlighted](./img/kaa-iot-setup-01.webp)
+![Kaa IoT Applications page with the Add application button highlighted](../../../img/kaa-iot-setup-01.webp)
 
 b) Create a device, under "**Home>Device management>Devices**", by clicking on the "**Add device**" button, name it, and "**Create**" it:
 
-![Kaa IoT Add new device dialog with the endpoint token field](./img/kaa-iot-setup-02.webp)
+![Kaa IoT Add new device dialog with the endpoint token field](../../../img/kaa-iot-setup-02.webp)
 
 Input your own "Endpoint token" or let the system auto-generate one for you. Make sure to "save" it (because you will not be able to access it again).
 
@@ -56,9 +56,9 @@ All that is left is to connect our router to the server using MQTT or HTTP, post
 
 ## RouterOS configuration
 
-First things first, the device should have internet access. Check our [First Time Configuration](./docs/getting-started/first-time-configuration.md) guide.
+First things first, the device should have internet access. Check our [First Time Configuration](../../getting-started/first-time-configuration.md) guide.
 
-Once you have the Internet up and running, if you are planning to use [MQTT](./docs/internet-of-things/mqtt.md) protocol, make sure you have the **iot** package installed. You can download it from our [download page](https://mikrotik.com/download), under the "Extra packages" file (for your device's respective architecture). Unzip the "Extra packages" file and upload the **iot** package to the "[Files](./docs/system-information-and-utilities/files.md)" (reboot the device after that). If you are planning on only using [HTTP posting](./docs/system-information-and-utilities/fetch.md), there is no need for the iot package installation.
+Once you have the Internet up and running, if you are planning to use [MQTT](../mqtt.md) protocol, make sure you have the **iot** package installed. You can download it from our [download page](https://mikrotik.com/download), under the "Extra packages" file (for your device's respective architecture). Unzip the "Extra packages" file and upload the **iot** package to the "[Files](../../system-information-and-utilities/files.md)" (reboot the device after that). If you are planning on only using [HTTP posting](../../system-information-and-utilities/fetch.md), there is no need for the iot package installation.
 
 Before going further, visit Kaa IoT [MQTT](https://www.kaaiot.com/docs/device-connectivity/mqtt-device-api) and [HTTP](https://www.kaaiot.com/docs/device-connectivity/http-device-api) device API guides.
 
@@ -236,12 +236,12 @@ The JSON message will look like this:
 
 To visualize previously posted data, go to "**Home>Solutions>Your\_Solution>Dashboards>Your\_Dashboard**" and click on "**Add widget**":
 
-![Kaa IoT Add widget dialog with the widget types](./img/kaa-iot-setup-03.webp)
+![Kaa IoT Add widget dialog with the widget types](../../../img/kaa-iot-setup-03.webp)
 
 Select a widget type (we will use "**Device management**"), and a pre-set widget (we will use "**Endpoint metadata**").
 
 "**Edit**" the widget and choose your "Endpoint ID" under "**Data source>Endpoint ID**". From here, you can customize the dashboard further:
 
-![Kaa IoT Home dashboard with an Endpoint metadata widget](./img/kaa-iot-setup-04.webp)
+![Kaa IoT Home dashboard with an Endpoint metadata widget](../../../img/kaa-iot-setup-04.webp)
 
-And so, you can create your own scripts that collect information that is important to you instead, and then just apply a [scheduler](./docs/system-information-and-utilities/scheduler.md) to run the script with an interval of your choice. Maybe you want to collect GPS coordinates from your [LTAP](https://mikrotik.com/product/ltap#fndtn-specifications) and visualize them using the "map" widget? It is only up to you!
+And so, you can create your own scripts that collect information that is important to you instead, and then just apply a [scheduler](../../system-information-and-utilities/scheduler.md) to run the script with an interval of your choice. Maybe you want to collect GPS coordinates from your [LTAP](https://mikrotik.com/product/ltap#fndtn-specifications) and visualize them using the "map" widget? It is only up to you!

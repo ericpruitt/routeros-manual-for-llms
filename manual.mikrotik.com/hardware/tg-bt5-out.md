@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik TG-BT5-OUT: safety warnings and regulatory compliance. TG-BT5-OUT are ready to use Bluetooth Tag with a preinstalled battery.
 
-![TG-BT5-OUT](./img/api_tg-bt5-out.jpg)
+![TG-BT5-OUT](../img/api_tg-bt5-out.jpg)
 
 TG-BT5-OUT are ready to use Bluetooth Tag with a preinstalled battery. The software manual you can find under each product in the Support and Downloads sections https://mikrotik.com/products. See the [TG-BT5-OUT product page](https://mikrotik.com/product/tg_bt5_out) for full specifications and brochures.
 
@@ -22,7 +22,7 @@ MikroTik Tag advertisement formats
 
 ## Outdoor Water Proof IP69k - TG-BT5-OUT
 
-![TG-BT5-OUT waterproof grey tag](./img/image2021-9-9_8-57-13.badge.webp)
+![TG-BT5-OUT waterproof grey tag](../img/image2021-9-9_8-57-13.badge.webp)
 
 - Completely sealed and cast IP69k.
 - Temperature range -20..+85°C.
@@ -78,11 +78,11 @@ When the device wakes from the factory sleep for the first time, it has this def
 
 The magnet is used on the reed switch to change the tag's operating modes as described above. As soon as the magnet is detected (the reed switch is activated), the LED will start flashing for the next 5 seconds (first 5 seconds) and, then, stop. It can help you identify that 5 seconds have passed and that you can remove the magnet to enter configuration mode.
 
-![TG-BT5-OUT label with model, FCC ID, IC, serial number and regulatory marks](./img/image2021-6-8_9-24-52.webp)
+![TG-BT5-OUT label with model, FCC ID, IC, serial number and regulatory marks](../img/image2021-6-8_9-24-52.webp)
 
-![TG-BT5-OUT tag with a magnet held on the case and the LED lit](./img/image2021-6-8_9-25-5.webp)
+![TG-BT5-OUT tag with a magnet held on the case and the LED lit](../img/image2021-6-8_9-25-5.webp)
 
-![TG-BT5-OUT tag with its green LED lit](./img/image2021-6-14_16-59-58.webp)
+![TG-BT5-OUT tag with its green LED lit](../img/image2021-6-14_16-59-58.webp)
 
 ## Initial steps
 

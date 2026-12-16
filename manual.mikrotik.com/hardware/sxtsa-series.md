@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik SXTSA-series: first-time setup, powering, ports, mounting, buttons, safety warnings and regulatory compliance.
 
-![SXTSA-series](./img/api_sxtsa-5-ac.webp)
+![SXTSA-series](../img/api_sxtsa-5-ac.webp)
 
 ## [SXTsq 5 ac](https://mikrotik.com/product/sxtsq_5_ac) (RBSXTsqG-5acD)
 

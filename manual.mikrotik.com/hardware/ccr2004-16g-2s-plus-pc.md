@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CCR2004-16G-2S+PC: first-time setup, powering, mounting, configuration, reset button, specifications and safety warnings. Up to 300% faster than the previous CCR1009 routers - in a...
 
-![CCR2004-16G-2S+PC](./img/api_ccr2004-16g-2s_pc.jpg)
+![CCR2004-16G-2S+PC](../img/api_ccr2004-16g-2s_pc.jpg)
 
 ## [CCR2004-16G-2S+PC](https://mikrotik.com/product/ccr2004_16g_2s_pc)
 
@@ -46,7 +46,7 @@ Max power consumption 36 W
 ## Configuration
 
 The Ethernet port 15 has a default IP address for connecting: 192.168.88.1. The username is admin and there is no password. The device doesn't have any other configuration applied by default, please set up WAN IP addresses, user passwords, and update the device. RouterOS includes many configuration options in addition to what is described in this document. We suggest starting here to get yourself accustomed to the possibilities: https://mt.lv/help In case the IP connection is not available, the WinBox tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side
-For recovery purposes, it is possible to boot the device for reinstallation, see the [Reset button](./hardware/ccr2004-16g-2s-plus-pc/#reset-button).
+For recovery purposes, it is possible to boot the device for reinstallation, see the [Reset button](#reset-button).
 
 ## Specifications
 
@@ -70,7 +70,7 @@ For recovery purposes, it is possible to boot the device for reinstallation, see
 **Reset button**:
 
 - Hold this button during boot time until the USER LED light starts flashing, release the button to reset RouterOS configuration.
-- Hold the Reset button and power on your device (wait until the "USER" LED is blinking then stable "On", and when the "USER" LED is "Off" - release the Reset button) - the device is booting in BOOTP mode to reinstall RouterOS using [Netinstall](./docs/getting-started/installation-and-upgrade/netinstall/). **The MGMT/BOOT Ethernet port is used for the Netinstall process.** See RouterOS documentation about using the Netinstall recovery utility.
+- Hold the Reset button and power on your device (wait until the "USER" LED is blinking then stable "On", and when the "USER" LED is "Off" - release the Reset button) - the device is booting in BOOTP mode to reinstall RouterOS using [Netinstall](../docs/getting-started/installation-and-upgrade/netinstall.md). **The MGMT/BOOT Ethernet port is used for the Netinstall process.** See RouterOS documentation about using the Netinstall recovery utility.
 
 Regardless of the above option used, the system will load the backup RouterBOOT loader if the button is pressed before power is applied to the device. Release the button before LED begins to flash, to only load backup RouterBOOT without resetting. This is useful for RouterBOOT debugging and recovery.
 
@@ -87,7 +87,7 @@ The device has no protection from water contamination. Install it in a dry and v
 
 ## Included Parts
 
-![Included parts: 48 V 0.95 A power adapter, rackmount bracket and fastening set](./img/image2022-4-8_10-50-19.webp)
+![Included parts: 48 V 0.95 A power adapter, rackmount bracket and fastening set](../img/image2022-4-8_10-50-19.webp)
 
 ## Operating system support
 
@@ -95,7 +95,7 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 ### Federal Communication Commission Interference Statement
 
-![FCC logo](./img/fcc-logo_black.badge.webp)
+![FCC logo](../img/fcc-logo_black.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 

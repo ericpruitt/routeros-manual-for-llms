@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik hEX PoE (RB960PGS): first-time setup, powering, ports, mounting, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance. hEX PoE is a powerful...
 
-![hEX PoE](./img/api_rb960pgs.jpg)
+![hEX PoE](../img/api_rb960pgs.jpg)
 
 ## [hEX PoE](https://mikrotik.com/product/RB960PGS) (RB960PGS)
 
@@ -23,7 +23,7 @@ hEX PoE is a powerful five-port Gigabit Ethernet router with an SFP port capable
 
 ## Quickstart
 
-- Choose your powering solution, please see the [Powering](./hardware/hex-poe/#powering) section on how to connect;
+- Choose your powering solution, please see the [Powering](#powering) section on how to connect;
 - The device will boot up and after the short beep, the network will be available for connecting;
 - Set your computer IP configuration to automatic (DHCP);
 - Configuration should be made using **WebFig** in a web browser or the **WinBox** configuration tool https://mt.lv/winbox. **Multiple configuration methods are available to ensure accessibility;**
@@ -37,7 +37,7 @@ hEX PoE is a powerful five-port Gigabit Ethernet router with an SFP port capable
 
 This device is designed for use indoors by placing it on the flat surface or mounting on the wall, mounting points are shown in the picture below, screws are not included in the package. Screws with size 4x25 mm fit nicely, depending on your wall structure you can use dowels 6x30 mm and 6 mm drill bit if needed.
 
-![Underside of the hEX PoE with wall mounting slots and the serial label](./img/worddav3f3934cffd44a99cc534059801b8ef69.webp)
+![Underside of the hEX PoE with wall mounting slots and the serial label](../img/worddav3f3934cffd44a99cc534059801b8ef69.webp)
 
 When mounting on the wall, ensure that the cable feed is pointing downwards. Use Cat6 cable. The IP rating of this device is IPX0.
 
@@ -65,7 +65,7 @@ This device can supply PoE power to external devices from its Ethernet ports. Th
 
 ## Configuration
 
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](./hardware/hex-poe/#reset-button).
+RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](#reset-button).
 
 ## Extension slots and ports
 
@@ -73,7 +73,7 @@ RouterOS includes many configuration options in addition to what is described in
 - 1G SFP port.
 - USB type-A slot.
 
-Please see the [MikroTik SFP module compatibility table](./docs/wired-connections/mikrotik-wired-interface-compatibility/).
+Please see the [MikroTik SFP module compatibility table](../docs/wired-connections/mikrotik-wired-interface-compatibility.md).
 
 ## Reset button
 
@@ -89,7 +89,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The package includes the following accessories that come with the device:
 
-![Accessories: 24V 2.5A power adapter and IEC cord](./img/image2020-2-26_11-42-36.webp)
+![Accessories: 24V 2.5A power adapter and IEC cord](../img/image2020-2-26_11-42-36.webp)
 
 ## Specifications
 

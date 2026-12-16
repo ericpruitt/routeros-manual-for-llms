@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik FTC21: first-time setup, powering, ports, mounting, LEDs, configuration, reset button, accessories, specifications and safety warnings. A weatherproof IP55 Fiber-to-Copper converter with...
 
-![FTC21](./img/api_ftc21.jpg)
+![FTC21](../img/api_ftc21.jpg)
 
 ## [FTC21](https://mikrotik.com/product/ftc21)
 
@@ -25,7 +25,7 @@ A weatherproof IP55 Fiber-to-Copper converter with management features for fiber
 - Underneath the cover, there are Ethernet and SFP ports;
 - Set your IP for PC to `192.168.88.2/24`;
 - Connect your devices;
-- Choose your powering solution, see the [Powering](./hardware/ftc21/#powering) section;
+- Choose your powering solution, see the [Powering](#powering) section;
 - Open `http://192.168.88.1` in a web browser to start configuration. The username is "**admin**" and there is no password by default;
 - Download the latest SwOS Lite software version from https://mikrotik.com/download;
 - Upload the file in the "**Upgrade**" tab of the web browser, the device reboots after the upgrade;
@@ -107,7 +107,7 @@ The product should be properly grounded.
 
 The uplink is a configurable parameter and can be set to any port. The remaining ports become isolated. By default, Ether1 is the uplink, and the Ether2 and SFP ports are isolated.
 
-![FTC21 block diagram: Eth1 uplink with PoE in, isolated Eth2 and SFP, Marvell 88E6341 switch chip, DC jack](./img/image-2026-4-15_15-29-25.webp)
+![FTC21 block diagram: Eth1 uplink with PoE in, isolated Eth2 and SFP, Marvell 88E6341 switch chip, DC jack](../img/image-2026-4-15_15-29-25.webp)
 
 Configure the device through the SwOS Lite web interface at `http://192.168.88.1`. The username is "**admin**" and there is no password by default.
 

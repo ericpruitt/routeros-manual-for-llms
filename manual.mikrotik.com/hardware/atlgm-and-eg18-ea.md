@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik ATLGM&EG18-EA: first-time setup, powering, ports, mounting, configuration, reset button, accessories and safety warnings. An advanced technology level (ATL) LTE solution with wide range...
 
-![ATLGM&EG18-EA](./img/api_atlgm_eg18-ea.jpg)
+![ATLGM&EG18-EA](../img/api_atlgm_eg18-ea.jpg)
 
 ## [ATL LTE18 kit](https://mikrotik.com/product/atl18) (ATLGM&EG18-EA)
 
@@ -40,7 +40,7 @@ An advanced technology level (ATL) LTE solution with wide range MIMO 4x4 antenna
 - The device will reboot;
 - Connect again and in the **QuickSet** menu set a strong password.
 
-![ATLGM&EG18-EA connection to a PoE injector, power outlet and computer](./img/image-2022-11-10_9-39-16.webp)
+![ATLGM&EG18-EA connection to a PoE injector, power outlet and computer](../img/image-2022-11-10_9-39-16.webp)
 
 ## Powering
 

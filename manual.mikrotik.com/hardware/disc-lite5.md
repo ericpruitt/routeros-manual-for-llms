@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik Disc Lite5 (RBDisc-5nD): first-time setup, powering, ports, mounting, reset button, safety warnings and regulatory compliance. The DISC is an outdoor wireless system with a built-in...
 
-![Disc Lite5](./img/api_rbdisc-5nd.webp)
+![Disc Lite5](../img/api_rbdisc-5nd.webp)
 
 ## [DISC Lite5](https://mikrotik.com/product/rbdisc_5nd) (RBDisc-5nD)
 

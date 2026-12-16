@@ -72,13 +72,13 @@ PoE version accepts 12-57 V DC with a maximum consumption of 18W, with attachmen
 
 On the back of the device, slide the included pole mount adapter with the clip facing forward, until the clip clicks into place.
 
-![OmniTIK 5 PoE ac front view, white cylindrical outdoor unit](./img/api_rbomnitikpg-5hacd.jpg)
+![OmniTIK 5 PoE ac front view, white cylindrical outdoor unit](../img/api_rbomnitikpg-5hacd.jpg)
 
 ## [OmniTIK 5 PoE ac](https://mikrotik.com/product/rbomnitikpg_5hacd) (RBOmniTikPG-5HacD)
 
 Use the included hose clamp to attach the unit to a pole or mast. Adjustable QuickMount adapters are available separately.
 
-![OmniTIK mounted on a pole with a steel strap, port door at the bottom](./img/worddav4b24b3cb858431edb774b49846553502.webp)
+![OmniTIK mounted on a pole with a steel strap, port door at the bottom](../img/worddav4b24b3cb858431edb774b49846553502.webp)
 
 The OmniTik has a locking screw that secures the port door, it can be closed with a 5mm hex screwdriver.
 

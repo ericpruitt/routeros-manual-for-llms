@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik MANTBox 52 15s (RBD22UGS-5HPacD2HnD-15S): first-time setup, powering, ports, mounting and grounding, configuration, buttons, accessories, safety warnings and regulatory compliance.
 
-![MANTBox 52 15s](./img/api_rbd22ugs-5hpacd2hnd-15s.webp)
+![MANTBox 52 15s](../img/api_rbd22ugs-5hpacd2hnd-15s.webp)
 
 ## [mANTBox 52 15s](https://mikrotik.com/product/mantbox_52_15s) (RBD22UGS-5HPacD2HnD-15S)
 
@@ -102,7 +102,7 @@ The package includes the following accessories that come with the device:
 - Fastening set K-41;
 - Gigabit POE injector cable with shielded connector;
 - Mounting bracket.
-Please see the [MikroTik SFP module compatibility table](./docs/wired-connections/mikrotik-wired-interface-compatibility/).
+Please see the [MikroTik SFP module compatibility table](../docs/wired-connections/mikrotik-wired-interface-compatibility.md).
 
 ## Operating system support
 

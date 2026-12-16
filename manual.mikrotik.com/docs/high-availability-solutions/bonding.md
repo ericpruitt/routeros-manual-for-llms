@@ -3,7 +3,7 @@
 Bonding joins several Ethernet-like interfaces into one virtual interface. The traffic is spread over the links, and when a link fails the others carry it.
 
 :::warning
-A bonding interface does not have a larger link speed. It balances traffic over its links, so one connection is not faster than one link in most modes. See [LAG interfaces and load balancing](./docs/bridging-and-switching/user-guides/layer2-misconfiguration/).
+A bonding interface does not have a larger link speed. It balances traffic over its links, so one connection is not faster than one link in most modes. See [LAG interfaces and load balancing](../bridging-and-switching/user-guides/layer2-misconfiguration.md).
 :::
 
 ## Join two links between two routers
@@ -120,7 +120,7 @@ In this example `ether1` can carry 10 Mbps and `ether2` 5 Mbps. The first link h
     primary=ether1
 ```
 
-![A router connected to a switch with two links, with balance-tlb: outgoing traffic uses both links, incoming traffic uses the primary link](./img/bonding-01.webp)
+![A router connected to a switch with two links, with balance-tlb: outgoing traffic uses both links, incoming traffic uses the primary link](../../img/bonding-01.webp)
 
 The router can send to the clients behind the switch with the capacity of both links together (15 Mbps). The clients can send to the router with the capacity of the primary link (10 Mbps).
 
@@ -128,7 +128,7 @@ The router can send to the clients behind the switch with the capacity of both l
 
 This mode is like `balance-tlb`, and it also balances incoming IPv4 traffic. It does this with ARP: the bond changes the source MAC address in the ARP messages that the router sends, so that different peers use the MAC addresses of different links. Only MII monitoring works (ARP monitoring is ignored). The drivers of the interfaces must be able to change the MAC address, and the mode does not work together with `local-proxy-arp`.
 
-![A router connected to a switch with two links, with balance-alb: outgoing and incoming traffic use both links](./img/bonding-02.webp)
+![A router connected to a switch with two links, with balance-alb: outgoing and incoming traffic use both links](../../img/bonding-02.webp)
 
 ## Check the state of a bond
 
@@ -162,11 +162,11 @@ MikroTik devices with a Marvell Prestera switch chip and with the 88E6393X, 88E6
 - Only the modes `802.3ad`, `balance-xor` and `active-backup` are hardware offloaded. The other modes use the CPU.
 - Devices with a Marvell Prestera switch chip always use the layer 2, 3 and 4 fields for the transmit hash. The 88E6393X, 88E6191X and 88E6190 chips use layer 2 only. A change of `transmit-hash-policy` has no effect while hardware offloading is used.
 
-See [Marvell Prestera switch chip features](./docs/bridging-and-switching/marvell-prestera-switch-chip-features/), which also has an example of VLANs with bonds.
+See [Marvell Prestera switch chip features](../bridging-and-switching/marvell-prestera-switch-chip-features.md), which also has an example of VLANs with bonds.
 
 ## Read more
 
-- [`/interface/bonding`](./docs/cli-reference/interface/bonding/)
-- [Bonding Examples](./docs/high-availability-solutions/user-guides/bonding-examples/)
-- [Multi-chassis Link Aggregation Group](./docs/high-availability-solutions/multi-chassis-link-aggregation-group/)
-- [Layer 2 misconfiguration](./docs/bridging-and-switching/user-guides/layer2-misconfiguration/)
+- [`/interface/bonding`](../cli-reference/interface/bonding.md)
+- [Bonding Examples](user-guides/bonding-examples.md)
+- [Multi-chassis Link Aggregation Group](multi-chassis-link-aggregation-group.md)
+- [Layer 2 misconfiguration](../bridging-and-switching/user-guides/layer2-misconfiguration.md)

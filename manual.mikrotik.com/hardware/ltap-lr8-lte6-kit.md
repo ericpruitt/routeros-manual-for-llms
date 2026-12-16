@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik LtAP LR8 LTE6 kit (LtAP-2HnD&FG621-EA&LR8): first-time setup, ports, mounting, configuration, reset button, accessories and safety warnings.
 
-![LtAP LR8 LTE6 kit](./img/api_ltap-2hnd_r11e-lte7.jpg)
+![LtAP LR8 LTE6 kit](../img/api_ltap-2hnd_r11e-lte7.jpg)
 
 ## [LtAP LR8 LTE6 kit](https://mikrotik.com/product/ltap_lr8g_lte6_kit) (LtAP-2HnD&FG621-EA&LR8)
 

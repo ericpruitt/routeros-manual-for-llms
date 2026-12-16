@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik cAP XL ac (RBcAPGi-5acD2nD-XL): first-time setup, ports, LEDs, buttons, accessories, specifications, safety warnings and regulatory compliance. The ceiling AP on steroids!
 
-![cAP XL ac](./img/api_rbcapgi-5acd2nd-xl.jpg)
+![cAP XL ac](../img/api_rbcapgi-5acd2nd-xl.jpg)
 
 ## [cAP XL ac](https://mikrotik.com/product/cap_xl_ac) (RBcAPGi-5acD2nD-XL)
 
@@ -64,7 +64,7 @@ The reset button has three functions:
 
 - Hold this button during boot time until the green LED light starts flashing, release the button to reset RouterOS configuration.
 - Keep holding the reset button until the LED turns solid, then release it to enable CAP mode. The device will then start searching for a CAPsMAN server.
-- To reinstall RouterOS using the [Netinstall](./docs/getting-started/installation-and-upgrade/netinstall/) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
+- To reinstall RouterOS using the [Netinstall](../docs/getting-started/installation-and-upgrade/netinstall.md) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
   - **Regular Booter:** To enter etherboot mode, press the **Reset** button after powering on the device and waiting 1–2 seconds.
   - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation with **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
 
@@ -76,7 +76,7 @@ There are two mode buttons on this unit, but they both are performing the same a
 
 ## LED indicators
 
-![cAP XL ac LED indicators along the edge of the device](./img/image2021-9-9_11-5-46.badge.webp)
+![cAP XL ac LED indicators along the edge of the device](../img/image2021-9-9_11-5-46.badge.webp)
 
 There are seven LED lights on the unit, which can be disabled altogether if necessary.
 

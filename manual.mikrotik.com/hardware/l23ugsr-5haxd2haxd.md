@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik L23UGSR-5HaxD2HaxD: first-time setup, powering, ports, mounting, configuration, reset button, accessories, antennas, specifications and safety warnings. Build your own custom outdoor...
 
-![L23UGSR-5HaxD2HaxD](./img/api_l23ugsr-5haxd2haxd.jpg)
+![L23UGSR-5HaxD2HaxD](../img/api_l23ugsr-5haxd2haxd.jpg)
 
 ## [L23UGSR-5HaxD2HaxD](https://mikrotik.com/product/l23ugsr_5haxd2haxd)
 
@@ -128,7 +128,7 @@ The package includes the following accessories that come with the device:
 
 Please connect and disconnect the antenna, when the device is turned off!
 
-See [Wireless Interface](./docs/wireless/abgn/wireless-interface/) for configuration information.
+See [Wireless Interface](../docs/wireless/abgn/wireless-interface.md) for configuration information.
 
 ## Compatible Enclosures
 

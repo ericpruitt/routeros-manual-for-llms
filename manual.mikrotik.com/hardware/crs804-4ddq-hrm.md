@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CRS804-4DDQ-hRM: first-time setup, powering, ports, mounting, LEDs, configuration, accessories and safety warnings.
 
-![CRS804 DDQ](./img/api_crs804-4ddq-hrm.jpg)
+![CRS804 DDQ](../img/api_crs804-4ddq-hrm.jpg)
 
 A compact 1U 400G switch built for AI clusters, storage fabrics, and high-speed aggregation, featuring four 400G QSFP56-DD ports, dual 10 Gigabit Ethernet, and RouterOS v7. See the [CRS804-4DDQ-hRM product page](https://mikrotik.com/product/crs804_ddq) for full specifications and brochures.
 
@@ -50,7 +50,7 @@ This is a Class A product. In a domestic environment, this product might cause r
 - Operating system RouterOS: v7, License level 6.
 - Operating temperature: -10°C to +60°C.
 - IP: 20
-See the [MikroTik wired interface compatibility](./docs/wired-connections/mikrotik-wired-interface-compatibility/) table for supported SFP modules.
+See the [MikroTik wired interface compatibility](../docs/wired-connections/mikrotik-wired-interface-compatibility.md) table for supported SFP modules.
 
 ## LED indicators
 
@@ -64,7 +64,7 @@ The device is intended for indoor use and can be mounted in a 1U rackmount enclo
 
 ### Single device installation in a 1U rackmount enclosure
 
-![Exploded drawing of installing one CRS804-4DDQ-hRM in a 1U rackmount enclosure with front and rear brackets](./img/mounting_01.webp)
+![Exploded drawing of installing one CRS804-4DDQ-hRM in a 1U rackmount enclosure with front and rear brackets](../img/mounting_01.webp)
 
 - Attach the front rackmount bracket to one side of the device.
 - Attach the long rackmount bracket to the opposite side.
@@ -79,7 +79,7 @@ The device is intended for indoor use and can be mounted in a 1U rackmount enclo
 
 Using the RMK-2x10/19 kit (included in the package), it is possible to mount two CRS804-4DDQ-hRM devices side by side within a single 1U rack unit.
 
-![Drawing of installing two CRS804-4DDQ-hRM devices side by side in one 1U rack unit with RMK-2x10/19](./img/mounting_02.webp)
+![Drawing of installing two CRS804-4DDQ-hRM devices side by side in one 1U rack unit with RMK-2x10/19](../img/mounting_02.webp)
 
 - Attach the front rackmount bracket and the rear support ear to the same (opposite) side of each device.
 - Secure each bracket using four screws, as shown in the illustration.
@@ -124,7 +124,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 Package includes the following accessories that come with the device:
 
-![CRS804-4DDQ-hRM accessories: IEC cords, rackmount brackets, rear support ears, K-96 fastening set and RMK-2x10/19](./img/image-2026-1-12_18-11-55.webp)
+![CRS804-4DDQ-hRM accessories: IEC cords, rackmount brackets, rear support ears, K-96 fastening set and RMK-2x10/19](../img/image-2026-1-12_18-11-55.webp)
 
 ## Operating system support
 

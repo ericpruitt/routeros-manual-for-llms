@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik GPEN21: first-time setup, powering, ports, mounting, buttons, accessories, specifications, safety warnings and regulatory compliance. A smart power injector that serves as an advanced...
 
-![GPEN21](./img/api_gpen21.jpg)
+![GPEN21](../img/api_gpen21.jpg)
 
 ## [GPEN21](https://mikrotik.com/product/gpen21)
 
@@ -61,7 +61,7 @@ The mode button can be configured in RouterOS to execute a user-supplied script.
 
 Step 1. Step 2.
 
-![GPEN21 mounting steps 1 and 2 with numbered callouts for screws and wall holes](./img/worddav364d05ed132147ae43ef8e6d7628fe62.webp)
+![GPEN21 mounting steps 1 and 2 with numbered callouts for screws and wall holes](../img/worddav364d05ed132147ae43ef8e6d7628fe62.webp)
 
 **Step 3:**
 
@@ -75,7 +75,7 @@ Step 1. Step 2.
 - Secure the cover with the screw;
 - Use the sticker to cover the screw location.
 
-![GPEN21 mounting steps 3 and 4 with numbered callouts for cable connection and cover](./img/worddavd319029085f922f16db5a41d29647bd0.webp)
+![GPEN21 mounting steps 3 and 4 with numbered callouts for cable connection and cover](../img/worddavd319029085f922f16db5a41d29647bd0.webp)
 
 Step 3. Step 4.
 
@@ -100,7 +100,7 @@ The package includes the following accessories:
 
 - K-62 screw kit, which includes four screws and dowels for mounting on the wall.
 
-You can check SFP module compatibility in the [MikroTik wired interface compatibility](./docs/wired-connections/mikrotik-wired-interface-compatibility/) table.
+You can check SFP module compatibility in the [MikroTik wired interface compatibility](../docs/wired-connections/mikrotik-wired-interface-compatibility.md) table.
 
 ## Specifications
 

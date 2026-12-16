@@ -5,7 +5,7 @@ tell the network that they want the data sent to that group. The network deliver
 receivers.
 
 When the sender and the receivers of a group are on the same network segment, no router is needed, and
-[IGMP snooping](./docs/bridging-and-switching/user-guides/bridge-igmp-mld-snooping/) switches limit the traffic to
+[IGMP snooping](../../../bridging-and-switching/user-guides/bridge-igmp-mld-snooping.md) switches limit the traffic to
 the ports with receivers. When they are on different network segments, a multicast routing protocol builds the path
 between them.
 
@@ -16,23 +16,23 @@ data is delivered only to the network segments with receivers that asked for it.
 directly connected networks, routers use the Internet Group Management Protocol (IGMP) for IPv4 and Multicast
 Listener Discovery (MLD) for IPv6.
 
-![Multicast sender, two PIM routers, an IGMP snooping switch and a client. PIM runs between the routers, IGMP between the second router, the switch and the client, and the multicast traffic flows from the sender to the client.](./img/pim-sm-01.webp)
+![Multicast sender, two PIM routers, an IGMP snooping switch and a client. PIM runs between the routers, IGMP between the second router, the switch and the client, and the multicast traffic flows from the sender to the client.](../../../../img/pim-sm-01.webp)
 
 PIM-SM is part of the main RouterOS package. It is not available on SMIPS devices (hAP lite, hAP lite TC and hAP
 mini).
 
 The configuration has these parts, each in its own menu:
 
-- Instance ([`/routing/pimsm/instance`](./docs/cli-reference/routing/pimsm/instance/)): one per address family,
+- Instance ([`/routing/pimsm/instance`](../../../cli-reference/routing/pimsm/instance.md)): one per address family,
   `afi=ip` (the default) or `afi=ipv6`.
-- PIM interfaces ([`/routing/pimsm/interface-template`](./docs/cli-reference/routing/pimsm/interface-template/)):
+- PIM interfaces ([`/routing/pimsm/interface-template`](../../../cli-reference/routing/pimsm/interface-template.md)):
   the interfaces that exchange PIM messages with other routers and forward multicast.
 - IGMP and MLD queriers
-  ([`/routing/pimsm/igmp-interface-template`](./docs/cli-reference/routing/pimsm/igmp-interface-template/)): the
+  ([`/routing/pimsm/igmp-interface-template`](../../../cli-reference/routing/pimsm/igmp-interface-template.md)): the
   interfaces with receivers. The router sends IGMP (or MLD) queries there and learns the groups from the reports.
 - Rendezvous point (RP): the root of the shared tree for a group. Set it by hand in
-  [`/routing/pimsm/static-rp`](./docs/cli-reference/routing/pimsm/static-rp/), or let a bootstrap router (BSR)
-  distribute it ([`/routing/pimsm/bsr`](./docs/cli-reference/routing/pimsm/bsr/)).
+  [`/routing/pimsm/static-rp`](../../../cli-reference/routing/pimsm/static-rp.md), or let a bootstrap router (BSR)
+  distribute it ([`/routing/pimsm/bsr`](../../../cli-reference/routing/pimsm/bsr.md)).
 
 ## Route multicast between two networks on one router
 
@@ -65,7 +65,7 @@ add instance=pimsm-instance-1 interfaces=ether3
 ```
 
 To test the configuration, use RouterOS devices as the sender and the client. On the client, join the group
-239.1.1.1 with the [Group Management Protocol](./docs/user-guides/routing-and-networking-protocols/multicast/group-management-protocol/), and add a mangle rule that counts the
+239.1.1.1 with the [Group Management Protocol](group-management-protocol.md), and add a mangle rule that counts the
 packets that arrive for the group:
 
 ```ros
@@ -91,8 +91,8 @@ add chain=output dst-address=239.1.1.1 action=change-ttl new-ttl=set:16
 ```
 
 You can also send a continuous stream with the
-[traffic generator](./docs/diagnostics-monitoring-and-troubleshooting/traffic-generator/) on the sender. The traffic
-generator works only when `traffic-gen` is enabled in [device mode](./docs/system-information-and-utilities/device-mode/):
+[traffic generator](../../../diagnostics-monitoring-and-troubleshooting/traffic-generator.md) on the sender. The traffic
+generator works only when `traffic-gen` is enabled in [device mode](../../../system-information-and-utilities/device-mode.md):
 
 ```ros
 /tool/traffic-generator/packet-template
@@ -102,8 +102,8 @@ add interface=ether2 ip-dst=239.1.1.1 \
 ```
 
 On the client, the counter of the mangle rule shows that the five packets arrived. You can also use
-[Torch](./docs/diagnostics-monitoring-and-troubleshooting/torch/) or the
-[Packet Sniffer](./docs/diagnostics-monitoring-and-troubleshooting/packet-sniffer/) on the client:
+[Torch](../../../diagnostics-monitoring-and-troubleshooting/torch.md) or the
+[Packet Sniffer](../../../diagnostics-monitoring-and-troubleshooting/packet-sniffer.md) on the client:
 
 ```ros
 [admin@MikroTik] > /ip/firewall/mangle/print stats
@@ -164,7 +164,7 @@ graph TB
     R3 ---|"ether3192.168.30.1/24"| C
 ```
 
-Configure the IP addresses and OSPF (see [OSPF](./docs/user-guides/routing-and-networking-protocols/unicast/ospf/)). The networks of the sender and the client are
+Configure the IP addresses and OSPF (see [OSPF](../unicast/ospf.md)). The networks of the sender and the client are
 passive OSPF interfaces: OSPF advertises them, but does not look for neighbors there.
 
 **R1 (RP)**
@@ -448,4 +448,4 @@ in an IPv6 instance, by default every 2 minutes 5 seconds (`query-interval`), wi
 PIM-SM logs under the `pim` topic. The `route,pim,info` messages show when instances, interfaces and groups are
 created.
 
-For all properties, see [`/routing/pimsm`](./docs/cli-reference/routing/pimsm/) in the CLI reference.
+For all properties, see [`/routing/pimsm`](../../../cli-reference/routing/pimsm.md) in the CLI reference.

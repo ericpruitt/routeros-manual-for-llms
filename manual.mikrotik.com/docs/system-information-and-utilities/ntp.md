@@ -1,6 +1,6 @@
 # NTP
 
-RouterOS includes a Network Time Protocol (NTP, [RFC 5905](https://www.rfc-editor.org/rfc/rfc5905.html)) client and server in the main RouterOS package. The client synchronizes the router's clock with NTP servers, and the server distributes the router's time to other devices on the network. Both are disabled by default. NTP exchanges Universal Coordinated Time (UTC); the time zone and daylight saving rules for the displayed time are configured in [`/system/clock`](./docs/system-information-and-utilities/clock/).
+RouterOS includes a Network Time Protocol (NTP, [RFC 5905](https://www.rfc-editor.org/rfc/rfc5905.html)) client and server in the main RouterOS package. The client synchronizes the router's clock with NTP servers, and the server distributes the router's time to other devices on the network. Both are disabled by default. NTP exchanges Universal Coordinated Time (UTC); the time zone and daylight saving rules for the displayed time are configured in [`/system/clock`](clock.md).
 
 ## Synchronize the router's clock
 
@@ -26,11 +26,11 @@ To configure the client in WinBox, open **System > NTP Client**:
 2. Enter the server address in **NTP Servers**, for example `192.168.88.1` if that device provides NTP. Use the **+** control to add more servers, then select **Apply**.
 3. Check **Status**. When it reads `synchronized`, **Synced Server**, **Synced Stratum**, and **System Offset** show the selected source and its timing information. Select **OK** to close the dialog.
 
-![WinBox NTP Client dialog synchronized to 192.168.88.1](./img/ntp-client-winbox.webp)
+![WinBox NTP Client dialog synchronized to 192.168.88.1](../../img/ntp-client-winbox.webp)
 
 The `status` field shows the client state: `stopped` while the client is disabled, `waiting` while no server is usable, and `synchronized` when the clock follows `synced-server`. With several servers the client polls them all and picks the best one.
 
-Servers can be IPv4 or IPv6 addresses, or domain names (which are resolved with [`/ip/dns`](./docs/network-management/dns/); the result appears as `resolved-address`). Servers are managed in the [`/system/ntp/client/servers`](./docs/cli-reference/system/ntp/client/servers/) list. When the DHCP client has `use-peer-ntp=yes` (the default), servers received over DHCP appear in the list as dynamic entries, which cannot be edited:
+Servers can be IPv4 or IPv6 addresses, or domain names (which are resolved with [`/ip/dns`](../network-management/dns.md); the result appears as `resolved-address`). Servers are managed in the [`/system/ntp/client/servers`](../cli-reference/system/ntp/client/servers.md) list. When the DHCP client has `use-peer-ntp=yes` (the default), servers received over DHCP appear in the list as dynamic entries, which cannot be edited:
 
 ```ros
 [admin@MikroTik] > /system/ntp/client/servers/print
@@ -59,7 +59,7 @@ In WinBox, open **System > NTP Server**:
 1. Select **Enabled** and select **OK** to allow clients to query the router's time. Configure the NTP client separately so the router has a synchronized source.
 2. Review **Use Local Clock** and **Local Clock Stratum** before enabling a fallback to the router's unsynchronized clock. Leave **Use Local Clock** cleared when you require an external time source.
 
-![WinBox NTP Server dialog with Enabled selected and the local clock fallback settings](./img/ntp-server-winbox.webp)
+![WinBox NTP Server dialog with Enabled selected and the local clock fallback settings](../../img/ntp-server-winbox.webp)
 
 The server then distributes the router's own synchronized time. With `broadcast=yes`, the time is additionally sent to the addresses in `broadcast-addresses`; `multicast=yes` distributes it over multicast; `manycast=yes` takes part in manycast discovery.
 
@@ -71,7 +71,7 @@ When the local clock is the only reference, a client in this state shows `status
 
 ## Authenticate clients and servers
 
-Symmetric keys configured in [`/system/ntp/key`](./docs/cli-reference/system/ntp/key/) authenticate the time exchange. Create a key and select it on the client's server entry with `auth-key`:
+Symmetric keys configured in [`/system/ntp/key`](../cli-reference/system/ntp/key.md) authenticate the time exchange. Create a key and select it on the client's server entry with `auth-key`:
 
 ```ros
 [admin@MikroTik] > /system/ntp/key/add key-id=10 key-val=mysecret
@@ -93,7 +93,7 @@ The key value is sensitive: `print` and `export` never show it. A reply that fai
 
 `refid` is the source the peer itself synchronizes to. A `stratum` of 16 means the peer is not synchronized.
 
-The estimated frequency correction of the router's clock is shown as `freq-drift` in the client settings; reset it with [`/system/ntp/client/reset-freq-drift`](./docs/cli-reference/system/ntp/client/reset-freq-drift/).
+The estimated frequency correction of the router's clock is shown as `freq-drift` in the client settings; reset it with [`/system/ntp/client/reset-freq-drift`](../cli-reference/system/ntp/client/reset-freq-drift.md).
 
 ## Technical details
 
@@ -124,4 +124,4 @@ A peer `NOT FIT, because p->leap == NOSYNC` is answering but is not synchronized
 
 The client and the server are configured independently; enabling one does not require the other. Both have a `vrf` setting (`main` by default) that scopes which routing table the NTP traffic uses.
 
-For all properties, see [`/system/ntp/client`](./docs/cli-reference/system/ntp/client/), [`/system/ntp/client/servers`](./docs/cli-reference/system/ntp/client/servers/), [`/system/ntp/server`](./docs/cli-reference/system/ntp/server/), [`/system/ntp/key`](./docs/cli-reference/system/ntp/key/) and [`/system/ntp/monitor-peers`](./docs/cli-reference/system/ntp/monitor-peers/) in the CLI reference.
+For all properties, see [`/system/ntp/client`](../cli-reference/system/ntp/client.md), [`/system/ntp/client/servers`](../cli-reference/system/ntp/client/servers.md), [`/system/ntp/server`](../cli-reference/system/ntp/server.md), [`/system/ntp/key`](../cli-reference/system/ntp/key.md) and [`/system/ntp/monitor-peers`](../cli-reference/system/ntp/monitor-peers.md) in the CLI reference.

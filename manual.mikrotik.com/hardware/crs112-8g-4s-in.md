@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CRS112-8G-4S-IN: first-time setup, powering, mounting, LEDs, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance. This device is a network...
 
-![CRS112-8G-4S-IN](./img/api_crs112-8g-4s-in.webp)
+![CRS112-8G-4S-IN](../img/api_crs112-8g-4s-in.webp)
 
 ## [CRS112-8G-4S-IN](https://mikrotik.com/product/CRS112-8G-4S-IN)
 
@@ -102,7 +102,7 @@ For more information about this product, specification and pictures please visit
 
 ## Accessories
 
-![CRS112-8G-4S-IN accessories: 24V 0.8A power adapter, ears and K-48 fastening set](./img/image-2022-9-19_8-0-38.webp)
+![CRS112-8G-4S-IN accessories: 24V 0.8A power adapter, ears and K-48 fastening set](../img/image-2022-9-19_8-0-38.webp)
 
 ## Operating system support
 

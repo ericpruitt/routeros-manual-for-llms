@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CRS326-24G-2S+RM: first-time setup, powering, mounting, configuration, reset button, specifications and safety warnings. 24 Gigabit port switch with 2 x SFP+ cages in 1U rackmount case,...
 
-![CRS326-24G-2S+RM](./img/api_crs326-24g-2s_rm.jpg)
+![CRS326-24G-2S+RM](../img/api_crs326-24g-2s_rm.jpg)
 
 ## [CRS326-24G-2S+RM](https://mikrotik.com/product/CRS326-24G-2SplusRM)
 
@@ -69,9 +69,9 @@ Full documentation for both RouterOS and SwOS is available at [https://mt.lv/hel
 
 Open `http://192.168.88.1` in a web browser to start setup. If the IP address is unavailable, use **WinBox** and choose the "**Neighbors**" tab to find the device. Proceed to connect using the MAC address. The username is "**admin**", and there is no password (or, for some models, check user and wireless passwords on the sticker).
 
-The device is equipped with an RJ45 serial port, set by default to 115200 bit/s, 8 data bits, 1 stop bit, no parity. For recovery purposes, it is possible to reinstall the device from the network, see the [Reset button](./hardware/crs326-24g-2s-plus-rm/#reset-button).
+The device is equipped with an RJ45 serial port, set by default to 115200 bit/s, 8 data bits, 1 stop bit, no parity. For recovery purposes, it is possible to reinstall the device from the network, see the [Reset button](#reset-button).
 
-The Marvell Prestera switch chip features are described in the [Marvell Prestera switch chip features](./docs/bridging-and-switching/marvell-prestera-switch-chip-features/) manual.
+The Marvell Prestera switch chip features are described in the [Marvell Prestera switch chip features](../docs/bridging-and-switching/marvell-prestera-switch-chip-features.md) manual.
 
 The device supports booting either RouterOS (for full routing and switching functionality) or SwOS (for switch-only operation). By default, the device boots into RouterOS, but you can switch to the other operating system as follows:
 
@@ -111,7 +111,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 Use Ethernet 1 port when connecting to **Netinstall**.
 
-![CRS326-24G-2S+RM included parts: 24V 1.2A power adapter and rack ears](./img/image2020-2-24_13-33-13.webp)
+![CRS326-24G-2S+RM included parts: 24V 1.2A power adapter and rack ears](../img/image2020-2-24_13-33-13.webp)
 
 ## Operating system support
 

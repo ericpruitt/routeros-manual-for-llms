@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik Chateau LTE6-US (D53G-5HacD2HnD-TC&EG06-A): first-time setup, powering, mounting, LEDs, configuration, buttons, accessories, antennas, specifications and safety warnings. US...
 
-![Chateau LTE6-US](./img/api_d53g-5hacd2hnd-tc_eg06-a.jpg)
+![Chateau LTE6-US](../img/api_d53g-5hacd2hnd-tc_eg06-a.jpg)
 
 ## [Chateau LTE6-US](https://mikrotik.com/product/chateau_lte6_us) (D53G-5HacD2HnD-TC&EG06-A)
 

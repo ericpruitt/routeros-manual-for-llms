@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik APA-1: powering, mounting, accessories, specifications, safety warnings and regulatory compliance. APA-1 is an automotive power adapter with overvoltage protection and other safety...
 
-![APA-1](./img/api_apa-1.jpg)
+![APA-1](../img/api_apa-1.jpg)
 
 ## [APA-1](https://mikrotik.com/product/apa_1)
 
@@ -31,13 +31,13 @@ Input and output connection scheme:
 - IN — positive DC terminal;
 - EN — enable the voltage-down converter. High level (9-60 V DC) switches it on, low level (0-1.2 V DC) switches it off. You can connect it to the vehicle ignition to enable the converter. By default, the jumper enables the voltage-down converter.
 
-![APA-1 block diagram with input, protection, filter, DC/DC converter and 5 V, 12 V, 24 V, pass and out outputs](./img/image-2024-3-1_11-35-3.webp)
+![APA-1 block diagram with input, protection, filter, DC/DC converter and 5 V, 12 V, 24 V, pass and out outputs](../img/image-2024-3-1_11-35-3.webp)
 
 - PASS — pass-through mode, the input voltage after the protection circuit. The EN input does not affect the PASS output. You can use the OUT and PASS outputs at the same time, but the 3 A input fuse limits the current, so the output power budget depends on the input voltage level.
 
 Voltage selection jumper scheme:
 
-![APA-1 voltage selection jumper positions for 5 V, 12 V and 24 V](./img/image-2024-3-1_11-43-25.webp)
+![APA-1 voltage selection jumper positions for 5 V, 12 V and 24 V](../img/image-2024-3-1_11-43-25.webp)
 
 Place the jumpers according to the picture for the required voltage.
 
@@ -47,7 +47,7 @@ Place the jumpers according to the picture for the required voltage.
 - Dimensions 86 × 16 × 31 mm;
 - Operating temperature -40 °C to +85 °C.
 
-![APA-1 with wall bracket, screw and dowel](./img/image-2024-3-1_11-17-53.webp)
+![APA-1 with wall bracket, screw and dowel](../img/image-2024-3-1_11-17-53.webp)
 
 ## Accessories
 
@@ -74,7 +74,7 @@ For more information about this product, specification and pictures please visit
 
 ## Symbols on the Product
 
-![APA-1 top view with input 12-48 VDC label, CE mark and symbols](./img/image-2024-3-1_11-45-43.webp)
+![APA-1 top view with input 12-48 VDC label, CE mark and symbols](../img/image-2024-3-1_11-45-43.webp)
 
 The following symbols may appear on the product:
 

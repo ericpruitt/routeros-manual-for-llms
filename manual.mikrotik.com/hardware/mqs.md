@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik MQS: first-time setup, powering, ports, mounting, LEDs, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. The MQS (Mobile Quick Setup) is a...
 
-![MQS](./img/api_rbmqs.webp)
+![MQS](../img/api_rbmqs.webp)
 
 ## [MQS](https://mikrotik.com/product/mqs)
 

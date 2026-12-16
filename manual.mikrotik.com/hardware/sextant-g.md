@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik SEXTANT G (RBSEXTANTG-5HPnD): powering, mounting, configuration, reset button and regulatory compliance. The RouterBOARD SEXTANT G comes as a complete set and includes a built-in 802.11n...
 
-![SEXTANT G](./img/api_rbsextantg-5hpnd.webp)
+![SEXTANT G](../img/api_rbsextantg-5hpnd.webp)
 
 ## [SEXTANT G](https://mikrotik.com/product/RBSEXTANTG-5HPnD) (RBSEXTANTG-5HPnD)
 

@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik RBFTC11: first-time setup, powering, ports, mounting, LEDs, accessories, specifications and safety warnings. A simple Fiber to Copper converter.
 
-![RBFTC11](./img/api_rbftc11.jpg)
+![RBFTC11](../img/api_rbftc11.jpg)
 
 ## [RBFTC11](https://mikrotik.com/product/RBFTC11)
 
@@ -90,7 +90,7 @@ Continue assembling in the same manner as mounting on the wall:
 
 - Pull the cover in the opposite direction from the device to remove it.
 
-![Device with its lid open showing the SFP cage and Ethernet port](./img/989_hi_res.webp)
+![Device with its lid open showing the SFP cage and Ethernet port](../img/989_hi_res.webp)
 
 - Reassemble.
 

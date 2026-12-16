@@ -2,7 +2,7 @@
 
 A very common task is to forward only a certain set of VLANs over a Wireless Point-to-Point (PtP) link. This can be done using bridge VLAN filtering and should be used instead of any other methods (including bridging VLAN interfaces). Let's say we need to forward 2 different VLANs over a Wireless link and all other VLAN IDs should be dropped. VLAN 10 is going to be our Internet traffic while VLAN 99 is going to be for our management traffic. Below you can find the network topology:
 
-![Wireless VLAN Trunk](./img/wireless-vlan-trunk-01.webp)
+![Wireless VLAN Trunk](../../../img/wireless-vlan-trunk-01.webp)
 
 ## Configuration
 
@@ -89,7 +89,7 @@ set wlan1 band=5ghz-a/n/ac channel-width=20/40/80mhz-Ceee disabled=no mode=stati
 ```
 
 :::info
-For each type of setup, there are different requirements. For PtP links NV2 wireless protocol is commonly used. You can read more about NV2 on the  [NV2 Manual](./docs/wireless/abgn/nv2.md)  page.
+For each type of setup, there are different requirements. For PtP links NV2 wireless protocol is commonly used. You can read more about NV2 on the  [NV2 Manual](../../wireless/abgn/nv2.md)  page.
 :::
 
 When links are set up, you can enable bridge VLAN filtering on **AP** and **ST**:

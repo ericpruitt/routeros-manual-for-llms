@@ -17,7 +17,7 @@ The `/file` menu shows all user files on the router's storage, for example uploa
    contents=hello
 ```
 
-Files and directories shared through [File Share](./docs/network-management/cloud/file-share/) (Back To Home) are marked with the `S` (shared) flag and show a `url` property with the share link. File synchronization between routers is configured in the `/file/sync` menu, see [Rsync](./docs/storage/rsync/).
+Files and directories shared through [File Share](../network-management/cloud/file-share.md) (Back To Home) are marked with the `S` (shared) flag and show a `url` property with the share link. File synchronization between routers is configured in the `/file/sync` menu, see [Rsync](../storage/rsync.md).
 
 ## Manage files in WinBox
 
@@ -27,7 +27,7 @@ Open **Files** in the left menu. The **File** tab lists file names, types, sizes
 2. Select **Upload...** in the right panel to copy a file from your computer to the router. To save a router file on your computer, select its row and select **Download...**. **Remove** deletes the selected entry from the router.
 3. Check the storage usage at the bottom of the window before uploading large files.
 
-![WinBox Files list with file actions and storage usage](./img/files-winbox.webp)
+![WinBox Files list with file actions and storage usage](../../img/files-winbox.webp)
 
 Uploading a file stores it on the router; it does not import a configuration script or restore a backup automatically. Follow the relevant configuration procedure when you intend to apply the file.
 
@@ -37,13 +37,13 @@ If the device has a directory named **flash** in its file list, store any files 
 
 On multicore devices with NAND flash memory (for example, CCR series routers and RB4011), RouterOS uses a write-back cache: file changes are buffered in RAM and written to the flash media later, which can be delayed by up to 40 seconds. This reduces CPU use and flash wear. However, a sudden power loss in that window **can leave empty or zero-length files**, because the changes were not written to the flash yet.
 
-RouterOS compresses stored files on some devices to occupy less disk space. `/file` shows the original file size, but [`free-hdd-space`](./docs/cli-reference/system/resource/#free-hdd-space) in `/system/resource` is calculated from the compressed size, so it can show more free space than expected.
+RouterOS compresses stored files on some devices to occupy less disk space. `/file` shows the original file size, but [`free-hdd-space`](../cli-reference/system/resource.md#free-hdd-space) in `/system/resource` is calculated from the compressed size, so it can show more free space than expected.
 
 ## File operations
 
 ### Create a file or directory
 
-Use the [`/file/add`](./docs/cli-reference/file/) command with `type=file` or `type=directory`:
+Use the [`/file/add`](../cli-reference/file.md) command with `type=file` or `type=directory`:
 
 ```ros
 [admin@MikroTik] > /file/add name=my-file.txt type=file
@@ -52,7 +52,7 @@ Use the [`/file/add`](./docs/cli-reference/file/) command with `type=file` or `t
 
 ### Read file contents
 
-`get` returns the `contents` property only for files up to just under 60 KiB; for larger files it returns nothing. To read larger files, use the [`/file/read`](./docs/cli-reference/file/read/) command, which returns a chunk of the file as a string:
+`get` returns the `contents` property only for files up to just under 60 KiB; for larger files it returns nothing. To read larger files, use the [`/file/read`](../cli-reference/file/read.md) command, which returns a chunk of the file as a string:
 
 ```ros
 [admin@MikroTik] > :put [/file/get text.txt contents]
@@ -64,7 +64,7 @@ Use the [`/file/add`](./docs/cli-reference/file/) command with `type=file` or `t
 
 ### Head or tail a file
 
-Use [`/file/head`](./docs/cli-reference/file/head/) and [`/file/tail`](./docs/cli-reference/file/tail/) to print the first or last `n` lines of a file (10 lines by default):
+Use [`/file/head`](../cli-reference/file/head.md) and [`/file/tail`](../cli-reference/file/tail.md) to print the first or last `n` lines of a file (10 lines by default):
 
 ```ros
 [admin@MikroTik] > /file/head test.txt n=3 numbered
@@ -75,7 +75,7 @@ Use [`/file/head`](./docs/cli-reference/file/head/) and [`/file/tail`](./docs/cl
 
 ### Copy a file or directory
 
-Use the [`/file/copy`](./docs/cli-reference/file/copy/) command. Directories are copied recursively, with all their contents:
+Use the [`/file/copy`](../cli-reference/file/copy.md) command. Directories are copied recursively, with all their contents:
 
 ```ros
 [admin@MikroTik] > /file/add name=test1.txt type=file
@@ -93,4 +93,4 @@ Columns: NAME, TYPE, SIZE, LAST-MODIFIED
 5 dir2/test1copy.txt  .txt file     0  2026-09-25 12:12:20
 ```
 
-All parameters are documented in the [`/file`](./docs/cli-reference/file/) CLI reference.
+All parameters are documented in the [`/file`](../cli-reference/file.md) CLI reference.

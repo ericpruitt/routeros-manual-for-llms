@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik wAP LR2 kit (RBwAPR-2nD&R11e-LR2): first-time setup, powering, ports, mounting, configuration, buttons, accessories, antennas, safety warnings and regulatory compliance. The wAP is a...
 
-![wAP LR2 kit](./img/api_rbwapr-2nd_r11e-lr2.jpg)
+![wAP LR2 kit](../img/api_rbwapr-2nd_r11e-lr2.jpg)
 
 ## [wAP LR2 kit](https://mikrotik.com/product/wap_lr2) (RBwAPR-2nD&R11e-LR2)
 
@@ -132,7 +132,7 @@ A Special bracket is included in the package to mount on the drop ceiling. As it
 
 - Pull the cover in the opposite direction from the device to remove it.
 
-![wAP LR2 kit with the bottom lid sliding off, arrow showing direction](./img/image-2022-9-30_7-54-59.webp)
+![wAP LR2 kit with the bottom lid sliding off, arrow showing direction](../img/image-2022-9-30_7-54-59.webp)
 
 - Reassemble.
 
@@ -192,18 +192,18 @@ To confirm how the antennas are attached:
 
 - Open the bottom door (see "").
 
-![wAP LR2 kit with the screw removed from the board to take out the upper case](./img/image-2022-9-30_7-56-33.webp)
+![wAP LR2 kit with the screw removed from the board to take out the upper case](../img/image-2022-9-30_7-56-33.webp)
 
 - Use the PH2 screwdriver to remove the screw.
 - Disassemble the upper case from the bottom by sliding them to opposite sides.
 
-![wAP LR2 kit with the board sliding out of the upper case](./img/image-2022-9-30_7-57-9.webp)
+![wAP LR2 kit with the board sliding out of the upper case](../img/image-2022-9-30_7-57-9.webp)
 
 - An internal antenna will use the uFL connector and SMA (for the external antenna) will be connected via the MMCX connector as per the pictures below.
 
-![R11e-LR2 card with the antenna cable connected to the uFL connector](./img/image-2022-9-30_8-4-9.webp)
+![R11e-LR2 card with the antenna cable connected to the uFL connector](../img/image-2022-9-30_8-4-9.webp)
 
-![R11e-LR2 card with the antenna cable connected via the MMCX connector](./img/image-2022-9-30_8-4-47.webp)
+![R11e-LR2 card with the antenna cable connected via the MMCX connector](../img/image-2022-9-30_8-4-47.webp)
 
 - Reassembly.
 **The software is responsible for selecting the antenna used by the device.**

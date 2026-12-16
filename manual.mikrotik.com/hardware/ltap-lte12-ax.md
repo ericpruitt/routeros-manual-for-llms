@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA): first-time setup, powering, ports, mounting, LEDs, configuration, reset button, accessories, specifications and safety warnings. The LtAP LTE12...
 
-![LtAP LTE12 ax black outdoor case, front view](./img/ltap-lte12-ax_02.webp)
+![LtAP LTE12 ax black outdoor case, front view](../img/ltap-lte12-ax_02.webp)
 
 ## [LtAP LTE12 ax](https://mikrotik.com/product/ltap_lte12) (LtAP-5HaxT2HaxD&EG120K-EA)
 
@@ -41,7 +41,7 @@ The LtAP LTE12 ax is a rugged wireless access point with an LTE Category 12 mode
 
 ## Extension slots and ports
 
-![LtAP LTE12 ax connector panel with Ethernet ports, terminal blocks and USB](./img/ltap-lte12-ax_01.webp)
+![LtAP LTE12 ax connector panel with Ethernet ports, terminal blocks and USB](../img/ltap-lte12-ax_01.webp)
 
 - Dual-band Wi-Fi 6 access point module: 2.4 GHz 802.11b/g/n/ax 2x2 and 5 GHz 802.11a/n/ac/ax 3x3; AP/station/bridge/p2p modes are supported. Onboard antennas are built in (6 dBi at 2.4 GHz, 7.5 dBi at 5 GHz); dedicated drilling spots allow adding SMA connectors for external antennas.
 - One miniPCIe slot and two Nano SIM slots, with eSIM support.
@@ -104,7 +104,7 @@ The device can be mounted on a wall or on a pole, either horizontally or vertica
 2. Drill holes at the marked positions and insert wall anchors if necessary.
 3. Secure the device to the wall using the appropriate screws and the provided mounting hardware.
 
-![LtAP LTE12 ax rear with heat sink fins for wall mounting](./img/ltap-lte12-ax_03.webp)
+![LtAP LTE12 ax rear with heat sink fins for wall mounting](../img/ltap-lte12-ax_03.webp)
 
 ### Vertical pole mounting
 
@@ -113,7 +113,7 @@ The device can be mounted on a wall or on a pole, either horizontally or vertica
 3. Position the device against the pole and wrap the hose clamps around it.
 4. Tighten the hose clamps to secure the device firmly in place.
 
-![LtAP LTE12 ax with mounting brackets next to a vertical pole](./img/ltap-lte12-ax_05.webp)
+![LtAP LTE12 ax with mounting brackets next to a vertical pole](../img/ltap-lte12-ax_05.webp)
 
 ### Horizontal pole mounting
 
@@ -122,7 +122,7 @@ The device can be mounted on a wall or on a pole, either horizontally or vertica
 3. Position the device against the pole and wrap the hose clamps around it.
 4. Tighten the hose clamps to secure the device firmly in place.
 
-![LtAP LTE12 ax with mounting brackets next to a horizontal pole](./img/ltap-lte12-ax_04.webp)
+![LtAP LTE12 ax with mounting brackets next to a horizontal pole](../img/ltap-lte12-ax_04.webp)
 
 Mounting and configuration of this device should be done by a qualified person.
 
@@ -142,7 +142,7 @@ A valid SIM card must be inserted or an eSIM set up, along with an active Intern
 
 RouterOS provides a wide range of configuration options beyond what is described in this document. See the [RouterOS documentation](https://mt.lv/help) to explore these features.
 
-For recovery purposes, it is possible to boot the device for reinstallation. See the [Netinstall](./docs/getting-started/installation-and-upgrade/netinstall/) documentation.
+For recovery purposes, it is possible to boot the device for reinstallation. See the [Netinstall](../docs/getting-started/installation-and-upgrade/netinstall.md) documentation.
 
 ## MikroTik mobile app
 
@@ -173,7 +173,7 @@ Enable and configure GPS:
 /system gps print
 ```
 
-For configuration examples, see the [GPS manual](./docs/mobile-networking/gps/#basic-examples).
+For configuration examples, see the [GPS manual](../docs/mobile-networking/gps.md#basic-examples).
 
 ## Powering
 
@@ -201,7 +201,7 @@ Maximum power consumption is 21 W, or 15 W without attachments. Attach the groun
 - LTE LED – shows the LTE interface status and activity.
 - PWR LED – the device is powered on.
 
-![LtAP LTE12 ax black case with front status LEDs](./img/ltap-lte12-ax_06.webp)
+![LtAP LTE12 ax black case with front status LEDs](../img/ltap-lte12-ax_06.webp)
 
 ## miniPCIe slot
 
@@ -265,7 +265,7 @@ Package includes accessories that come with the device:
 - K-97 fastening set.
 - SIM ejector tool.
 
-![LtAP LTE12 ax accessories: 24V 1.2A power adapter, 2 hose clamps, SIM ejector tool, K-97 fastening set](./img/ltap-lte12-ax_07.webp)
+![LtAP LTE12 ax accessories: 24V 1.2A power adapter, 2 hose clamps, SIM ejector tool, K-97 fastening set](../img/ltap-lte12-ax_07.webp)
 
 ## Operating system support
 

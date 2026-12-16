@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik KNOT Embedded LTE4 Global EG25-G&KNe: first-time setup, powering, mounting, configuration, buttons, accessories and specifications. KNOT Embedded LTE4 is now available in a Global...
 
-![KNOT Embedded LTE4 Global EG25-G&KNe](./img/api_eg25-g_kne.jpg)
+![KNOT Embedded LTE4 Global EG25-G&KNe](../img/api_eg25-g_kne.jpg)
 
 ## [KNOT Embedded LTE4 Global](https://mikrotik.com/product/knot_emb_lte4_global) (EG25-G&KNe)
 

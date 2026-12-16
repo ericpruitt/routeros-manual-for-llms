@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik RB4011iGS+RM: first-time setup, powering, ports, mounting, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance.
 
-![RB4011iGS+RM](./img/api_rb4011igs_rm.jpg)
+![RB4011iGS+RM](../img/api_rb4011igs_rm.jpg)
 
 ## [RB4011iGS+RM](https://mikrotik.com/product/rb4011igs_rm)
 
@@ -24,7 +24,7 @@ The device is already configured with basic settings, you can simply plug in you
 ## Quickstart
 
 - Connect your Internet cable to the first port, and local network computers to the other ports;
-- Choose your powering solution, please see [Powering](./hardware/rb4011igs-plus-rm/#powering);
+- Choose your powering solution, please see [Powering](#powering);
 - Connect the device to a power source;
 - Configure your network card settings to obtain the IP address automatically using DHCP;
 - Configuration should be made using **WebFig** in a web browser or the **WinBox** configuration tool https://mt.lv/winbox. **Multiple configuration methods are available to ensure accessibility;**
@@ -49,13 +49,13 @@ The power consumption under maximum load can reach 33 W. The device accepts powe
 
 ## Configuration
 
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](./hardware/rb4011igs-plus-rm/#reset-button).
+RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](#reset-button).
 
 ## Mounting
 
 The device is designed to use indoors and it can be mounted in a rackmount enclosure using provided rack mounts, or it can be placed on the desktop. Please attach rubber pegs on the bottom of the router if the desired placement is on the flat surface or use a Phillips screwdriver to attach rackmount ears on both sides of the device if designated use is for rackmount enclosure:
 
-![Pair of rack ears for the RB4011](./img/worddava115109df64547b8ffb334d397366fdd.webp)
+![Pair of rack ears for the RB4011](../img/worddava115109df64547b8ffb334d397366fdd.webp)
 
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place;
 - Place the device in a rackmount enclosure and align with the holes so that the device fits conveniently;
@@ -70,7 +70,7 @@ Operating humidity can be from 5% to 95% non-condensing.
 ## Extension slots and ports
 
 - The Ethernet ports are connected in two groups of five, each group is connected through a switch chip. The ports can be configured individually and support automatic cross/straight cable correction (Auto MDI/X), so you can use either straight or cross-over cables for connecting to other network devices.
-- SFP+ port accepts SFP and SFP+ modules. Refer to the [MikroTik wired interface compatibility](./docs/wired-connections/mikrotik-wired-interface-compatibility/) table.
+- SFP+ port accepts SFP and SFP+ modules. Refer to the [MikroTik wired interface compatibility](../docs/wired-connections/mikrotik-wired-interface-compatibility.md) table.
 - RJ45 console port for serial console access, set by default to 115200 bit/s, 8 data bits, 1 stop bit, no parity.
 
 ## Reset button
@@ -91,7 +91,7 @@ Package includes the following accessories that come with the device:
 - K-60 fastening set. DIN965, M3x6.
 - Mounting kit 4011 rm bracket.
 
-See the [MikroTik wired interface compatibility](./docs/wired-connections/mikrotik-wired-interface-compatibility/) table for supported SFP modules.
+See the [MikroTik wired interface compatibility](../docs/wired-connections/mikrotik-wired-interface-compatibility.md) table for supported SFP modules.
 
 ## Specifications
 

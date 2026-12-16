@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik cAP ax (cAPGi-5HaxD2HaxD): first-time setup, powering, ports, mounting, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. The best-selling...
 
-![cAP ax](./img/api_capgi-5haxd2haxd.jpg)
+![cAP ax](../img/api_capgi-5haxd2haxd.jpg)
 
 ## [cAP ax](https://mikrotik.com/product/cap_ax) (cAPGi-5HaxD2HaxD)
 
@@ -59,7 +59,7 @@ It is possible to attach the device to a wall or ceiling, using the provided mou
 - Use drill bit if necessary with provided dowels;
 - Connect needed cables to the device;
 - Attach the device to the mounting bracket by sliding.
-![Rear of the cAP ax with mounting slots and labels ETH 1, ETH 2, RESET and 18-57 VDC](./img/image-2023-4-4_15-23-48.webp)
+![Rear of the cAP ax with mounting slots and labels ETH 1, ETH 2, RESET and 18-57 VDC](../img/image-2023-4-4_15-23-48.webp)
 
 *Mounting and configuration of this device should be done by a qualified person.*
 Warning! This equipment should be installed and operated with a minimum distance of 30 cm between the device and your body. Operation of this equipment in the residential environment could cause radio interference.
@@ -76,7 +76,7 @@ For wireless models, make sure you have selected the country where the device wi
 
 RouterOS includes many configuration options in addition to what is described in this document. See the [RouterOS documentation](https://mt.lv/help) for an overview. If an IP connection is not available, use the **WinBox** tool (https://mt.lv/winbox) to connect to the MAC address of the device from the LAN side. All access from the Internet port is blocked by default.
 
-For recovery, boot the device from the network, see [Reset button](./hardware/cap-ax/#reset-button).
+For recovery, boot the device from the network, see [Reset button](#reset-button).
 
 ## Extension slots and ports
 
@@ -88,7 +88,7 @@ The reset button has three functions:
 
 - Hold this button during boot time until the green LED light starts flashing, release the button to reset RouterOS configuration.
 - Keep holding the reset button until the LED turns solid, then release it to enable CAP mode. The device will then start searching for a CAPsMAN server.
-- To reinstall RouterOS using the [Netinstall](./docs/tags/netinstall/) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
+- To reinstall RouterOS using the [Netinstall](../docs/getting-started/installation-and-upgrade/netinstall.md) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
   - **Regular Booter:** To enter etherboot mode, press the **Reset** button after powering on the device and waiting 1–2 seconds.
   - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation with **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
 
@@ -104,7 +104,7 @@ The action of the mode buttons can be configured from RouterOS software to execu
 
 The package includes the following accessories that come with the device:
 
-![Accessories: 48 V 0.95 A power adapter, Gigabit PoE injector, ceiling mount, mounting bracket and fastening set](./img/image-2023-4-4_15-0-0.webp)
+![Accessories: 48 V 0.95 A power adapter, Gigabit PoE injector, ceiling mount, mounting bracket and fastening set](../img/image-2023-4-4_15-0-0.webp)
 
 ## Specifications
 

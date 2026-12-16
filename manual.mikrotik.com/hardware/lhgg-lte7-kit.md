@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik LHGG LTE7 kit (LHGGR&R11e-LTE7): first-time setup, powering, ports, mounting, configuration, buttons, accessories, specifications and safety warnings. The new LHGG LTE7 kit upgrades the...
 
-![LHGG LTE7 kit](./img/api_lhggr_r11e-lte7.webp)
+![LHGG LTE7 kit](../img/api_lhggr_r11e-lte7.webp)
 
 ## [LHGG LTE7 kit](https://mikrotik.com/product/lhgg_lte7) (LHGGR&R11e-LTE7)
 
@@ -160,7 +160,7 @@ Package includes the following accessories and parts that come with the device:
 
 ## Extension slots and ports
 
-![LHGG LTE6 kit connector area with Gigabit Ethernet and SIM slot labelled](./img/image2020-11-6_10-1-22.webp)
+![LHGG LTE6 kit connector area with Gigabit Ethernet and SIM slot labelled](../img/image2020-11-6_10-1-22.webp)
 
 - One Gigabit Ethernet port, supporting automatic cross/straight cable correction (Auto MDI/X). Either straight or crossover cable can be used for connecting to other network devices. The Ethernet port accepts 12-57 V DC powering from a PoE injector.
 - MiniPCIe slot with LTE7 modem.

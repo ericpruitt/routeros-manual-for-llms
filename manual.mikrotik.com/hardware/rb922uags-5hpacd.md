@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik RB922UAGS-5HPacD: powering, ports, configuration, reset button, specifications, safety warnings and regulatory compliance. 720 MHz CPU, 128 MB RAM, 1x Gigabit Ethernet, 1x SFP cage, 1x...
 
-![RB922UAGS-5HPacD](./img/api_rb922uags-5hpacd.jpg)
+![RB922UAGS-5HPacD](../img/api_rb922uags-5hpacd.jpg)
 
 ## [RB922UAGS-5HPacD](https://mikrotik.com/product/RB922UAGS-5HPacD)
 
@@ -47,7 +47,7 @@ The power consumption under maximum load can reach 17 W.
 
 Once logged in, we recommend clicking the "Check for updates" button in the QuickSet menu, as updating your RouterOS software to the latest version ensures the best performance and stability. For wireless models, make sure you have selected the country where the device will be used, to conform with local regulations.
 RouterOS includes many configuration options in addition to what is described in this document. We suggest starting here to get yourself accustomed to the possibilities: https://mt.lv/help In case an IP connection is not available, the WinBox tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default).
-For recovery purposes, it is possible to boot the device from the network, see the [Reset button](./hardware/rb922uags-5hpacd/#reset-button).
+For recovery purposes, it is possible to boot the device from the network, see the [Reset button](#reset-button).
 
 ## Extension slots and ports
 

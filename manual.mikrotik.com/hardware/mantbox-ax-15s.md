@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik mANTBox ax 15s (L22UGS-5HaxD2HaxD-15S): first-time setup, powering, ports, mounting and grounding, configuration, buttons and safety warnings. A drop-in Wi-Fi 6 upgrade for the popular...
 
-![mANTBox ax 15s](./img/api_l22ugs-5haxd2haxd-15s.jpg)
+![mANTBox ax 15s](../img/api_l22ugs-5haxd2haxd-15s.jpg)
 
 ## [mANTBox ax 15s](https://mikrotik.com/product/mantbox_ax_15s) (L22UGS-5HaxD2HaxD-15S)
 

@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik Audience LTE6 kit (RBD25GR-5HPacQD2HPnD&R11e-LTE6): powering, ports, mounting, LEDs, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. The...
 
-![Audience LTE6 kit](./img/api_rbd25gr-5hpacqd2hpnd_r11e-lte6.webp)
+![Audience LTE6 kit](../img/api_rbd25gr-5hpacqd2hpnd_r11e-lte6.webp)
 
 ## [Audience LTE6 kit](https://mikrotik.com/product/audience_lte6_kit) (RBD25GR-5HPacQD2HPnD&R11e-LTE6)
 
@@ -35,7 +35,7 @@ The Audience LTE6 kit is a home access point with a built-in LTE modem. You can 
 - Choose WebFig tab, on the left menu, choose CAPsMAN.
 - Select the Security Cfg.
 - Select to add new:Choose Authentication Type: WPA PSK, WPA2 PSK;Encryption: aes ccm;Passphrase: strongwirelesspassword;
-![WinBox security profile security1 with WPA PSK, WPA2 PSK, aes ccm, tkip and a passphrase](./img/image2020-3-9_13-32-47.webp)
+![WinBox security profile security1 with WPA PSK, WPA2 PSK, aes ccm, tkip and a passphrase](../img/image2020-3-9_13-32-47.webp)
 - Select OK.
 - Select the Configurations tab.
 - Choose one interface example: cfg-2ghz.

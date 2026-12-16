@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik netPower 15FR (CRS318-1Fi-15Fr-2S-OUT): first-time setup, powering, ports, mounting, configuration, buttons, accessories, safety warnings and regulatory compliance. The NetPower is a...
 
-![netPower 15FR](./img/api_crs318-1fi-15fr-2s-out.jpg)
+![netPower 15FR](../img/api_crs318-1fi-15fr-2s-out.jpg)
 
 ## netPower 15FR (CRS318-1Fi-15Fr-2S-OUT)
 
@@ -34,7 +34,7 @@ It is the customer's responsibility to follow local country regulations, includi
 
 ## Extension slots and ports
 
-![Front panel of the netPower 15FR with numbered callouts at the power, Ethernet and SFP+ ports](./img/worddav7ba272fffccfbe8011e532422f238c1b.webp)
+![Front panel of the netPower 15FR with numbered callouts at the power, Ethernet and SFP+ ports](../img/worddav7ba272fffccfbe8011e532422f238c1b.webp)
 
 - DC power connector 18 – 57 V.
 - LED indicating a power state of the device.
@@ -68,7 +68,7 @@ The device accepts power in the following ways:
 - Direct-input power jack (5.5 mm outside and 2 mm inside, female, pin positive plug) accepts 18-57 V DC⎓.
 Use included DC plug to connect with your power source:
 
-![netPower 15FR DC plug with numbered callouts at the screw terminals and the plug barrel](./img/image2020-9-23_9-18-2.webp)
+![netPower 15FR DC plug with numbered callouts at the screw terminals and the plug barrel](../img/image2020-9-23_9-18-2.webp)
 
 - DC plug 2.1x5.5x12 mm to Screw Terminal 2pin.
 - Connect your power source cables to the two pins and secure them in place by tightening screws.
@@ -89,7 +89,7 @@ The device supports passive PoE from one Ethernet marked in amber color. You can
 
 - The bottom lid is secured in place with the captive screw, it can be unscrewed by hand, but do not remove the screw completely.
 - Pull the cover towards.
-![netPower 15FR bottom lid with numbered arrows at the locking screw and the lid direction](./img/worddav1c8909b4890f8dfd660f3a544b85a7eb.webp)
+![netPower 15FR bottom lid with numbered arrows at the locking screw and the lid direction](../img/worddav1c8909b4890f8dfd660f3a544b85a7eb.webp)
 - Lift to access Ethernet ports.
 
 ## Mounting
@@ -143,7 +143,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The package includes the following accessories that come with the device:
 
-![netPower 15FR accessories: Hose clamp 1, Hose clamp 2, K-66 fastening set and DC to Terminal block adapter](./img/image2020-2-21_14-11-28.webp)
+![netPower 15FR accessories: Hose clamp 1, Hose clamp 2, K-66 fastening set and DC to Terminal block adapter](../img/image2020-2-21_14-11-28.webp)
 
 ## Operating system support
 

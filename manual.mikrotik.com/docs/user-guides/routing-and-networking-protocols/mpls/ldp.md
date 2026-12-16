@@ -3,7 +3,7 @@
 RouterOS implements the Label Distribution Protocol (LDP, [RFC 5036](https://www.rfc-editor.org/rfc/rfc5036)
 and [RFC 7552](https://www.rfc-editor.org/rfc/rfc7552)) for IPv4 and IPv6. LDP routers (label switching
 routers, LSRs) exchange labels for the routes in their routing tables and so build label switched paths (LSPs)
-along the paths of the routing protocol. See [MPLS](./docs/user-guides/routing-and-networking-protocols/mpls/ldp/) for how label switching works.
+along the paths of the routing protocol. See [MPLS](ldp.md) for how label switching works.
 
 ## Prerequisites for MPLS
 
@@ -27,8 +27,8 @@ add address=10.255.255.1/32 interface=lo
 
 LDP distributes labels for active routes, so IP routing must work first. By default, LDP distributes labels
 for active IGP routes: connected, static and routes learned from routing protocols, except BGP. Configure
-the IGP as described on its own page, for example [OSPF](./docs/user-guides/routing-and-networking-protocols/unicast/ospf/) or
-[static routes](./docs/user-guides/routing-and-networking-protocols/routing-decision/). LDP supports ECMP routes.
+the IGP as described on its own page, for example [OSPF](../unicast/ospf.md) or
+[static routes](../routing-decision.md). LDP supports ECMP routes.
 
 Before you configure LDP, check that each router reaches the loopback address of every other router, with a
 ping or a traceroute from loopback address to loopback address.
@@ -287,6 +287,47 @@ router and restart its LDP instance. The router then advertises the explicit nul
 networks instead of the implicit null label: `expl-null` (label 0) for IPv4 networks and `expl-null6`
 (label 2) for IPv6 networks.
 
+## Authenticate LDP sessions
+
+Use TCP MD5 authentication when a peer requires it, for example a router from another vendor, or to
+reject LDP sessions from routers that do not have the key. RouterOS authenticates the TCP connection of an
+LDP session with a TCP MD5 signature ([RFC 2385](https://www.rfc-editor.org/rfc/rfc2385)). Both ends of a
+session must use the same key. The key is a string of up to 80 characters.
+
+To authenticate all sessions of the LDP instance, set `tcp-md5-key` on the instance. On each router of the
+example:
+
+```ros
+/mpls/ldp
+set [find] tcp-md5-key=Ex4mple-ldp-key
+```
+
+When the key differs, the TCP connection fails and the neighbor does not become operational:
+`/mpls/ldp/neighbor/print` shows no `O` flag for it. Changing the key of the instance restarts the
+instance, so all its LDP sessions go down and are set up again.
+
+To use a different key for one neighbor, set `tcp-md5-key` on its static entry in
+[`/mpls/ldp/neighbor`](../../../cli-reference/mpls/ldp/neighbor.md). The neighbor key takes precedence
+over the instance key for that neighbor. On R1:
+
+```ros
+/mpls/ldp/neighbor
+add transport=10.255.255.2 tcp-md5-key=Ex4mple-peer-key
+```
+
+On R2:
+
+```ros
+/mpls/ldp/neighbor
+add transport=10.255.255.1 tcp-md5-key=Ex4mple-peer-key
+```
+
+The neighbor entry matches the neighbor by its transport address. Changing the key of a static neighbor
+ends the session with that neighbor.
+
+The key is a sensitive parameter. `print` hides it and `/export` leaves it out unless you add
+`show-sensitive`.
+
 ## Use traceroute in MPLS networks
 
 [RFC 4950](https://www.rfc-editor.org/rfc/rfc4950) adds MPLS extensions to ICMP: an ICMP message can carry
@@ -294,7 +335,7 @@ the label stack that was on the packet that caused it. The ICMP messages of inte
 Exceeded and Fragmentation Needed.
 
 A label carries a TTL field as well as the label value. With `propagate-ttl=yes` in
-[`/mpls/settings`](./docs/cli-reference/mpls/settings/) (the default), a router that adds a label to an IP
+[`/mpls/settings`](../../../cli-reference/mpls/settings.md) (the default), a router that adds a label to an IP
 packet copies the IP TTL to the label, and the router that removes the last label copies the label TTL back
 to the IP header. A traceroute that supports the MPLS extension therefore shows the routers inside the MPLS
 network and the labels they received. The traceroute from R1 to R4:
@@ -339,9 +380,9 @@ endpoints and the customer networks.
 Label binding filters reduce the bindings the routers distribute, and with them the resource usage and the
 network load. RouterOS has two filter lists:
 
-- [`/mpls/ldp/advertise-filter`](./docs/cli-reference/mpls/ldp/advertise-filter/): which label bindings the
+- [`/mpls/ldp/advertise-filter`](../../../cli-reference/mpls/ldp/advertise-filter.md): which label bindings the
   router advertises to LDP neighbors.
-- [`/mpls/ldp/accept-filter`](./docs/cli-reference/mpls/ldp/accept-filter/): which label bindings the router
+- [`/mpls/ldp/accept-filter`](../../../cli-reference/mpls/ldp/accept-filter.md): which label bindings the router
   accepts from LDP neighbors.
 
 Each list is ordered. A rule matches a binding when the rule's prefix includes the binding's prefix, and
@@ -462,4 +503,4 @@ lead to these results:
 5. ipv4,ipv6: use an IPv6 session and distribute IPv4 and IPv6 labels.
 6. ipv4,ipv6+ds6: use an IPv6 session and distribute IPv4 and IPv6 labels.
 
-All LDP parameters are described in the [LDP CLI reference](./docs/cli-reference/mpls/ldp/).
+All LDP parameters are described in the [LDP CLI reference](../../../cli-reference/mpls/ldp.md).

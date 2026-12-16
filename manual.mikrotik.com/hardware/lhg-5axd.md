@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik LHG-5axD: first-time setup, ports, mounting, buttons and safety warnings. Long-range outdoor CPEs with modern Wi-Fi 6 performance, rugged design, and unbeatable pricing.
 
-![LHG-5axD](./img/api_lhg-5axd.jpg)
+![LHG-5axD](../img/api_lhg-5axd.jpg)
 
 ## [LHG 5 ax](https://mikrotik.com/product/lhg_5_ax) (LHG-5axD)
 

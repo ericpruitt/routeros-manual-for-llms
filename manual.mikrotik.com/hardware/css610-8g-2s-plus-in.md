@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CSS610-8G-2S+IN: first-time setup, powering, ports, mounting, configuration, buttons, specifications, safety warnings and regulatory compliance. Eight 1G Ethernet ports and two SFP+ ports...
 
-![CSS610-8G-2S+IN](./img/api_css610-8g-2s_in.jpg)
+![CSS610-8G-2S+IN](../img/api_css610-8g-2s_in.jpg)
 
 Eight 1G Ethernet ports and two SFP+ ports for 10G fiber connectivity. Portable, powerful and extremely cost-effective – this switch is an instant classic! See the [CSS610-8G-2S+IN product page](https://mikrotik.com/product/css610_8g_2s_in) for full specifications and brochures.
 
@@ -49,7 +49,7 @@ The device accepts power from the power jack or from the first Ethernet port (Pa
 
 SwOS includes many configuration options in addition to what is described in this document. We suggest starting here to get yourself accustomed to the possibilities: https://mt.lv/help For recovery purposes, it is possible to boot the device for reinstallation, see section Buttons and Jumpers.
 
-First-time configuration: [CSS610 series SwOS manual](./docs/bridging-and-switching/swos/css610/);
+First-time configuration: [CSS610 series SwOS manual](../docs/bridging-and-switching/swos/css610.md);
 
 The device upgrade https://mt.lv/upgrade;
 
@@ -60,7 +60,7 @@ The device upgrade https://mt.lv/upgrade;
 
 ## Specifications
 
-Please see the [MikroTik SFP module compatibility table](./docs/wired-connections/mikrotik-wired-interface-compatibility/).
+Please see the [MikroTik SFP module compatibility table](../docs/wired-connections/mikrotik-wired-interface-compatibility.md).
 
 ## Mounting
 

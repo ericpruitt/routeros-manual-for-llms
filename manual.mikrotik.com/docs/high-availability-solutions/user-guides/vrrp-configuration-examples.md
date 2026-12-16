@@ -5,7 +5,7 @@ These examples configure a redundant gateway with two RouterOS routers, R1 and R
 LAN. The routers share the VRID, the virtual address and the advertisement interval, and both run the
 same RouterOS version.
 
-See [VRRP](./docs/high-availability-solutions/vrrp/) for the protocol, the virtual MAC address, master election and preemption.
+See [VRRP](../vrrp.md) for the protocol, the virtual MAC address, master election and preemption.
 
 ## Basic setup
 
@@ -95,7 +95,7 @@ the master for one address and the backup for the other, so both routers forward
 backs up the other. This example replaces the basic setup; remove its VRRP interfaces and addresses
 on both routers first.
 
-![Load sharing with two virtual routers: in V1 (VRID 49) R1 is the master and R2 the backup, in V2 (VRID 77) R2 is the master and R1 the backup; clients on the LAN use 192.168.1.253 or 192.168.1.254 as their gateway.](./img/vrrp-configuration-examples-02.webp)
+![Load sharing with two virtual routers: in V1 (VRID 49) R1 is the master and R2 the backup, in V2 (VRID 77) R2 is the master and R1 the backup; clients on the LAN use 192.168.1.253 or 192.168.1.254 as their gateway.](../../../img/vrrp-configuration-examples-02.webp)
 
 In V1, R1 is the master and R2 is the backup. In V2, the roles are reversed. If one router fails, the
 other takes over both virtual addresses. Each host uses one of the two addresses as its default

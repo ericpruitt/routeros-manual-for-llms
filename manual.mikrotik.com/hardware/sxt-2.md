@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik SXT 2 (RBSXTG-2HnD): first-time setup, powering, ports, mounting and grounding, buttons, safety warnings and regulatory compliance. SXT is an outdoor wireless router that can be used as a...
 
-![SXT 2](./img/api_rbsxtg-2hnd.webp)
+![SXT 2](../img/api_rbsxtg-2hnd.webp)
 
 ## [SXT 2](https://mikrotik.com/product/RBSXTG-2HnDr2-168) (RBSXTG-2HnD)
 

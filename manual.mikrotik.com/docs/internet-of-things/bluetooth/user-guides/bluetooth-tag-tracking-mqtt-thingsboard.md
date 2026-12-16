@@ -1,8 +1,8 @@
 # Bluetooth tag-tracking using MQTT and ThingsBoard
 
-Bluetooth interface implementation in RouterOS allows the device to capture Bluetooth advertising packets that are broadcasted over 37, 38, and 39 advertising channels. More information can be found in the [guide here](./docs/internet-of-things/bluetooth.md).
+Bluetooth interface implementation in RouterOS allows the device to capture Bluetooth advertising packets that are broadcasted over 37, 38, and 39 advertising channels. More information can be found in the [guide here](../../bluetooth.md).
 
-Bluetooth tags like, for example, [TG-BT5-IN](https://mikrotik.com/product/tg_bt5_in) and [TG-BT5-OUT](https://mikrotik.com/product/tg_bt5_out), do exactly that. They broadcast advertising payloads over the mentioned channels. To understand what kind of information is stored in the payload, see [MikroTik PDU Payload structure](./docs/internet-of-things/bluetooth/mikrotik-beacon-manager/mikrotik-tag-advertisement-formats.md#mikrotik-pdu-payload-structure). The tags can be configured (using the [MikroTik Beacon Manager](https://help.mikrotik.com/docs/display/UM/MikroTik+Beacon+Manager) app) to broadcast the payloads automatically, with an interval and/or when a movement, tilt, or free-fall trigger is detected. In simple terms, the tag will "tell" (broadcast to) all the surrounding Bluetooth scanners (like the [KNOT](https://mikrotik.com/product/knot)) information about itself periodically.
+Bluetooth tags like, for example, [TG-BT5-IN](https://mikrotik.com/product/tg_bt5_in) and [TG-BT5-OUT](https://mikrotik.com/product/tg_bt5_out), do exactly that. They broadcast advertising payloads over the mentioned channels. To understand what kind of information is stored in the payload, see [MikroTik PDU Payload structure](../mikrotik-beacon-manager/mikrotik-tag-advertisement-formats.md#mikrotik-pdu-payload-structure). The tags can be configured (using the [MikroTik Beacon Manager](https://help.mikrotik.com/docs/display/UM/MikroTik+Beacon+Manager) app) to broadcast the payloads automatically, with an interval and/or when a movement, tilt, or free-fall trigger is detected. In simple terms, the tag will "tell" (broadcast to) all the surrounding Bluetooth scanners (like the [KNOT](https://mikrotik.com/product/knot)) information about itself periodically.
 
 When the payload is broadcasted by the tag, and the tag is within the KNOT's Bluetooth operating range, the KNOT will capture and display the payload under its "scanner" Bluetooth interface section. It would look like this:
 
@@ -20,13 +20,13 @@ The example above shows us that the KNOT sees two Bluetooth tags within its oper
 When testing locally to see how many payloads the KNOT can handle, we've achieved the following results →  with 300 tags (in factory settings), scattered around the KNOT and using a Bluetooth filter "keep-newest" (which overwrites previously received payloads for each unique MAC address with the newest one, so that the Bluetooth list would display 1 payload per 1 unique tag's MAC address at all times), all 300 MAC addresses appeared in the KNOT's range after 30-40 seconds. This is where you need to keep in mind that all 300 tags broadcasting over the same channels at the same time will cause interference (delay in the reception). When we "cleared" the Bluetooth payload list, each second the list got 20 new entries and after about ~15 seconds, the list had 250-290 payloads. Then after ~15 seconds more, the list displayed all 300 unique tag payloads. **The actual number of tags your KNOT is able to handle is heavily dependent on the environment, so it is better to test it on site.**
 :::
 
-With the help of RouterOS [scripting](./docs/developer-guides/scripting.md) and [scheduling](./docs/system-information-and-utilities/scheduler.md), we can make the KNOT automatically periodically scan the payload list and, in case a specific payload or a specific tag's MAC address is found on the list, we can make the KNOT structure an MQTT message (out of the printed information shown in the example above) and send it to the configured server via [MQTT](./docs/internet-of-things/mqtt.md), [e-mail](./docs/system-information-and-utilities/e-mail.md) or [HTTP](./docs/system-information-and-utilities/fetch.md) post. Script examples will be shown later on in the guide.
+With the help of RouterOS [scripting](../../../developer-guides/scripting.md) and [scheduling](../../../system-information-and-utilities/scheduler.md), we can make the KNOT automatically periodically scan the payload list and, in case a specific payload or a specific tag's MAC address is found on the list, we can make the KNOT structure an MQTT message (out of the printed information shown in the example above) and send it to the configured server via [MQTT](../../mqtt.md), [e-mail](../../../system-information-and-utilities/e-mail.md) or [HTTP](../../../system-information-and-utilities/fetch.md) post. Script examples will be shown later on in the guide.
 
 As the title suggests, the goal is to implement a **Bluetooth tag-tracking solution** and the idea is quite simple. **When you have 2 KNOTs** (KNOT-A and KNOT-B), running the same script on a scheduler, **and the tag moves between their Bluetooth operating ranges**, the data on **the server will indicate** **whether** it was **KNOT-A or KNOT-B** that **has sent** **the** tag's **payload**. That will help you figure out the proximity of the tag, whether the tag is broadcasting payloads in the KNOT-A zone, or in the KNOT-B zone.
 
 You will need a server where the data is going to be stored and visualized. In this guide, we will showcase a platform called [ThingsBoard](https://thingsboard.io/) and how to communicate with it using the MQTT protocol.
 
-ThingsBoard has a cloud solution and different local installation options (on different OS). Since we've added a [container](./docs/containers.md) feature, it became possible to also run the platform within RouterOS. In order to do that, you will need a RouterOS device that has at least 2 GB RAM to spare or 1 GB RAM to spare with minimal load, has the option to increase storage (for example, an additional USB port), and is either ARM64 or AMD64 architecture. Consider using a [CHR](./docs/getting-started/routeros-licensing/chr.md) machine, as it could be a good fit.
+ThingsBoard has a cloud solution and different local installation options (on different OS). Since we've added a [container](../../../containers.md) feature, it became possible to also run the platform within RouterOS. In order to do that, you will need a RouterOS device that has at least 2 GB RAM to spare or 1 GB RAM to spare with minimal load, has the option to increase storage (for example, an additional USB port), and is either ARM64 or AMD64 architecture. Consider using a [CHR](../../../getting-started/routeros-licensing/chr.md) machine, as it could be a good fit.
 
 ## Setup requirements
 
@@ -46,13 +46,13 @@ Logically, if the Bluetooth operating ranges overlap and the tag is within the o
 
 Additionally, **the tag's output power can be reduced using the [Tx power](https://help.mikrotik.com/docs/display/UM/MikroTik+Beacon+Manager+for+Android+devices#heading-TxPower) parameter**. Meaning that even if the tag's payloads are broadcasted way too far and they are caught by other KNOTs that are not supposed to see those payloads (at longer distances) → you can reduce the output power of the tag, which will reduce the distance at which the KNOT is able to capture them. That way, you can "tweak" the "range" of reception and also avoid "interfering" with the signal in other zones.
 
-The scripts we've prepared also allow you to set up a filter (that will be shown later on), which will make the KNOT ignore the payloads that the scanner captures unless the signal strength (RSSI) is stronger than the specified value. In the Bluetooth scanner example print shown above under the "[Introduction](./docs/internet-of-things/bluetooth.md)" section, we can see that the KNOT sees one of the tags with an **RSSI** signal strength of **-51 dBm** (tag with a MAC address "**DC:2C:6E:0F:C0:3D**") and the other one with an **RSSI** signal strength of **-49 dBm** (tag with a MAC address "**2C:C8:1B:4B:BB:0A**"). So, **if we** apply a filter to the script to **ignore** all payloads that are received with signal strength (**RSSI**) **weaker than -50 dBm**, our **KNOT would report that only tag "2C:C8:1B:4B:BB:0A" is within the Bluetooth range**, because its RSSI is -49 dBm, and the second tag (with RSSI -51 dBm) will be ignored. What this means, essentially, is a second way of "tweaking" the "range" of reception. The actual signal strength will vary between different locations (as mentioned before, because of interference and surrounding materials), so it needs to be tested on site.
+The scripts we've prepared also allow you to set up a filter (that will be shown later on), which will make the KNOT ignore the payloads that the scanner captures unless the signal strength (RSSI) is stronger than the specified value. In the Bluetooth scanner example print shown above under the "[Introduction](../../bluetooth.md)" section, we can see that the KNOT sees one of the tags with an **RSSI** signal strength of **-51 dBm** (tag with a MAC address "**DC:2C:6E:0F:C0:3D**") and the other one with an **RSSI** signal strength of **-49 dBm** (tag with a MAC address "**2C:C8:1B:4B:BB:0A**"). So, **if we** apply a filter to the script to **ignore** all payloads that are received with signal strength (**RSSI**) **weaker than -50 dBm**, our **KNOT would report that only tag "2C:C8:1B:4B:BB:0A" is within the Bluetooth range**, because its RSSI is -49 dBm, and the second tag (with RSSI -51 dBm) will be ignored. What this means, essentially, is a second way of "tweaking" the "range" of reception. The actual signal strength will vary between different locations (as mentioned before, because of interference and surrounding materials), so it needs to be tested on site.
 
 ### Example #1
 
 One of the use cases is shown in the topology below:
 
-![Warehouse with three zones: KNOT A, KNOT B and KNOT C with their Bluetooth ranges, TAG 1 and TAG 2 near KNOT A and TAG 3 near KNOT C](./img/bluetooth-tag-tracking-mqtt-thingsboard-01.webp)
+![Warehouse with three zones: KNOT A, KNOT B and KNOT C with their Bluetooth ranges, TAG 1 and TAG 2 near KNOT A and TAG 3 near KNOT C](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-01.webp)
 
 :::note
 The scale of objects and Bluetooth operating ranges are just shown as an example, to help visually understand and imagine the topology!
@@ -68,31 +68,31 @@ In this example, we will showcase a basic topology, when two KNOTs are used and 
 
 ##### ThingsBoard preparation
 
-To set up ThingsBoard and RouterOS for MQTT communication, see [MQTT and ThingsBoard configuration](./docs/internet-of-things/mqtt/mqtt-and-thingsboard-configuration.md).
+To set up ThingsBoard and RouterOS for MQTT communication, see [MQTT and ThingsBoard configuration](../../mqtt/mqtt-and-thingsboard-configuration.md).
 
 :::tip
-This example will showcase an [access-token](./docs/internet-of-things/mqtt/mqtt-and-thingsboard-configuration.md#access-token-scenario-1) scenario for simplicity reasons, but you can use other available options as well. For the production environment, it is suggested to use SSL-MQTT, as non-SSL-MQTT can be easily packet captured and inspected.
+This example will showcase an [access-token](../../mqtt/mqtt-and-thingsboard-configuration.md#access-token-scenario-1) scenario for simplicity reasons, but you can use other available options as well. For the production environment, it is suggested to use SSL-MQTT, as non-SSL-MQTT can be easily packet captured and inspected.
 
-To understand how to implement SSL-MQTT communication on the instance that is run with the [container](./docs/containers.md), see [HTTPS and MQTT over TLS](./docs/containers/user-guides/container-thingsboard-mqtt-http-server.md#https-and-mqtt-over-tls) in the ThingsBoard container guide.
+To understand how to implement SSL-MQTT communication on the instance that is run with the [container](../../../containers.md), see [HTTPS and MQTT over TLS](../../../containers/user-guides/container-thingsboard-mqtt-http-server.md#https-and-mqtt-over-tls) in the ThingsBoard container guide.
 :::
 
 Create 2 KNOTs under the ThingsBoard GUI and make them "gateways".
 
 Go to the "Devices" section, click on the "+" button and "Add new device":
 
-![ThingsBoard Devices list with the + menu open and Add new device](./img/bluetooth-tag-tracking-mqtt-thingsboard-02.webp)
+![ThingsBoard Devices list with the + menu open and Add new device](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-02.webp)
 
 Name the device and check the "Is gateway" option:
 
-![ThingsBoard Add new device dialog with the name KNOT A, the default device profile and Is gateway selected](./img/bluetooth-tag-tracking-mqtt-thingsboard-03.webp)
+![ThingsBoard Add new device dialog with the name KNOT A, the default device profile and Is gateway selected](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-03.webp)
 
 Do that for each KNOT that you have:
 
-![ThingsBoard device list with KNOT A and KNOT B, both marked as gateways](./img/bluetooth-tag-tracking-mqtt-thingsboard-04.webp)
+![ThingsBoard device list with KNOT A and KNOT B, both marked as gateways](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-04.webp)
 
 Set up a unique access token (unique credentials) for each KNOT under the device you've just created, under the "Manage credentials" tab:
 
-![ThingsBoard Device Credentials dialog of KNOT A with the access token knot-A_access_token](./img/bluetooth-tag-tracking-mqtt-thingsboard-05.webp)
+![ThingsBoard Device Credentials dialog of KNOT A with the access token knot-A_access_token](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-05.webp)
 
 ##### RouterOS configuration
 
@@ -109,7 +109,7 @@ Before we proceed, we need to confirm that our Bluetooth tag actually appears in
  3 bt1        adv-noconn-ind  2023-03-08 12:35:45 public       2C:C8:1B:4B:BB:0A        -50dBm         22 15ff4f090100e607faffffff03000319f48d2300005d   
 ```
 
-Or you can check it using [Webfig](./docs/management-tools/webfig.md) or [Winbox](./docs/management-tools/winbox.md) under the IoT>Bluetooth>Advertising reports tab.
+Or you can check it using [Webfig](../../../management-tools/webfig.md) or [Winbox](../../../management-tools/winbox.md) under the IoT>Bluetooth>Advertising reports tab.
 
 The list can be chaotic. Random payloads can appear on the list as the scanner captures everything around it. To help reduce the list, you can filter it using the tag's MAC address `/iot/bluetooth/scanners/advertisements/print where address=DC:2C:6E:0F:C0:3D`:
 
@@ -122,7 +122,7 @@ The list can be chaotic. Random payloads can appear on the list as the scanner c
  3 bt1       adv-noconn-ind  2023-03-08 12:41:46 public       DC:2C:6E:0F:C0:3D        -43dBm         22 15ff4f090100b88cffffffffffff401709c42c000064   
 ```
 
-To decode the payload, see [Script for decoding](./docs/internet-of-things/bluetooth/mikrotik-beacon-manager/mikrotik-tag-advertisement-formats.md#script-for-decoding).
+To decode the payload, see [Script for decoding](../mikrotik-beacon-manager/mikrotik-tag-advertisement-formats.md#script-for-decoding).
 
 ###### MQTT broker
 
@@ -267,7 +267,7 @@ Payload content/data line. It allows you to filter the list, per specific payloa
 :local advertisingDataRegex "15ff4f09"
 ```
 
-RSSI signal strength filtering option. This filtering option was mentioned in the "[Scenario explanation](./docs/internet-of-things/bluetooth/user-guides/bluetooth-tag-tracking-mqtt-thingsboard/#scenario-explanation)" section. This filter allows you to ignore any payload that has RSSI weaker than the configured value. For example, "-40" would only include Bluetooth advertisements that have signal strength stronger than -40dBm:
+RSSI signal strength filtering option. This filtering option was mentioned in the "[Scenario explanation](#scenario-explanation)" section. This filter allows you to ignore any payload that has RSSI weaker than the configured value. For example, "-40" would only include Bluetooth advertisements that have signal strength stronger than -40dBm:
 
 ```ros
 :local rssiThreshold "-40"
@@ -339,39 +339,39 @@ The JSON message structured using the script has a `ts` value (timestamp) assign
 
 After you run the script with `/system/script/run tracking` or via a scheduler and refresh the GUI portal, all MAC addresses (tags) that are found in the JSON message will be made into new devices under the ThingsBoard GUI:
 
-![ThingsBoard device list with the tags 2C:C8:1B:4B:BB:0A and DC:2C:6E:0F:C0:3D added next to the gateways KNOT A and KNOT B](./img/bluetooth-tag-tracking-mqtt-thingsboard-06.webp)
+![ThingsBoard device list with the tags 2C:C8:1B:4B:BB:0A and DC:2C:6E:0F:C0:3D added next to the gateways KNOT A and KNOT B](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-06.webp)
 
 To help you visualize the data, you can use the built-in [widgets](https://thingsboard.io/docs/user-guide/ui/widget-library/) or create your own.
 
 Select the tag's MAC address from the list of devices, go to the "Latest telemetry" section, check the "reporter" parameter, and click on the "Show on widget" button:
 
-![ThingsBoard device 2C:C8:1B:4B:BB:0A, Latest telemetry with the reporter key KNOT_A selected and the Show on widget button](./img/bluetooth-tag-tracking-mqtt-thingsboard-07.webp)
+![ThingsBoard device 2C:C8:1B:4B:BB:0A, Latest telemetry with the reporter key KNOT_A selected and the Show on widget button](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-07.webp)
 
 Select a widget that you wish to use, for example, under the "Cards" bundle, "Timeseries table", and click on "Add to dashboard":
 
-![ThingsBoard Cards bundle with the Timeseries table widget for the reporter key and the Add to dashboard button](./img/bluetooth-tag-tracking-mqtt-thingsboard-08.webp)
+![ThingsBoard Cards bundle with the Timeseries table widget for the reporter key and the Add to dashboard button](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-08.webp)
 
 Create a new dashboard and name it however you like. Click on "Add":
 
-![ThingsBoard Add widget to dashboard dialog creating a new dashboard named Bluetooth Tracking](./img/bluetooth-tag-tracking-mqtt-thingsboard-09.webp)
+![ThingsBoard Add widget to dashboard dialog creating a new dashboard named Bluetooth Tracking](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-09.webp)
 
 Do the same steps for your other tags that appeared under the "Devices" tab. Create a new widget for each unique tag under the same dashboard.
 
 Change the widget's "Timewindow" from "Realtime - last minute" (which is used by default) to "Realtime - Current day": on the "Realtime" tab, select "Interval" and "Current day":
 
-![Timewindow settings of the Timeseries table widget: Realtime tab, Interval set to Current day](./img/bluetooth-tag-tracking-mqtt-thingsboard-10.webp)
+![Timewindow settings of the Timeseries table widget: Realtime tab, Interval set to Current day](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-10.webp)
 
 As a result, if both tags are inside the **KNOT A** **range**, the dashboard would show:
 
-![Bluetooth Tracking dashboard with a table for each tag, all entries reported by KNOT_A](./img/bluetooth-tag-tracking-mqtt-thingsboard-11.webp)
+![Bluetooth Tracking dashboard with a table for each tag, all entries reported by KNOT_A](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-11.webp)
 
 If they move to the **KNOT B range**, it would show:
 
-![Bluetooth Tracking dashboard with a table for each tag, all entries reported by KNOT_B](./img/bluetooth-tag-tracking-mqtt-thingsboard-12.webp)
+![Bluetooth Tracking dashboard with a table for each tag, all entries reported by KNOT_B](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-12.webp)
 
 If the tags move to the **overlapped area**, inside both ranges, both reporters (KNOT\_A and KNOT\_B) should show up within a few seconds of each other, depending on the interval used in the scheduler:
 
-![Bluetooth Tracking dashboard with a table for each tag, entries reported by KNOT_A and KNOT_B alternating](./img/bluetooth-tag-tracking-mqtt-thingsboard-13.webp)
+![Bluetooth Tracking dashboard with a table for each tag, entries reported by KNOT_A and KNOT_B alternating](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-13.webp)
 
 ### Example #2
 
@@ -402,31 +402,31 @@ In this example, we will showcase a basic topology with 2 warehouses, 1 vehicle/
 
 ##### ThingsBoard preparation
 
-To set up ThingsBoard and RouterOS for MQTT communication, see [MQTT and ThingsBoard configuration](./docs/internet-of-things/mqtt/mqtt-and-thingsboard-configuration.md).
+To set up ThingsBoard and RouterOS for MQTT communication, see [MQTT and ThingsBoard configuration](../../mqtt/mqtt-and-thingsboard-configuration.md).
 
 :::tip
-This example will showcase the [access-token](./docs/internet-of-things/mqtt/mqtt-and-thingsboard-configuration.md#access-token-scenario-1) scenario for simplicity reasons, but you can use other available options as well. For the production environment, it is suggested to use SSL-MQTT, as non-SSL-MQTT can be easily packet captured and inspected.
+This example will showcase the [access-token](../../mqtt/mqtt-and-thingsboard-configuration.md#access-token-scenario-1) scenario for simplicity reasons, but you can use other available options as well. For the production environment, it is suggested to use SSL-MQTT, as non-SSL-MQTT can be easily packet captured and inspected.
 
-To understand how to implement SSL-MQTT communication on the instance that is run with the [container](./docs/containers.md), see [HTTPS and MQTT over TLS](./docs/containers/user-guides/container-thingsboard-mqtt-http-server.md#https-and-mqtt-over-tls) in the ThingsBoard container guide.
+To understand how to implement SSL-MQTT communication on the instance that is run with the [container](../../../containers.md), see [HTTPS and MQTT over TLS](../../../containers/user-guides/container-thingsboard-mqtt-http-server.md#https-and-mqtt-over-tls) in the ThingsBoard container guide.
 :::
 
 Create 3 KNOTs under the ThingsBoard GUI and make them "gateways".
 
 Go to the "Devices" section, click on the "+" button and "Add new device":
 
-![ThingsBoard Devices list with the + menu open and Add new device](./img/bluetooth-tag-tracking-mqtt-thingsboard-02.webp)
+![ThingsBoard Devices list with the + menu open and Add new device](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-02.webp)
 
 Name the device and checkbox the "Is gateway" option:
 
-![ThingsBoard Add new device dialog with the name KNOT_1, the default device profile and Is gateway selected](./img/bluetooth-tag-tracking-mqtt-thingsboard-14.webp)
+![ThingsBoard Add new device dialog with the name KNOT_1, the default device profile and Is gateway selected](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-14.webp)
 
 Do that for each KNOT that you have:
 
-![ThingsBoard device list with KNOT_1, KNOT_2 and KNOT_3, all marked as gateways](./img/bluetooth-tag-tracking-mqtt-thingsboard-15.webp)
+![ThingsBoard device list with KNOT_1, KNOT_2 and KNOT_3, all marked as gateways](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-15.webp)
 
 Set up a unique access token (unique credentials) for each KNOT under the device you've just created, under the "Manage credentials" tab:
 
-![ThingsBoard Device Credentials dialog of KNOT_1 with the access token knot-1_access_token](./img/bluetooth-tag-tracking-mqtt-thingsboard-16.webp)
+![ThingsBoard Device Credentials dialog of KNOT_1 with the access token knot-1_access_token](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-16.webp)
 
 ##### RouterOS configuration
 
@@ -443,7 +443,7 @@ Before we proceed, we need to confirm that our Bluetooth tag actually appears in
  3 bt1        adv-noconn-ind  2023-03-08 12:35:45 public       2C:C8:1B:4B:BB:0A        -50dBm         22 15ff4f090100e607faffffff03000319f48d2300005d   
 ```
 
-Or you can check it using [Webfig](./docs/management-tools/webfig.md) or [Winbox](./docs/management-tools/winbox.md) under the IoT>Bluetooth>Advertising reports tab.
+Or you can check it using [Webfig](../../../management-tools/webfig.md) or [Winbox](../../../management-tools/winbox.md) under the IoT>Bluetooth>Advertising reports tab.
 
 The list can be chaotic. Random payloads can appear on the list as the scanner captures everything around it. To help reduce the list, you can filter it using the tag's MAC address `/iot/bluetooth/scanners/advertisements/print where address=DC:2C:6E:0F:C0:3D`:
 
@@ -456,7 +456,7 @@ The list can be chaotic. Random payloads can appear on the list as the scanner c
  3 bt1       adv-noconn-ind  2023-03-08 12:41:46 public       DC:2C:6E:0F:C0:3D        -43dBm         22 15ff4f090100b88cffffffffffff401709c42c000064   
 ```
 
-To decode the payload, see [Script for decoding](./docs/internet-of-things/bluetooth/mikrotik-beacon-manager/mikrotik-tag-advertisement-formats.md#script-for-decoding).
+To decode the payload, see [Script for decoding](../mikrotik-beacon-manager/mikrotik-tag-advertisement-formats.md#script-for-decoding).
 
 ###### MQTT broker
 
@@ -596,7 +596,7 @@ Payload content/data line. Allows you to filter the list, per specific payload c
 :local advertisingDataRegex "15ff4f09"
 ```
 
-RSSI signal strength filtering option. This filtering option was mentioned in the "[Scenario explanation](./docs/internet-of-things/bluetooth/user-guides/bluetooth-tag-tracking-mqtt-thingsboard/#scenario-explanation)" section. This filter allows you to ignore any payload that has RSSI weaker than the configured value. For example, "-40" would only include Bluetooth advertisements that have signal strength stronger than -40dBm:
+RSSI signal strength filtering option. This filtering option was mentioned in the "[Scenario explanation](#scenario-explanation)" section. This filter allows you to ignore any payload that has RSSI weaker than the configured value. For example, "-40" would only include Bluetooth advertisements that have signal strength stronger than -40dBm:
 
 ```ros
 :local rssiThreshold "-40"
@@ -1008,29 +1008,29 @@ To help you visualize the data, you can use the built-in [widgets](https://thing
 
 Select the tag's MAC address from the list of devices, go to the "Latest telemetry" section, select KNOT IDs that you wish to monitor, and click on the "Show on widget" button:
 
-![ThingsBoard device DC:2C:6E:0F:C0:3D, Latest telemetry with KNOT_1, KNOT_2 and KNOT_3 selected and the Show on widget button](./img/bluetooth-tag-tracking-mqtt-thingsboard-17.webp)
+![ThingsBoard device DC:2C:6E:0F:C0:3D, Latest telemetry with KNOT_1, KNOT_2 and KNOT_3 selected and the Show on widget button](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-17.webp)
 
 Select a widget that you wish to use, for example, under the "Charts" bundle, "Timeseries Bar Chart" and click on "Add to dashboard":
 
-![ThingsBoard Charts bundle with the Timeseries Bar Chart widget for the keys KNOT_1, KNOT_2 and KNOT_3 and the Add to dashboard button](./img/bluetooth-tag-tracking-mqtt-thingsboard-18.webp)
+![ThingsBoard Charts bundle with the Timeseries Bar Chart widget for the keys KNOT_1, KNOT_2 and KNOT_3 and the Add to dashboard button](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-18.webp)
 
 Create a new dashboard and name it however you like. Click on "Add":
 
-![ThingsBoard Add widget to dashboard dialog creating a new dashboard named Bluetooth Tracking](./img/bluetooth-tag-tracking-mqtt-thingsboard-19.webp)
+![ThingsBoard Add widget to dashboard dialog creating a new dashboard named Bluetooth Tracking](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-19.webp)
 
 Open the "Timewindow" of the dashboard (here "Realtime - last 30 seconds"). On the "Realtime" tab, select "Last" and "5 hours", set "Data aggregation function" to "None" and click "Update":
 
-![Dashboard timewindow settings: Realtime tab, Last 5 hours, data aggregation function None and the Update button](./img/bluetooth-tag-tracking-mqtt-thingsboard-20.webp)
+![Dashboard timewindow settings: Realtime tab, Last 5 hours, data aggregation function None and the Update button](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-20.webp)
 
 To help you better visualize the result, edit the widget and then edit each "KNOT\_X" parameter/key. On the "Advanced" tab, turn on "Show points" for each key:
 
-![Data key configuration of a KNOT key, Advanced tab with Show points turned on](./img/bluetooth-tag-tracking-mqtt-thingsboard-21.webp)
+![Data key configuration of a KNOT key, Advanced tab with Show points turned on](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-21.webp)
 
 Check the ThingsBoard widget [guide](https://thingsboard.io/docs/user-guide/ui/chart-widget/#timeseries-bar-chart) for more options that you have.
 
 The end result would look like this:
 
-![Timeseries bar chart of tag DC:2C:6E:0F:C0:3D: KNOT_1 from about 11:00, KNOT_2 from 11:30, KNOT_3 from 12:00 and KNOT_2 again from 12:30](./img/bluetooth-tag-tracking-mqtt-thingsboard-22.webp)
+![Timeseries bar chart of tag DC:2C:6E:0F:C0:3D: KNOT_1 from about 11:00, KNOT_2 from 11:30, KNOT_3 from 12:00 and KNOT_2 again from 12:30](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-22.webp)
 
 Per the dashboard, we can tell that:
 
@@ -1045,31 +1045,31 @@ Per the dashboard, we can tell that:
 
 Select the tag's MAC address from the list of devices, go to the "Latest telemetry" section, check the `temp` parameter, and click on the "Show on widget" button:
 
-![ThingsBoard device DC:2C:6E:0F:C0:3D, Latest telemetry with the temp key selected and the Show on widget button](./img/bluetooth-tag-tracking-mqtt-thingsboard-23.webp)
+![ThingsBoard device DC:2C:6E:0F:C0:3D, Latest telemetry with the temp key selected and the Show on widget button](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-23.webp)
 
 Select a widget that you wish to use, for example under the "Charts" bundle, "Timeseries Line Chart". Click on "Add to dashboard", and choose the dashboard where you want to add the widget.
 
 The result would look like this:
 
-![Bluetooth Tracking dashboard with the temperature line chart of the tag above the KNOT bar chart](./img/bluetooth-tag-tracking-mqtt-thingsboard-24.webp)
+![Bluetooth Tracking dashboard with the temperature line chart of the tag above the KNOT bar chart](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-24.webp)
 
 Now you have an additional graph that indicates how the tag's temperature changes during different time intervals.
 
 ##### GPS coordinate visualization (optional)
 
-Per the script in the [Script that includes GPS data](./docs/internet-of-things/bluetooth/user-guides/bluetooth-tag-tracking-mqtt-thingsboard/#script-that-includes-gps-data-optional) section, the script sends x2 MQTT messages. Each message is sent to a different MQTT topic. The GPS coordinate message will be posted to a topic named "v1/devices/me/telemetry", while Bluetooth data will be posted to a topic named "v1/gateway/telemetry". Coordinates will be available to you under the ThingsBoard device list, under the specific gateway:
+Per the script in the [Script that includes GPS data](#script-that-includes-gps-data-optional) section, the script sends x2 MQTT messages. Each message is sent to a different MQTT topic. The GPS coordinate message will be posted to a topic named "v1/devices/me/telemetry", while Bluetooth data will be posted to a topic named "v1/gateway/telemetry". Coordinates will be available to you under the ThingsBoard device list, under the specific gateway:
 
-![ThingsBoard device KNOT_2, Latest telemetry with the latitude and longitude keys selected](./img/bluetooth-tag-tracking-mqtt-thingsboard-25.webp)
+![ThingsBoard device KNOT_2, Latest telemetry with the latitude and longitude keys selected](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-25.webp)
 
 Check both "latitude" and "longitude" parameters, click on the "Show on widget button", set "Current bundle" to "Maps", and choose the "Route Map - OpenStreetMap" widget:
 
-![ThingsBoard Maps bundle with the Route Map - OpenStreetMap widget showing the position of KNOT_2](./img/bluetooth-tag-tracking-mqtt-thingsboard-26.webp)
+![ThingsBoard Maps bundle with the Route Map - OpenStreetMap widget showing the position of KNOT_2](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-26.webp)
 
 To finish things up, click on the "Add to dashboard" button and choose the dashboard where you want the widget to be shown.
 
 After adding 3 widgets into 1 dashboard (temperature line chart, Bluetooth reporter bar chart, and GPS coordinates map), you would get something similar to this:
 
-![Bluetooth Tracking dashboard with the temperature chart, the KNOT bar chart and the route map of KNOT_2](./img/bluetooth-tag-tracking-mqtt-thingsboard-27.webp)
+![Bluetooth Tracking dashboard with the temperature chart, the KNOT bar chart and the route map of KNOT_2](../../../../img/bluetooth-tag-tracking-mqtt-thingsboard-27.webp)
 
 - You will have a graph showing temperature changes (the tag's surrounding temperature).
 - You will have a chart that indicates which specific KNOT has sent the report that tells you in which KNOT's Bluetooth range the tag is currently in.

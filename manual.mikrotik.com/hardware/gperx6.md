@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik GPERx6 (CSS606-1G-2Gi-3S+OUT): first-time setup, ports, mounting, configuration, buttons and accessories.
 
-![GPERx6](./img/api_css606-1g-2gi-3s_out.jpg)
+![GPERx6](../img/api_css606-1g-2gi-3s_out.jpg)
 
 ## GPERx6 (CSS606-1G-2Gi-3S+OUT)
 
@@ -46,7 +46,7 @@ Please follow these quick steps to set up your device:
 ## Configuration
 
 Full documentation for SwOS is available at: https://mt.lv/help The device can be discovered using WinBox utility, by clicking on the Neighbors list. The default management address is 192.168.88.1.
-See the [CSS610 series SwOS manual](./docs/bridging-and-switching/swos/css610/) to get yourself accustomed to the possibilities.
+See the [CSS610 series SwOS manual](../docs/bridging-and-switching/swos/css610.md) to get yourself accustomed to the possibilities.
 For recovery purposes, it is possible to boot the device for reinstallation, see section .
 
 ## Buttons and jumpers
@@ -66,7 +66,7 @@ Use the screws from the **K‑93 mounting kit** to attach **three metal brackets
 
 - Position the brackets so they align with the device’s mounting holes.
 - Ensure the **top bracket** is oriented with its **thinner section upward** for proper wall attachment.
-- ![GPERx6 wall mounting: two drawings of the bracket and screws, steps 1 and 2](./img/image-2026-2-27_13-44-46.webp)
+- ![GPERx6 wall mounting: two drawings of the bracket and screws, steps 1 and 2](../img/image-2026-2-27_13-44-46.webp)
 
 - #### Mount the Device on the Wall
 
@@ -81,7 +81,7 @@ Align the device with the **mounting direction mark (“UP” arrow)**.
 Use the screws from the **K‑93 mounting kit** to attach the two metal brackets to the back of the GPERx6.
 
 - Make sure the **clamp holes** in the brackets are oriented **toward the back** of the device.
-- ![GPERx6 pole mounting: two drawings of the bracket on the device and with the clamp on the pole](./img/image-2026-2-27_13-51-22.webp)
+- ![GPERx6 pole mounting: two drawings of the bracket on the device and with the clamp on the pole](../img/image-2026-2-27_13-51-22.webp)
 
 - #### Mounting on the Pole
 
@@ -92,7 +92,7 @@ Insert the **hose clamps** through the holes in the brackets.
 
 ## Accessories
 
-![GPERx6 accessories: K-93 mounting kit and Hose clamp 2](./img/image-2026-2-27_13-4-23.webp)
+![GPERx6 accessories: K-93 mounting kit and Hose clamp 2](../img/image-2026-2-27_13-4-23.webp)
 
 ## Operating system support
 

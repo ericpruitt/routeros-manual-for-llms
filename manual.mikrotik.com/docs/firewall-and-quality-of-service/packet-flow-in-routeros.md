@@ -12,7 +12,7 @@ The packet flow diagram has these parts:
 
 ## Overall packet flow
 
-![Overall packet flow diagram: physical and logical interfaces, the bridging, MPLS and routing areas, and the local processes of the router](./img/packet-flow-in-routeros-overall.svg#gh-light-mode-only)![Overall packet flow diagram: physical and logical interfaces, the bridging, MPLS and routing areas, and the local processes of the router](./img/packet-flow-in-routeros-overall_dark.svg#gh-dark-mode-only)
+![Overall packet flow diagram: physical and logical interfaces, the bridging, MPLS and routing areas, and the local processes of the router](../../img/packet-flow-in-routeros-overall.svg#gh-light-mode-only)![Overall packet flow diagram: physical and logical interfaces, the bridging, MPLS and routing areas, and the local processes of the router](../../img/packet-flow-in-routeros-overall_dark.svg#gh-dark-mode-only)
 
 The middle of the diagram has four areas: bridging, MPLS, routing, and the processes of the router itself. Each of the first three areas has an input, a forward and an output path. The letters mark the points where a packet enters and leaves an area. The detailed diagram uses the same letters.
 
@@ -43,7 +43,7 @@ A packet for the router itself, for example a ping, takes this path:
 
 ## Bridging, routing and MPLS
 
-![Detailed diagram of the bridging, routing and MPLS areas with the firewall chains, the bridge chains, the IPsec steps and the MPLS label operations](./img/packet-flow-in-routeros-bridging-routing-mpls.svg#gh-light-mode-only)![Detailed diagram of the bridging, routing and MPLS areas with the firewall chains, the bridge chains, the IPsec steps and the MPLS label operations](./img/packet-flow-in-routeros-bridging-routing-mpls_dark.svg#gh-dark-mode-only)
+![Detailed diagram of the bridging, routing and MPLS areas with the firewall chains, the bridge chains, the IPsec steps and the MPLS label operations](../../img/packet-flow-in-routeros-bridging-routing-mpls.svg#gh-light-mode-only)![Detailed diagram of the bridging, routing and MPLS areas with the firewall chains, the bridge chains, the IPsec steps and the MPLS label operations](../../img/packet-flow-in-routeros-bridging-routing-mpls_dark.svg#gh-dark-mode-only)
 
 The grey boxes with double side lines are the chains of the IP firewall. The other boxes:
 
@@ -65,10 +65,10 @@ The firewall processes a packet in these chains:
 
 Each chain contains several facilities. The diagram shows their order:
 
-![Diagram of the facilities in the prerouting, routing decision, input, forward, output and postrouting stages, in processing order](./img/packet-flow-in-routeros-chains.svg#gh-light-mode-only)![Diagram of the facilities in the prerouting, routing decision, input, forward, output and postrouting stages, in processing order](./img/packet-flow-in-routeros-chains_dark.svg#gh-dark-mode-only)
+![Diagram of the facilities in the prerouting, routing decision, input, forward, output and postrouting stages, in processing order](../../img/packet-flow-in-routeros-chains.svg#gh-light-mode-only)![Diagram of the facilities in the prerouting, routing decision, input, forward, output and postrouting stages, in processing order](../../img/packet-flow-in-routeros-chains_dark.svg#gh-dark-mode-only)
 
 - **Hotspot-in** - lets the Hotspot capture traffic that connection tracking would otherwise discard. This way the Hotspot can serve clients whose network settings are wrong.
-- **RAW prerouting**, **RAW output** - the [RAW](./docs/firewall-and-quality-of-service/firewall/raw/) table chains.
+- **RAW prerouting**, **RAW output** - the [RAW](firewall/raw.md) table chains.
 - **Connection tracking** - connection tracking processes the packet.
 - **Mangle prerouting**, **Mangle input**, **Mangle forward**, **Mangle output**, **Mangle postrouting** - the mangle chains.
 - **Dst-NAT** - the `dstnat` chain of the NAT table.
@@ -76,7 +76,7 @@ Each chain contains several facilities. The diagram shows their order:
 - **Filter input**, **Filter forward**, **Filter output** - the filter chains.
 - **Src-NAT** - the `srcnat` chain of the NAT table.
 - **Src-NAT (NAT input)** - the `input` chain of the NAT table.
-- **Traffic Flow** - the packet is counted for [Traffic Flow](./docs/diagnostics-monitoring-and-troubleshooting/traffic-flow/). A packet that the firewall drops in the RAW or filter rules before this point is not counted.
+- **Traffic Flow** - the packet is counted for [Traffic Flow](../diagnostics-monitoring-and-troubleshooting/traffic-flow.md). A packet that the firewall drops in the RAW or filter rules before this point is not counted.
 - **HTB global** - the queue tree with `parent=global`.
 - **Simple queues** - the simple queues.
 - **TTL** - the place where the Time To Live (TTL) of a routed packet is reduced by 1. If the TTL becomes 0, the router discards the packet. The TTL of a bridged packet is not reduced.
@@ -145,7 +145,7 @@ A packet that the router itself sends passes these steps:
 
 ## Flow of a bridged packet
 
-This section describes the general bridging process. Some configurations, for example VLAN filtering, horizon, STP, DHCP snooping or IGMP snooping, process some packets differently. See the [bridging manual](./docs/bridging-and-switching/) for details.
+This section describes the general bridging process. Some configurations, for example VLAN filtering, horizon, STP, DHCP snooping or IGMP snooping, process some packets differently. See the [bridging manual](../bridging-and-switching.md) for details.
 
 The steps refer to the bridging part of the detailed diagram.
 
@@ -205,7 +205,7 @@ Two more cases apply with `use-ip-firewall` enabled:
 
 ## Flow of Hardware Offloaded Packet
 
-On the previous topic, we solely discussed software bridging that requires the main CPU processing to forward packets through the correct bridge port. Most of the MikroTik devices are equipped with dedicated switching hardware, the so-called switch chip or switch ASIC. This allows us to offload some of the bridging functions, like packet forwarding between bridge ports or packet filtering, to this specialized hardware chip without consuming any CPU resources. In RouterOS, we have named this function Bridge Hardware (HW) Offloading. Different MikroTik devices might have different switch chips and each chip has a different set of features available, so make sure to visit this article to get more details - [Bridge Hardware Offloading](./docs/bridging-and-switching.md#bridge-hardware-offloading).
+On the previous topic, we solely discussed software bridging that requires the main CPU processing to forward packets through the correct bridge port. Most of the MikroTik devices are equipped with dedicated switching hardware, the so-called switch chip or switch ASIC. This allows us to offload some of the bridging functions, like packet forwarding between bridge ports or packet filtering, to this specialized hardware chip without consuming any CPU resources. In RouterOS, we have named this function Bridge Hardware (HW) Offloading. Different MikroTik devices might have different switch chips and each chip has a different set of features available, so make sure to visit this article to get more details - [Bridge Hardware Offloading](../bridging-and-switching.md#bridge-hardware-offloading).
 
 A packet that the switch chip forwards from one hardware offloaded port to another does not reach the CPU. The firewall, the queues and the rest of the packet flow on this page do not see it:
 
@@ -223,7 +223,7 @@ graph LR
 Interface HTB will not work correctly when the out-interface is hardware offloaded and the bridge Fast Path is not active.
 :::
 
-![Switch diagram: a packet from the physical in-interface goes to the switching decision if the in-interface is hardware offloaded, and from there to the physical out-interface or to the switch-cpu port. A packet from the switch-cpu port goes to the switching decision if the out-interface is hardware offloaded](./img/packet-flow-in-routeros-switch.svg#gh-light-mode-only)![Switch diagram: a packet from the physical in-interface goes to the switching decision if the in-interface is hardware offloaded, and from there to the physical out-interface or to the switch-cpu port. A packet from the switch-cpu port goes to the switching decision if the out-interface is hardware offloaded](./img/packet-flow-in-routeros-switch_dark.svg#gh-dark-mode-only)
+![Switch diagram: a packet from the physical in-interface goes to the switching decision if the in-interface is hardware offloaded, and from there to the physical out-interface or to the switch-cpu port. A packet from the switch-cpu port goes to the switching decision if the out-interface is hardware offloaded](../../img/packet-flow-in-routeros-switch.svg#gh-light-mode-only)![Switch diagram: a packet from the physical in-interface goes to the switching decision if the in-interface is hardware offloaded, and from there to the physical out-interface or to the switch-cpu port. A packet from the switch-cpu port goes to the switching decision if the out-interface is hardware offloaded](../../img/packet-flow-in-routeros-switch_dark.svg#gh-dark-mode-only)
 
 - **Switching decision** - widely depends on the switch model. This block controls all the switching-related tasks, like host learning, packet forwarding, filtering, VLAN tagging/untagging, etc. Certain switch configurations can alter the packet flow.
 - **switch-cpu port** - a special purpose switch port for communication between the main CPU and other switch ports. Note that the switch-cpu port does not show up anywhere on RouterOS except for the switch menu. None of the software-related configurations (e.g. interface-list) can be applied to this port. Packets that reach the CPU are automatically associated with the physical in-interface.
@@ -241,7 +241,7 @@ We will further discuss a packet flow when bridge hardware offloading is enabled
 1. The switch checks whether the in-interface is a hardware offloaded interface.
 2. The switch runs a packet through the switch host table to make a forwarding decision. If the switch finds a match for the destination MAC address, the packet is sent out through the physical interface. A packet that ends up being flooded (e.g. broadcast, multicast, unknown unicast traffic) gets multiplied and sent out to every hardware offloaded switch port.
 
-![Switch diagram with the switch forward path: physical in-interface, hardware offload check, switching decision, physical out-interface](./img/packet-flow-in-routeros-switch-forward.svg#gh-light-mode-only)![Switch diagram with the switch forward path: physical in-interface, hardware offload check, switching decision, physical out-interface](./img/packet-flow-in-routeros-switch-forward_dark.svg#gh-dark-mode-only)
+![Switch diagram with the switch forward path: physical in-interface, hardware offload check, switching decision, physical out-interface](../../img/packet-flow-in-routeros-switch-forward.svg#gh-light-mode-only)![Switch diagram with the switch forward path: physical in-interface, hardware offload check, switching decision, physical out-interface](../../img/packet-flow-in-routeros-switch-forward_dark.svg#gh-dark-mode-only)
 
 ### Switch to CPU Input
 
@@ -259,7 +259,7 @@ See the packet walkthrough when an in-interface is hardware offloaded:
 2. Runs a packet through the switch host table to make a forwarding decision. In case any of the above-mentioned points are true, the packet gets forwarded to the switch-cpu port.
 3. The packet exits through the switch-cpu port and it will be further processed by the RouterOS packet flow.
 
-![Switch diagram with the path to the CPU: physical in-interface, hardware offload check, switching decision, switch-cpu port](./img/packet-flow-in-routeros-switch-to-cpu.svg#gh-light-mode-only)![Switch diagram with the path to the CPU: physical in-interface, hardware offload check, switching decision, switch-cpu port](./img/packet-flow-in-routeros-switch-to-cpu_dark.svg#gh-dark-mode-only)
+![Switch diagram with the path to the CPU: physical in-interface, hardware offload check, switching decision, switch-cpu port](../../img/packet-flow-in-routeros-switch-to-cpu.svg#gh-light-mode-only)![Switch diagram with the path to the CPU: physical in-interface, hardware offload check, switching decision, switch-cpu port](../../img/packet-flow-in-routeros-switch-to-cpu_dark.svg#gh-dark-mode-only)
 
 :::warning
 Any received packet that was flooded by the switch chip will not get flooded again by the software bridge to the same HW offloaded switch group. This prevents the formation of duplicate packets.
@@ -273,7 +273,7 @@ This process takes place when a packet exits the RouterOS software processing an
 2. The switch checks whether the out-interface is a hardware offloaded interface.
 3. The switch runs a packet through the switch host table to make a forwarding decision. If the switch finds a match for the destination MAC address, the packet is sent out through the physical interface. A packet that ends up being flooded (e.g. broadcast, multicast, unknown unicast traffic) gets multiplied and sent out to every hardware offloaded switch port.
 
-![Switch diagram with the path from the CPU: switch-cpu port, hardware offload check of the out-interface, switching decision, physical out-interface](./img/packet-flow-in-routeros-switch-from-cpu.svg#gh-light-mode-only)![Switch diagram with the path from the CPU: switch-cpu port, hardware offload check of the out-interface, switching decision, physical out-interface](./img/packet-flow-in-routeros-switch-from-cpu_dark.svg#gh-dark-mode-only)
+![Switch diagram with the path from the CPU: switch-cpu port, hardware offload check of the out-interface, switching decision, physical out-interface](../../img/packet-flow-in-routeros-switch-from-cpu.svg#gh-light-mode-only)![Switch diagram with the path from the CPU: switch-cpu port, hardware offload check of the out-interface, switching decision, physical out-interface](../../img/packet-flow-in-routeros-switch-from-cpu_dark.svg#gh-dark-mode-only)
 
 :::warning
 A software bridge that sends a flooded packet through HW offloaded interfaces will only send a single packet copy per HW offloaded switch group rather than per HW offloaded interface. The actual flooding will be done by the switch chip; this prevents the formation of duplicate packets.
@@ -382,7 +382,7 @@ A firewall that drops everything else must accept both the encrypted and the pla
 
 ## VRF
 
-![Diagram of the chains that a packet received on a VRF port and a packet sent by the router into a VRF pass, with the in-interface or out-interface of each pass](./img/packet-flow-in-routeros-vrf.svg#gh-light-mode-only)![Diagram of the chains that a packet received on a VRF port and a packet sent by the router into a VRF pass, with the in-interface or out-interface of each pass](./img/packet-flow-in-routeros-vrf_dark.svg#gh-dark-mode-only)
+![Diagram of the chains that a packet received on a VRF port and a packet sent by the router into a VRF pass, with the in-interface or out-interface of each pass](../../img/packet-flow-in-routeros-vrf.svg#gh-light-mode-only)![Diagram of the chains that a packet received on a VRF port and a packet sent by the router into a VRF pass, with the in-interface or out-interface of each pass](../../img/packet-flow-in-routeros-vrf_dark.svg#gh-dark-mode-only)
 
 Traffic of an interface that belongs to a VRF passes some chains two times:
 
@@ -398,7 +398,7 @@ From what we learned so far, it is quite obvious that such packet processing tak
 
 FastPath is an interface driver extension that allows a driver to talk directly to specific RouterOS facilities and skip all others.
 
-![Diagram of the hardware offload, FastPath and slow path choices between the physical in-interface and the physical out-interface](./img/packet-flow-in-routeros-fast-path.svg#gh-light-mode-only)![Diagram of the hardware offload, FastPath and slow path choices between the physical in-interface and the physical out-interface](./img/packet-flow-in-routeros-fast-path_dark.svg#gh-dark-mode-only)
+![Diagram of the hardware offload, FastPath and slow path choices between the physical in-interface and the physical out-interface](../../img/packet-flow-in-routeros-fast-path.svg#gh-light-mode-only)![Diagram of the hardware offload, FastPath and slow path choices between the physical in-interface and the physical out-interface](../../img/packet-flow-in-routeros-fast-path_dark.svg#gh-dark-mode-only)
 
 The packet can be forwarded by a fast path handler only if at least the source interface supports a fast path. For complete fast-forwarding, destination interface support is also required.
 
@@ -427,7 +427,7 @@ FastPath handler is used if the following conditions are met:
 Packets will travel the FastPath way if FastTrack is used no matter whether the above conditions are met.
 :::
 
-FastPath caches IPv4 and IPv6 routes by destination address, not by L4 ports or inner headers. Therefore the ECMP `l4` and `l3-inner` policies do not provide per-flow distribution for FastPath-cached traffic.
+FastPath applies the ECMP `l4` hash policy to IPv4 and IPv6 traffic, including FastTracked connections, so flows to the same destination can use different nexthops. FastPath does not read inner headers, so the `l3-inner` policy does not provide per-flow distribution for FastPath-cached traffic.
 
 Traffic Generator automatically uses FastPath if the interface supports this feature.
 
@@ -470,7 +470,7 @@ The only interface queue that guarantees FastPath is only-hardware-queue. If you
 
 The packet may go Half-FastPath by switching from FastPath to SlowPath, but not the other way around. So, for example, if the receiving interface has FastPath support, but the out interface does not, then the router will process the packet by FastPath handlers as far as it can and then proceed with SlowPath. If the receiving interface does not support FastPath but the out interface does, the packet will be processed by SlowPath all the way through the router.
 
-![A packet can switch from FastPath to SlowPath, but not from SlowPath to FastPath](./img/packet-flow-in-routeros-31.webp)
+![A packet can switch from FastPath to SlowPath, but not from SlowPath to FastPath](../../img/packet-flow-in-routeros-31.webp)
 
 ## FastTrack
 
@@ -510,9 +510,9 @@ add chain=forward action=accept \
 
 Notice that the first rule marks established/related connections as fast-tracked, the second rule is still required to accept packets belonging to those connections. The reason for this is that, as was mentioned earlier, some random packets from fast-tracked connections are still sent through the slow pathway and only UDP and TCP are fast-tracked, but we still want to accept packets for other protocols.
 
-![WinBox Filter Rules list with the dynamic rule "special dummy rule to show fasttrack counters" above the fasttrack-connection rule and the accept rule](./img/packet-flow-in-routeros-33.webp)
+![WinBox Filter Rules list with the dynamic rule "special dummy rule to show fasttrack counters" above the fasttrack-connection rule and the accept rule](../../img/packet-flow-in-routeros-33.webp)
 
-![WinBox Mangle list with three dynamic dummy rules for fasttrack counters, in the prerouting, forward and postrouting chains](./img/packet-flow-in-routeros-34.webp)
+![WinBox Mangle list with three dynamic dummy rules for fasttrack counters, in the prerouting, forward and postrouting chains](../../img/packet-flow-in-routeros-34.webp)
 
 After adding the "FastTrack" rule, a special dummy rule appeared at the top of the list. This is not an actual rule, it is for visual information showing that some of the traffic is traveling FastPath and will not reach other firewall rules.
 

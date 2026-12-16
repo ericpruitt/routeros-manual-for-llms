@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik Cube 60G ac (CubeG-5ac60ad): first-time setup, powering, ports, mounting and grounding, configuration, reset button, accessories, safety warnings and regulatory compliance.
 
-![Cube 60G ac](./img/api_cubeg-5ac60ad.webp)
+![Cube 60G ac](../img/api_cubeg-5ac60ad.webp)
 
 ## [Cube 60G ac](https://mikrotik.com/product/cube_60g_ac) (CubeG-5ac60ad)
 

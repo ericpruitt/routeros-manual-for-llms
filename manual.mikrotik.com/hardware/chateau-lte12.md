@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik Chateau LTE12 (RBD53G-5HacD2HnD-TC&EG12-EA): first-time setup, powering, mounting, LEDs, configuration, buttons, accessories, antennas, safety warnings and regulatory compliance. The...
 
-![Chateau LTE12](./img/api_d53g-5hacd2hnd-tc_eg120k-ea.jpg)
+![Chateau LTE12](../img/api_d53g-5hacd2hnd-tc_eg120k-ea.jpg)
 
 ## [Chateau LTE12](https://mikrotik.com/product/chateau_lte12) (RBD53G-5HacD2HnD-TC&EG12-EA)
 

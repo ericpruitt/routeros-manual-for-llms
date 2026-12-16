@@ -2,13 +2,13 @@
 
 A denial-of-service (DoS) or distributed denial-of-service (DDoS) attack is a malicious attempt to disrupt the regular traffic of a targeted server, service, or network by overwhelming the target or its surrounding infrastructure with a flood of Internet traffic. DDoS attacks come in several types, for example HTTP floods, SYN floods and DNS amplification.
 
-![Diagram of a DDoS attack: an attacker controls a botnet of several computers, and all of them send traffic through the gateway to one victim server](./img/ddos-attack-diagram.jpg)
+![Diagram of a DDoS attack: an attacker controls a botnet of several computers, and all of them send traffic through the gateway to one victim server](../../../img/ddos-attack-diagram.jpg)
 
 The firewall rules on this page count the new connections between each source and destination address. When a pair opens connections faster than the configured rate, both addresses go on address lists, and a rule in the raw table drops the traffic between them before connection tracking, so the flood costs the router as little as possible.
 
 No rule on the router can help against an attack that fills the internet connection itself: the traffic has already used the bandwidth when it arrives. Such an attack has to be filtered upstream, by your ISP.
 
-These rules add to a properly configured firewall; they do not replace it. See [Securing your router](./docs/getting-started/securing-your-router/) for the basics.
+These rules add to a properly configured firewall; they do not replace it. See [Securing your router](../../getting-started/securing-your-router.md) for the basics.
 
 ## Detect and drop connection floods
 
@@ -31,7 +31,7 @@ The address lists do not have to exist beforehand: RouterOS creates `ddos-attack
 
 On a router with the default configuration, you can append the jump rule to the end of the forward chain. Established connections are accepted earlier in the chain, so only new connections reach it: connections from the LAN, and connections from the internet that a destination NAT rule forwards to a host behind the router.
 
-For such port-forwarded services, the raw rule does not match. The [RAW](./docs/firewall-and-quality-of-service/firewall/raw/) table handles packets before destination NAT, so it sees the router's public address as the destination, while `ddos-targets` holds the address of the host behind the router. To drop those floods as well, add a filter rule that drops the listed pairs after NAT, before the default fasttrack rule:
+For such port-forwarded services, the raw rule does not match. The [RAW](../firewall/raw.md) table handles packets before destination NAT, so it sees the router's public address as the destination, while `ddos-targets` holds the address of the host behind the router. To drop those floods as well, add a filter rule that drops the listed pairs after NAT, before the default fasttrack rule:
 
 ```ros
 /ip/firewall/filter/add chain=forward action=drop \
@@ -99,8 +99,8 @@ A SYN-ACK that belongs to no tracked connection has `connection-state=invalid`, 
 
 ## Related topics
 
-- [SSH brute-force protection](./docs/firewall-and-quality-of-service/user-guides/bruteforce-prevention/) uses address lists in the same way to protect the router's own SSH service against password guessing.
-- [Port knocking](./docs/firewall-and-quality-of-service/user-guides/port-knocking/) keeps management ports closed until a client sends the right sequence of connection attempts.
-- [Connection tracking](./docs/firewall-and-quality-of-service/connection-tracking/) explains the connection states the rules match on.
+- [SSH brute-force protection](bruteforce-prevention.md) uses address lists in the same way to protect the router's own SSH service against password guessing.
+- [Port knocking](port-knocking.md) keeps management ports closed until a client sends the right sequence of connection attempts.
+- [Connection tracking](../connection-tracking.md) explains the connection states the rules match on.
 
-For all rule properties, see [`/ip/firewall/filter`](./docs/cli-reference/ip/firewall/filter/), [`/ip/firewall/raw`](./docs/cli-reference/ip/firewall/raw/) and [`/ip/settings`](./docs/cli-reference/ip/settings/) in the CLI reference.
+For all rule properties, see [`/ip/firewall/filter`](../../cli-reference/ip/firewall/filter.md), [`/ip/firewall/raw`](../../cli-reference/ip/firewall/raw.md) and [`/ip/settings`](../../cli-reference/ip/settings.md) in the CLI reference.

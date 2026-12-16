@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik RB5009UPr+S+IN: first-time setup, powering, ports, mounting, LEDs, configuration, reset button, accessories, specifications and safety warnings. A new version of our popular heavy-duty...
 
-![RB5009UPr+S+IN](./img/api_rb5009upr_s_in.jpg)
+![RB5009UPr+S+IN](../img/api_rb5009upr_s_in.jpg)
 
 ## [RB5009UPr+S+IN](https://mikrotik.com/product/rb5009upr_s_in)
 
@@ -58,7 +58,7 @@ Mode B: **Ethernet ports 2 - 8**. Pins 4 & 5 = DC+, pins 7 & 8 = DC-.
 
 ## Configuration
 
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](./hardware/rb5009upr-plus-s-plus-in/#reset-button).
+RouterOS includes many configuration options in addition to what is described in this document. We suggest starting with the [RouterOS documentation](https://mt.lv/help) to get accustomed to the possibilities. In case an IP connection is not available, the **WinBox** tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default). For recovery purposes, it is possible to boot the device from the network, see the [Reset button](#reset-button).
 
 ## Mounting
 
@@ -116,7 +116,7 @@ The package includes the following accessories that come with the device:
 - SET1_ K-55 fastening set.
 - PAD1_ 4 pcs Pad D=7; H=1.5 mm, black, one side adhesive 3M988T
 
-See the [MikroTik wired interface compatibility](./docs/wired-connections/mikrotik-wired-interface-compatibility/) table for supported SFP modules.
+See the [MikroTik wired interface compatibility](../docs/wired-connections/mikrotik-wired-interface-compatibility.md) table for supported SFP modules.
 
 ## Specifications
 

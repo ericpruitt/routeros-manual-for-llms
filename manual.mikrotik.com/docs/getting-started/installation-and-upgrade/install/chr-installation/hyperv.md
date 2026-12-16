@@ -1,6 +1,6 @@
 # CHR: Hyper-V Installation
 
-Create the virtual machine as described in [CHR: Installation](./docs/getting-started/installation-and-upgrade/install/chr-installation/), with the VHDX image from the
+Create the virtual machine as described in [CHR: Installation](../chr-installation.md), with the VHDX image from the
 download page. Only Generation 1 virtual machines are supported.
 
 ## Supported network adapters and disk controllers
@@ -24,4 +24,4 @@ additional disks.
   and for older hosts
   [Configuring Virtual Networks](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/cc816585(v=ws.10))
   (Windows Server 2008 R2).
-- For VLANs on the CHR, see [CHR: Troubleshooting](./docs/getting-started/installation-and-upgrade/install/chr-installation/troubleshooting/).
+- For VLANs on the CHR, see [CHR: Troubleshooting](troubleshooting.md).

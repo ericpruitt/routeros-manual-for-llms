@@ -19,7 +19,7 @@ The numbered callouts show the main areas of **Home AP Dual**:
 5. **System** - Check for updates, reboot, reset the configuration or set the router password.
 6. **OK** - Save the configuration after you review it and close the window. **Apply** saves without closing the window, and **Cancel** closes it without applying unsaved changes.
 
-![WinBox Quick Set overview with numbered callouts for the mode, wireless settings, internet settings, local network, system controls, and save buttons](./img/quick-set-winbox-overview.webp)
+![WinBox Quick Set overview with numbered callouts for the mode, wireless settings, internet settings, local network, system controls, and save buttons](../../img/quick-set-winbox-overview.webp)
 
 :::note
 The screenshots show an existing router configuration, not factory defaults. Network names, passwords, device identifiers, and client details are hidden. The firewall, DHCP server, and NAT are off in this example; for a home router that connects your LAN to the internet, follow the settings described in the Internet and Local Network sections. Available modes and fields depend on the router model and installed wireless packages.
@@ -29,7 +29,7 @@ The screenshots show an existing router configuration, not factory defaults. Net
 
 Depending on the router model, different Quick Set modes are available from the Quick Set dropdown menu:
 
-- **CAP**: Controlled Access Point, an AP device that is managed by a centralized [CAPsMAN](./docs/wireless/abgn/capsman/) server. Only use if you have already set up a CAPsMAN server.
+- **CAP**: Controlled Access Point, an AP device that is managed by a centralized [CAPsMAN](../wireless/abgn/capsman.md) server. Only use if you have already set up a CAPsMAN server.
 - **CPE**: Client device, which connects to an Access Point (AP) device. Provides an option to scan for AP devices in your area.
 - **HomeAP**: The default Access Point config page for most home users. Provides fewer options and simplified terminology.
 - **HomeAP dual**: Dual-band devices (2GHz/5GHz). The default Access Point config page for most home users. Provides fewer options and simplified terminology.
@@ -49,7 +49,7 @@ Start with the two controls marked in the screenshot:
 1. Enter the name your devices should see in **Network Name**. For example, use `Home` for both radios, or `Home` and `Home-5GHz` to distinguish them.
 2. Enter your Wi-Fi password in **WiFi Password**. This is the password phones and computers use to join the network; it is separate from the router's administrator password in **System**.
 
-![WinBox Quick Set wireless settings with arrows to the 2GHz Network Name and WiFi Password, the existing names and password are hidden](./img/quick-set-winbox-wireless.webp)
+![WinBox Quick Set wireless settings with arrows to the 2GHz Network Name and WiFi Password, the existing names and password are hidden](../../img/quick-set-winbox-wireless.webp)
 
 Changing the network name or password disconnects Wi-Fi clients when you apply the configuration. For initial setup, connect your computer to a LAN port with an Ethernet cable so you can finish the configuration without losing the Wi-Fi connection.
 
@@ -73,7 +73,7 @@ Use the callouts to distinguish the internet connection from your local network:
 3. **Local Network > IP Address** - This is the router's address on your LAN, separate from the address in the **Internet** section.
 4. **DHCP Server / NAT** - For a typical home router, enable the DHCP server to give LAN clients their addresses and NAT to let them share the internet connection.
 
-![WinBox Quick Set Internet and Local Network settings with arrows to Address Acquisition, Firewall Router, the LAN IP address, and DHCP Server and NAT](./img/quick-set-winbox-network.webp)
+![WinBox Quick Set Internet and Local Network settings with arrows to Address Acquisition, Firewall Router, the LAN IP address, and DHCP Server and NAT](../../img/quick-set-winbox-network.webp)
 
 The screenshot has **Automatic** selected, so the internet IP address, netmask, and gateway are supplied by the upstream DHCP server. The unchecked options belong to this existing configuration, not a suggested setup for a home router.
 
@@ -95,7 +95,7 @@ The screenshot has **Automatic** selected, so the internet IP address, netmask, 
 
 ### VPN
 
-If you want to access your local network (and your router) from the internet, use a secure VPN tunnel. This option gives you a domain name to connect to, and enables [PPTP](./docs/virtual-private-networks/pptp/) and [L2TP/IPsec](./docs/virtual-private-networks/l2tp/) (the second one is recommended). The username is 'vpn' and you can specify your own password. All you need to do is enable it here, and then provide the address, username and password on your laptop or phone, and when connected to the VPN, you have a securely encrypted connection to your home network. It is also useful when travelling - you can browse the internet through a secure line, as if connecting from your home. This also helps to avoid geographical restrictions that are set up in some countries.
+If you want to access your local network (and your router) from the internet, use a secure VPN tunnel. This option gives you a domain name to connect to, and enables [PPTP](../virtual-private-networks/pptp.md) and [L2TP/IPsec](../virtual-private-networks/l2tp.md) (the second one is recommended). The username is 'vpn' and you can specify your own password. All you need to do is enable it here, and then provide the address, username and password on your laptop or phone, and when connected to the VPN, you have a securely encrypted connection to your home network. It is also useful when travelling - you can browse the internet through a secure line, as if connecting from your home. This also helps to avoid geographical restrictions that are set up in some countries.
 
 ### System
 

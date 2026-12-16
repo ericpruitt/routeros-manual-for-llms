@@ -47,7 +47,7 @@
 
 - Attach the two legs to the LHG case.
 
-![LHG dish with two legs attached, front view](./img/api_rblhg-5nd.jpg)
+![LHG dish with two legs attached, front view](../img/api_rblhg-5nd.jpg)
 
 ## [LHG 5](https://mikrotik.com/product/RBLHG-5nD) (RBLHG-5nD)
 
@@ -76,11 +76,11 @@ Additional mounting brackets can be purchased separately:
 
 LHG mount
 
-![LHG mount bracket with U bolt, nuts and screws](./img/image2021-7-22_11-10-57.webp)
+![LHG mount bracket with U bolt, nuts and screws](../img/image2021-7-22_11-10-57.webp)
 
 solidMOUNT
 
-![solidMOUNT bracket with U bolt, screws and hex key](./img/image2021-7-22_11-11-40.webp)
+![solidMOUNT bracket with U bolt, screws and hex key](../img/image2021-7-22_11-11-40.webp)
 
 ## Powering
 

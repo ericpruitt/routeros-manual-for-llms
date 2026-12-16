@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik SXTsq Embedded LTE4 (EC25-EU&SXTsq): first-time setup, powering, mounting and grounding, configuration, reset button, accessories, specifications and safety warnings. Available in EU...
 
-![SXTsq Embedded LTE4](./img/api_ec25-eu_sxtsq.jpg)
+![SXTsq Embedded LTE4](../img/api_ec25-eu_sxtsq.jpg)
 
 ## [SXTsq Embedded LTE4](https://mikrotik.com/product/sxtsq_emb_lte4) (EC25-EU&SXTsq)
 
@@ -28,7 +28,7 @@ A cost-effective outdoor LTE device with an integrated 2×2 MIMO directional ant
 - Configure your device using a web browser through **WebFig** or the **WinBox** tool at https://mt.lv/winbox. **Multiple configuration methods are available to ensure accessibility;**
 - Access **WebFig** by opening http://192.168.188.1, and for **WinBox**, download the tool, navigate to the **Neighbors** tab, and select the MAC address. The username is "**admin**" with no password (or, for some models, check user and wireless passwords on the sticker);
 - Enter the PIN code, if required by your mobile network operator;
-- Select the "Check for updates" button and update RouterOS to the latest version. A valid SIM card must be inserted or an [eSIM](./docs/mobile-networking/lte-5g/#lte-esim) must be set up, and an active Internet connection is required;
+- Select the "Check for updates" button and update RouterOS to the latest version. A valid SIM card must be inserted or an [eSIM](../docs/mobile-networking/lte-5g.md#lte-esim) must be set up, and an active Internet connection is required;
 - For a manual update of the device, visit mikrotik.com, select your model, and locate the required packages in the "Downloads" section;
 - Upload downloaded packages to the WebFig or WinBox "Files" menu and reboot the device;
 - By upgrading your RouterOS software to the latest version, you can ensure optimal performance, stability, and security updates;
@@ -65,7 +65,7 @@ For recovery purposes, it is possible to boot the device for reinstallation, see
 
 The IP rating scale for this device is IP67. When mounting outdoors, ensure that any cable openings are directed downwards. You should use POE injector and proper grounding. When using and installing this device pay attention to Maximum Permissible Exposure (MPE) safety distance with a minimum of 20 cm between the radiator and your body.
 
-![SXTsq Embedded LTE4 Global rear with the mounting bracket and cable gland](./img/ec25-eu_sxtsq_02.webp)
+![SXTsq Embedded LTE4 Global rear with the mounting bracket and cable gland](../img/ec25-eu_sxtsq_02.webp)
 
 The device comes bundled with a metal mounting ring, which can be used on the mounting slot on the backside of the device.
 
@@ -76,9 +76,9 @@ The device comes bundled with a metal mounting ring, which can be used on the mo
 - The included ring mount allows for mounting on 3-7 cm diameter poles.
 It's recommended to secure Ethernet cable to the pole using zip ties. With the distance from the device approximately 30 cm.
 
-![SXTsq Embedded LTE4 Global mounted on a pole, seen from the front, with the Ethernet cable pointing down](./img/ec25-eu_sxtsq_03.webp)
+![SXTsq Embedded LTE4 Global mounted on a pole, seen from the front, with the Ethernet cable pointing down](../img/ec25-eu_sxtsq_03.webp)
 
-![SXTsq Embedded LTE4 Global mounted on a pole with a ring clamp, side view](./img/ec25-eu_sxtsq_04.webp)
+![SXTsq Embedded LTE4 Global mounted on a pole with a ring clamp, side view](../img/ec25-eu_sxtsq_04.webp)
 
 ## Specifications
 
@@ -130,7 +130,7 @@ By default the device is configured to use the SIM slot. To use the on-board eSI
 
 A single eSIM chip can store multiple eSIM profiles, the maximum profile count depends on the eSIM chip used.
 
-See the [LTE eSIM](./docs/mobile-networking/lte-5g/#lte-esim) page for details.
+See the [LTE eSIM](../docs/mobile-networking/lte-5g.md#lte-esim) page for details.
 
 ## Reset button
 
@@ -156,7 +156,7 @@ Package includes the following accessories that come with the device:
 - POE Injector with shielded connector/Gigabit POE injector.
 - Hose Clamp SUS304 (Phillips type; clamping diameter range 30-70 mm).
 
-![SXTsq accessories: 24V 0.38A power adapter, Gigabit PoE injector and hose clamp](./img/image-2026-4-21_19-14-29.webp)
+![SXTsq accessories: 24V 0.38A power adapter, Gigabit PoE injector and hose clamp](../img/image-2026-4-21_19-14-29.webp)
 
 ## Operating system support
 

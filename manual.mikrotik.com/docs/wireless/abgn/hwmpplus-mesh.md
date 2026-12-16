@@ -9,14 +9,14 @@ HWMP+ is a MikroTik layer 2 routing protocol for wireless mesh networks. It is b
 The mesh does not need a Wireless Distribution System (WDS). HWMP+ supports both WDS interfaces and Ethernet interfaces as mesh ports, so the distribution system can be Ethernet, WDS, or both.
 
 :::warning
-HWMP+ does not work on [`/interface/wifi`](./docs/wireless/wifi/) interfaces. It works on interfaces of the `wireless` package.
+HWMP+ does not work on [`/interface/wifi`](../wifi.md) interfaces. It works on interfaces of the `wireless` package.
 :::
 
-A mesh interface (`/interface/mesh`) has ports (`/interface/mesh/port`), as a bridge does. The forwarding database (`/interface/mesh/fdb`) shows the MAC addresses the mesh knows and how to reach them, and `/interface/mesh/traceroute` shows the path to a MAC address. The settings and fields are in the CLI reference: [`mesh`](./docs/cli-reference/interface/mesh/), [`port`](./docs/cli-reference/interface/mesh/port/), [`fdb`](./docs/cli-reference/interface/mesh/fdb/) and [`traceroute`](./docs/cli-reference/interface/mesh/traceroute/).
+A mesh interface (`/interface/mesh`) has ports (`/interface/mesh/port`), as a bridge does. The forwarding database (`/interface/mesh/fdb`) shows the MAC addresses the mesh knows and how to reach them, and `/interface/mesh/traceroute` shows the path to a MAC address. The settings and fields are in the CLI reference: [`mesh`](../../cli-reference/interface/mesh.md), [`port`](../../cli-reference/interface/mesh/port.md), [`fdb`](../../cli-reference/interface/mesh/fdb.md) and [`traceroute`](../../cli-reference/interface/mesh/traceroute.md).
 
 ## Example
 
-![Routers A, B, C and D linked by WDS in a ring, with their MAC addresses and IP addresses 10.4.0.1 to 10.4.0.4, and a client connected to Router A](./img/hwmpplus-mesh-01.webp)
+![Routers A, B, C and D linked by WDS in a ring, with their MAC addresses and IP addresses 10.4.0.1 to 10.4.0.4, and a client connected to Router A](../../../img/hwmpplus-mesh-01.webp)
 
 This example uses static WDS links, which are added to the mesh as ports when they become active. It uses two frequencies: one for the links between the access points, and one for the clients. Each access point therefore needs two wireless interfaces. One frequency for all connections also works, but interference can make it work worse.
 
@@ -194,11 +194,11 @@ ADDRESS TIME STATUS
 
 Router A wants to discover a path to C:
 
-![Router A floods a PREQ message through the mesh to find a path to Router C](./img/hwmpplus-mesh-02.webp)  
+![Router A floods a PREQ message through the mesh to find a path to Router C](../../../img/hwmpplus-mesh-02.webp)  
 
 Router C sends a unicast response to A:
 
-![Router C sends a unicast PREP message back to Router A through Router B](./img/hwmpplus-mesh-03.webp)
+![Router C sends a unicast PREP message back to Router A through Router B](../../../img/hwmpplus-mesh-03.webp)
 
 In reactive mode, HWMP+ is very much like AODV (Ad-hoc On-demand Distance Vector). All paths are discovered on-demand, by flooding Path Request (PREQ) messages in the network. The destination node or some router that has a path to the destination will reply with a Path Response (PREP). If the destination address belongs to a client, the AP the client is connected to serves as its proxy: it replies to PREQs on behalf of the client.
 
@@ -208,11 +208,11 @@ This mode is best suited for mobile networks, and/or when most of the communicat
 
 The root announces itself by flooding RANN:
 
-![The portal floods a RANN message to all mesh routers](./img/hwmpplus-mesh-04.webp)  
+![The portal floods a RANN message to all mesh routers](../../../img/hwmpplus-mesh-04.webp)  
 
 Internal nodes respond with PREGs:
 
-![The internal mesh routers send PREG messages back to the portal](./img/hwmpplus-mesh-05.webp)  
+![The internal mesh routers send PREG messages back to the portal](../../../img/hwmpplus-mesh-05.webp)  
 
 In proactive mode, there are some routers configured as portals. A portal is a router with interfaces to another network: an entry and exit point of the mesh network.
 
@@ -226,11 +226,11 @@ A proactive mode is best suited when most of the traffic goes between internal m
 
 Data flow path:
 
-![Data flowing along a path of four mesh routers](./img/hwmpplus-mesh-06.webp)
+![Data flowing along a path of four mesh routers](../../../img/hwmpplus-mesh-06.webp)
 
 After the link disappears, an error is propagated upstream:
 
-![A broken link on the data path and a PERR message sent upstream to the data source](./img/hwmpplus-mesh-07.webp)  
+![A broken link on the data path and a PERR message sent upstream to the data source](../../../img/hwmpplus-mesh-07.webp)  
 
 HWMP+ uses a Path Error (PERR) message to notify that a link has disappeared. The message is propagated to all upstream nodes up to the data source. The source on PERR reception restarts the path discovery process.
 
@@ -258,7 +258,7 @@ The protocol does not take into account how much of the link bandwidth is in use
 A. WDS networks usually are bridged, not routed. The ability to self-configure is important for mesh networks, and routing generally requires much more configuration than bridging. Of course, you can always run any L3 routing protocol over a bridged network, but for mesh networks that usually makes little sense.
 
 :::warning
-Since optimized layer-2 multicast forwarding is not included in the mesh protocol, it is better to avoid forwarding any multicast traffic (including OSPF) over meshed networks. If you need OSPF, then you have to configure [OSPF NBMA](./docs/user-guides/routing-and-networking-protocols/unicast/ospf/neighbour-relationship/#discovery-on-nbma-subnets) neighbors that use unicast mode instead.
+Since optimized layer-2 multicast forwarding is not included in the mesh protocol, it is better to avoid forwarding any multicast traffic (including OSPF) over meshed networks. If you need OSPF, then you have to configure [OSPF NBMA](../../user-guides/routing-and-networking-protocols/unicast/ospf/neighbour-relationship.md#discovery-on-nbma-subnets) neighbors that use unicast mode instead.
 :::
 
 **Q. What about performance/CPU requirements?**
@@ -304,7 +304,7 @@ Layer 2 bridging and routing setups are easy to get wrong and harder to debug th
 ### Problematic example 1: Ethernet switch inside a mesh
 
 *Router A is outside the mesh; all the rest of the routers are inside. For routers B, C, D, all interfaces are added as mesh ports*:
-![Router A outside the mesh connected through an Ethernet switch to Routers B and D, which are in the mesh with Router C](./img/hwmpplus-mesh-08.webp)
+![Router A outside the mesh connected through an Ethernet switch to Routers B and D, which are in the mesh with Router C](../../../img/hwmpplus-mesh-08.webp)
 
 Router A will not be able to communicate reliably with router C. The problem manifests itself when D is the designated router for Ethernet; if B takes this role, everything is OK. The main cause of the problem is MAC address learning on the Ethernet switch.
 
@@ -332,7 +332,7 @@ There is no problem if either:
 
 *Consider this (invalid) setup example*...*Routers A and B are inside the mesh, router C is outside. For routers A and B all interfaces are added as mesh ports:*
 
-![Router A and Router B in the mesh over WDS, and Router B wlan2 in station mode connected to Router C wlan1 in AP mode](./img/hwmpplus-mesh-09.webp)
+![Router A and Router B in the mesh over WDS, and Router B wlan2 in station mode connected to Router C wlan1 in AP mode](../../../img/hwmpplus-mesh-09.webp)
 
 It is not possible to bridge wlan1 and wlan2 on router B now. For WDS communications four address frames are used. This is because for wireless multihop forwarding you need to know the addresses of the intermediate hops, as well as the original sender and final receiver. In contrast, non-WDS 802.11 communication includes only three MAC addresses in a frame. That's why it's not possible to do multi-hop forwarding in station mode.
 

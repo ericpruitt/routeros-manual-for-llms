@@ -53,7 +53,7 @@ follow these quick steps to set up your device:
 
 ## Extension slots and ports
 
-![LtAP kit with the connector panel open, showing DC jack, USB, Ethernet, serial and SIM slots](./img/api_ltap-2hnd_r11e-lte7.jpg)
+![LtAP kit with the connector panel open, showing DC jack, USB, Ethernet, serial and SIM slots](../img/api_ltap-2hnd_r11e-lte7.jpg)
 
 - Built-in 2 GHz wireless access point module, AP/station/bridge/p2p modes are supported. Onboard PIF antennas built-in, as well as MMCX connectors for external antennas (software selectable).
 - Two miniPCIe slots and three SIM slots.
@@ -92,7 +92,7 @@ Make sure that the GPS package is installed on your device. Check by following c
 - Enabling - /system gps set enable=yes;
 - Setting antenna to external - /system gps set gps-antenna-select=external;
 - Checking configuration - /system gps print.
-Configuration information - [GPS manual, basic examples](./docs/mobile-networking/gps/#basic-examples)
+Configuration information - [GPS manual, basic examples](../docs/mobile-networking/gps.md#basic-examples)
 
 ## Powering
 

@@ -27,7 +27,7 @@ When the server has finished deploying, continue with the next step.
 1. Open the server's information page in the [Vultr customer portal](https://my.vultr.com/).
 2. Connect to the [web console](https://docs.vultr.com/vultr-web-console-faq).
 
-   ![The View Console button among the server controls in the Vultr customer portal](./img/vultr-02.webp)
+   ![The View Console button among the server controls in the Vultr customer portal](../../../../../img/vultr-02.webp)
 
 3. In the web console, download the CHR raw disk image to the server with `wget`. Set `VERSION` to
    the RouterOS version you want (see the [MikroTik download page](https://mikrotik.com/download/chr)).
@@ -72,7 +72,7 @@ Writing the image takes a few minutes. Continue when `dd` has finished.
 
 8. Enter the password that you set in step 5.
 
-The basic installation is complete. [Secure your router](./docs/getting-started/securing-your-router/), and see
-[First Time Configuration](./docs/getting-started/first-time-configuration/) to configure it for production use.
+The basic installation is complete. [Secure your router](../../../securing-your-router.md), and see
+[First Time Configuration](../../../first-time-configuration.md) to configure it for production use.
 Vultr also offers [VPC networks](https://docs.vultr.com/products/network/vpc-networks) and
 [firewall groups](https://docs.vultr.com/products/network/firewall-groups).

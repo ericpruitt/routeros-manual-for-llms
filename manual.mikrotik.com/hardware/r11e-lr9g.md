@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik R11e-LR9G: configuration, specifications and safety warnings. R11e-LR9G - LR mPCIe Gateway module.
 
-![R11e-LR9G](./img/api_r11e-lr9g.jpg)
+![R11e-LR9G](../img/api_r11e-lr9g.jpg)
 
 R11e-LR9G - LR mPCIe Gateway module. It can be integrated into a RouterBOARD product with mPCIe slot. Requires LR package installation to configure in RouterOS.
 

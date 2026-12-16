@@ -4,7 +4,7 @@
 
 ## [LHG R](https://mikrotik.com/product/rblhgr) (RBLHGR)
 
-![LHG R dish antenna with a honeycomb grid and bracket](./img/api_rblhgr.webp)
+![LHG R dish antenna with a honeycomb grid and bracket](../img/api_rblhgr.webp)
 
 LHG R without factory installed modem, you can choose your own solution.
 

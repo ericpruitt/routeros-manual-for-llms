@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik LtAP mini (RB912R-2nD-LTm): powering, ports, mounting, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. The LtAP mini is a wireless access...
 
-![LtAP mini](./img/api_rb912r-2nd-ltm.jpg)
+![LtAP mini](../img/api_rb912r-2nd-ltm.jpg)
 
 ## [LtAP mini](https://mikrotik.com/product/ltap_mini) (RB912R-2nD-LTm)
 
@@ -52,7 +52,7 @@ Alternatively, you can obtain a "DINrail Pro" - mounting bracket, designed to fi
 
 When mounting outdoors, ensure that any cable openings are directed downwards. Use a PoE injector and proper grounding. Recommended using Cat6 cable.
 
-![LtAP mini dimensional drawing with front, side and bottom views](./img/image2021-6-16_7-5-43.webp)
+![LtAP mini dimensional drawing with front, side and bottom views](../img/image2021-6-16_7-5-43.webp)
 
 *Warning! This equipment should be installed and operated with a minimum distance of 20 cm between the device and your body. The operation of this equipment in the residential environment could cause radio interference.*
 *The mounting and configuration of this device should be done by a qualified person.*
@@ -61,7 +61,7 @@ When mounting outdoors, ensure that any cable openings are directed downwards. U
 
 All voltages are in compliance with ES1 and max. PS2/LPS according to EN IEC 62368-1.
 
-| **Input Voltage** | DC plug: 8-30 VDC ![DC power jack polarity symbol: minus on the left, plus on the right, center pin](./img/power_supply_polarity_011.badge.webp) USB: 5 VDC PoE: 8-57 VDC |
+| **Input Voltage** | DC plug: 8-30 VDC ![DC power jack polarity symbol: minus on the left, plus on the right, center pin](../img/power_supply_polarity_011.badge.webp) USB: 5 VDC PoE: 8-57 VDC |
 | --- | --- |
 | **Input Power** | 9W |
 
@@ -127,7 +127,7 @@ To connect a GPS antenna, see "miniPCIe slot usage" step 10.
 
 **Supports - GPS, GLONASS, BeiDou, Galileo).**
 
-Configuration information - [GPS manual, basic examples](./docs/mobile-networking/gps/#basic-examples)
+Configuration information - [GPS manual, basic examples](../docs/mobile-networking/gps.md#basic-examples)
 
 The GPS uses an active antenna, connect only when power is turned off.
 

@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik Metal 52 ac (RBMetalG-52SHPacn): first-time setup, powering, mounting, configuration, reset button, accessories, antennas, specifications, safety warnings and regulatory compliance.
 
-![Metal 52 ac](./img/api_rbmetalg-52shpacn.jpg)
+![Metal 52 ac](../img/api_rbmetalg-52shpacn.jpg)
 
 ## [Metal 52 ac](https://mikrotik.com/product/RBMetalG-52SHPacn) (RBMetalG-52SHPacn)
 
@@ -23,9 +23,9 @@ The RBMetalG-52SHPacn Metal comes preinstalled in an outdoor case, with a built-
 
 ## Quickstart
 
-- Connect the antenna to the N-Male connector (see [Antenna usage](./hardware/metal-52-ac/#antenna-usage));
-- Open the cover of the Ethernet port (see [Opening Ethernet cover](./hardware/metal-52-ac/#opening-ethernet-cover));
-- Guide your cable through the cover and connect to the Ethernet port (see [Opening Ethernet cover](./hardware/metal-52-ac/#opening-ethernet-cover));
+- Connect the antenna to the N-Male connector (see [Antenna usage](#antenna-usage));
+- Open the cover of the Ethernet port (see [Opening Ethernet cover](#opening-ethernet-cover));
+- Guide your cable through the cover and connect to the Ethernet port (see [Opening Ethernet cover](#opening-ethernet-cover));
 - The device accepts 10-30 V Passive PoE from a PoE injector. The included injector should be connected with the "Data" end into a PC, the "Data + Power" port should be connected to the device, by using an Ethernet cable of the desired length (not included);
 - Use the provided rubber insulator to put on the Ethernet cable, and push it into the case opening, so that the opening is tightly closed;
 - Connect the device to the included PoE injector with an Ethernet cable to the data+power end;
@@ -77,7 +77,7 @@ If you wish to tighten the device to a pole, you can do it with the provided mou
 
 An electric tape can be used to increase friction between materials use it between clamps and the mounting surface. It will help to hold the device in place. The mounting hose clamp is provided with the package.
 
-![Metal 52 ac antenna on a pole with two hose clamps, arrows at the clamps and cable](./img/worddavf5a8cf421819be79f2a5417d747f35e8.webp)
+![Metal 52 ac antenna on a pole with two hose clamps, arrows at the clamps and cable](../img/worddavf5a8cf421819be79f2a5417d747f35e8.webp)
 
 - Guide hose clamp through the opening on the back of the device.
 - Attach to the pole or mast.
@@ -90,7 +90,7 @@ Warning! This equipment should be installed and operated with a minimum distance
 
 ## Opening Ethernet cover
 
-![Metal 52 ac with the Ethernet cover opened](./img/worddav8f4f2884da477614d5663d2acf605a67.webp)
+![Metal 52 ac with the Ethernet cover opened](../img/worddav8f4f2884da477614d5663d2acf605a67.webp)
 
 - To open the cover, release clips for both fasteners and cover will be free to open.
 - Guide your Ethernet cable through the rubber seal in the cover opening.
@@ -100,7 +100,7 @@ Warning! This equipment should be installed and operated with a minimum distance
 
 Attach antenna by screwing it to the connector located on the device.
 
-![Metal 52 ac antenna connector on the device](./img/worddav92a3a3aca28e0514117bff8b914d1056.webp)
+![Metal 52 ac antenna connector on the device](../img/worddav92a3a3aca28e0514117bff8b914d1056.webp)
 
 Please connect and disconnect the antenna, when the device is turned off!
 

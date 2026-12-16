@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik NetMetal-series: first-time setup, powering, ports, mounting, configuration, buttons and regulatory compliance. The NetMetal is a solid and waterproof outdoor device.
 
-![NetMetal-series](./img/api_rb922uags-5hpacd-nm.jpg)
+![NetMetal-series](../img/api_rb922uags-5hpacd-nm.jpg)
 
 ## [NetMetal 5](https://mikrotik.com/product/RB922UAGS-5HPacD-NM) (RB922UAGS-5HPacD-NM)
 

@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik L14G-2ax-BT5-LR8&EG800K (KNOT Gateway LR8): first-time setup, powering, mounting, configuration, reset button, accessories, specifications and safety warnings. KNOT Gateway LR8 –...
 
-![KNOT Gateway HL9 with the lower part open, showing the board and Ethernet port](./img/knot_gateway_lr8_01.webp) ![KNOT Gateway HL9 closed, white cylindrical outdoor case](./img/knot_gateway_lr8_02.webp)
+![KNOT Gateway HL9 with the lower part open, showing the board and Ethernet port](../img/knot_gateway_lr8_01.webp) ![KNOT Gateway HL9 closed, white cylindrical outdoor case](../img/knot_gateway_lr8_02.webp)
 
 ## [KNOT Gateway LR8](https://mikrotik.com/product/knot_gateway_lr8) (L14G-2ax-BT5-LR8&EG800K)
 
@@ -72,15 +72,15 @@ The device is designed for outdoor use and can be mounted on either a wall or a 
 - Drill 6 mm holes corresponding to the mounting points on the back of the device, including additional holes for the security/locking points;
 - Insert screws into the anchors, leaving approximately 10 mm of the screw heads exposed;
 
-![KNOT Gateway HL9 wall mounting: screws in anchors with the head about 10 mm out, marked B](./img/knot_gateway_lr8_mount_03.png)
+![KNOT Gateway HL9 wall mounting: screws in anchors with the head about 10 mm out, marked B](../img/knot_gateway_lr8_mount_03.png)
 
 - Position the device and align it with the mounting points;
 
-![KNOT Gateway HL9 attachment points with distances 80 mm, 94 mm and 63 mm](./img/knot_gateway_lr8_mount_02.png)
+![KNOT Gateway HL9 attachment points with distances 80 mm, 94 mm and 63 mm](../img/knot_gateway_lr8_mount_02.png)
 
 - Secure the device to the wall by tightening the screws.
 
-![KNOT Gateway HL9 attachment points marked and anchors installed, with screws marked A](./img/knot_gateway_lr8_mount_04.png) ![KNOT Gateway HL9 mounting hardware: 2x 30 mm screw A, 2x 40 mm screw B, 4x anchors, 2x clamps](./img/knot_gateway_lr8_mount_01.png)
+![KNOT Gateway HL9 attachment points marked and anchors installed, with screws marked A](../img/knot_gateway_lr8_mount_04.png) ![KNOT Gateway HL9 mounting hardware: 2x 30 mm screw A, 2x 40 mm screw B, 4x anchors, 2x clamps](../img/knot_gateway_lr8_mount_01.png)
 
 ### To mount the device on a pole
 
@@ -88,7 +88,7 @@ The device is designed for outdoor use and can be mounted on either a wall or a 
 - Position the device against the pole and wrap the clamps around the pole;
 - Tighten the clamps to secure the device firmly in place.
 
-![KNOT Gateway HL9 on a pole secured with two clamps](./img/knot_gateway_lr8_mount_05.png)
+![KNOT Gateway HL9 on a pole secured with two clamps](../img/knot_gateway_lr8_mount_05.png)
 
 :::warning
 This equipment should be installed and operated with a minimum distance of 20 cm between the device and your body. The operation of this equipment in the residential environment could cause radio interference.
@@ -113,7 +113,7 @@ The maximum power consumption can reach up to 9 W.
 
 Sub-menu: `/interface lte`
 
-For band selection, roaming, or advanced options, please refer to the [LTE/5G manual](./docs/mobile-networking/lte-5g/).
+For band selection, roaming, or advanced options, please refer to the [LTE/5G manual](../docs/mobile-networking/lte-5g.md).
 
 ## Reset button
 
@@ -121,7 +121,7 @@ The reset button has three functions:
 
 - Hold this button during boot time until the green LED light starts flashing, release the button to reset RouterOS configuration.
 - Keep holding the reset button until the LED turns solid, then release it to enable CAP mode. The device will then start searching for a CAPsMAN server.
-- To reinstall RouterOS using the [Netinstall](./docs/tags/netinstall/) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
+- To reinstall RouterOS using the [Netinstall](../docs/getting-started/installation-and-upgrade/netinstall.md) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
   - **Regular Booter:** To enter etherboot mode, press the **Reset** button after powering on the device and waiting 1–2 seconds.
   - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation via **Netinstall**.
 

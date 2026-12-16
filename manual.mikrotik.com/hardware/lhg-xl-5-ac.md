@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik LHG XL 5 ac (RBLHGG-5acD-XL): first-time setup, ports, mounting, buttons, safety warnings and regulatory compliance. Dual chain Long Range 27dBi 5GHz CPE/Point-to-Point Integrated Antenna...
 
-![LHG XL 5 ac](./img/api_rblhgg-5acd-xl.jpg)
+![LHG XL 5 ac](../img/api_rblhgg-5acd-xl.jpg)
 
 ## [LHG XL 5 ac](https://mikrotik.com/product/lhg_xl_5_ac) (RBLHGG-5acD-XL)
 
@@ -158,7 +158,7 @@ Hereby, Mikrotīkls SIA declares that the radio equipment type RBLHGG-5acD-XL is
 
 ### Frequency bands terms of use
 
-| ![Notice symbol: a book with an exclamation mark](./img/worddav45e771ebdd73801e27f4fe1189e716b5.badge.webp) Frequency range (**for applicable models**) | Channels used | Maximum Output Power (EIRP) | Restriction |
+| ![Notice symbol: a book with an exclamation mark](../img/worddav45e771ebdd73801e27f4fe1189e716b5.badge.webp) Frequency range (**for applicable models**) | Channels used | Maximum Output Power (EIRP) | Restriction |
 | --- | --- | --- | --- |
 | 5470-5725 MHz | 100 - 140 | 27 dBm | Without any restriction to use in all EU Member States |
 

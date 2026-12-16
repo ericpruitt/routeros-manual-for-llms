@@ -9,7 +9,7 @@
 
 :::
 
-![PWR-LINE AP](./img/api_pwr-line-ap.webp)
+![PWR-LINE AP](../img/api_pwr-line-ap.webp)
 
 The PWR-LINE AP is a small wireless access point with a single Ethernet port, a built-in 2.4 GHz 802.11b/g/n WiFi access point, and integrated PWR-LINE support. It is an accessory to your existing network for places where your signal or your cable cannot reach, for example homes with thick walls. Plug the main unit into one of the LAN ports of your MikroTik router and add another one further in your premises. The units link together through the power lines, so you extend wireless coverage without installing LAN cables. You can install up to eight PWR-LINE devices. See the [PWR-LINE AP product page](https://mikrotik.com/product/pwr_line_ap) for full specifications and brochures.
 
@@ -36,7 +36,7 @@ The device is configured as a bridge to extend your LAN network. By default, it 
 3. Place other PWR-LINE AP devices in any sockets in the same power circuit, up to eight devices;
 4. Use the WinBox "**Neighbors**" tab to discover the addresses of the PWR-LINE units;
 5. There is no password by default, so you are logged in automatically (or, for some models, check user and wireless passwords on the sticker). Set up your WiFi password and your country, to make sure local regulations are observed;
-6. To pair devices over the electrical lines, see [Sync button](./hardware/pwr-line-ap/#sync-button).
+6. To pair devices over the electrical lines, see [Sync button](#sync-button).
 
 ## Powering
 

@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik ATLGM&RG520F-EU: first-time setup, powering, ports, mounting, configuration, reset button, accessories and safety warnings. Our first outdoor 5G device with built-in eSIM support,...
 
-![ATLGM&RG520F-EU](./img/api_atlgm_rg520f-eu.jpg)
+![ATLGM&RG520F-EU](../img/api_atlgm_rg520f-eu.jpg)
 
 ## [ATL 5G R16](https://mikrotik.com/product/atl_5g_r16) (ATLGM&RG520F-EU)
 
@@ -40,7 +40,7 @@ Our first outdoor 5G device with built-in eSIM support, powerful directional ant
 - By upgrading your RouterOS software to the latest version, you can ensure optimal performance, stability, and security updates;
 - Set up your router password.
 
-![ATLGM&RG520F-EU connection to a PoE injector, power outlet and computer](./img/lmt_atl_poe.webp)
+![ATLGM&RG520F-EU connection to a PoE injector, power outlet and computer](../img/lmt_atl_poe.webp)
 
 ## Powering
 
@@ -121,7 +121,7 @@ By default the device is configured to use the SIM slot. To use the on-board eSI
 
 A single eSIM chip can store multiple eSIM profiles, the maximum profile count depends on the eSIM chip used.
 
-See the [LTE eSIM](./docs/mobile-networking/lte-5g/#lte-esim) page for details.
+See the [LTE eSIM](../docs/mobile-networking/lte-5g.md#lte-esim) page for details.
 
 ## Reset button
 

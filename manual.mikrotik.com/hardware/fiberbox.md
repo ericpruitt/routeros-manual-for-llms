@@ -4,7 +4,7 @@
 
 ## FiberBox (CRS105-5S-FB)
 
-![FiberBox (CRS105-5S-FB) outdoor enclosure, front view](./img/api_crs305-1g-4s_out.jpg)
+![FiberBox (CRS105-5S-FB) outdoor enclosure, front view](../img/api_crs305-1g-4s_out.jpg)
 
 The Fiberbox is an outdoor switch with five SFP ports, ideal for locations where distance is restricting the use of regular ethernet cables. The device is weatherproof and comes with a hose clamp and zip ties, ready to be installed on high masts and towers. See the [FiberBox product page](https://mikrotik.com/product/fiberbox) for full specifications and brochures.
 
@@ -22,7 +22,7 @@ It is the customer's responsibility to follow local country regulations, includi
 
 ## Quickstart
 
-![FiberBox with the cover open, showing the SFP ports and board](./img/image2020-2-20_14-18-32.webp)
+![FiberBox with the cover open, showing the SFP ports and board](../img/image2020-2-20_14-18-32.webp)
 
 The default configuration utilizes switch chip features to configure the dumb switch. All ethernet ports are added to the switch group and the default IP address 192.168.88.1/24.
 
@@ -37,11 +37,11 @@ We recommend using Cat6 shielded cable for our devices.
 
 Use a steel clamp to guide through the back of the device.
 
-![FiberBox rear with the pole mounting plate, for the steel clamp](./img/image2020-2-20_14-17-28.webp)
+![FiberBox rear with the pole mounting plate, for the steel clamp](../img/image2020-2-20_14-17-28.webp)
 
 Attach to the pole and secure by tightening firmly.
 
-![FiberBox mounted on a pole](./img/image2020-2-20_14-17-15.webp)
+![FiberBox mounted on a pole](../img/image2020-2-20_14-17-15.webp)
 
 ## Powering
 

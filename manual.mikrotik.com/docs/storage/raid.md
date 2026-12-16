@@ -1,12 +1,12 @@
 # RAID
 
 :::info
-This feature requires the `rose-storage` package; see [Storage](./docs/storage.md).
+This feature requires the `rose-storage` package; see [Storage](../storage.md).
 :::
 
 RAID (Redundant Array of Independent Disks) stores data on multiple drives and combines them into one logical disk, for better performance, better protection against disk failures, or both.
 
-RouterOS supports software RAID levels 0, 1, 4, 5, 6, linear, and nested RAID (a RAID array made of other RAID arrays). When a member of a redundant array fails, the array keeps working in a degraded state. With a [hot spare](./docs/storage/raid/hot-spare.md), the rebuild starts on the spare at once; otherwise, [replace the failed disk](./docs/storage/raid/#replace-a-failed-disk).
+RouterOS supports software RAID levels 0, 1, 4, 5, 6, linear, and nested RAID (a RAID array made of other RAID arrays). When a member of a redundant array fails, the array keeps working in a degraded state. With a [hot spare](raid/hot-spare.md), the rebuild starts on the spare at once; otherwise, [replace the failed disk](#replace-a-failed-disk).
 
 - [Set a hot spare disk](raid/hot-spare.md): This page explains how to configure a hot spare disk for a RAID array in RouterOS, enabling automatic rebuild on disk failure by assigning a spare disk to the RAID setup.
 - [Moving your RAID array to a different device](raid/moving-array.md): This page explains how to move a RAID 5 array from an old device to a new one by creating the RAID on the new device, ejecting disks from the old device, and transferring them to the new device where RouterOS automatically recognises and mounts the array.
@@ -123,43 +123,43 @@ Make sure you configure your e-mail server's settings under `/tool/e-mail` and c
 
 All data is written evenly over all disks in this RAID, this configuration does not provide any fault tolerance but provides best performance.
 
-![RAID 0 diagram: data striped across disks](./img/raid-01.webp)
+![RAID 0 diagram: data striped across disks](../../img/raid-01.webp)
 
 ### RAID 1
 
 The same data is written to all drives (data is mirrored), this configuration provides best fault tolerance, but performance-wise write speeds will be equal to the slowest disk used in the array.
 
-![RAID 1 diagram: data mirrored between disks](./img/raid-02.webp)
+![RAID 1 diagram: data mirrored between disks](../../img/raid-02.webp)
 
 ### RAID 4
 
 Block-level data is striped across data disks, with parity bits stored on a dedicated disk. Performance will be limited to the parity writing speed.
 
-![RAID 4 diagram: block-level striping with dedicated parity disk](./img/raid-03.webp)
+![RAID 4 diagram: block-level striping with dedicated parity disk](../../img/raid-03.webp)
 
 ### RAID 5
 
 Block-level data is striped evenly over the available disks. It can be recovered from 1 disk failure.
 
-![RAID 5 diagram: block-level striping with distributed parity](./img/raid-04.webp)
+![RAID 5 diagram: block-level striping with distributed parity](../../img/raid-04.webp)
 
 ### RAID 6
 
 Block-level data is striped evenly over the available disks. It can be recovered from 2 disk failures.
 
-![RAID 6 diagram: block-level striping with double distributed parity](./img/raid-05.webp)
+![RAID 6 diagram: block-level striping with double distributed parity](../../img/raid-05.webp)
 
 ### RAID linear
 
 Data is appended over multiple disks combining them into a single large disk. Provides no redundancy and is limited to the single disk read/write speed.
 
-![RAID linear diagram: data appended across disks](./img/raid-06.webp)
+![RAID linear diagram: data appended across disks](../../img/raid-06.webp)
 
 ### Nested RAID
 
 Combination of multiple RAID configurations into another RAID. For example RAID 10 (RAID 1+0) combines disk mirroring (RAID 1) and disk striping (RAID 0)
 
-![Nested RAID diagram: RAID 1+0 combining mirroring and striping](./img/raid-07.webp)
+![Nested RAID diagram: RAID 1+0 combining mirroring and striping](../../img/raid-07.webp)
 
 ### Create a nested RAID 10 array
 

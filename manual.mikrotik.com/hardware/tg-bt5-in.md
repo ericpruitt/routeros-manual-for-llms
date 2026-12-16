@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik TG-BT5-IN: safety warnings and regulatory compliance. TG-BT5-IN is ready to use Bluetooth Tag with a preinstalled battery.
 
-![TG-BT5-IN](./img/api_tg-bt5-in.jpg)
+![TG-BT5-IN](../img/api_tg-bt5-in.jpg)
 
 TG-BT5-IN is ready to use Bluetooth Tag with a preinstalled battery. The software manual you can find under each product in the Support and Downloads sections https://mikrotik.com/products. See the [TG-BT5-IN product page](https://mikrotik.com/product/tg_bt5_in) for full specifications and brochures.
 
@@ -22,7 +22,7 @@ MikroTik Tag advertisement formats
 
 ## Indoor slim rectangular shape - TG-BT5-IN
 
-![TG-BT5-IN white slim rectangular Bluetooth tag](./img/image2021-9-9_8-56-45.badge.webp)
+![TG-BT5-IN white slim rectangular Bluetooth tag](../img/image2021-9-9_8-56-45.badge.webp)
 
 - Temperature range -20..+60°C.
 - Built-in accelerometer.
@@ -71,7 +71,7 @@ When the device wakes from the factory sleep for the first time, it has this def
 
 The magnet is used on the reed switch to change the tag's operating modes as described above. As soon as the magnet is detected (the reed switch is activated), the LED will start flashing for the next 5 seconds (first 5 seconds) and, then, stop. It can help you identify that 5 seconds have passed and that you can remove the magnet to enter configuration mode.
 
-![TG-BT5-IN tag back label, plain and with a metal disc placed on it and the LED lit green](./img/image2021-3-9_11-7-7.webp)
+![TG-BT5-IN tag back label, plain and with a metal disc placed on it and the LED lit green](../img/image2021-3-9_11-7-7.webp)
 
 ## Initial steps
 

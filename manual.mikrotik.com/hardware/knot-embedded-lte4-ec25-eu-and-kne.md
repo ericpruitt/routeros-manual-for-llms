@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik KNOT Embedded LTE4 EC25-EU&KNe: first-time setup, powering, mounting, configuration, buttons, accessories and specifications. KNOT Embedded LTE4 is a tiny but powerful industrial LTE...
 
-![KNOT Embedded LTE4 EC25-EU&KNe](./img/api_ec25-eu_kne.jpg)
+![KNOT Embedded LTE4 EC25-EU&KNe](../img/api_ec25-eu_kne.jpg)
 
 ## [KNOT Embedded LTE4](https://mikrotik.com/product/knot_embedded_lte4) (EC25-EU&KNe)
 

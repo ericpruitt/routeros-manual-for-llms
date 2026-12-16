@@ -11,13 +11,13 @@ graph LR
     s --- lan["Office network10.1.202.0/24"]
 ```
 
-To let users log in with a user name and a password in place of a certificate for each device, see [Road warrior with EAP and User Manager](./docs/virtual-private-networks/ipsec/road-warrior-ikev2-eap/).
+To let users log in with a user name and a password in place of a certificate for each device, see [Road warrior with EAP and User Manager](road-warrior-ikev2-eap.md).
 
 ## Server
 
 ### Certificates
 
-The server needs a certificate, and each client needs one. This example makes them on the router with its own certificate authority (CA); you can also use a separate CA. [Certificates](./docs/authentication-authorization-accounting/certificates/) explains the commands.
+The server needs a certificate, and each client needs one. This example makes them on the router with its own certificate authority (CA); you can also use a separate CA. [Certificates](../../authentication-authorization-accounting/certificates.md) explains the commands.
 
 The server certificate must meet these conditions, or some clients do not connect:
 
@@ -71,7 +71,7 @@ Add a peer that listens for all IKEv2 connections, and an identity that accepts 
     mode-config=ike2-conf policy-template-group=ike2-policies
 ```
 
-In the firewall, accept IKE and ESP from the internet: see [Firewall and routing for IPsec](./docs/virtual-private-networks/ipsec/firewall-and-routing/) for the rules.
+In the firewall, accept IKE and ESP from the internet: see [Firewall and routing for IPsec](firewall-and-routing.md) for the rules.
 
 When a client is connected, the server shows it with the name of its certificate and the address that it got:
 
@@ -105,7 +105,7 @@ Add an identity that matches the certificate:
 ```
 
 :::warning
-If the ID that a client sends (ID\_i) does not match its certificate, the server finds no identity for it. See `remote-id` in the [identity reference](./docs/cli-reference/ip/ipsec/identity/).
+If the ID that a client sends (ID\_i) does not match its certificate, the server finds no identity for it. See `remote-id` in the [identity reference](../../cli-reference/ip/ipsec/identity.md).
 :::
 
 ### Split tunnel and DNS
@@ -143,7 +143,7 @@ Most clients take a PKCS12 file, which has the certificate and its private key:
     export-passphrase=Example-p12-pass-1 file-name=rw-client1
 ```
 
-The file `rw-client1.p12` is now in the [files](./docs/system-information-and-utilities/files/) of the router. A PKCS12 file also has the CA certificate, but some systems do not install it from there. Export the CA certificate separately for them:
+The file `rw-client1.p12` is now in the [files](../../system-information-and-utilities/files.md) of the router. A PKCS12 file also has the CA certificate, but some systems do not install it from there. Export the CA certificate separately for them:
 
 ```ros
 /certificate/export-certificate ca file-name=ca
@@ -265,11 +265,11 @@ The address that the server gives must not be inside a local network of the clie
 
 Open the PKCS12 file on the Windows computer and follow the steps to install the certificate. Select the **Local Machine** store.
 
-![The Windows certificate import wizard with the Local Machine store selected](./img/ipsec-08.webp)
+![The Windows certificate import wizard with the Local Machine store selected](../../../img/ipsec-08.webp)
 
 In **Network and Internet** settings, open **VPN** and add a connection: give it a name, the address of the server, and select **IKEv2** as the VPN type. Then open the properties of the connection in the **Network and Sharing Center**, and on the **Security** tab select **Use machine certificates**.
 
-![The Security tab of the VPN connection with Use machine certificates selected](./img/ipsec-09.webp)
+![The Security tab of the VPN connection with Use machine certificates selected](../../../img/ipsec-09.webp)
 
 Windows 10 is compatible with the following Phase 1 (profiles) and Phase 2 (proposals) proposal sets:
 
@@ -302,11 +302,11 @@ Windows 10 is compatible with the following Phase 1 (profiles) and Phase 2 (prop
 
 Open the PKCS12 file on the Mac and install the certificate in the **System** keychain. The CA certificate is self-signed, so mark it as trusted by hand: in the Keychain Access application, find the certificate under **System** and set it to **Always Trust**.
 
-![The CA certificate in Keychain Access set to Always Trust](./img/ipsec-10.webp)
+![The CA certificate in Keychain Access set to Always Trust](../../../img/ipsec-10.webp)
 
 In **System Preferences**, open **Network** and add a configuration with the **+** button: interface **VPN**, VPN type **IKEv2**. **Remote ID** must be the common name or the subject alternative name of the server certificate. **Local ID** can be empty. In **Authentication Settings** select **None** and choose the client certificate.
 
-![The macOS VPN settings with the server address, the remote ID and the client certificate](./img/ipsec-11.webp)
+![The macOS VPN settings with the server address, the remote ID and the client certificate](../../../img/ipsec-11.webp)
 
 macOS is compatible with the following Phase 1 (profiles) and Phase 2 (proposals) proposal sets:
 
@@ -330,11 +330,11 @@ macOS is compatible with the following Phase 1 (profiles) and Phase 2 (proposals
 
 iOS does not install the CA certificate from a PKCS12 file, so send the CA certificate to the device as a separate PEM file. Open both files on the device and install the certificates. Then mark the CA certificate as trusted in **Settings**, **General**, **About**, **Certificate Trust Settings**. Check in **Settings**, **General**, **Profiles** that both certificates are shown as verified.
 
-![The installed certificates on iOS shown as verified](./img/ipsec-12.webp)
+![The installed certificates on iOS shown as verified](../../../img/ipsec-12.webp)
 
 In **Settings**, **General**, **VPN**, add a configuration. **Remote ID** must be the common name or the subject alternative name of the server certificate. **Local ID** can be empty.
 
-![The iOS VPN configuration with the server, the remote ID and the certificate](./img/ipsec-13.webp)
+![The iOS VPN configuration with the server, the remote ID and the certificate](../../../img/ipsec-13.webp)
 
 iOS is compatible with the following Phase 1 (profiles) and Phase 2 (proposals) proposal sets:
 
@@ -362,7 +362,7 @@ An iOS device that is connected to the VPN over Wi-Fi can go to sleep and discon
 
 Use the strongSwan application from the Google Play Store. Copy the PKCS12 file to the device. In strongSwan, add a VPN profile, enter the address of the server and select **IKEv2 Certificate** as the VPN type. For the user certificate, press **Install** and select the PKCS12 file. Save the profile and press it to connect.
 
-![The strongSwan VPN profile on Android with the server address and the certificate](./img/ipsec-14.webp)
+![The strongSwan VPN profile on Android with the server address and the certificate](../../../img/ipsec-14.webp)
 
 You can specify custom encryption settings in strongSwan by ticking the "Show advanced settings" checkbox. StrongSwan by default is compatible with the following Phase 1 (profiles) and Phase 2 (proposals) proposal sets:
 
@@ -438,7 +438,7 @@ RouterOS does not support IKEv2 reauthentication (RFC 4478). If strongSwan shows
 
 ## Read more
 
-- [IPsec](./docs/virtual-private-networks/ipsec/): how IKE works, the menus, the algorithms
-- [Road warrior with EAP and User Manager](./docs/virtual-private-networks/ipsec/road-warrior-ikev2-eap/)
-- [Certificates](./docs/authentication-authorization-accounting/certificates/)
-- [Troubleshooting](./docs/virtual-private-networks/ipsec/troubleshooting/)
+- [IPsec](../ipsec.md): how IKE works, the menus, the algorithms
+- [Road warrior with EAP and User Manager](road-warrior-ikev2-eap.md)
+- [Certificates](../../authentication-authorization-accounting/certificates.md)
+- [Troubleshooting](troubleshooting.md)

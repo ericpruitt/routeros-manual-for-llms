@@ -3,23 +3,30 @@
 The Precision Time Protocol (PTP, IEEE 1588-2008, also known as PTPv2) synchronizes clocks across a local network, which matters in telecommunications, broadcast, audio production and industrial automation. MikroTik's implementation features:
 
 - Two-step Ordinary Clock and Boundary Clock; as a slave, RouterOS synchronizes to both one-step and two-step masters without any configuration.
-- End-to-End (E2E) Transparent Clock (RouterOS 7.27 or newer), on supported devices (see [supported devices](./docs/system-information-and-utilities/precision-time-protocol/#supported-devices)).
+- End-to-End (E2E) Transparent Clock (RouterOS 7.27 or newer), on supported devices (see [supported devices](#supported-devices)).
 - Hardware timestamping, which brings clock synchronization into the nanosecond range.
 - IPv4 and Layer 2 multicast transport modes.
 - End-to-End (E2E) and Peer-to-Peer (P2P) delay mechanisms.
 - Profiles: 802.1AS (AVB/TSN, per IEEE 802.1AS-2020), AES67 (audio over IP), G.8275.1 (telecom frequency and phase synchronization) and SMPTE 2059 (professional broadcast).
 
 :::info
-PTP support is hardware dependent; see [supported devices](./docs/system-information-and-utilities/precision-time-protocol/#supported-devices). Devices not listed there do not have the `/system/ptp` menu at all. The MGMT (management) port is not supported for PTP on any device; "all ports" refers to all data interfaces, excluding the MGMT port.
+PTP support is hardware dependent; see [supported devices](#supported-devices). Devices not listed there do not have the `/system/ptp` menu at all. The MGMT (management) port is not supported for PTP on any device; "all ports" refers to all data interfaces, excluding the MGMT port.
 :::
 
 ## Clock roles
 
-Every PTP clock takes one of these roles in a network:
+A PTP network is built from these clocks:
 
-- An ordinary clock is an end device with a single PTP port; it is either a grandmaster that provides time or a slave that synchronizes to a grandmaster.
-- A boundary clock has more than one PTP port: one port synchronizes to the grandmaster, the other ports act as masters towards downstream clocks and forward time to them.
-- A transparent clock does not synchronize its own clock; it measures the time each PTP message spends in the device and forwards the message (see [transparent clock](./docs/system-information-and-utilities/precision-time-protocol/#transparent-clock)).
+- **Grandmaster clock (GM)**: the time source of the PTP domain. It is not a separate kind of device: the best master clock algorithm (BMCA, below) elects one clock as grandmaster, and every other clock synchronizes to it.
+- **Ordinary clock (OC)**: a clock with a single PTP port. It is either the grandmaster or a slave.
+- **Boundary clock (BC)**: a clock with more than one PTP port. One port is a slave towards the grandmaster; the other ports are masters towards downstream clocks. A boundary clock ends the synchronization path from its master and starts a new one towards its slaves.
+- **Transparent clock (TC)**: does not synchronize its own clock. It forwards PTP messages and adds the time each message spent inside the device (residence time) to the message, so the downstream clock can remove it (see [transparent clock](#transparent-clock)).
+
+RouterOS runs as a two-step ordinary clock or boundary clock, and as an E2E transparent clock on the devices marked in [supported devices](#supported-devices).
+
+![PTP clock roles: a grandmaster feeds a boundary clock, which feeds an ordinary clock directly and a second ordinary clock through a transparent clock](../../img/precision-time-protocol-clock-roles.svg#gh-light-mode-only)![PTP clock roles: a grandmaster feeds a boundary clock, which feeds an ordinary clock directly and a second ordinary clock through a transparent clock](../../img/precision-time-protocol-clock-roles_dark.svg#gh-dark-mode-only)
+
+M and S mark the master and slave port of each link. The ordinary clock behind the transparent clock is a slave of the boundary clock: the transparent clock has no master or slave port of its own, it only forwards and corrects the messages between them.
 
 The grandmaster is elected with the best master clock algorithm (BMCA). With `role=bmca` on a port, the port compares announcement messages from its neighbors and picks a master or slave role. Clocks are compared on these attributes of the grandmaster, in this order, and the lower value wins at the first difference:
 
@@ -30,11 +37,66 @@ The grandmaster is elected with the best master clock algorithm (BMCA). With `ro
 5. `priority2`
 6. Clock identity (tie-breaker)
 
-`priority1` and `priority2` are the values you set; the other attributes come from the grandmaster clock's quality. The G.8275.1 profile uses its own election rules, where `priority1` is fixed. Both values, like `domain`, are set in [`/system/ptp`](./docs/cli-reference/system/ptp/). A domain separates independent PTP instances sharing the same network. Instead of letting BMCA decide, you can force a port's role with the `role` property in [`/system/ptp/port`](./docs/cli-reference/system/ptp/port/#role): `role=master` or `role=slave` pins the role and disables the BMCA decision on that port. A static role hierarchy suits networks where the clock hierarchy must not change, for example industrial networks, and PTP devices that do not implement BMCA.
+`priority1` and `priority2` are the values you set; the other attributes come from the grandmaster clock's quality.
+
+The G.8275.1 profile uses its own election rules (the Alternate BTCA of ITU-T G.8275.1). `priority1` is fixed at 128 and is not compared. Clocks are compared in this order, and the lower value wins at the first difference:
+
+1. Clock class
+2. Clock accuracy
+3. Clock variance (`offsetScaledLogVariance`)
+4. `priority2`
+5. Local priority of the receiving port (`localPriority`)
+6. Clock identity (tie-breaker)
+
+RouterOS does not offer a `localPriority` setting.
+
+`priority1` and `priority2`, like `domain`, are set in [`/system/ptp`](../cli-reference/system/ptp.md). A domain separates independent PTP instances sharing the same network. Instead of letting BMCA decide, you can force a port's role with the `role` property in [`/system/ptp/port`](../cli-reference/system/ptp/port.md#role): `role=master` or `role=slave` pins the role and disables the BMCA decision on that port. A static role hierarchy suits networks where the clock hierarchy must not change, for example industrial networks, and PTP devices that do not implement BMCA.
+
+## How PTP synchronizes
+
+A slave synchronizes to its master by exchanging four messages. The master and the slave record, in hardware, the exact time each timed message leaves or arrives: these are the four timestamps t1 to t4. t1 and t4 are read from the master's clock, t2 and t3 from the slave's clock.
+
+1. The master sends a **Sync** message. t1 is the time it left the master.
+2. t2 is the time the Sync message arrived at the slave.
+3. The master sends a **Follow_Up** message that carries t1 to the slave (two-step mode).
+4. The slave sends a **Delay_Req** message. t3 is the time it left the slave.
+5. t4 is the time the Delay_Req message arrived at the master. The master returns t4 to the slave in a **Delay_Resp** message.
+
+![PTP message exchange: Sync and Follow_Up from master to slave, Delay_Req from slave to master and Delay_Resp back, with the timestamps t1 to t4 on each clock's time axis and the timestamps the slave knows after each message](../../img/precision-time-protocol-message-exchange.svg#gh-light-mode-only)![PTP message exchange: Sync and Follow_Up from master to slave, Delay_Req from slave to master and Delay_Resp back, with the timestamps t1 to t4 on each clock's time axis and the timestamps the slave knows after each message](../../img/precision-time-protocol-message-exchange_dark.svg#gh-dark-mode-only)
+
+Time runs downwards on each clock. The arrows slope because every message takes time to cross the link: that time is the path delay PTP measures. Solid arrows are the timed messages; dashed arrows only carry a timestamp to the slave.
+
+The slave computes the mean path delay and its offset from the four timestamps:
+
+```text
+mean path delay = ((t2 - t1) + (t4 - t3)) / 2
+offset          = (t2 - t1) - mean path delay
+```
+
+The slave corrects its clock by the offset. `/system/ptp/monitor` shows the result as `offset` and the measured delay as `slave-port-delay` (see [monitor synchronization](#monitor-synchronization)).
+
+:::note
+The calculation assumes the delay is the same in both directions. If the two directions differ by d, the slave's time is off by d/2, and PTP cannot see this error.
+:::
+
+A transparent clock on the path adds its residence time to the correction field of the Sync (or Follow_Up) and Delay_Req messages, and the slave removes it, so time spent queued inside the switch is not counted as path delay.
+
+### One-step and two-step
+
+A two-step master sends t1 in a separate Follow_Up message, while a one-step master writes t1 into the Sync message itself and sends no Follow_Up. RouterOS sends two-step. As a slave, RouterOS synchronizes to one-step and two-step masters without any configuration.
+
+### Delay mechanisms: E2E and P2P
+
+| Mechanism | Messages | What is measured |
+| :-- | :-- | :-- |
+| E2E (end-to-end) | `Delay_Req`, `Delay_Resp` | The slave measures the delay of the whole path to its master, as in the diagram above. |
+| P2P (peer-to-peer) | `Pdelay_Req`, `Pdelay_Resp`, `Pdelay_Resp_Follow_Up` | Every port measures the delay of its own link to the directly connected neighbor, in both master and slave state. |
+
+In RouterOS, the 802.1AS profile uses P2P and the other profiles E2E (`delay-mode=auto`). The G.8275.1 profile allows E2E only. Every clock on a path must use the same mechanism.
 
 ## Configure PTP
 
-Configuration has two steps: create a PTP profile in [`/system/ptp`](./docs/cli-reference/system/ptp/), then assign the ports that participate in it in [`/system/ptp/port`](./docs/cli-reference/system/ptp/port/).
+Configuration has two steps: create a PTP profile in [`/system/ptp`](../cli-reference/system/ptp.md), then assign the ports that participate in it in [`/system/ptp/port`](../cli-reference/system/ptp/port.md).
 
 Create a profile instance (this example uses the 802.1AS profile):
 
@@ -44,9 +106,19 @@ Create a profile instance (this example uses the 802.1AS profile):
 
 PTP only syncs when all clocks in the chain run the same profile, so make the profile (and with it the domain, transport and delay mode) match your grandmaster and the rest of the PTP network.
 
+| Profile | `profile=` | Use |
+| :-- | :-- | :-- |
+| Default | `default` | General-purpose IEEE 1588 synchronization, when no industry profile is required. |
+| 802.1AS | `802.1as` | Time-sensitive audio, video and control traffic in Ethernet networks (AVB, TSN). |
+| AES67 | `aes67` | Professional audio over IP, including low-latency live sound. |
+| G.8275.1 | `g8275.1` | Telecom phase/time and frequency synchronization where every node on the path is a PTP clock (boundary or transparent clock), with no PTP-unaware switches. |
+| SMPTE 2059 | `smpte-2059` | Synchronization of audio and video equipment in professional broadcast. |
+
+Choose the profile your grandmaster and the other devices in the PTP network use. The values each profile presets are listed in [technical details](#technical-details).
+
 Profile parameters left at `auto` take the values their profile defines (for example 802.1AS sets `priority1=246`, `priority2=248`, transport on layer 2 and P2P delay measurement — the per-profile presets are listed in the CLI reference rows).
 
-`delay-mode` selects how the path delay is measured: `e2e` (end-to-end request-response between the slave and the master) or `p2p` (peer delay measured between neighboring ports). 802.1AS uses P2P delay measurement, the other profiles E2E.
+`delay-mode` selects how the path delay is measured: `e2e` (end-to-end request-response between the slave and the master) or `p2p` (peer delay measured between neighboring ports). 802.1AS uses P2P delay measurement, the other profiles E2E. See [delay mechanisms](#delay-mechanisms-e2e-and-p2p).
 
 Some profiles restrict the values you can set, and RouterOS refuses a change that breaks the restriction:
 
@@ -72,11 +144,11 @@ Then assign the ports of the profile. Here sfp28-12 is connected to the grandmas
 /system/ptp/port/add interface=sfp28-12 ptp=ptp1
 ```
 
-`ptp-mode` in [`/system/ptp`](./docs/cli-reference/system/ptp/) selects between ordinary-clock and transparent-clock behaviour. A port can be disabled and enabled in place with `/system/ptp/port/disable` and `/system/ptp/port/enable`. A disabled port shows the `X` flag in `/system/ptp/port/print`.
+`ptp-mode` in [`/system/ptp`](../cli-reference/system/ptp.md) selects between ordinary-clock and transparent-clock behaviour. A port can be disabled and enabled in place with `/system/ptp/port/disable` and `/system/ptp/port/enable`. A disabled port shows the `X` flag in `/system/ptp/port/print`.
 
 ### Port intervals
 
-The timing of PTP messages on a port is set with the four interval properties in [`/system/ptp/port`](./docs/cli-reference/system/ptp/port/): [`announce-interval`](./docs/cli-reference/system/ptp/port/#announce-interval), [`sync-interval`](./docs/cli-reference/system/ptp/port/#sync-interval), [`delay-interval`](./docs/cli-reference/system/ptp/port/#delay-interval) and [`pdelay-interval`](./docs/cli-reference/system/ptp/port/#pdelay-interval). Each takes log2 of the interval in seconds, from -6 (1/64 s, 64 messages per second) to 1 (2 s), or `default`, which uses the value the profile defines. Shorter intervals send more messages, which can improve the offset and reduce jitter at the cost of more network traffic.
+The timing of PTP messages on a port is set with the four interval properties in [`/system/ptp/port`](../cli-reference/system/ptp/port.md): [`announce-interval`](../cli-reference/system/ptp/port.md#announce-interval), [`sync-interval`](../cli-reference/system/ptp/port.md#sync-interval), [`delay-interval`](../cli-reference/system/ptp/port.md#delay-interval) and [`pdelay-interval`](../cli-reference/system/ptp/port.md#pdelay-interval). Each takes log2 of the interval in seconds, from -6 (1/64 s, 64 messages per second) to 1 (2 s), or `default`, which uses the value the profile defines. Shorter intervals send more messages, which can improve the offset and reduce jitter at the cost of more network traffic.
 
 Default message rates per profile:
 
@@ -118,7 +190,7 @@ On a device without transparent clock support, the commands are accepted, but th
 
 ### Multiple PTP domains
 
-One device can run several [`/system/ptp`](./docs/cli-reference/system/ptp/) instances at the same time, each with its own profile and domain, for example to serve two separate PTP networks.
+One device can run several [`/system/ptp`](../cli-reference/system/ptp.md) instances at the same time, each with its own profile and domain, for example to serve two separate PTP networks.
 
 ```ros
 /system/ptp/add name=telecom profile=g8275.1 domain=24
@@ -135,7 +207,7 @@ A port can belong to one PTP instance only. Adding a port already used by one in
 
 ### PTP over bonding
 
-A bonding interface cannot be a PTP port. Add each member port of the bond to [`/system/ptp/port`](./docs/cli-reference/system/ptp/port/) instead.
+A bonding interface cannot be a PTP port. Add each member port of the bond to [`/system/ptp/port`](../cli-reference/system/ptp/port.md) instead.
 
 ```ros
 /interface/bonding/add name=bond1 mode=802.3ad slaves=sfp28-1,sfp28-2
@@ -152,7 +224,7 @@ With `mode=active-backup`, PTP uses only the bond's active member, so it moves t
 
 ### PTP on VLAN ports
 
-When PTP ports are also part of VLANs on your boundary clock device, you must add a bridge interface as an untagged port in the [bridge VLAN table](./docs/bridging-and-switching/user-guides/bridge-vlan-table.md) for every entry that includes a PTP port. Continuing the example with sfp28-1 in VLAN 10 and sfp28-2 in VLAN 20:
+When PTP ports are also part of VLANs on your boundary clock device, you must add a bridge interface as an untagged port in the [bridge VLAN table](../bridging-and-switching/user-guides/bridge-vlan-table.md) for every entry that includes a PTP port. Continuing the example with sfp28-1 in VLAN 10 and sfp28-2 in VLAN 20:
 
 ```ros
 /interface/bridge/add name=bridge1
@@ -166,12 +238,12 @@ When PTP ports are also part of VLANs on your boundary clock device, you must ad
 
 This is necessary because the bridge interface functions as a bridge port towards the CPU. Therefore, it must be included in the VLAN table along with the PTP ports, so packets can be correctly received from the physical port and forwarded to the CPU through the bridge.
 
-If PTP instead arrives tagged over a trunk port, set the tag directly on the PTP port with `vlan-id` in [`/system/ptp/port`](./docs/cli-reference/system/ptp/port/).
+If PTP instead arrives tagged over a trunk port, set the tag directly on the PTP port with `vlan-id` in [`/system/ptp/port`](../cli-reference/system/ptp/port.md).
 
 :::note
 This applies to the IPv4 and L2-forwardable (01-1B-19-00-00-00) transport modes. The only exception is L2-non-forwardable (01-80-C2-00-00-0E), where the bridge does not have to be included in the bridge VLAN table.
 
-To check the default (auto) transport mode values for each profile, refer to the [`transport`](./docs/cli-reference/system/ptp/) description in the CLI reference.
+To check the default (auto) transport mode values for each profile, refer to the [`transport`](../cli-reference/system/ptp.md) description in the CLI reference.
 :::
 
 ### PTP with IGMP snooping
@@ -206,7 +278,7 @@ Port states:
 
 A disabled port, or a port of an inactive instance, is not listed in `/system/ptp/status/print`.
 
-Then monitor the profile instance (by number or name) with [`/system/ptp/monitor`](./docs/cli-reference/system/ptp/monitor/):
+Then monitor the profile instance (by number or name) with [`/system/ptp/monitor`](../cli-reference/system/ptp/monitor.md):
 
 ```ros
 /system/ptp/monitor ptp1
@@ -266,7 +338,7 @@ Check the PTP instance and its ports in this order:
 - On a port, the `X` flag shows a disabled port and the `I` flag an inactive one; the `about` property gives the reason.
 - A port that stays in `listening` receives no announce messages from a master: check the cabling, the domain, the transport and the profile.
 - Verify that every clock in the chain uses the same profile, domain, transport and delay mode. A mismatch keeps the clocks from synchronizing.
-- If PTP runs through a bridge with IGMP snooping or VLANs, see [PTP on VLAN ports](./docs/system-information-and-utilities/precision-time-protocol/#ptp-on-vlan-ports) and [PTP with IGMP snooping](./docs/system-information-and-utilities/precision-time-protocol/#ptp-with-igmp-snooping).
+- If PTP runs through a bridge with IGMP snooping or VLANs, see [PTP on VLAN ports](#ptp-on-vlan-ports) and [PTP with IGMP snooping](#ptp-with-igmp-snooping).
 
 ## Supported devices
 
@@ -311,4 +383,4 @@ Profiles preset the parameters whose values you left at `auto`:
 - L2-forwardable uses the multicast MAC 01-1B-19-00-00-00, which PTP-unaware bridges forward; L2-non-forwardable uses 01-80-C2-00-00-0E, which compliant bridges cannot forward, so PTP communication stays on the local link.
 - Domains separate independent PTP instances on one network; allowed ranges differ per profile (0-127 for most profiles, 24-43 for G.8275.1).
 
-For all parameters, see the [`/system/ptp`](./docs/cli-reference/system/ptp/), [`/system/ptp/port`](./docs/cli-reference/system/ptp/port/), [`/system/ptp/status`](./docs/cli-reference/system/ptp/status/) and [`/system/ptp/monitor`](./docs/cli-reference/system/ptp/monitor/) CLI reference pages.
+For all parameters, see the [`/system/ptp`](../cli-reference/system/ptp.md), [`/system/ptp/port`](../cli-reference/system/ptp/port.md), [`/system/ptp/status`](../cli-reference/system/ptp/status.md) and [`/system/ptp/monitor`](../cli-reference/system/ptp/monitor.md) CLI reference pages.

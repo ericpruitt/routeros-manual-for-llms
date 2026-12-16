@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik FiberBox Plus (CRS305-1G-4S+OUT): first-time setup, powering, ports, mounting, configuration, reset button, accessories and safety warnings. Ultimate value pick for 10 Gigabit outdoor...
 
-![FiberBox Plus](./img/api_crs305-1g-4s_out.jpg)
+![FiberBox Plus](../img/api_crs305-1g-4s_out.jpg)
 
 Ultimate value pick for 10 Gigabit outdoor networking. High masts, poles, or towers – your connection will be safe! A powerful budget version of the netFiber 9. See the [FiberBox Plus product page](https://mikrotik.com/product/fiberboxplus) for full specifications and brochures.
 
@@ -94,7 +94,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The package includes the following accessories that come with the device:
 
-![FiberBox Plus accessories: 48 V 0.95 A power adapter, K-41 and K-72 fastening sets, Gigabit PoE injector and hose clamp](./img/image-2026-2-23_17-40-5.webp)
+![FiberBox Plus accessories: 48 V 0.95 A power adapter, K-41 and K-72 fastening sets, Gigabit PoE injector and hose clamp](../img/image-2026-2-23_17-40-5.webp)
 
 Please visit help pages for MikroTik SFP module compatibility and configuration table: MikroTik wired interface compatibility
 

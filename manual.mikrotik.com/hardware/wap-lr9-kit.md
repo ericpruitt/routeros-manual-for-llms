@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik wAP LR9 kit (RBwAPR-2nD&R11e-LR9): first-time setup, powering, ports, mounting, configuration, buttons, accessories, antennas, safety warnings and regulatory compliance. The wAP is a...
 
-![wAP LR9 kit](./img/api_rbwapr-2nd_r11e-lr9.webp)
+![wAP LR9 kit](../img/api_rbwapr-2nd_r11e-lr9.webp)
 
 ## [wAP LR9 kit](https://mikrotik.com/product/wap_lr9_kit) (RBwAPR-2nD&R11e-LR9)
 
@@ -45,7 +45,7 @@ The wAP is a small weatherproof device with an integrated LR9 card for UDP packe
 
 ## Extension slots and ports
 
-![wAP LR9 kit with the bottom lid open](./img/api_rbwapr-2nd_r11e-lr9.webp)
+![wAP LR9 kit with the bottom lid open](../img/api_rbwapr-2nd_r11e-lr9.webp)
 
 - 10/100 Ethernet port, supporting automatic cross/straight cable correction (Auto MDI/X). Either straight or crossover cable can be used for connecting to other network devices.
 - External SMA antenna connector already connected to the LR card.
@@ -200,7 +200,7 @@ Please connect and disconnect the antenna, when the device is turned off!
 
 - Locate internal antenna cable and replace it with the SMA cable connector on the LR card.
 
-![R11e-LR9 card with the antenna cable and SMA connector, with the connector circled](./img/worddavce79cc29fac317a3e01b591d10b87029.webp)
+![R11e-LR9 card with the antenna cable and SMA connector, with the connector circled](../img/worddavce79cc29fac317a3e01b591d10b87029.webp)
 
 - Reassembly.
 

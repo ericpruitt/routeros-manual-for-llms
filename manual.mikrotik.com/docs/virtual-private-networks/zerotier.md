@@ -12,7 +12,7 @@ MikroTik has added ZeroTier to RouterOS v7.1rc2 as a separate package for the **
 - Using your local Pi-Hole setup from anywhere over the Internet.
 
 :::info
-ZeroTier functionality can be blocked by `device-mode`. Before configuring ZeroTier, make sure it is enabled in `system/device-mode`. ([more info](./docs/system-information-and-utilities/device-mode.md))
+ZeroTier functionality can be blocked by `device-mode`. Before configuring ZeroTier, make sure it is enabled in `system/device-mode`. ([more info](../system-information-and-utilities/device-mode.md))
 :::
 
 ## Video tutorial
@@ -46,12 +46,12 @@ These ZeroTier recommended guidelines are consistent with the vast majority of t
 
 ## Configuration example
 
-![A RouterOS router and a mobile phone connect over the internet with UDP hole punching; both reach the ZeroTier planet servers](./img/zerotier-01.webp)
+![A RouterOS router and a mobile phone connect over the internet with UDP hole punching; both reach the ZeroTier planet servers](../../img/zerotier-01.webp)
 
 ZeroTier is designed to be zero-configuration — you can start a new node without writing configuration files or providing the IP addresses of other nodes. Any two devices in the world can locate each other and communicate almost instantly. The following example enables ZeroTier on a RouterOS device and connects one mobile phone with the ZeroTier application.
 
 1. Register on [my.zerotier.com](https://my.zerotier.com/) and **Create A Network**, obtain the *Network ID*, in this example: *1d71939404912b40*.  
-   ![ZeroTier Central network list with the Create A Network button and the network ID 1d71939404912b40](./img/zerotier-02.webp)
+   ![ZeroTier Central network list with the Create A Network button and the network ID 1d71939404912b40](../../img/zerotier-02.webp)
 2. [Download](https://mikrotik.com/download) and install the ZeroTier NPK package. You can find it under "Extra packages". Upload the package to the device and reboot.
 3. Enable the default (official) ZeroTier instance:
 
@@ -84,7 +84,7 @@ ZeroTier is designed to be zero-configuration — you can start a new node witho
 
 7. Install a ZeroTier client on your smartphone or computer. Follow the ZeroTier manual to connect to the same network.
 8. If **"Access Control"** is set to **"Private"**, you must authorize nodes before they become members:  
-   ![ZeroTier Central member list with the Auth? check boxes of two members marked](./img/zerotier-03.webp)
+   ![ZeroTier Central member list with the Auth? check boxes of two members marked](../../img/zerotier-03.webp)
 
 9. ```ros
    [admin@MikroTik] > `/ip/address/print` where interface~"zero"
@@ -107,4 +107,4 @@ You should specify routes to specific internal subnets in the [ZeroTier cloud co
 
 ## Self-hosted controller
 
-A RouterOS router can host a ZeroTier network itself: the controller of the `zerotier` package admits the members and gives them their addresses and routes, without ZeroTier Central. The members still reach the controller through ZeroTier's root servers, so they need internet access. For a configuration example, see [Self-hosted ZeroTier controller on a hAP ax³](./docs/virtual-private-networks/zerotier-controller/).
+A RouterOS router can host a ZeroTier network itself: the controller of the `zerotier` package admits the members and gives them their addresses and routes, without ZeroTier Central. The members still reach the controller through ZeroTier's root servers, so they need internet access. For a configuration example, see [Self-hosted ZeroTier controller on a hAP ax³](zerotier-controller.md).

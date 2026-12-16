@@ -104,7 +104,7 @@ This type of port is used on RouterBOARD 2011, 3011, 4011, CCR1072, CCR1036 r2, 
 
 #### RJ45 to DB9 Cable Pinout
 
-![Wiring from an RJ45 serial port to a DB-9 connector: RTS-CTS, DTR-DSR, TXD-RXD, GND, RXD-TXD, DSR-DTR, CTS-RTS](./img/serial-console-01.webp)
+![Wiring from an RJ45 serial port to a DB-9 connector: RTS-CTS, DTR-DSR, TXD-RXD, GND, RXD-TXD, DSR-DTR, CTS-RTS](../../img/serial-console-01.webp)
 
 | Signal | Console Port (DTE) RJ-45 | RJ-45 Rolled Cable RJ-45 Pin | Adapter DB-9 Pin | Adapter DB-25 Pin | Signal |
 | :-- | --: | --: | --: | --: | :-- |
@@ -127,11 +127,11 @@ The Cloud Core Router series devices have a serial header on the PCB board, call
 
 Here is the pin-out of that connector:
 
-![Pinout of the J402 serial header (HDR2X5) with the TXD, RXD, RTS and CTS pins](./img/serial-console-02.webp)
+![Pinout of the J402 serial header (HDR2X5) with the TXD, RXD, RTS and CTS pins](../../img/serial-console-02.webp)
 
 ## Serial Terminal Usage
 
-RouterOS allows communication with devices and other systems that are connected to the router through the serial port by using a [`/system/serial-terminal`](./docs/cli-reference/system/serial-terminal/) command. All keyboard input is forwarded to the serial port and all data from the port is output to the connected device.
+RouterOS allows communication with devices and other systems that are connected to the router through the serial port by using a [`/system/serial-terminal`](../cli-reference/system/serial-terminal.md) command. All keyboard input is forwarded to the serial port and all data from the port is output to the connected device.
 
 First, you must have a free serial port. If the device has only one serial port (like all RouterBoards, WRAP/ALIX boards, and so on), you must disable the system console on this serial port to be able to use it as **Serial Terminal** for connection to other equipment (switches, modems, for example):
 
@@ -151,7 +151,7 @@ Caveats to be aware of when connecting a device to a serial port on a RouterBoar
 
   You can reconfigure RouterBOOT to enter the RouterBOOT menu only when a <kbd>Delete</kbd> character is received - use this to reduce the chance of getting a router that's stuck when rebooting!
 
-  Or, for newer versions, the ["Silent boot"](./docs/getting-started/installation-and-upgrade/routerboot/) feature can be used to suppress any output on the serial interface, including the removal of booting sounds.
+  Or, for newer versions, the ["Silent boot"](../getting-started/installation-and-upgrade/routerboot.md) feature can be used to suppress any output on the serial interface, including the removal of booting sounds.
 
 :::
 
@@ -187,7 +187,7 @@ Special login can be used to access another device (like a switch, for example) 
 
 This demonstration uses two RouterBoards and one PC.
 
-![A PC connected to R1 with a network cable, and R1 connected to R2 with a serial cable](./img/serial-console-03.webp)
+![A PC connected to R1 with a network cable, and R1 connected to R2 with a serial cable](../../img/serial-console-03.webp)
 
 Routers R1 and R2 are connected with a serial cable and a PC is connected to R1 through ethernet. To access router R2 through a serial cable from the PC, you must set up a serial interface proxy on R1. This is done by using a feature called **special-login**.
 
@@ -195,7 +195,7 @@ Routers R1 and R2 are connected with a serial cable and a PC is connected to R1 
 By default console is bound to the serial port.
 :::
 
-First, unbind the console from serial by disabling the entry in the [`/system/console`](./docs/cli-reference/system/console/) menu:
+First, unbind the console from serial by disabling the entry in the [`/system/console`](../cli-reference/system/console.md) menu:
 
 ```routeros
 /system/console/disable 0

@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik hAP ax³ (C53UiG+5HPaxD2HPaxD): first-time setup, powering, ports, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. Our top-of-the-line AX...
 
-![hAP ax³](./img/api_c53uig_5hpaxd2hpaxd.jpg)
+![hAP ax³](../img/api_c53uig_5hpaxd2hpaxd.jpg)
 
 ## [hAP ax³](https://mikrotik.com/product/hap_ax3) (C53UiG+5HPaxD2HPaxD)
 
@@ -42,7 +42,7 @@ Our top-of-the-line AX home access point. With all the processing power and spee
 
 To reach the **password**, pull out the card placeholder near the product information.
 
-![hAP ax³ front panel with Ethernet ports, USB port, mode button and product information card slot](./img/image-2023-1-11_16-12-5.webp)
+![hAP ax³ front panel with Ethernet ports, USB port, mode button and product information card slot](../img/image-2023-1-11_16-12-5.webp)
 
 ## Powering
 
@@ -60,7 +60,7 @@ To reach the **password**, pull out the card placeholder near the product inform
 
 RouterOS includes many configuration options in addition to what is described in this document. See the [RouterOS documentation](https://mt.lv/help) for an overview. If an IP connection is not available, use the **WinBox** tool (https://mt.lv/winbox) to connect to the MAC address of the device from the LAN side. All access from the Internet port is blocked by default.
 
-For recovery, boot the device from the network, see [Buttons and jumpers](./hardware/hap-ax-3/#buttons-and-jumpers).
+For recovery, boot the device from the network, see [Buttons and jumpers](#buttons-and-jumpers).
 
 ## Extension slots and ports
 
@@ -74,7 +74,7 @@ The reset button has three functions:
 
 - Hold this button during boot time until the green LED light starts flashing, release the button to reset RouterOS configuration.
 - Keep holding the reset button until the LED turns solid, then release it to enable CAP mode. The device will then start searching for a CAPsMAN server.
-- To reinstall RouterOS using the [Netinstall](./docs/tags/netinstall/) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
+- To reinstall RouterOS using the [Netinstall](../docs/getting-started/installation-and-upgrade/netinstall.md) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
   - **Regular Booter:** To enter etherboot mode, press the **Reset** button after powering on the device and waiting 1–2 seconds.
   - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation with **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
 
@@ -129,7 +129,7 @@ To avoid pollution of the environment, please separate the device from household
 
 The package includes the following accessories that come with the device:
 
-![Accessories: 24 V 1.5 A power adapter, fastening set, HGO indoor antenna kit, case base](./img/image-2022-10-4_11-38-44.webp)
+![Accessories: 24 V 1.5 A power adapter, fastening set, HGO indoor antenna kit, case base](../img/image-2022-10-4_11-38-44.webp)
 
 ## Notice
 
@@ -258,7 +258,7 @@ This MikroTik device meets Maximum transmit power limits per ETSI regulations. F
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.
 :::
 
-![WLAN restriction table of European country codes with the note Only for 5 GHz](./img/inkedpicto_li.webp)
+![WLAN restriction table of European country codes with the note Only for 5 GHz](../img/inkedpicto_li.webp)
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

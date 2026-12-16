@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik DynaDish 6 (RBDynaDishG-6HnD): first-time setup, powering, buttons, safety warnings and regulatory compliance. The Dynadish 6 uses the same effective antenna design and enclosure as our...
 
-![DynaDish 6](./img/api_rbdynadishg-6hnd.webp)
+![DynaDish 6](../img/api_rbdynadishg-6hnd.webp)
 
 ## [DynaDish 6](https://mikrotik.com/product/dynadish_6) (RBDynaDishG-6HnD)
 

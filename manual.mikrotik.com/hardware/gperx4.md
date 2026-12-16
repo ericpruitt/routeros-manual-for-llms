@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik GPeRx4: first-time setup, powering, ports, mounting and grounding, LEDs, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance. Split a...
 
-![GPeRx4](./img/api_gper14i.jpg)
+![GPeRx4](../img/api_gper14i.jpg)
 
 ## [GPeRx4](https://mikrotik.com/product/gperx4)
 
@@ -115,11 +115,11 @@ The package includes the following accessories:
 | **Certification** | CE, EAC, ROHS |
 | **IP rating** | IP68 |
 
-![GPeRx4 enclosure dimensions, height 280 mm](./img/sliding_enclosure-01.webp)
+![GPeRx4 enclosure dimensions, height 280 mm](../img/sliding_enclosure-01.webp)
 
-![GPeRx4 enclosure with the direction arrow and width 75 mm](./img/sliding_enclosure-03.webp)
+![GPeRx4 enclosure with the direction arrow and width 75 mm](../img/sliding_enclosure-03.webp)
 
-![GPeRx4 enclosure side view with dimensions 70 and 14.5 mm](./img/sliding_enclosure-02.webp)
+![GPeRx4 enclosure side view with dimensions 70 and 14.5 mm](../img/sliding_enclosure-02.webp)
 
 For more information about this product, specification, and pictures, please visit our web page: https://mikrotik.com/product/gperx4
 

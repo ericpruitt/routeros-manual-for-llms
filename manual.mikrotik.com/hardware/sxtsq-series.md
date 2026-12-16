@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik SXTsq-series: first-time setup, powering, ports, grounding, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. The SXTsq is an outdoor...
 
-![SXTsq Lite5](./img/api_sxtsq-lite5.webp)
+![SXTsq Lite5](../img/api_sxtsq-lite5.webp)
 
 ## [SXTsq 5 High Power](https://mikrotik.com/product/sxtsq_5_high_power) (RBSXTsq5HPnD)
 

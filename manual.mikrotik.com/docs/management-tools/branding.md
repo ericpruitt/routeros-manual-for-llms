@@ -17,9 +17,9 @@ Note that specific branding features are available starting from specific Router
 
 Options that can be configured using a branding package:
 
-- **Router name** - Branding package name, device identity and [platform name](./docs/diagnostics-monitoring-and-troubleshooting/resource.md) in RouterOS, can only be one word, don't use spaces or special characters.
+- **Router name** - Branding package name, device identity and [platform name](../diagnostics-monitoring-and-troubleshooting/resource.md) in RouterOS, can only be one word, don't use spaces or special characters.
 - **Company URL**- Value that appears in the console when you connect to a RouterOS device.
-- **Manual URL**- Documentation link, which can be opened in [WebFig](./docs/management-tools/webfig.md).
+- **Manual URL**- Documentation link, which can be opened in [WebFig](webfig.md).
 - **ASCII Logo** - A text logo that is shown when logging into the command line interface, i.e., Telnet, SSH, WinBox Terminal. A logo can be created in the [branding maker](https://mikrotik.com/client/branding) or copied from any other plaintext editor. A logo height cannot be larger than 8 lines, width is not limited, but note that in a narrow terminal window a logo might be distorted.
 - **Hide "MikroTik" from SNMP information** - The MikroTik name will be hidden in SNMP information.
 - **Do not run script on install** - Do not run Default configuration script on branding package install.
@@ -55,7 +55,7 @@ The WebFig login page is a customized default RouterOS login interface that appe
      `<input id="password">`
   4. **Error Display Section:**  
       ``
-- Here is an example of a user-customized login page with a "Show Password" button, achieved using a modified [`index2.html`](https://manual.mikrotik.com/assets/295239801_index2.html) along with additional [toggle_button.css](https://manual.mikrotik.com/assets/295239803_toggle_button.css) and [show_password.js](https://manual.mikrotik.com/assets/295239802_show_password.js) files.  
+- Here is an example of a user-customized login page with a "Show Password" button, achieved using a modified [`index2.html`](../../assets/295239801_index2.html) along with additional [toggle_button.css](../../assets/295239803_toggle_button.css) and [show_password.js](../../assets/295239802_show_password.js) files.  
   The HTML file must be named "index2.html" and should use properly nested HTML to ensure compatibility with all browsers.
 - The uploaded images or JavaScript files must reference the same path as the index file. No custom folder names can be used.
 
@@ -95,6 +95,6 @@ Custom files will be copied into a folder named "branding" and will be accessibl
 A RouterOS CAPs mode script that will override the RouterOS default CAPs mode script. It is possible to reapply the factory passwords by utilizing the read-only variables *$defconfPassword* and *$defconfWifiPassword* (available starting from RouterOS 7.15).
 
 :::warning
-The CAPs mode script can only be applied via the GUI or CLI by performing a [configuration reset](./docs/getting-started/configuration-management.md#reset-the-configuration) after the device has fully booted.
+The CAPs mode script can only be applied via the GUI or CLI by performing a [configuration reset](../getting-started/configuration-management.md#reset-the-configuration) after the device has fully booted.
 
 :::

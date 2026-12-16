@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik Audience (RBD25G-5HPacQD2HPnD): first-time setup, powering, ports, mounting, LEDs, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. Audience...
 
-![Audience](./img/api_rbd25g-5hpacqd2hpnd.jpg)
+![Audience](../img/api_rbd25g-5hpacqd2hpnd.jpg)
 
 ## [Audience](https://mikrotik.com/product/audience) (RBD25G-5HPacQD2HPnD)
 
@@ -43,7 +43,7 @@ Audience is preconfigured as a home access point. Follow these steps to set up t
 - Set up your wireless network password in the left field;
 - Set up your router password in the bottom field.
 
-To add another Audience device to the network, see the [WPS Sync button](./hardware/audience/#wps-sync-button).
+To add another Audience device to the network, see the [WPS Sync button](#wps-sync-button).
 
 ## MikroTik mobile app
 
@@ -84,7 +84,7 @@ For wireless models, make sure you have selected the country where the device wi
 
 RouterOS includes many configuration options in addition to what is described in this document. See the [RouterOS documentation](https://mt.lv/help) for an overview. If an IP connection is not available, use the **WinBox** tool (https://mt.lv/winbox) to connect to the MAC address of the device from the LAN side. All access from the Internet port is blocked by default.
 
-For recovery, boot the device from the network, see [Buttons and jumpers](./hardware/audience/#buttons-and-jumpers).
+For recovery, boot the device from the network, see [Buttons and jumpers](#buttons-and-jumpers).
 
 ## Extension slots and ports
 
@@ -99,7 +99,7 @@ The reset button has three functions:
 
 - Hold this button during boot time until the green LED light starts flashing, release the button to reset RouterOS configuration.
 - Keep holding the reset button until the LED turns solid, then release it to enable CAP mode. The device will then start searching for a CAPsMAN server.
-- To reinstall RouterOS using the [Netinstall](./docs/getting-started/installation-and-upgrade/netinstall/) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
+- To reinstall RouterOS using the [Netinstall](../docs/getting-started/installation-and-upgrade/netinstall.md) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
   - **Regular Booter:** To enter etherboot mode, press the **Reset** button after powering on the device and waiting 1–2 seconds.
   - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation with **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
 

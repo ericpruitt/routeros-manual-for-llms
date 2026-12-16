@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik CCR2004-16G-2S+: first-time setup, powering, mounting, reset button, specifications and safety warnings. This powerful and affordable router crushes all previous CCR models in single-core...
 
-![CCR2004-16G-2S+](./img/api_ccr2004-16g-2s_.jpg)
+![CCR2004-16G-2S+](../img/api_ccr2004-16g-2s_.jpg)
 
 ## [CCR2004-16G-2S+](https://mikrotik.com/product/ccr2004_16g_2splus)
 
@@ -35,7 +35,7 @@ This powerful and affordable router crushes all previous CCR models in single-co
 
 ## Powering
 
-![CCR2004-16G-2S+ rear panel with two power supplies and fans](./img/image2021-7-28_15-49-48.webp)
+![CCR2004-16G-2S+ rear panel with two power supplies and fans](../img/image2021-7-28_15-49-48.webp)
 
 The device has dual integrated power supply units AC **⏦** 100-240V with standard IEC compatible sockets with Maximum power consumption of 48 W.
 
@@ -60,7 +60,7 @@ The device has dual integrated power supply units AC **⏦** 100-240V with stand
 **Reset button**:
 
 - Hold this button during boot time until the USER LED light starts flashing, release the button to reset RouterOS configuration.
-- Hold the Reset button and power on your device (wait until the "USER" LED is blinking then stable "On", and when the "USER" LED is "Off" - release the Reset button) - the device is booting in BOOTP mode to reinstall RouterOS using [Netinstall](./docs/getting-started/installation-and-upgrade/netinstall/). **The MGMT/BOOT Ethernet port is used for the Netinstall process.** See RouterOS documentation about using the Netinstall recovery utility.
+- Hold the Reset button and power on your device (wait until the "USER" LED is blinking then stable "On", and when the "USER" LED is "Off" - release the Reset button) - the device is booting in BOOTP mode to reinstall RouterOS using [Netinstall](../docs/getting-started/installation-and-upgrade/netinstall.md). **The MGMT/BOOT Ethernet port is used for the Netinstall process.** See RouterOS documentation about using the Netinstall recovery utility.
 
 Regardless of the above option used, the system will load the backup RouterBOOT loader if the button is pressed before power is applied to the device. Release the button before LED begins to flash, to only load backup RouterBOOT without resetting. This is useful for RouterBOOT debugging and recovery.
 
@@ -77,7 +77,7 @@ The device has no protection from water contamination. Install it in a dry and v
 
 ## Included Parts
 
-![Included parts: two power cords, rackmount bracket white and fastening set](./img/image2021-7-28_15-45-35.webp)
+![Included parts: two power cords, rackmount bracket white and fastening set](../img/image2021-7-28_15-45-35.webp)
 
 - PLUG1-2_ EU/US power cord, JL3-JL38C (D03+QT3) H05VV-F 3x0.75mm2 1.83m
 - SET1_ Fastening set K-57

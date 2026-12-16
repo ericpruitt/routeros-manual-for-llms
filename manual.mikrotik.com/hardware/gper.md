@@ -2,7 +2,7 @@
 
 > User manual for the MikroTik GPeR: first-time setup, powering, ports, mounting, LEDs, accessories, specifications, safety warnings and regulatory compliance. Gigabit Passive Ethernet Repeater.
 
-![GPeR](./img/api_gper.jpg)
+![GPeR](../img/api_gper.jpg)
 
 ## [GPeR](https://mikrotik.com/product/gper)
 
@@ -24,7 +24,7 @@ Gigabit Passive Ethernet Repeater. It extends an Ethernet cable by an additional
 
 - Connect your network cable with power to the PoE-in Ethernet port, and extend it through PoE-out;
 - Connect the cable to the next GPeR unit or the other device;
-- Check the final device on the line for PoE compatibility, and use jumpers to manually disable PoE-out if not needed, see [Jumper usage](./hardware/gper/#jumper-usage).
+- Check the final device on the line for PoE compatibility, and use jumpers to manually disable PoE-out if not needed, see [Jumper usage](#jumper-usage).
 
 ## Powering
 
@@ -46,7 +46,7 @@ The maximum allowed length of a Cat6 Ethernet cable between the GPeR and the pow
 
 If the destination device does not support PoE powering, you can disable the power passthrough manually by removing both jumpers on the "**PoE out**" side. This works only if "PoE in" is served by a passive PoE source, because an 802.3af/at switch will not be able to power the GPeR itself.
 
-![GPeR with the jumpers removed from the PoE out side, horizontal jumper placement marked by an asterisk](./img/worddav1600ed06c220116c4db9e8f148bef5a9.webp)
+![GPeR with the jumpers removed from the PoE out side, horizontal jumper placement marked by an asterisk](../img/worddav1600ed06c220116c4db9e8f148bef5a9.webp)
 
 When reattaching the jumpers, note the horizontal placement shown in the picture. When all four jumpers are connected, GPeR works in both directions.
 
@@ -56,7 +56,7 @@ The device is designed for indoor use, and its IP rating is IPX0. You can attach
 
 Use the [GPeR IP67 Case](https://mikrotik.com/product/gper_ip67_case) when you install the device outdoors.
 
-![GPeR with the wall bracket, screw and dowel](./img/worddav2ee3cd8fdebf867728370649b352b02a.webp)
+![GPeR with the wall bracket, screw and dowel](../img/worddav2ee3cd8fdebf867728370649b352b02a.webp)
 
 Use Cat5/6 cable.
 
@@ -92,11 +92,11 @@ The package includes the following accessories:
 
 Dimensions are in millimeters.
 
-![GPeR dimensions in millimeters, side and top views with PoE in and PoE out](./img/image2021-4-27_10-10-7.webp)
+![GPeR dimensions in millimeters, side and top views with PoE in and PoE out](../img/image2021-4-27_10-10-7.webp)
 
 The IP68 case can be obtained separately, https://mikrotik.com/product/gper_ip67_case
 
-![GPeR IP67 case dimensions in millimeters, 178.5 long](./img/image2021-4-27_10-16-8.webp)
+![GPeR IP67 case dimensions in millimeters, 178.5 long](../img/image2021-4-27_10-16-8.webp)
 
 For more information about this product, specification and pictures please visit our web page: https://mikrotik.com/product/gper
 
